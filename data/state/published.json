@@ -976,5 +976,38 @@
         "at": "2026-12-26T20:02:03.772Z"
       }
     }
+  },
+  "ad-2026-12-27-tides-window": {
+    "title": "When is there enough water at the berth? Tide window in 3 steps",
+    "fingerprint": "ad-tides-window",
+    "producedAt": "2026-12-26T22:43:02.489Z",
+    "platforms": {
+      "youtube": {
+        "id": "ZTsYuFJNPck",
+        "url": "https://www.youtube.com/watch?v=ZTsYuFJNPck",
+        "at": "2026-12-26T22:43:19.877Z"
+      },
+      "facebook": {
+        "id": "1208445388846993",
+        "url": "https://www.facebook.com/reel/1208445388846993",
+        "at": "2026-12-26T22:43:38.569Z"
+      },
+      "instagram": {
+        "id": "18113725613353694",
+        "at": "2026-12-26T22:44:25.619Z"
+      },
+      "tiktok": {
+        "id": "6b30434a08ffecf39eaa050c",
+        "at": "2026-12-26T22:44:36.886Z"
+      },
+      "linkedin": {
+        "id": "6b30435537f76de5f0a946a2",
+        "at": "2026-12-26T22:44:47.833Z"
+      },
+      "x": {
+        "id": "6b30436037f76de5f0a94867",
+        "at": "2026-12-26T22:44:54.745Z"
+      }
+    }
   }
 }
