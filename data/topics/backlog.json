@@ -136,9 +136,11 @@
     "https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-default.aspx"
    ],
    "origin": "Paris/Tokyo MoU CIC on cargo securing, 1 Sep - 30 Nov 2026",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-11-15",
-   "addedBy": "weekly-scout"
+   "addedBy": "weekly-scout",
+   "usedBy": "2026-12-27-cargo-securing-manual-what-psc-checks",
+   "usedAt": "2026-12-27"
   },
   {
    "id": "co2-cylinder-hydrostatic-test-and-weighing",
@@ -326,7 +328,9 @@
     "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-sailing-directions"
    ],
    "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-   "status": "open"
+   "status": "used",
+   "usedBy": "2026-12-27-passage-planning-appraisal-stage",
+   "usedAt": "2026-12-27"
   },
   {
    "id": "preferential-tripping-and-blackout-recovery",
@@ -344,7 +348,9 @@
     "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
    ],
    "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-   "status": "open"
+   "status": "used",
+   "usedBy": "2026-12-27-preferential-tripping-generator-overload",
+   "usedAt": "2026-12-27"
   },
   {
    "id": "steering-gear-testing-and-emergency-steering-drill",
@@ -408,6 +414,24 @@
    "status": "open",
    "addedAt": "2026-11-17",
    "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "blackout-recovery-sequence",
+   "title": "Blackout recovery sequence",
+   "stream": "engine",
+   "pillar": "engine",
+   "level": "L3",
+   "priority": 80,
+   "tags": [
+    "exam",
+    "critical",
+    "psc"
+   ],
+   "startFrom": [
+    "https://legislation.gov.uk/uksi/1998/2514/regulation/54/data.html"
+   ],
+   "origin": "chained from 2026-12-27-preferential-tripping-generator-overload",
+   "status": "open"
   },
   {
    "id": "solid-bulk-cargo-liquefaction-imsbc",
@@ -531,9 +555,11 @@
     "https://www.dnv.com/news/2026/imo-sub-committee-on-ship-systems-and-equipment-sse-12/"
    ],
    "origin": "NTSB lesson: secure and monitor lithium-ion batteries; IMO BESS guidelines due 2028",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-11-15",
-   "addedBy": "weekly-scout"
+   "addedBy": "weekly-scout",
+   "usedBy": "2026-12-27-lithium-ion-battery-fire-in-a-cabin",
+   "usedAt": "2026-12-27"
   },
   {
    "id": "watertight-doors-and-integrity",
@@ -575,6 +601,24 @@
    "status": "open",
    "addedAt": "2026-11-17",
    "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "electric-vehicle-fire-on-a-ro-ro-deck",
+   "title": "Electric vehicle fire on a ro-ro deck",
+   "stream": "safety",
+   "pillar": "safety",
+   "level": "L3",
+   "priority": 78,
+   "tags": [
+    "critical",
+    "accident",
+    "new"
+   ],
+   "startFrom": [
+    "https://www.ukchamberofshipping.com/sites/default/files/2023-11/UKCoS%20-%20Carriage%20of%20Electric%20Vehicles%20with%20LIBs%20-%20Information%20for%20Masters%20and%20crew%201.1.pdf"
+   ],
+   "origin": "chained from 2026-12-27-lithium-ion-battery-fire-in-a-cabin",
+   "status": "open"
   },
   {
    "id": "not-all-encs-include-t-and-p-notices",
@@ -662,6 +706,24 @@
    "usedAt": "2026-11-17"
   },
   {
+   "id": "charging-personal-e-bikes-and-scooters-on-board",
+   "title": "Charging personal e-bikes and scooters on board",
+   "stream": "safety",
+   "pillar": "safety",
+   "level": "L1",
+   "priority": 76,
+   "tags": [
+    "critical",
+    "new",
+    "faq"
+   ],
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mgn-681-m-amendment-1-fire-safety-and-storage-of-small-electric-powered-craft-on-yachts/mgn-681-m-amendment-1-fire-safety-and-storage-of-small-electric-powered-craft-on-yachts"
+   ],
+   "origin": "chained from 2026-12-27-lithium-ion-battery-fire-in-a-cabin",
+   "status": "open"
+  },
+  {
    "id": "dead-ship-condition-what-it-means",
    "title": "Dead ship condition: what it means and how you start from it",
    "stream": "engine",
@@ -682,6 +744,24 @@
    "status": "open",
    "addedAt": "2026-11-15",
    "addedBy": "weekly-scout"
+  },
+  {
+   "id": "vessel-towing-who-gives-way",
+   "title": "Vessel towing: who gives way?",
+   "stream": "deck",
+   "pillar": "colreg",
+   "level": "L2",
+   "priority": 72,
+   "tags": [
+    "exam",
+    "faq",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+   ],
+   "origin": "chained from 2026-12-27-towing-lights-tow-over-200-metres",
+   "status": "open"
   },
   {
    "id": "no-go-areas-and-safety-margins-in-a-passage-plan",
@@ -778,6 +858,24 @@
    "status": "open",
    "addedAt": "2026-11-17",
    "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "container-stack-weight-and-hatch-cover-limits",
+   "title": "Container stack weight and hatch cover limits",
+   "stream": "deck",
+   "pillar": "deck",
+   "level": "L3",
+   "priority": 70,
+   "tags": [
+    "psc",
+    "critical",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.ukpandi.com/news-and-resources/news/article/2026-psc-cic-on-cargo-securing-key-considerations-for-ship-operators/"
+   ],
+   "origin": "chained from 2026-12-27-cargo-securing-manual-what-psc-checks",
+   "status": "open"
   },
   {
    "id": "fire-triangle-and-classes-of-fire-on-ships",
@@ -979,7 +1077,9 @@
     "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
    ],
    "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-   "status": "open"
+   "status": "used",
+   "usedBy": "2026-12-27-towing-lights-tow-over-200-metres",
+   "usedAt": "2026-12-27"
   },
   {
    "id": "colreg-rule-26-fishing-vessel-lights",
@@ -1273,6 +1373,78 @@
    "status": "open",
    "addedAt": "2026-11-16",
    "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "pushing-ahead-and-towing-alongside-lights-rule-24-c",
+   "title": "Pushing ahead and towing alongside lights (Rule 24(c))",
+   "stream": "deck",
+   "pillar": "colreg",
+   "level": "L2",
+   "priority": 66,
+   "tags": [
+    "exam",
+    "visual",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.ialacolreg.com/en/colreg/rule-24"
+   ],
+   "origin": "chained from 2026-12-27-towing-lights-tow-over-200-metres",
+   "status": "open"
+  },
+  {
+   "id": "partly-submerged-towed-objects-rule-24-g",
+   "title": "Partly submerged towed objects (Rule 24(g))",
+   "stream": "deck",
+   "pillar": "colreg",
+   "level": "L3",
+   "priority": 66,
+   "tags": [
+    "exam",
+    "visual",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.ialacolreg.com/en/colreg/rule-24"
+   ],
+   "origin": "chained from 2026-12-27-towing-lights-tow-over-200-metres",
+   "status": "open"
+  },
+  {
+   "id": "towing-vessel-restricted-in-ability-to-manoeuvre",
+   "title": "Towing vessel restricted in ability to manoeuvre",
+   "stream": "deck",
+   "pillar": "colreg",
+   "level": "L3",
+   "priority": 66,
+   "tags": [
+    "exam",
+    "visual",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+   ],
+   "origin": "chained from 2026-12-27-towing-lights-tow-over-200-metres",
+   "status": "open"
+  },
+  {
+   "id": "planning-stage-wheel-over-points-and-parallel-indexing",
+   "title": "Planning stage: wheel-over points and parallel indexing",
+   "stream": "deck",
+   "pillar": "deck",
+   "level": "L3",
+   "priority": 66,
+   "tags": [
+    "exam",
+    "visual",
+    "critical"
+   ],
+   "startFrom": [
+    "https://ppa.gc.ca/standard/pilotage/2018-07/IMO%20A.893.pdf"
+   ],
+   "origin": "chained from 2026-12-27-passage-planning-appraisal-stage",
+   "status": "open"
   },
   {
    "id": "dragging-anchor-early-signs-and-actions",
@@ -1771,6 +1943,24 @@
    "addedBy": "daily-video-desk"
   },
   {
+   "id": "parametric-rolling-and-container-loss",
+   "title": "Parametric rolling and container loss",
+   "stream": "deck",
+   "pillar": "deck",
+   "level": "L4",
+   "priority": 64,
+   "tags": [
+    "accident",
+    "critical",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+   ],
+   "origin": "chained from 2026-12-27-cargo-securing-manual-what-psc-checks",
+   "status": "open"
+  },
+  {
    "id": "gnss-jamming-and-spoofing-what-to-watch-for",
    "title": "GNSS jamming and spoofing: what to watch for",
    "stream": "deck",
@@ -2057,6 +2247,57 @@
    "status": "open",
    "addedAt": "2026-11-17",
    "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "fire-watch-and-re-ignition-checks",
+   "title": "Fire watch and re-ignition checks",
+   "stream": "safety",
+   "pillar": "safety",
+   "level": "L1",
+   "priority": 62,
+   "tags": [
+    "critical",
+    "psc"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+   ],
+   "origin": "chained from 2026-12-27-lithium-ion-battery-fire-in-a-cabin",
+   "status": "open"
+  },
+  {
+   "id": "cargo-safe-access-plan-csap",
+   "title": "Cargo Safe Access Plan (CSAP)",
+   "stream": "deck",
+   "pillar": "deck",
+   "level": "L3",
+   "priority": 62,
+   "tags": [
+    "psc",
+    "critical"
+   ],
+   "startFrom": [
+    "https://parismou.org/system/files/2026-08/Press%20Release%20%26%20Questionnaire%20-%20CIC%20Cargo%20Securing%202026.pdf"
+   ],
+   "origin": "chained from 2026-12-27-cargo-securing-manual-what-psc-checks",
+   "status": "open"
+  },
+  {
+   "id": "inspection-and-maintenance-of-lashing-gear",
+   "title": "Inspection and maintenance of lashing gear",
+   "stream": "deck",
+   "pillar": "deck",
+   "level": "L2",
+   "priority": 62,
+   "tags": [
+    "psc",
+    "critical"
+   ],
+   "startFrom": [
+    "https://parismou.org/system/files/2026-08/Press%20Release%20%26%20Questionnaire%20-%20CIC%20Cargo%20Securing%202026.pdf"
+   ],
+   "origin": "chained from 2026-12-27-cargo-securing-manual-what-psc-checks",
+   "status": "open"
   },
   {
    "id": "ecdis-alarms-vs-indications",
@@ -2364,6 +2605,58 @@
    "addedBy": "daily-video-desk"
   },
   {
+   "id": "synchronising-a-generator-to-the-busbar",
+   "title": "Synchronising a generator to the busbar",
+   "stream": "engine",
+   "pillar": "engine",
+   "level": "L2",
+   "priority": 60,
+   "tags": [
+    "exam",
+    "visual",
+    "faq"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+   ],
+   "origin": "chained from 2026-12-27-preferential-tripping-generator-overload",
+   "status": "open"
+  },
+  {
+   "id": "verified-gross-mass-in-the-cargo-plan",
+   "title": "Verified gross mass in the cargo plan",
+   "stream": "deck",
+   "pillar": "deck",
+   "level": "L2",
+   "priority": 60,
+   "tags": [
+    "psc",
+    "exam"
+   ],
+   "startFrom": [
+    "https://www.ukpandi.com/news-and-resources/news/article/2026-psc-cic-on-cargo-securing-key-considerations-for-ship-operators/"
+   ],
+   "origin": "chained from 2026-12-27-cargo-securing-manual-what-psc-checks",
+   "status": "open"
+  },
+  {
+   "id": "master-approval-of-the-passage-plan",
+   "title": "Master approval of the passage plan",
+   "stream": "deck",
+   "pillar": "deck",
+   "level": "L2",
+   "priority": 60,
+   "tags": [
+    "psc",
+    "exam"
+   ],
+   "startFrom": [
+    "https://ppa.gc.ca/standard/pilotage/2018-07/IMO%20A.893.pdf"
+   ],
+   "origin": "chained from 2026-12-27-passage-planning-appraisal-stage",
+   "status": "open"
+  },
+  {
    "id": "mooring-winch-brakes-and-brake-rendering",
    "title": "Mooring winch brakes and brake rendering",
    "stream": "deck",
@@ -2524,6 +2817,23 @@
    "status": "open",
    "addedAt": "2026-11-17",
    "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "monitoring-the-plan-position-fixing-intervals",
+   "title": "Monitoring the plan: position fixing intervals",
+   "stream": "deck",
+   "pillar": "deck",
+   "level": "L2",
+   "priority": 58,
+   "tags": [
+    "exam",
+    "critical"
+   ],
+   "startFrom": [
+    "https://ppa.gc.ca/standard/pilotage/2018-07/IMO%20A.893.pdf"
+   ],
+   "origin": "chained from 2026-12-27-passage-planning-appraisal-stage",
+   "status": "open"
   },
   {
    "id": "enc-updating-base-update-and-re-issue",
@@ -4272,6 +4582,40 @@
    "status": "open",
    "addedAt": "2026-11-17",
    "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "generator-load-sharing-in-parallel",
+   "title": "Generator load sharing in parallel",
+   "stream": "engine",
+   "pillar": "engine",
+   "level": "L3",
+   "priority": 46,
+   "tags": [
+    "exam",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.marineinsight.com/marine-safety/preferential-trips-on-ship-construction-and-working/"
+   ],
+   "origin": "chained from 2026-12-27-preferential-tripping-generator-overload",
+   "status": "open"
+  },
+  {
+   "id": "reverse-power-trip",
+   "title": "Reverse power trip",
+   "stream": "engine",
+   "pillar": "engine",
+   "level": "L3",
+   "priority": 46,
+   "tags": [
+    "exam",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+   ],
+   "origin": "chained from 2026-12-27-preferential-tripping-generator-overload",
+   "status": "open"
   },
   {
    "id": "bank-effect-and-ship-interaction-in-channels",

@@ -1,0 +1,455 @@
+{
+  "id": "2026-12-27-lithium-ion-battery-fire-in-a-cabin",
+  "template": "safety-alert",
+  "pillar": "safety",
+  "series": "Emergency Scenarios",
+  "level": "L2",
+  "audience": [
+    "All crew",
+    "OOW",
+    "Fire team",
+    "Chief Officer"
+  ],
+  "title": "Lithium-ion battery fire on board: what to do when an e-scooter battery overheats",
+  "thumbnailText": "BATTERY HISSING IN A CABIN",
+  "aspect": "9:16",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "hook",
+      "label": "EMERGENCY SCENARIO",
+      "heading": "A battery is hissing in a crew cabin",
+      "motif": "fire",
+      "beat": "hook",
+      "narration": "Smoke alarm in a crew cabin at 0200. An e-scooter battery on charge is hissing. Your next minutes decide how big this fire gets."
+    },
+    {
+      "id": "li-ctx",
+      "kind": "diagram",
+      "label": "THE SITUATION",
+      "heading": "Hissing, white vapour, heat",
+      "narration": "You are the OOW. The fire panel shows a smoke detector in the cabin. The battery pack is hissing and venting white vapour.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "detector",
+            "x": 200,
+            "y": 300,
+            "text": "SMOKE",
+            "color": "#EF4444",
+            "on": "smoke"
+          },
+          {
+            "type": "tank",
+            "x": 480,
+            "y": 430,
+            "w": 300,
+            "h": 150,
+            "level": 0.9,
+            "color": "#22C55E",
+            "on": "battery"
+          },
+          {
+            "type": "label",
+            "x": 630,
+            "y": 300,
+            "text": "LI-ION PACK",
+            "to": [
+              630,
+              430
+            ],
+            "on": "pack"
+          },
+          {
+            "type": "label",
+            "x": 630,
+            "y": 680,
+            "text": "HISSING = HEATING",
+            "color": "#FDE047",
+            "on": "hissing"
+          },
+          {
+            "type": "smoke",
+            "x": 630,
+            "y": 420,
+            "on": "vapour"
+          }
+        ]
+      },
+      "beat": "context"
+    },
+    {
+      "id": "li-runaway",
+      "kind": "diagram",
+      "label": "THERMAL RUNAWAY",
+      "heading": "One hot cell heats the next",
+      "narration": "That is thermal runaway: a damaged or overheating cell heats itself, then its neighbours, giving off flammable and toxic gas.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "label",
+            "x": 500,
+            "y": 110,
+            "text": "THERMAL RUNAWAY",
+            "on": "runaway"
+          },
+          {
+            "type": "tank",
+            "x": 110,
+            "y": 300,
+            "w": 150,
+            "h": 260,
+            "level": 0.9,
+            "color": "#EF4444",
+            "on": "cell"
+          },
+          {
+            "type": "fire",
+            "x": 185,
+            "y": 300,
+            "size": 0.7,
+            "on": "heats"
+          },
+          {
+            "type": "arrow",
+            "x": 280,
+            "y": 430,
+            "to": [
+              370,
+              430
+            ],
+            "color": "#F97316",
+            "on": "neighbours"
+          },
+          {
+            "type": "tank",
+            "x": 380,
+            "y": 300,
+            "w": 150,
+            "h": 260,
+            "level": 0.9,
+            "color": "#F97316",
+            "on": "neighbours"
+          },
+          {
+            "type": "tank",
+            "x": 650,
+            "y": 300,
+            "w": 150,
+            "h": 260,
+            "level": 0.9,
+            "color": "#22C55E"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 680,
+            "text": "FLAMMABLE + TOXIC GAS",
+            "color": "#EF4444",
+            "on": "flammable"
+          },
+          {
+            "type": "smoke",
+            "x": 455,
+            "y": 300,
+            "on": "gas"
+          }
+        ]
+      },
+      "beat": "explain"
+    },
+    {
+      "id": "li-actions",
+      "kind": "diagram",
+      "label": "FIRST ACTIONS",
+      "heading": "Alarm, isolate, BA, lots of water",
+      "narration": "Raise the alarm, keep people clear, isolate power if safe. The fire team, in breathing apparatus, cools the pack with large amounts of water.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "fire",
+            "x": 720,
+            "y": 560,
+            "size": 0.9
+          },
+          {
+            "type": "detector",
+            "x": 140,
+            "y": 300,
+            "text": "ALARM",
+            "color": "#EF4444",
+            "on": "alarm"
+          },
+          {
+            "type": "label",
+            "x": 380,
+            "y": 170,
+            "text": "ISOLATE POWER",
+            "on": "isolate"
+          },
+          {
+            "type": "person",
+            "x": 300,
+            "y": 560,
+            "color": "#E8641B",
+            "on": "breathing"
+          },
+          {
+            "type": "label",
+            "x": 300,
+            "y": 700,
+            "text": "BREATHING APPARATUS",
+            "on": "apparatus"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                340,
+                520
+              ],
+              [
+                520,
+                520
+              ],
+              [
+                660,
+                560
+              ]
+            ],
+            "color": "#38BDF8",
+            "flow": true,
+            "on": "water"
+          }
+        ]
+      },
+      "beat": "explain"
+    },
+    {
+      "id": "li-example",
+      "kind": "diagram",
+      "label": "AFTER THE FLAMES",
+      "heading": "Keep cooling, keep watching",
+      "narration": "The flames die down, but the pack is still hot. Keep cooling, post a fire watch, check it with a thermal camera: the cells can reignite.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 380,
+            "y": 450,
+            "w": 280,
+            "h": 140,
+            "level": 0.9,
+            "color": "#F97316",
+            "on": "pack"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                120,
+                300
+              ],
+              [
+                300,
+                300
+              ],
+              [
+                420,
+                430
+              ]
+            ],
+            "color": "#38BDF8",
+            "flow": true,
+            "on": "cooling"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 260,
+            "text": "FIRE WATCH",
+            "on": "fire"
+          },
+          {
+            "type": "person",
+            "x": 780,
+            "y": 560,
+            "color": "#1D2B4F",
+            "on": "watch"
+          },
+          {
+            "type": "gauge",
+            "x": 520,
+            "y": 680,
+            "value": 0.75,
+            "danger": 0.7,
+            "text": "PACK TEMP",
+            "on": "thermal"
+          },
+          {
+            "type": "fire",
+            "x": 520,
+            "y": 440,
+            "size": 0.5,
+            "on": "reignite"
+          }
+        ]
+      },
+      "beat": "example"
+    },
+    {
+      "id": "li-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "Flames out is not fire out",
+      "narration": "The common mistake: flames out, everyone stands down, nobody keeps cooling. The cells are still heating, and the fire comes back.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "extinguisher",
+            "x": 230,
+            "y": 560,
+            "s": 1.4
+          },
+          {
+            "type": "tick",
+            "x": 230,
+            "y": 300,
+            "on": "flames"
+          },
+          {
+            "type": "cross",
+            "x": 230,
+            "y": 300,
+            "on": "stands"
+          },
+          {
+            "type": "tank",
+            "x": 650,
+            "y": 460,
+            "w": 260,
+            "h": 140,
+            "level": 0.9,
+            "color": "#EF4444",
+            "on": "cells"
+          },
+          {
+            "type": "label",
+            "x": 650,
+            "y": 680,
+            "text": "STILL HEATING",
+            "color": "#EF4444",
+            "on": "heating"
+          },
+          {
+            "type": "fire",
+            "x": 780,
+            "y": 460,
+            "size": 0.8,
+            "on": "back"
+          }
+        ]
+      },
+      "beat": "mistake"
+    },
+    {
+      "id": "take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "Cool it, watch it, keep watching",
+      "motif": "lifeboat",
+      "beat": "takeaway",
+      "narration": "With lithium-ion, flames out is not fire out. Cool it, watch it, keep watching."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MGN 681 (M) Amendment 1: fire safety and storage of small electric powered craft on yachts",
+      "publisher": "Maritime and Coastguard Agency",
+      "url": "https://www.gov.uk/government/publications/mgn-681-m-amendment-1-fire-safety-and-storage-of-small-electric-powered-craft-on-yachts/mgn-681-m-amendment-1-fire-safety-and-storage-of-small-electric-powered-craft-on-yachts"
+    },
+    {
+      "title": "Lithium-ion battery explosion leads to fire on oil tanker (S-Trust)",
+      "publisher": "NTSB",
+      "url": "https://www.ntsb.gov/news/press-releases/pages/nr20231109.aspx",
+      "date": "2023-11-09"
+    },
+    {
+      "title": "Carriage of electric vehicles with lithium-ion batteries: information for Masters and crew",
+      "publisher": "UK Chamber of Shipping",
+      "url": "https://www.ukchamberofshipping.com/sites/default/files/2023-11/UKCoS%20-%20Carriage%20of%20Electric%20Vehicles%20with%20LIBs%20-%20Information%20for%20Masters%20and%20crew%201.1.pdf"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-27",
+    "notes": "MGN 681 Amd 1: thermal runaway is a self-heating feedback loop unless cooled (3.3); hissing, whistling, popping or sweet chemical smell should be treated as heating (3.6); black smoke followed by white vapour (3.6); off-gases flammable and hazardous to health (3.4); large quantities of water effective for cooling and preventing spread (8.3); re-ignition after suppression is a risk, keep monitoring (8.11); breathing apparatus when exposed to smoke (8.13). UKCoS: thermal runaway generates large volumes of flammable gases and can cause a vapour cloud explosion; drenching cannot stop thermal runaway and re-ignition risk remains; thermal imaging cameras can indicate overheating. NTSB S-Trust: cell of a radio battery exploded on the bridge; avoid unsupervised charging. Isolating cabin power \"if safe\" and raising the alarm follow the ship's fire plan/SMS; the exact procedure is company-specific. Scenario is illustrative."
+  },
+  "meta": {
+    "description": "What to do when a lithium-ion battery overheats on board: hissing and white vapour mean thermal runaway, a self-heating chain reaction that gives off flammable and toxic gas. Raise the alarm, isolate power if safe, send in the fire team with breathing apparatus, cool with plenty of water and keep a fire watch, because a lithium-ion battery fire can reignite.",
+    "keywords": [
+      "lithium-ion battery fire",
+      "thermal runaway",
+      "e-scooter battery fire on ship",
+      "battery fire firefighting",
+      "shipboard fire safety",
+      "fire on board",
+      "MGN 681",
+      "reignition"
+    ],
+    "hashtags": [
+      "#FireSafety",
+      "#LithiumIon",
+      "#SafetyAtSea",
+      "#Seafarer",
+      "#MaritimeSafety"
+    ],
+    "question": "Where does your ship allow crew to charge e-bikes and scooters?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Safety and Emergency",
+    "category": "Fire",
+    "subcategory": "Lithium-ion battery fires",
+    "concept": "Responding to an overheating lithium-ion battery on board",
+    "microConcept": "Recognise thermal runaway (hissing, white vapour), cool with large amounts of water and keep a fire watch against re-ignition",
+    "contentType": "Emergency Scenario",
+    "audience": "All crew / OOW / Fire team",
+    "department": "both",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "Ship fire plan and SMS; MCA MGN 681 (M) guidance",
+    "equipment": "Fire detection panel, breathing apparatus, fire hose, thermal imaging camera",
+    "operationalStage": "At sea / in port",
+    "safetyCriticality": "high",
+    "series": "Emergency Scenarios",
+    "episode": 1,
+    "keyTakeaway": "With lithium-ion, flames out is not fire out: keep cooling and keep watching.",
+    "commonMistake": "Standing down as soon as the flames go out instead of continuing to cool and monitor the pack.",
+    "relatedTopics": [
+      "Charging personal e-bikes and scooters on board",
+      "Electric vehicle fire on a ro-ro deck",
+      "Fire watch and re-ignition checks",
+      "Fire triangle and classes of fire on ships"
+    ]
+  }
+}

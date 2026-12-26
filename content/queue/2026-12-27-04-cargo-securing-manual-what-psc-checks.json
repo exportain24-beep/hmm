@@ -1,0 +1,464 @@
+{
+  "id": "2026-12-27-cargo-securing-manual-what-psc-checks",
+  "template": "educational-explainer",
+  "pillar": "deck",
+  "series": "PSC Questions",
+  "level": "L3",
+  "audience": [
+    "Chief Officer",
+    "Master",
+    "Second Officer",
+    "Bosun"
+  ],
+  "title": "Cargo Securing Manual: what PSC checks on a container ship, and what detains it",
+  "thumbnailText": "CSM vs THE REAL STOW",
+  "aspect": "9:16",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "hook",
+      "label": "PSC QUESTION",
+      "heading": "Show me where your manual says this lashing is right",
+      "motif": "cargo",
+      "beat": "hook",
+      "narration": "The PSC officer points at a deck stack and asks: where does your Cargo Securing Manual say this lashing is right?"
+    },
+    {
+      "id": "csm-ctx",
+      "kind": "diagram",
+      "label": "THE SITUATION",
+      "heading": "Ten questions, seven can detain",
+      "narration": "You are the Chief Officer of a container ship. In the 2026 Paris and Tokyo MoU cargo securing campaign, PSC asked ten questions. Seven could detain.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 590,
+            "variant": "container",
+            "len": 820,
+            "on": "container"
+          },
+          {
+            "type": "doc",
+            "x": 160,
+            "y": 210,
+            "text": "PSC CHECKLIST",
+            "on": "PSC"
+          },
+          {
+            "type": "value",
+            "x": 420,
+            "y": 170,
+            "from": 0,
+            "to2": 10,
+            "unit": " QUESTIONS",
+            "decimals": 0,
+            "on": "ten"
+          },
+          {
+            "type": "label",
+            "x": 640,
+            "y": 280,
+            "text": "7 DETAINABLE",
+            "color": "#EF4444",
+            "on": "seven"
+          }
+        ]
+      },
+      "beat": "context"
+    },
+    {
+      "id": "csm-manual",
+      "kind": "diagram",
+      "label": "QUESTION 1",
+      "heading": "Approved manual, real instructions",
+      "narration": "First: an approved manual, with clear lashing instructions for every stowage you use. SOLAS chapter VI, regulation 5 says cargo is secured to it.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 260,
+            "y": 380,
+            "text": "APPROVED CSM",
+            "on": "approved"
+          },
+          {
+            "type": "tick",
+            "x": 330,
+            "y": 250,
+            "on": "approved"
+          },
+          {
+            "type": "container",
+            "x": 650,
+            "y": 520,
+            "color": "#2F5F8A",
+            "on": "lashing"
+          },
+          {
+            "type": "container",
+            "x": 650,
+            "y": 440,
+            "color": "#C8463A"
+          },
+          {
+            "type": "container",
+            "x": 650,
+            "y": 360,
+            "color": "#E0A32E"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                580,
+                330
+              ],
+              [
+                520,
+                560
+              ]
+            ],
+            "color": "#C9A26B",
+            "on": "lashing"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                720,
+                330
+              ],
+              [
+                780,
+                560
+              ]
+            ],
+            "color": "#C9A26B"
+          },
+          {
+            "type": "label",
+            "x": 650,
+            "y": 640,
+            "text": "EVERY STOWAGE",
+            "on": "every"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 140,
+            "text": "SOLAS VI/5",
+            "on": "solas"
+          }
+        ]
+      },
+      "beat": "explain"
+    },
+    {
+      "id": "csm-limits",
+      "kind": "diagram",
+      "label": "QUESTION 2",
+      "heading": "Know the weight limits",
+      "narration": "Second: do officers know its limits? Stack weights, tier weight distribution, and the load limits of hatch covers, tank tops and decks.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "hatch",
+            "x": 500,
+            "y": 620
+          },
+          {
+            "type": "container",
+            "x": 500,
+            "y": 560,
+            "color": "#2F5F8A",
+            "on": "stack"
+          },
+          {
+            "type": "container",
+            "x": 500,
+            "y": 480,
+            "color": "#C8463A"
+          },
+          {
+            "type": "container",
+            "x": 500,
+            "y": 400,
+            "color": "#E0A32E"
+          },
+          {
+            "type": "arrow",
+            "x": 700,
+            "y": 280,
+            "to": [
+              700,
+              590
+            ],
+            "color": "#FDE047",
+            "on": "weights"
+          },
+          {
+            "type": "label",
+            "x": 800,
+            "y": 200,
+            "text": "STACK WEIGHT",
+            "on": "weights"
+          },
+          {
+            "type": "container",
+            "x": 500,
+            "y": 320,
+            "color": "#22C55E",
+            "on": "tier"
+          },
+          {
+            "type": "label",
+            "x": 240,
+            "y": 680,
+            "text": "HATCH COVER LIMIT",
+            "to": [
+              420,
+              620
+            ],
+            "on": "hatch"
+          }
+        ]
+      },
+      "beat": "explain"
+    },
+    {
+      "id": "csm-example",
+      "kind": "diagram",
+      "label": "ON DECK",
+      "heading": "Wrong twistlocks: a detainable finding",
+      "narration": "Bay 14 on deck: the inspector finds twistlocks of a type not listed in the manual. That is a deficiency, and it can detain the ship.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "container",
+            "x": 500,
+            "y": 560,
+            "color": "#2F5F8A"
+          },
+          {
+            "type": "container",
+            "x": 500,
+            "y": 480,
+            "color": "#C8463A"
+          },
+          {
+            "type": "container",
+            "x": 500,
+            "y": 400,
+            "color": "#E0A32E"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 160,
+            "text": "BAY 14",
+            "on": "bay"
+          },
+          {
+            "type": "ring",
+            "x": 580,
+            "y": 520,
+            "r2": 40,
+            "on": "twistlocks"
+          },
+          {
+            "type": "label",
+            "x": 750,
+            "y": 330,
+            "text": "NOT IN THE MANUAL",
+            "to": [
+              590,
+              515
+            ],
+            "on": "manual"
+          },
+          {
+            "type": "cross",
+            "x": 250,
+            "y": 480,
+            "on": "deficiency"
+          },
+          {
+            "type": "label",
+            "x": 250,
+            "y": 680,
+            "text": "DETAINABLE",
+            "color": "#EF4444",
+            "on": "detain"
+          }
+        ]
+      },
+      "beat": "example"
+    },
+    {
+      "id": "csm-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "New gear, old manual",
+      "narration": "The common mistake: new lashing gear arrives, the manual is never updated, and gear and manual no longer match.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "container",
+            "x": 700,
+            "y": 520,
+            "color": "#2F5F8A",
+            "on": "lashing"
+          },
+          {
+            "type": "container",
+            "x": 700,
+            "y": 440,
+            "color": "#E0A32E"
+          },
+          {
+            "type": "doc",
+            "x": 260,
+            "y": 420,
+            "text": "CSM: OLD GEAR",
+            "on": "manual"
+          },
+          {
+            "type": "cross",
+            "x": 330,
+            "y": 260,
+            "on": "never"
+          },
+          {
+            "type": "arrow",
+            "x": 380,
+            "y": 420,
+            "to": [
+              600,
+              480
+            ],
+            "color": "#EF4444",
+            "on": "match"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 680,
+            "text": "NO MATCH",
+            "color": "#EF4444",
+            "on": "match"
+          }
+        ]
+      },
+      "beat": "mistake"
+    },
+    {
+      "id": "take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "Manual, gear and stow tell one story",
+      "motif": "inspection",
+      "beat": "takeaway",
+      "narration": "The manual, the gear and the stow must tell the same story."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Concentrated Inspection Campaign on cargo securing: press release and questionnaire",
+      "publisher": "Paris MoU",
+      "url": "https://parismou.org/system/files/2026-08/Press%20Release%20%26%20Questionnaire%20-%20CIC%20Cargo%20Securing%202026.pdf",
+      "date": "2026-08"
+    },
+    {
+      "title": "Concentrated Inspection Campaign on cargo securing",
+      "publisher": "Paris MoU",
+      "url": "https://parismou.org/2026/08/concentrated-inspection-campaign-cargo-securing",
+      "date": "2026-08-03"
+    },
+    {
+      "title": "2026 PSC CIC on cargo securing: key considerations for ship operators",
+      "publisher": "UK P&I Club",
+      "url": "https://www.ukpandi.com/news-and-resources/news/article/2026-psc-cic-on-cargo-securing-key-considerations-for-ship-operators/"
+    },
+    {
+      "title": "Port State Control: CIC 2026 official questionnaire now published",
+      "publisher": "DNV",
+      "url": "https://www.dnv.com/news/2026/port-state-control-cic-2026-official-questionnaire-now-published/"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-27",
+    "notes": "Joint Paris/Tokyo MoU CIC on cargo securing, 1 Sep - 30 Nov 2026 (Paris MoU). Questionnaire: Q2a approved CSM on board*; Q2b clear lashing instructions for all specific stowage situations*; Q3 officers familiar with CSM re container stack weight, tier weight distribution, weight limits of tank tops, hatch covers and decks*; Q7 sufficient approved portable securing devices of the correct brand and type*; Q8 devices in good condition, compatible, maintained per CSM inspection and maintenance scheme*; (* = detainable). DNV: ten questions, seven can be grounds for detention (Q1, Q6, Q10a/b not). UK P&I: approved CSM required by SOLAS VI/5; CSM should reflect arrangements actually used. \"Bay 14\" and the mixed-twistlock finding are an illustrative scenario. Detention is at the PSCO's discretion (\"can\")."
+  },
+  "meta": {
+    "description": "What Port State Control checks in the Cargo Securing Manual of a container ship, from the 2026 Paris and Tokyo MoU campaign: an approved manual with lashing instructions for every stowage, officers who know stack and hatch cover weight limits, and approved securing gear in good condition. A twistlock type not in the manual can be a detainable deficiency.",
+    "keywords": [
+      "Cargo Securing Manual",
+      "what PSC checks",
+      "container lashing",
+      "SOLAS VI/5",
+      "port state control",
+      "concentrated inspection campaign cargo securing",
+      "twistlocks",
+      "chief officer",
+      "stack weight"
+    ],
+    "hashtags": [
+      "#PortStateControl",
+      "#ContainerShip",
+      "#CargoSecuring",
+      "#ChiefOfficer",
+      "#MaritimeEducation"
+    ],
+    "question": "When was your Cargo Securing Manual last checked against the gear on deck?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Cargo",
+    "category": "Cargo securing",
+    "subcategory": "Container securing",
+    "concept": "What PSC checks in the Cargo Securing Manual",
+    "microConcept": "Approved CSM, officer familiarity with stack and deck load limits, and approved securing devices matching the manual",
+    "contentType": "PSC Question",
+    "audience": "Chief Officer / Master",
+    "department": "deck",
+    "knowledgeLevel": "Intermediate",
+    "shipType": "Container ship",
+    "regulation": "SOLAS VI/5; Paris and Tokyo MoU CIC 2026 questionnaire",
+    "equipment": "Twistlocks, lashing bars, turnbuckles",
+    "operationalStage": "Cargo operations / port state inspection",
+    "safetyCriticality": "high",
+    "series": "PSC Questions",
+    "episode": 1,
+    "keyTakeaway": "The manual, the gear and the stow must tell the same story.",
+    "commonMistake": "Buying new lashing gear without updating the approved Cargo Securing Manual.",
+    "relatedTopics": [
+      "Verified gross mass in the cargo plan",
+      "Cargo Safe Access Plan (CSAP)",
+      "Container stack weight and hatch cover limits",
+      "Inspection and maintenance of lashing gear",
+      "Parametric rolling and container loss"
+    ]
+  }
+}

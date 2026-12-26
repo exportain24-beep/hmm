@@ -1,0 +1,451 @@
+{
+  "id": "2026-12-27-passage-planning-appraisal-stage",
+  "template": "navigation-scenario",
+  "pillar": "deck",
+  "series": "Passage Planning",
+  "level": "L2",
+  "audience": [
+    "Second Officer",
+    "OOW",
+    "Deck Cadet"
+  ],
+  "title": "Passage planning appraisal: what the Second Officer checks before drawing the route",
+  "thumbnailText": "APPRAISE BEFORE YOU DRAW",
+  "aspect": "9:16",
+  "mood": "calm",
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "hook",
+      "label": "PASSAGE PLANNING",
+      "heading": "Plans go wrong before the first line is drawn",
+      "motif": "voyage",
+      "beat": "hook",
+      "narration": "Most passage plans go wrong before the first line is drawn. The stage that gets rushed is called appraisal."
+    },
+    {
+      "id": "pp-ctx",
+      "kind": "diagram",
+      "label": "THE SITUATION",
+      "heading": "Voyage orders in, plan before sailing",
+      "narration": "You are the Second Officer, with new voyage orders. SOLAS chapter V says the voyage is planned before sailing, using IMO guidelines.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 330,
+            "y": 560,
+            "view": "top",
+            "len": 300,
+            "on": "second"
+          },
+          {
+            "type": "doc",
+            "x": 760,
+            "y": 330,
+            "text": "VOYAGE ORDERS",
+            "on": "orders"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 140,
+            "text": "SOLAS V/34",
+            "on": "solas"
+          },
+          {
+            "type": "tick",
+            "x": 840,
+            "y": 230,
+            "on": "planned"
+          }
+        ]
+      },
+      "beat": "context"
+    },
+    {
+      "id": "pp-stages",
+      "kind": "diagram",
+      "label": "IMO A.893(21)",
+      "heading": "Appraise, plan, execute, monitor",
+      "narration": "IMO resolution A.893 has four stages: appraisal, planning, execution, monitoring. Appraisal comes first: collect and study everything about the voyage.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "badge",
+            "x": 170,
+            "y": 300,
+            "text": "1",
+            "on": "appraisal"
+          },
+          {
+            "type": "badge",
+            "x": 390,
+            "y": 300,
+            "text": "2",
+            "on": "planning"
+          },
+          {
+            "type": "badge",
+            "x": 610,
+            "y": 300,
+            "text": "3",
+            "on": "execution"
+          },
+          {
+            "type": "badge",
+            "x": 830,
+            "y": 300,
+            "text": "4",
+            "on": "monitoring"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                170,
+                300
+              ],
+              [
+                830,
+                300
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "label",
+            "x": 300,
+            "y": 470,
+            "text": "APPRAISAL FIRST",
+            "on": "appraisal"
+          },
+          {
+            "type": "ring",
+            "x": 170,
+            "y": 300,
+            "r2": 60,
+            "on": "first"
+          },
+          {
+            "type": "doc",
+            "x": 700,
+            "y": 560,
+            "text": "ALL INFORMATION",
+            "on": "everything"
+          }
+        ]
+      },
+      "beat": "explain"
+    },
+    {
+      "id": "pp-what",
+      "kind": "diagram",
+      "label": "WHAT YOU APPRAISE",
+      "heading": "The ship, then the information",
+      "narration": "Check the ship: draught, condition, manoeuvring data, cargo, crew rest, certificates. Then corrected charts, publications, tides, weather, routeing and pilotage.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 300,
+            "y": 380,
+            "view": "top",
+            "len": 340,
+            "on": "ship"
+          },
+          {
+            "type": "label",
+            "x": 300,
+            "y": 220,
+            "text": "DRAUGHT",
+            "on": "draught"
+          },
+          {
+            "type": "label",
+            "x": 300,
+            "y": 540,
+            "text": "CERTIFICATES",
+            "on": "certificates"
+          },
+          {
+            "type": "tick",
+            "x": 800,
+            "y": 170,
+            "on": "corrected"
+          },
+          {
+            "type": "doc",
+            "x": 730,
+            "y": 280,
+            "text": "CORRECTED CHARTS",
+            "on": "charts"
+          },
+          {
+            "type": "compass",
+            "x": 730,
+            "y": 590,
+            "s": 0.8,
+            "on": "tides"
+          },
+          {
+            "type": "label",
+            "x": 730,
+            "y": 730,
+            "text": "ROUTEING + PILOTAGE",
+            "on": "routeing"
+          }
+        ]
+      },
+      "beat": "explain"
+    },
+    {
+      "id": "pp-result",
+      "kind": "diagram",
+      "label": "THE RESULT",
+      "heading": "Dangers, safe water, systems, then the line",
+      "narration": "The result: a clear picture of the dangers, the safe water, and the routeing and reporting systems. Only then do you draw the route.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                560,
+                120
+              ],
+              [
+                900,
+                120
+              ],
+              [
+                900,
+                360
+              ],
+              [
+                560,
+                360
+              ]
+            ],
+            "color": "#EF4444",
+            "on": "dangers"
+          },
+          {
+            "type": "label",
+            "x": 730,
+            "y": 400,
+            "text": "DANGER",
+            "on": "dangers"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                100,
+                420
+              ],
+              [
+                560,
+                420
+              ],
+              [
+                560,
+                720
+              ],
+              [
+                100,
+                720
+              ]
+            ],
+            "color": "#22C55E",
+            "on": "safe"
+          },
+          {
+            "type": "buoy",
+            "x": 600,
+            "y": 520,
+            "variant": "port",
+            "on": "routeing"
+          },
+          {
+            "type": "buoy",
+            "x": 600,
+            "y": 660,
+            "variant": "starboard"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                150,
+                680
+              ],
+              [
+                380,
+                560
+              ],
+              [
+                700,
+                600
+              ],
+              [
+                900,
+                470
+              ]
+            ],
+            "mover": "ship",
+            "color": "#FF4FA3",
+            "on": "draw"
+          }
+        ]
+      },
+      "beat": "example"
+    },
+    {
+      "id": "pp-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "Copying the last route",
+      "narration": "The common mistake: copying last voyage's route into ECDIS and checking afterwards. Draught, season and chart corrections have all changed.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "cross",
+            "x": 520,
+            "y": 250,
+            "on": "copying"
+          },
+          {
+            "type": "ecdis",
+            "x": 350,
+            "y": 380,
+            "on": "ecdis"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 360,
+            "text": "NEW DRAUGHT",
+            "on": "draught"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 470,
+            "text": "NEW SEASON",
+            "on": "season"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 580,
+            "text": "NEW CORRECTIONS",
+            "on": "corrections"
+          }
+        ]
+      },
+      "beat": "mistake"
+    },
+    {
+      "id": "take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "Appraise first. Then draw the line.",
+      "motif": "bridge",
+      "beat": "takeaway",
+      "narration": "Appraise first. Then draw the line."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Resolution A.893(21): Guidelines for voyage planning",
+      "publisher": "IMO",
+      "url": "https://ppa.gc.ca/standard/pilotage/2018-07/IMO%20A.893.pdf"
+    },
+    {
+      "title": "IMO Resolution A.893(21) (English text)",
+      "publisher": "IMO",
+      "url": "https://fms.maritime.edu:8452/assets/images/IMO_Resolution_A.893(21).pdf"
+    },
+    {
+      "title": "ADMIRALTY Mariner's Handbook",
+      "publisher": "UKHO",
+      "url": "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-mariners-handbook"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-27",
+    "notes": "A.893(21): voyage planning in four stages, appraisal, planning, execution, monitoring (1.3). Appraisal 2.1: all information relevant to the voyage considered, including condition and state of the vessel (stability, equipment, limitations, permissible draught, manoeuvring data), cargo, competent and rested crew, up-to-date certificates, charts of appropriate scale corrected with Notices to Mariners, publications (sailing directions, lights, radio aids), supplementary information (tides, currents, weather/climatological data, routeing and reporting systems, VTS, pilotage). 2.2: overall appraisal giving a clear indication of areas of danger, areas where it is possible to navigate safely including routeing/reporting systems and VTS, and environmental protection considerations. SOLAS V/34: prior to proceeding to sea the master ensures the intended voyage has been planned using appropriate charts and publications, taking into account IMO guidelines. Narration lists a representative subset, not the full list."
+  },
+  "meta": {
+    "description": "What passage planning appraisal means under IMO resolution A.893(21): before drawing a route, the Second Officer gathers and studies everything about the ship and the voyage, from draught and certificates to corrected charts, tides, weather, routeing and pilotage. The result is a clear picture of dangers and safe water, and only then is the route drawn.",
+    "keywords": [
+      "passage planning",
+      "appraisal stage",
+      "IMO A.893(21)",
+      "voyage planning guidelines",
+      "SOLAS V/34",
+      "second officer",
+      "ECDIS route planning",
+      "how to make a passage plan"
+    ],
+    "hashtags": [
+      "#PassagePlanning",
+      "#Navigation",
+      "#SecondOfficer",
+      "#ECDIS",
+      "#MaritimeEducation"
+    ],
+    "question": "What is the first thing you check when you start a new passage plan?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Navigation",
+    "category": "Passage planning",
+    "subcategory": "Appraisal",
+    "concept": "The appraisal stage of passage planning",
+    "microConcept": "Collect and study ship and voyage information before drawing the route; the output is a picture of dangers, safe water and routeing/reporting systems",
+    "contentType": "Concept Explainer",
+    "audience": "Second Officer / OOW / Cadet",
+    "department": "deck",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "SOLAS V/34; IMO Res. A.893(21)",
+    "equipment": "ECDIS, nautical charts and publications",
+    "operationalStage": "Before departure",
+    "safetyCriticality": "high",
+    "series": "Passage Planning",
+    "episode": 1,
+    "keyTakeaway": "Appraise first, then draw the line.",
+    "commonMistake": "Copying the last voyage's route into ECDIS and checking it afterwards.",
+    "relatedTopics": [
+      "Planning stage: wheel-over points and parallel indexing",
+      "No-go areas and safety margins in a passage plan",
+      "Master approval of the passage plan",
+      "Monitoring the plan: position fixing intervals"
+    ]
+  }
+}
