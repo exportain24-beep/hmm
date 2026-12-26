@@ -1,7 +1,7 @@
 # HeyMariner: complete brief for video making
 
 Newest version, with the live figures of this minute: https://heymariner.com/video-brief.md
-This copy was made on 26 Dec 2026, 17:51 UTC.
+This copy was made on 26 Dec 2026, 22:20 UTC.
 
 ## 0. How to use this file (read first)
 
@@ -37,12 +37,12 @@ You make explaining videos with graphics for HeyMariner, a free website for seaf
 
 ## 2. Live figures
 
-Read at 26 Dec 2026, 17:51 UTC. These figures change all day. Write the time on the picture when you use one.
+Read at 26 Dec 2026, 22:20 UTC. These figures change all day. Write the time on the picture when you use one.
 
-- Navigational warnings in force: 1,107, new in 24 hours: 45
-- Tropical storms now: Tropical storm Zita
-- Highest sea in our 14 seas (model): 8.4 m, Mid North Pacific
-- Bulletins: hurricane warnings in METAREA IV, XII; storm warnings in METAREA I, XI, XVII, XVIII; gale warnings in METAREA II, III, V, VI, VII, X, XIV, XIX, XX
+- Navigational warnings in force: 1,120, new in 24 hours: 54
+- Tropical storms now: none
+- Highest sea in our 14 seas (model): 8.0 m, Mid North Pacific
+- Bulletins: hurricane warnings in METAREA IV, XII; storm warnings in METAREA I, X, XI, XVII, XVIII; gale warnings in METAREA II, III, V, VI, VII, XIV, XIX, XX
 - **Service of the day for a video:** ECA map (https://heymariner.com/emission-control-areas)
 
 **All services on the site at this moment.** If one is not in section 6 yet, it is new: read its page and make a video about it.
@@ -214,7 +214,7 @@ Each service has: what it is, the need, steps on the screen, facts, scenes, spok
 - **To find one:** 1. Choose from port and to port. 2. Choose your ECDIS maker and type. 3. Open the route, look at the chart and the first part of the waypoints. 4. Download one ZIP.
 - **To share one:** 1. Export the route from the ECDIS to a USB stick. 2. Choose the file; the waypoints are read and the ports are filled in. 3. Choose the ECDIS type that made it. 4. Add up to five user maps. No account is needed to share.
 - **The rule:** Share 2 routes, download 1. No payment. To download you need a free account.
-- **Facts:** 124 routes shared so far. 44 ECDIS makers and planning programs in the list. The ship's name, IMO number and voyage data are taken out of RTZ files. The ZIP holds a clean RTZ, other formats, the user maps, the original file and a safety check list.
+- **Facts:** 125 routes shared so far. 44 ECDIS makers and planning programs in the list. The ship's name, IMO number and voyage data are taken out of RTZ files. The ZIP holds a clean RTZ, other formats, the user maps, the original file and a safety check list.
 - **Why the ECDIS type matters:** makers add their own data to an RTZ file, and older software reads only older versions. HeyMariner packs a clean copy first.
 - **Scenes:** Ship A sends a glowing route line up. It turns into a card, a name plate falls off (privacy), it is packed in a neat box, and ship B opens it on another kind of screen. Two cards go in, one comes out.
 - **Spoken lines:** "One ship shares a route. Every ship can use it." / "Share two. Download one. No payment." / "Choose your ECDIS, and get a file that is made for it."
