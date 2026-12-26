@@ -16,7 +16,7 @@ import {estimateTimeline} from '../shared/estimate.ts';
 import {styleProblems, varietyProblems} from '../shared/motifs.ts';
 import {setFacebookThumb} from './publish/meta.ts';
 import {PUBLISHERS, publishAll} from './publish/index.ts';
-import {cleanupMedia} from './publish/hosting.ts';
+import {cleanupMedia, ensurePublicUrl} from './publish/hosting.ts';
 import {runQc} from './qc.ts';
 import {runResearch} from './research.ts';
 import {cardSlotsFor, chooseCard, dueCardSlot, runCard, scheduledDue, validateCard} from './cards.ts';
@@ -110,6 +110,8 @@ const cmdRun = async () => {
       await new Promise((r) => setTimeout(r, wait));
     }
   }
+  // keep a copy online first, so a platform that fails now can be served later by the all-platforms check
+  if (qc?.publishable && !isDryRun() && isAutoPublish()) await ensurePublicUrl(out.final, `${spec.id}.mp4`).catch((e) => log('hosting', `early upload failed: ${(e as Error).message}`));
   if (qc) await publishAll(spec.id, out.final, existsSync(out.thumb) ? out.thumb : null, meta, qc, arg('platforms')?.split(',').filter(Boolean));
   setOutput('produced', 'true');
   setOutput('content_id', spec.id);
@@ -168,6 +170,52 @@ const cmdHealth = async () => {
   if (rows.some((r) => r[1] === 'FAIL')) process.exitCode = 1;
 };
 
+/** Loads an already rendered video from the media-temp release, with cover and captions. Null when the file is gone. */
+const loadRendered = async (id: string) => {
+  const spec = findSpec(id);
+  if (!spec) throw new PipelineError('repost', `no spec with id "${id}"`);
+    const url = `https://github.com/${env('GITHUB_REPOSITORY') || 'exportain24-beep/hmm'}/releases/download/media-temp/${id}.mp4`;
+    const res = await fetch(url);
+    if (!res.ok) { log('repost', `rendered video ${id} not found in media-temp (HTTP ${res.status})`); return null; }
+    mkdirSync(p('work/repost'), {recursive: true});
+    const file = p(`work/repost/${id}.mp4`);
+    writeFileSync(file, Buffer.from(await res.arrayBuffer()));
+    const dur = Number(run('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file], {stage: 'repost'}).stdout.trim());
+    const tl = estimateTimeline(spec); const k = dur / tl.totalSeconds;
+    tl.scenes = tl.scenes.map((s) => ({...s, start: s.start * k, end: s.end * k, cueTimes: s.cueTimes.map((c) => c * k)})); tl.totalSeconds = dur;
+    const thumb = p(`work/repost/${id}-cover.png`);
+    const tr = makeThumbnail(spec, tl, file, thumb, p(`work/repost/${id}-wide.jpg`));
+    const hasThumb = tr.code === 0 && existsSync(thumb);
+    const meta = buildMetadata(spec, tl, null, null);
+    return {file, thumb, hasThumb, meta, dur};
+};
+
+/** Every finished video must reach every enabled platform: publishes what a platform missed in the last 48 h. */
+const cmdHeal = async () => {
+  const social = config<{platforms: Record<string, {enabled: boolean}>}>('social');
+  const want = Object.keys(social.platforms).filter((k) => social.platforms[k].enabled);
+  const fails = existsSync(p('data/state/failures.json')) ? JSON.parse(readFileSync(p('data/state/failures.json'), 'utf8')) as {id?: string; stage: string; error: string; at: string}[] : [];
+  const rows: string[] = [];
+  for (const [id, e] of Object.entries(state.published())) {
+    const at = Date.parse(String(e.producedAt ?? ''));
+    if (!(Date.now() - at < 48 * 3.6e6)) continue;
+    const missing = want.filter((k) => {
+      if (e.platforms[k as keyof typeof e.platforms]) return false;
+      const f = fails.filter((x) => x.id === id && x.stage === `publish:${k}`);
+      // no failure on record = never tried (e.g. held back by QC or switched off): not ours to publish
+      return f.length > 0 && f.length < 6;
+    });
+    if (!missing.length) continue;
+    const v = await loadRendered(id);
+    if (!v) { rows.push(`| ${id} | ${missing.join(', ')} | video file no longer available |`); continue; }
+    const r = await publishAll(id, v.file, v.hasThumb ? v.thumb : null, v.meta, {pass: true, publishable: true, checks: []}, missing);
+    rows.push(...missing.map((m) => `| ${id} | ${m} | ${r[m]} |`));
+  }
+  log('heal', rows.length ? rows.join(' ') : 'every video of the last 48 h is on every platform');
+  summary(`### All platforms check\n\n${rows.length ? `| Video | Platform | Result |\n|---|---|---|\n${rows.join('\n')}` : 'Every video of the last 48 h is on every platform.'}\n`);
+  if (rows.some((r) => /FAILED|no longer/.test(r))) process.exitCode = 1;
+};
+
 const main = async () => {
   const cmd = process.argv[2];
   if (cmd === 'research') {
@@ -223,6 +271,8 @@ const main = async () => {
     if (bad) process.exitCode = 1;
   } else if (cmd === 'health') {
     await cmdHealth();
+  } else if (cmd === 'heal') {
+    await cmdHeal();
   } else if (cmd === 'repost') {
     // Publish an already rendered video (kept in the media-temp release) to platforms it missed. Never re-renders.
     const id = arg('id');
@@ -230,19 +280,9 @@ const main = async () => {
     if (!id || only.length === 0) throw new PipelineError('repost', 'usage: repost --id <spec id> --platforms facebook,instagram');
     const spec = findSpec(id);
     if (!spec) throw new PipelineError('repost', `no spec with id "${id}"`);
-    const url = `https://github.com/${env('GITHUB_REPOSITORY') || 'exportain24-beep/hmm'}/releases/download/media-temp/${id}.mp4`;
-    const res = await fetch(url);
-    if (!res.ok) throw new PipelineError('repost', `rendered video not found in media-temp (HTTP ${res.status})`);
-    mkdirSync(p('work/repost'), {recursive: true});
-    const file = p(`work/repost/${id}.mp4`);
-    writeFileSync(file, Buffer.from(await res.arrayBuffer()));
-    const dur = Number(run('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file], {stage: 'repost'}).stdout.trim());
-    const tl = estimateTimeline(spec); const k = dur / tl.totalSeconds;
-    tl.scenes = tl.scenes.map((s) => ({...s, start: s.start * k, end: s.end * k, cueTimes: s.cueTimes.map((c) => c * k)})); tl.totalSeconds = dur;
-    const thumb = p(`work/repost/${id}-cover.png`);
-    const tr = makeThumbnail(spec, tl, file, thumb, p(`work/repost/${id}-wide.jpg`));
-    const hasThumb = tr.code === 0 && existsSync(thumb);
-    const meta = buildMetadata(spec, tl, null, null);
+    const v = await loadRendered(id);
+    if (!v) throw new PipelineError('repost', 'rendered video not found in media-temp');
+    const {file, thumb, hasThumb, meta, dur} = v;
     if (only.includes('fb-thumb')) {
       // only refresh the cover of a Facebook reel that is already published
       const fb = state.published()[id]?.platforms.facebook?.id;
