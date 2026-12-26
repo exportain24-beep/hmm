@@ -113,3 +113,5 @@ Add the concept metadata:
   "keyTakeaway": "...", "commonMistake": "...", "relatedTopics": ["Combination arrangement", "Manropes", "Pilot ladder winch reels"]}
 ```
 contentType is one of the 30 formats in the spec (Concept Explainer, Real Ship Scenario, Calculation, Regulation Explained, Common Mistake, Officer Tip, PSC Question, Oral Exam Question, Cadet Question, Equipment Explained, Difference Between Two Things, Troubleshooting, Emergency Scenario, Night Navigation Challenge, Identify the Vessel, What Would You Do?, Myth vs Reality, Before Departure, Before Arrival, Pre-Cargo Checklist Concept, Engine Room Concept, Cargo Hazard, Safety Lesson, Case Study, Accident Lesson, Practical Calculation, Maritime Quiz, Officer Interview Question, Watchkeeping Scenario, Ship-Type Specific Lesson).
+
+Visual quality rules (newest, owner 27 Dec 2026): `docs/VISUAL-QUALITY.md`.

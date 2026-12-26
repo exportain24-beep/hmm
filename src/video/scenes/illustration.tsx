@@ -5,11 +5,12 @@ import {AbsoluteFill} from 'remotion';
 import type {DiagramEl, SceneSpec, SceneTiming} from '../../shared/types';
 import {Title, useScene, type SceneProps} from '../components/SceneShell';
 import {C, clamp01, FONT_BODY, FONT_HEAD} from '../theme';
+import {glowId, Lamp, RealismDefs, SeaScape, Shadow, smoother, springy, sway, Waterline} from './realism';
 
 const VW = 1000;
 const VH = 800;
 const ink = '#0B1A2C';
-const ease = (k: number) => k * k * (3 - 2 * k);
+const ease = smoother;
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9']/g, '');
 
 /** Time (scene-local seconds) of each element's "on" word, matched in narration order. */
@@ -33,50 +34,54 @@ const wordTime = (word: string | undefined, timing: SceneTiming, after = 0): num
 
 // ---------- backgrounds ----------
 const Backdrop: React.FC<{bg: string; t: number}> = ({bg, t}) => {
-  if (bg === 'sea' || bg === 'night') {
-    const night = bg === 'night';
-    return (
-      <g>
-        <defs>
-          <linearGradient id="dsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={night ? '#0A1530' : '#7CC3EA'} /><stop offset="1" stopColor={night ? '#1C2E57' : '#D7EEF8'} /></linearGradient>
-          <linearGradient id="dsea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={night ? '#123A5C' : '#2F86B8'} /><stop offset="1" stopColor={night ? '#06182B' : '#0E4C78'} /></linearGradient>
-        </defs>
-        <rect width={VW} height={VH} fill="url(#dsky)" />
-        {night ? Array.from({length: 30}, (_, i) => <circle key={i} cx={(i * 337) % VW} cy={(i * 131) % 300} r={1.6} fill="#fff" opacity={0.6} />) : <circle cx={850} cy={110} r={46} fill="#FFF3C4" opacity={0.9} />}
-        <rect y={520} width={VW} height={280} fill="url(#dsea)" />
-        <path d={`M0 520 ${Array.from({length: 26}, (_, i) => `L ${i * 40} ${520 + 5 * Math.sin(i * 0.9 + t * 2)}`).join(' ')} L 1000 520`} stroke="#FFFFFF" strokeOpacity={0.5} strokeWidth={3} fill="none" />
-      </g>
-    );
-  }
+  if (bg === 'sea' || bg === 'night') return <SeaScape night={bg === 'night'} t={t} />;
   if (bg === 'chart') return (
     <g>
-      <rect width={VW} height={VH} fill="#F3EBD3" />
-      <path d="M0 0 L 380 0 C 330 120 420 250 330 380 C 260 470 300 620 220 800 L 0 800 Z" fill="#E7D49C" stroke="#7A6A3C" strokeWidth={3} />
+      <rect x={-40} y={-40} width={VW + 80} height={VH + 80} fill="#EEF3EE" />
+      <defs><linearGradient id="dchart" x1="0" y1="0" x2="1" y2="0"><stop offset="0.25" stopColor="#A9D3E8" /><stop offset="0.6" stopColor="#D9ECF3" /><stop offset="1" stopColor="#F7FBFC" /></linearGradient></defs>
+      <rect x={-40} y={-40} width={VW + 80} height={VH + 80} fill="url(#dchart)" />
+      {Array.from({length: 11}, (_, i) => <g key={`g${i}`} stroke="#5B7F99" strokeOpacity={0.18} strokeWidth={1.5}><line x1={i * 100} x2={i * 100} y1={-40} y2={840} /><line y1={i * 100} y2={i * 100} x1={-40} x2={1040} /></g>)}
+      <path d="M0 0 L 380 0 C 330 120 420 250 330 380 C 260 470 300 620 220 800 L 0 800 Z" fill="#F0DFA6" stroke="#7A6A3C" strokeWidth={3} />
       {[60, 120, 190].map((d, i) => <path key={i} d={`M ${380 + d} 0 C ${330 + d} 120 ${420 + d} 250 ${330 + d} 380 C ${260 + d} 470 ${300 + d} 620 ${220 + d} 800`} fill="none" stroke="#5B8DB8" strokeWidth={2} strokeDasharray={i === 1 ? '10 6' : undefined} opacity={0.7} />)}
       {Array.from({length: 18}, (_, i) => <text key={i} x={470 + ((i * 97) % 500)} y={60 + ((i * 173) % 700)} fontFamily={FONT_BODY} fontSize={20} fill="#5B6B7A" opacity={0.7}>{(i * 7) % 30 + 4}</text>)}
     </g>
   );
   if (bg === 'engine') return (
     <g>
-      <rect width={VW} height={VH} fill="#1A2633" />
-      {Array.from({length: 11}, (_, i) => <line key={i} x1={i * 100} y1={0} x2={i * 100} y2={VH} stroke="#22313F" strokeWidth={2} />)}
-      {Array.from({length: 9}, (_, i) => <line key={i} x1={0} y1={i * 100} x2={VW} y2={i * 100} stroke="#22313F" strokeWidth={2} />)}
-      <rect y={700} width={VW} height={100} fill="#243443" />
-      {Array.from({length: 25}, (_, i) => <line key={i} x1={i * 40} y1={700} x2={i * 40} y2={800} stroke="#2E4050" strokeWidth={3} />)}
+      <defs>
+        <linearGradient id="dbulk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#2C3E4E" /><stop offset="0.6" stopColor="#1C2A37" /><stop offset="1" stopColor="#121C26" /></linearGradient>
+        <linearGradient id="dfloor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#3A4C5B" /><stop offset="1" stopColor="#18242F" /></linearGradient>
+        <radialGradient id="dlamp"><stop offset="0" stopColor="#FFE9B8" stopOpacity="0.34" /><stop offset="1" stopColor="#FFE9B8" stopOpacity="0" /></radialGradient>
+      </defs>
+      <rect x={-40} y={-40} width={VW + 80} height={VH + 80} fill="url(#dbulk)" />
+      {[100, 300, 500, 700, 900].map((x) => <g key={x}><rect x={x - 11} y={-40} width={22} height={740} fill="#2A3A48" /><rect x={x - 11} y={-40} width={22} height={740} fill="url(#rx-cyl)" opacity={0.7} /></g>)}
+      {[210, 455].map((y) => <g key={y}>{Array.from({length: 26}, (_, i) => <circle key={i} cx={20 + i * 40} cy={y} r={2.6} fill="#0E1720" />)}<line x1={-40} x2={1040} y1={y + 7} y2={y + 7} stroke="#0E1720" strokeWidth={2} /></g>)}
+      {[[34, 24, '#6B7F3C'], [66, 16, '#8A4B3A']].map(([y, h, c]) => <g key={String(y)}><rect x={-40} y={Number(y)} width={1080} height={Number(h)} fill={String(c)} /><rect x={-40} y={Number(y)} width={1080} height={Number(h)} fill="url(#rx-cylv)" /></g>)}
+      <rect x={-40} y={700} width={1080} height={140} fill="url(#dfloor)" />
+      {Array.from({length: 30}, (_, i) => <line key={i} x1={500 + (i - 14.5) * 40} y1={700} x2={500 + (i - 14.5) * 66} y2={840} stroke="#0F1922" strokeOpacity={0.6} strokeWidth={2} />)}
+      {[715, 738, 772].map((y) => <line key={y} x1={-40} x2={1040} y1={y} y2={y} stroke="#0F1922" strokeOpacity={0.5} strokeWidth={2} />)}
+      {[200, 800].map((x, i) => <circle key={x} cx={x} cy={90} r={360} fill="url(#dlamp)" opacity={0.92 + 0.08 * sway(t * 2, i)} />)}
     </g>
   );
   if (bg === 'deck') return (
     <g>
-      <rect width={VW} height={VH} fill="#9FD3F0" />
-      <rect y={430} width={VW} height={370} fill="#5F7E66" />
-      <rect y={430} width={VW} height={10} fill="#E8EEF2" />
-      {Array.from({length: 12}, (_, i) => <line key={i} x1={i * 90} y1={440} x2={i * 90 - 120} y2={800} stroke="#56735C" strokeWidth={3} />)}
+      <SeaScape night={false} t={t} />
+      <defs><linearGradient id="ddeck" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#7E9B84" /><stop offset="0.3" stopColor="#5C7C64" /><stop offset="1" stopColor="#36503F" /></linearGradient></defs>
+      <rect x={-40} y={430} width={VW + 80} height={420} fill="url(#ddeck)" />
+      {Array.from({length: 17}, (_, i) => <line key={i} x1={500 + (i - 8) * 75} y1={432} x2={500 + (i - 8) * 170} y2={840} stroke="#2C4435" strokeOpacity={0.45} strokeWidth={2} />)}
+      {[455, 500, 575, 690].map((y) => <line key={y} x1={-40} x2={1040} y1={y} y2={y} stroke="#2C4435" strokeOpacity={0.35} strokeWidth={2} />)}
+      {/* bulwark rail */}
+      {[352, 378, 404].map((y) => <g key={y}><rect x={-40} y={y} width={1080} height={6} fill="#EEF2F4" /><rect x={-40} y={y} width={1080} height={6} fill="url(#rx-cylv)" /></g>)}
+      {Array.from({length: 12}, (_, i) => <g key={i}><rect x={i * 92 - 10} y={350} width={8} height={84} fill="#EEF2F4" /><rect x={i * 92 - 10} y={350} width={8} height={84} fill="url(#rx-cyl)" /></g>)}
+      <rect x={-40} y={426} width={1080} height={12} fill="#DDE4E7" /><rect x={-40} y={438} width={1080} height={26} fill="#000" opacity={0.14} />
     </g>
   );
   // blueprint (default)
   return (
     <g>
-      <rect width={VW} height={VH} fill="#0D2A4A" />
+      <defs><radialGradient id="dblue" cx="0.5" cy="0.4" r="0.8"><stop offset="0" stopColor="#1B4B7C" /><stop offset="0.6" stopColor="#0E2D50" /><stop offset="1" stopColor="#071A31" /></radialGradient></defs>
+      <rect x={-40} y={-40} width={VW + 80} height={VH + 80} fill="url(#dblue)" />
+      <rect x={((t * 90) % 1900) - 500} y={-40} width={260} height={VH + 80} fill="url(#rx-glass)" opacity={0.18} transform="skewX(-14)" />
       {Array.from({length: 21}, (_, i) => <line key={i} x1={i * 50} y1={0} x2={i * 50} y2={VH} stroke="#FFFFFF" strokeOpacity={i % 4 ? 0.05 : 0.12} />)}
       {Array.from({length: 17}, (_, i) => <line key={i} x1={0} y1={i * 50} x2={VW} y2={i * 50} stroke="#FFFFFF" strokeOpacity={i % 4 ? 0.05 : 0.12} />)}
     </g>
@@ -84,39 +89,65 @@ const Backdrop: React.FC<{bg: string; t: number}> = ({bg, t}) => {
 };
 
 // ---------- shapes (drawn at local origin, scaled by s) ----------
-type Draw = (e: DiagramEl, k: number, t: number, accent: string) => React.ReactNode;
+type Draw = (e: DiagramEl & {_bg?: string}, k: number, t: number, accent: string) => React.ReactNode;
 
-const shipSide = (variant: string, len: number, color: string, t: number) => {
+const Shaded: React.FC<{d: string; fill: string; shade?: string; sw?: number}> = ({d, fill, shade = 'rx-shade', sw = 2}) => <g><path d={d} fill={fill} stroke={ink} strokeWidth={sw} strokeOpacity={0.75} strokeLinejoin="round" /><path d={d} fill={`url(#${shade})`} /></g>;
+const box = (x: number, y: number, w: number, h: number) => `M ${x} ${y} h ${w} v ${h} h ${-w} Z`;
+
+/** Ship seen from her starboard side: BOW ON THE RIGHT (+x), accommodation and funnel AFT (left), keel at y = 0. */
+const shipSide = (variant: string, len: number, color: string, t: number, bg?: string) => {
   const L = len;
   const H = L * 0.16;
-  const hull = `M ${-L / 2} ${-H} L ${L / 2 - L * 0.06} ${-H} L ${L / 2} ${-H * 1.15} L ${L / 2 - L * 0.04} 0 L ${-L / 2 + L * 0.03} 0 Q ${-L / 2} 0 ${-L / 2} ${-H * 0.4} Z`;
+  const small = variant === 'pilotboat' || variant === 'tug';
+  const sheer = small ? 1.35 : 1.18;
+  const hull = `M ${-L / 2} ${-H} L ${L * 0.36} ${-H} Q ${L * 0.44} ${-H * 1.02} ${L / 2} ${-H * sheer} Q ${L * 0.475} ${-H * 0.6} ${L * 0.46} ${-H * 0.3} ${small ? '' : `Q ${L * 0.495} ${-H * 0.24} ${L * 0.49} ${-H * 0.12} L ${L * 0.47} 0 `}L ${L * 0.44} 0 L ${-L * 0.43} 0 Q ${-L * 0.47} ${-H * 0.2} ${-L / 2} ${-H * 0.42} Z`;
   const deckY = -H;
-  const sup = (x: number, w: number, h: number) => (
-    <g>
-      <rect x={x} y={deckY - h} width={w} height={h} fill="#F2F4F6" stroke={ink} strokeWidth={2} />
-      {Array.from({length: Math.max(1, Math.floor(w / 18))}, (_, i) => <rect key={i} x={x + 6 + i * 18} y={deckY - h + 8} width={10} height={7} fill="#2E4A6A" />)}
-      <rect x={x + w * 0.35} y={deckY - h - h * 0.45} width={w * 0.3} height={h * 0.45} fill="#D64532" stroke={ink} strokeWidth={2} />
-    </g>
-  );
+  const afloat = bg === 'sea' || bg === 'night' || bg === 'deck';
+  const boot = -H * 0.32;
+  const x0 = small ? -L * 0.18 : -L * 0.47;
+  const w = small ? L * 0.36 : L * 0.12;
+  const h = small ? H * 1.0 : H * 1.45;
+  const floors = small ? 2 : 5;
+  const cid = `rx-hull-${variant}-${Math.round(L)}`;
   let cargo: React.ReactNode = null;
   if (variant === 'container') {
-    const cols = ['#C8463A', '#2F6FB5', '#E0A32E', '#3D8F5A', '#8A5A9E', '#D9DDE2'];
-    cargo = Array.from({length: 14}, (_, c) => Array.from({length: 3}, (_, r) => <rect key={`${c}${r}`} x={-L / 2 + L * 0.1 + c * L * 0.052} y={deckY - (r + 1) * H * 0.32} width={L * 0.05} height={H * 0.3} fill={cols[(c * 3 + r) % 6]} stroke={ink} strokeWidth={1} />));
+    const cols = ['#B3402F', '#2B63A3', '#C98E27', '#2F7A4C', '#7A4C8C', '#C4C9CF'];
+    const cw = L * 0.052;
+    const ch = H * 0.3;
+    cargo = Array.from({length: 14}, (_, c) => Array.from({length: c > 11 ? 2 : 4}, (_, r) => { const x = -L * 0.33 + c * cw * 1.04; const y = deckY - (r + 1) * ch; return <g key={`${c}-${r}`}><rect x={x} y={y} width={cw} height={ch * 0.96} fill={cols[(c * 5 + r * 3) % 6]} stroke={ink} strokeWidth={1} strokeOpacity={0.6} />{[1, 2, 3, 4].map((q) => <line key={q} x1={x + (q * cw) / 5} x2={x + (q * cw) / 5} y1={y + 1} y2={y + ch * 0.92} stroke="#000" strokeOpacity={0.22} strokeWidth={1} />)}<rect x={x} y={y} width={cw} height={ch * 0.96} fill="url(#rx-shade)" opacity={0.8} /></g>; }));
   } else if (variant === 'tanker') {
-    cargo = <g><rect x={-L / 2 + L * 0.08} y={deckY - 6} width={L * 0.7} height={6} fill="#9AA4AD" />{Array.from({length: 5}, (_, i) => <rect key={i} x={-L / 2 + L * 0.12 + i * L * 0.13} y={deckY - 18} width={6} height={18} fill="#C94A3A" />)}</g>;
-  } else if (variant === 'bulk') {
-    cargo = Array.from({length: 5}, (_, i) => <rect key={i} x={-L / 2 + L * 0.1 + i * L * 0.14} y={deckY - H * 0.25} width={L * 0.1} height={H * 0.25} fill="#2F5F8A" stroke={ink} strokeWidth={1.5} />);
+    cargo = <g><rect x={-L * 0.33} y={deckY - H * 0.12} width={L * 0.7} height={H * 0.07} fill="#A9B2BA" /><rect x={-L * 0.33} y={deckY - H * 0.12} width={L * 0.7} height={H * 0.07} fill="url(#rx-cylv)" />{Array.from({length: 7}, (_, i) => <rect key={i} x={-L * 0.3 + i * L * 0.1} y={deckY - H * 0.34} width={L * 0.008} height={H * 0.34} fill="#C94A3A" />)}<g transform={`translate(${L * 0.03} ${deckY})`} stroke="#D9DEE3" strokeWidth={Math.max(2, L * 0.007)} fill="none"><path d={`M 0 0 V ${-H * 0.85} L ${L * 0.1} ${-H * 0.5} M 0 ${-H * 0.6} L ${L * 0.05} ${-H * 0.67}`} /></g></g>;
+  } else if (variant === 'bulk' || variant === 'general') {
+    cargo = <g>{Array.from({length: 6}, (_, i) => <Shaded key={i} d={box(-L * 0.32 + i * L * 0.115, deckY - H * 0.2, L * 0.09, H * 0.2)} fill="#8C4634" sw={1.5} />)}{variant === 'general' ? [0, 1, 2].map((i) => <g key={i} transform={`translate(${-L * 0.217 + i * L * 0.23} ${deckY})`}><rect x={-L * 0.008} y={-H * 0.8} width={L * 0.016} height={H * 0.8} fill="#E3B23A" /><rect x={-L * 0.008} y={-H * 0.8} width={L * 0.016} height={H * 0.8} fill="url(#rx-cyl)" /><path d={`M 0 ${-H * 0.74} L ${L * 0.095} ${-H * 0.52}`} stroke="#E3B23A" strokeWidth={Math.max(2.5, L * 0.009)} /></g>) : null}</g>;
   }
-  const supX = variant === 'pilotboat' || variant === 'tug' ? -L * 0.15 : L / 2 - L * 0.22;
-  const supW = variant === 'pilotboat' || variant === 'tug' ? L * 0.32 : L * 0.14;
-  const supH = variant === 'pilotboat' || variant === 'tug' ? H * 0.9 : H * 1.4;
+  const bob = afloat ? 2.4 * sway(t * 1.2, L) : 0;
   return (
-    <g transform={`translate(0 ${2 * Math.sin(t * 1.4)})`}>
+    <g transform={`translate(0 ${bob}) rotate(${afloat ? 0.45 * sway(t * 0.9, L + 2) : 0})`}>
+      <defs><clipPath id={cid}><path d={hull} /></clipPath></defs>
+      {/* funnel + heat haze */}
+      {small ? null : <g>{Array.from({length: 6}, (_, i) => { const k = (t * 0.22 + i / 6) % 1; return <ellipse key={i} cx={x0 + w * 0.2 - L * 0.16 * k} cy={deckY - h - H * 0.7 - H * 0.55 * k} rx={L * (0.012 + 0.05 * k)} ry={L * (0.01 + 0.028 * k)} fill="url(#rx-puff)" opacity={0.42 * (1 - k)} />; })}<Shaded d={`M ${x0 + w * 0.06} ${deckY - h * 0.7} L ${x0 + w * 0.1} ${deckY - h - H * 0.5} L ${x0 + w * 0.34} ${deckY - h - H * 0.5} L ${x0 + w * 0.42} ${deckY - h * 0.7} Z`} fill="#C8402F" shade="rx-cyl" /><rect x={x0 + w * 0.09} y={deckY - h - H * 0.5} width={w * 0.26} height={H * 0.12} fill="#1B232C" /></g>}
       {cargo}
-      {sup(supX - (variant === 'pilotboat' || variant === 'tug' ? 0 : 0), supW, supH)}
-      <path d={hull} fill={color} stroke={ink} strokeWidth={3} />
-      <path d={`M ${-L / 2 + 4} ${-H * 0.3} L ${L / 2 - L * 0.04} ${-H * 0.3} L ${L / 2 - L * 0.04} 0 L ${-L / 2 + L * 0.03} 0 Z`} fill="#A8382C" opacity={0.9} />
-      {variant === 'pilotboat' ? <text x={-L * 0.3} y={-H * 0.5} fontFamily={FONT_HEAD} fontWeight={800} fontSize={H * 0.45} fill="#fff">PILOT</text> : null}
+      {/* accommodation block */}
+      <Shaded d={box(x0, deckY - h, w, h)} fill="#EEF1F3" shade="rx-side" />
+      {Array.from({length: floors}, (_, f) => { const fh = h / floors; const y = deckY - h + f * fh; const n = small ? 5 : 4; return <g key={f}><line x1={x0} x2={x0 + w} y1={y + fh} y2={y + fh} stroke="#7F8C98" strokeWidth={1.4} />{Array.from({length: n}, (_, i) => <rect key={i} x={x0 + (w * (i + 0.24)) / n} y={y + fh * 0.26} width={(w * 0.52) / n} height={fh * (f === 0 ? 0.5 : 0.36)} fill="url(#rx-window)" />)}</g>; })}
+      {small ? null : <g><Shaded d={box(x0 - w * 0.05, deckY - h - H * 0.09, w * 1.22, H * 0.09)} fill="#F7F9FA" sw={1.5} /><rect x={x0 + w * 0.68} y={deckY - h - H * 0.55} width={L * 0.006} height={H * 0.5} fill="#DDE3E8" /></g>}
+      <g transform={`translate(${x0 + w * (small ? 0.5 : 0.7)} ${deckY - h - H * (small ? 0.35 : 0.56)})`}>{small ? <rect x={-1.5} y={0} width={3} height={H * 0.35} fill="#DDE3E8" /> : null}<rect x={-L * 0.03 * Math.cos(t * 2.4)} y={-3} width={Math.abs(L * 0.06 * Math.cos(t * 2.4)) || 1} height={4} fill="#F8FAFC" transform={Math.cos(t * 2.4) < 0 ? 'scale(-1 1)' : undefined} /></g>
+      {/* hull: paint, plating, weathering, boot-topping, light */}
+      <path d={hull} fill={color} stroke={ink} strokeWidth={2.5} strokeLinejoin="round" />
+      <g clipPath={`url(#${cid})`}>
+        <rect x={-L / 2} y={boot} width={L} height={-boot} fill="#8E2F25" />
+        <rect x={-L / 2} y={boot - H * 0.03} width={L} height={H * 0.04} fill="#E9EDF0" opacity={0.85} />
+        {Array.from({length: 13}, (_, i) => <line key={i} x1={-L * 0.46 + i * L * 0.075} x2={-L * 0.46 + i * L * 0.075} y1={-H * 1.3} y2={0} stroke="#000" strokeOpacity={0.16} strokeWidth={1.2} />)}
+        {[0.62, 0.82].map((q) => <line key={q} x1={-L / 2} x2={L / 2} y1={-H * q} y2={-H * q} stroke="#fff" strokeOpacity={0.07} strokeWidth={1.4} />)}
+        {Array.from({length: 9}, (_, i) => <rect key={i} x={-L * 0.42 + ((i * 0.618) % 1) * L * 0.84} y={-H * (0.98 - (i % 3) * 0.1)} width={L * 0.004} height={H * (0.18 + 0.12 * (i % 4))} fill="#8A5230" opacity={0.28} />)}
+        <path d={hull} fill="url(#rx-shade)" /><rect x={-L / 2} y={-H * 1.4} width={L} height={H * 1.4} fill="url(#rx-side)" opacity={0.55} />
+        {Array.from({length: 5}, (_, i) => <rect key={`d${i}`} x={L * 0.415} y={-H * (0.42 + i * 0.09)} width={L * 0.012} height={1.6} fill="#fff" opacity={0.8} />)}
+        <ellipse cx={L * 0.4} cy={-H * 0.86} rx={L * 0.007} ry={L * 0.009} fill="#0B1220" />
+      </g>
+      {/* deck rail */}
+      {small ? null : <g stroke="#E6EBEF" strokeWidth={1.3} opacity={0.85}><line x1={L * 0.36} x2={L * 0.485} y1={-H * 1.12} y2={-H * 1.3} />{[0.37, 0.4, 0.43, 0.46, 0.483].map((q) => <line key={q} x1={L * q} x2={L * q} y1={-H * (1.0 + Math.max(0, q - 0.4) * 1.8)} y2={-H * (1.13 + Math.max(0, q - 0.37) * 1.45)} />)}</g>}
+      {variant === 'pilotboat' ? <text x={-L * 0.36} y={-H * 0.5} fontFamily={FONT_HEAD} fontWeight={800} fontSize={H * 0.42} fill="#fff">PILOT</text> : null}
+      {afloat ? <Waterline half={L / 2} draft={H * 0.26} t={t} night={bg === 'night'} /> : null}
     </g>
   );
 };
@@ -124,11 +155,16 @@ const shipSide = (variant: string, len: number, color: string, t: number) => {
 const shipTop = (len: number, color: string) => {
   const L = len;
   const B = L * 0.18;
+  const hull = `M ${L / 2} 0 Q ${L * 0.34} ${-B / 2} ${L * 0.15} ${-B / 2} L ${-L * 0.46} ${-B / 2} Q ${-L / 2} ${-B / 2} ${-L / 2} ${-B * 0.3} L ${-L / 2} ${B * 0.3} Q ${-L / 2} ${B / 2} ${-L * 0.46} ${B / 2} L ${L * 0.15} ${B / 2} Q ${L * 0.34} ${B / 2} ${L / 2} 0 Z`;
   return (
     <g>
-      <path d={`M ${L / 2} 0 Q ${L * 0.32} ${-B / 2} ${L * 0.15} ${-B / 2} L ${-L / 2} ${-B / 2} L ${-L / 2} ${B / 2} L ${L * 0.15} ${B / 2} Q ${L * 0.32} ${B / 2} ${L / 2} 0 Z`} fill={color} stroke={ink} strokeWidth={3} />
-      <rect x={-L * 0.42} y={-B * 0.35} width={L * 0.16} height={B * 0.7} fill="#F2F4F6" stroke={ink} strokeWidth={2} />
-      <circle cx={L * 0.3} cy={0} r={B * 0.08} fill="#F2F4F6" />
+      <path d={hull} fill="#000" opacity={0.22} transform={`translate(${L * 0.012} ${L * 0.02})`} />
+      <path d={hull} fill={color} stroke={ink} strokeWidth={2.5} />
+      <path d={hull} fill="#7C4436" transform="scale(0.95 0.86)" /><path d={hull} fill="url(#rx-shade)" />
+      {Array.from({length: 5}, (_, i) => <g key={i}><rect x={-L * 0.2 + i * L * 0.105} y={-B * 0.28} width={L * 0.085} height={B * 0.56} fill="#4F6F8C" stroke={ink} strokeWidth={1.2} /><line x1={-L * 0.2 + i * L * 0.105} x2={-L * 0.115 + i * L * 0.105} y1={0} y2={0} stroke={ink} strokeOpacity={0.5} /></g>)}
+      <Shaded d={box(-L * 0.42, -B * 0.42, L * 0.14, B * 0.84)} fill="#F2F4F6" sw={1.5} />
+      <rect x={-L * 0.31} y={-B * 0.56} width={L * 0.03} height={B * 1.12} fill="#fff" stroke={ink} strokeWidth={1.2} />
+      <rect x={-L * 0.46} y={-B * 0.14} width={L * 0.05} height={B * 0.28} rx={3} fill="#C8402F" stroke={ink} strokeWidth={1} />
     </g>
   );
 };
@@ -155,7 +191,7 @@ const lightPreset = (status: string | undefined, makingWay: boolean): Partial<Di
 };
 
 const SHAPES: Record<string, Draw> = {
-  ship: (e, _k, t) => (e.view === 'top' ? shipTop(e.len ?? 300, e.color ?? '#20324F') : shipSide(e.variant ?? 'general', e.len ?? 520, e.color ?? '#20324F', t)),
+  ship: (e, _k, t) => (e.view === 'top' ? shipTop(e.len ?? 300, e.color ?? '#20324F') : shipSide(e.variant ?? 'general', e.len ?? 520, e.color ?? '#20324F', t, e._bg)),
   hull: (e) => {
     const w = e.w ?? 260;
     const h = e.h ?? 600;
@@ -163,13 +199,21 @@ const SHAPES: Record<string, Draw> = {
       <g>
         <rect x={0} y={0} width={w} height={h} fill={e.color ?? '#20324F'} stroke={ink} strokeWidth={3} />
         <rect x={0} y={h * 0.82} width={w} height={h * 0.18} fill="#A8382C" />
-        <rect x={0} y={-14} width={w} height={14} fill="#E8EEF2" stroke={ink} strokeWidth={2} />
+        <rect x={0} y={h * 0.81} width={w} height={h * 0.012} fill="#E9EDF0" />
+        <rect x={0} y={-14} width={w} height={14} fill="#E8EEF2" stroke={ink} strokeWidth={2} /><rect x={0} y={-14} width={w} height={14} fill="url(#rx-cylv)" opacity={0.6} />
+        {[0.2, 0.4, 0.6, 0.8].map((q) => <line key={q} x1={w * q} x2={w * q} y1={0} y2={h} stroke="#000" strokeOpacity={0.2} strokeWidth={1.5} />)}
+        {Array.from({length: 7}, (_, i) => <rect key={`r${i}`} x={w * ((i * 0.618) % 1)} y={h * 0.02} width={3} height={h * (0.08 + 0.05 * (i % 4))} fill="#8A5230" opacity={0.35} />)}
+        <rect x={0} y={0} width={w} height={h} fill="url(#rx-side)" /><rect x={0} y={0} width={w} height={h} fill="url(#rx-shade)" opacity={0.7} />
         {Array.from({length: 8}, (_, i) => <line key={i} x1={0} y1={h * 0.1 * (i + 1)} x2={w} y2={h * 0.1 * (i + 1)} stroke="#FFFFFF" strokeOpacity={0.06} strokeWidth={2} />)}
       </g>
     );
   },
-  quay: (e) => <g><rect x={0} y={0} width={e.w ?? 400} height={e.h ?? 160} fill="#9AA0A6" stroke={ink} strokeWidth={3} /><rect x={0} y={0} width={e.w ?? 400} height={10} fill="#F5C518" /></g>,
-  seabed: (e) => <path d={`M -10 0 C 200 ${-(e.h ?? 30)} 400 ${e.h ?? 30} 600 0 S 900 ${-(e.h ?? 30)} 1010 0 L 1010 200 L -10 200 Z`} fill="#A08356" stroke={ink} strokeWidth={2} />,
+  quay: (e) => <g><rect x={0} y={0} width={e.w ?? 400} height={e.h ?? 160} fill="#9AA0A6" stroke={ink} strokeWidth={3} /><rect x={0} y={0} width={e.w ?? 400} height={e.h ?? 160} fill="url(#rx-shade)" /><rect x={0} y={0} width={e.w ?? 400} height={10} fill="#F5C518" />{Array.from({length: Math.floor((e.w ?? 400) / 90)}, (_, i) => <g key={i}><rect x={30 + i * 90} y={26} width={26} height={(e.h ?? 160) * 0.5} rx={8} fill="#1B2129" /><rect x={30 + i * 90} y={26} width={26} height={(e.h ?? 160) * 0.5} rx={8} fill="url(#rx-cyl)" /></g>)}</g>,
+  seabed: (e) => {
+    const h = e.h ?? 30;
+    const d = `M -60 0 C 200 ${-h} 400 ${h} 600 0 S 900 ${-h} 1060 0 L 1060 260 L -60 260 Z`;
+    return <g><path d={d} fill="#9A7D51" /><path d={d} fill="url(#rx-shade)" />{Array.from({length: 60}, (_, i) => <ellipse key={i} cx={(i * 173.3) % 1000} cy={34 + ((i * 47) % 150)} rx={2 + (i % 5) * 1.6} ry={1.4 + (i % 3)} fill={i % 3 ? '#5E4A2C' : '#D3B987'} opacity={0.5} />)}<path d={`M -60 0 C 200 ${-h} 400 ${h} 600 0 S 900 ${-h} 1060 0`} fill="none" stroke="#E2CC9B" strokeWidth={4} opacity={0.7} /></g>;
+  },
   ladder: (e, k) => {
     const len = e.len ?? 320;
     const rungs = Math.floor(len / 31);
@@ -185,19 +229,30 @@ const SHAPES: Record<string, Draw> = {
       </g>
     );
   },
-  person: (e) => (
-    <g fill={e.color ?? '#F26B1D'} stroke={ink} strokeWidth={2}>
-      <circle cx={0} cy={-62} r={13} />
-      <rect x={-13} y={-46} width={26} height={44} rx={8} />
-      <rect x={-12} y={-4} width={9} height={36} rx={4} /><rect x={3} y={-4} width={9} height={36} rx={4} />
-      <rect x={-24} y={-44} width={9} height={34} rx={4} transform="rotate(-12 -20 -44)" /><rect x={15} y={-44} width={9} height={34} rx={4} transform="rotate(12 20 -44)" />
-    </g>
-  ),
+  person: (e, _k, t) => {
+    const suit = e.color ?? '#E8641B';
+    const breathe = 1 + 0.008 * Math.sin(t * 2.2);
+    return (
+      <g>
+        <Shadow w={34} y={34} h={7} />
+        {[-12, 2].map((x) => <g key={x}><path d={`M ${x} -8 h 10 l 1 34 h -11 Z`} fill={suit} /><path d={`M ${x} -8 h 10 l 1 34 h -11 Z`} fill="url(#rx-cyl)" opacity={0.7} /><rect x={x - 0.5} y={12} width={11} height={4} fill="#E9EEF1" /><path d={`M ${x - 1} 26 h 13 q 3 5 0 7 h -13 Z`} fill="#20262D" /></g>)}
+        <g transform={`scale(${breathe})`}>
+          {[[-1, -14], [1, 14]].map(([m, x]) => <g key={m} transform={`rotate(${m * -9} ${x} -44)`}><rect x={x - 4.5} y={-46} width={9} height={34} rx={4.5} fill={suit} /><rect x={x - 4.5} y={-46} width={9} height={34} rx={4.5} fill="url(#rx-cyl)" opacity={0.7} /><circle cx={x} cy={-10} r={4.6} fill="#2B3138" /></g>)}
+          <path d="M -13 -48 Q 0 -53 13 -48 L 12 -4 H -12 Z" fill={suit} /><path d="M -13 -48 Q 0 -53 13 -48 L 12 -4 H -12 Z" fill="url(#rx-cyl)" opacity={0.7} />
+          <path d="M -11 -47 L -4 -50 L -3 -16 H -11 Z M 11 -47 L 4 -50 L 3 -16 H 11 Z" fill="#F5C518" /><rect x={-13} y={-22} width={26} height={4.5} fill="#E9EEF1" />
+          <rect x={-3.5} y={-55} width={7} height={8} fill="#A8714B" /><ellipse cx={0} cy={-61} rx={8.6} ry={10} fill="#BC835A" /><ellipse cx={0} cy={-61} rx={8.6} ry={10} fill="url(#rx-ball)" opacity={0.7} />
+          <path d="M -11 -64 Q -11 -78 0 -78 Q 11 -78 11 -64 L 14 -62.5 H -12 Z" fill="#F4F6F7" stroke={ink} strokeWidth={1} /><path d="M -11 -64 Q -11 -78 0 -78 Q 11 -78 11 -64 Z" fill="url(#rx-ball)" />
+        </g>
+      </g>
+    );
+  },
   lifeboat: (e, _k, t) => (
     <g transform={`rotate(${e.r ? 0 : 1.5 * Math.sin(t * 1.3)})`}>
-      <path d="M -120 -30 Q 0 -80 120 -30 L 128 22 Q 0 52 -128 22 Z" fill={e.color ?? '#F26B1D'} stroke={ink} strokeWidth={3} />
-      <rect x={-118} y={8} width={236} height={18} fill="#F4F4F0" />
-      {[0, 1, 2, 3].map((i) => <circle key={i} cx={-66 + i * 44} cy={-18} r={8} fill="#1D2B4F" />)}
+      <path d="M -120 -30 Q 0 -80 120 -30 L 128 22 Q 0 52 -128 22 Z" fill={e.color ?? '#F26B1D'} stroke={ink} strokeWidth={2.5} />
+      <rect x={-118} y={8} width={236} height={10} fill="#F4F4F0" />
+      <path d="M -120 -30 Q 0 -80 120 -30 L 128 22 Q 0 52 -128 22 Z" fill="url(#rx-shade)" />
+      <path d="M -108 -34 Q 0 -72 108 -34" fill="none" stroke="#fff" strokeWidth={3} opacity={0.45} />
+      {[0, 1, 2, 3].map((i) => <g key={i}><circle cx={-66 + i * 44} cy={-18} r={9} fill="#D9DEE2" /><circle cx={-66 + i * 44} cy={-18} r={6.6} fill="url(#rx-window)" /></g>)}
       <rect x={-12} y={-70} width={24} height={10} fill="#E8B93A" />
     </g>
   ),
@@ -214,43 +269,86 @@ const SHAPES: Record<string, Draw> = {
   ),
   bollard: () => <g fill="#2B2F36" stroke={ink} strokeWidth={2}><rect x={-40} y={-6} width={80} height={12} /><rect x={-30} y={-46} width={18} height={40} rx={4} /><rect x={12} y={-46} width={18} height={40} rx={4} /></g>,
   winch: () => <g stroke={ink} strokeWidth={2}><rect x={-60} y={-30} width={120} height={50} fill="#2F5F8A" /><circle cx={0} cy={-5} r={34} fill="#94A3B8" /><circle cx={0} cy={-5} r={12} fill="#2B2F36" /></g>,
-  engine: (e) => (
-    <g stroke={ink} strokeWidth={2}>
-      <rect x={-200} y={-150} width={400} height={150} fill={e.color ?? '#3D6F8F'} />
-      {Array.from({length: 6}, (_, i) => <g key={i}><rect x={-185 + i * 64} y={-200} width={52} height={50} fill="#9AA4AD" /><rect x={-165 + i * 64} y={-226} width={12} height={26} fill="#C94A3A" /></g>)}
-      <rect x={-200} y={-10} width={400} height={18} fill="#2C5068" />
-      <rect x={-150} y={-120} width={110} height={34} fill="#E8E2C8" />
-    </g>
-  ),
-  pump: (_e, _k, t) => <g stroke={ink} strokeWidth={2}><circle r={50} fill="#2F5F8A" /><g transform={`rotate(${t * 300})`}>{[0, 1, 2, 3, 4].map((i) => <path key={i} d="M 0 0 Q 20 -14 40 -6" stroke="#CBD5E1" strokeWidth={7} fill="none" transform={`rotate(${i * 72})`} />)}</g><circle r={10} fill="#CBD5E1" /><rect x={-60} y={46} width={120} height={18} fill="#334155" /></g>,
-  valve: (e) => <g stroke={ink} strokeWidth={2}><path d="M -26 -18 L 26 18 L 26 -18 L -26 18 Z" fill={e.color ?? '#DC2626'} /><rect x={-4} y={-52} width={8} height={34} fill="#94A3B8" /><rect x={-26} y={-60} width={52} height={10} rx={5} fill={e.color ?? '#DC2626'} /></g>,
-  pipe: (e, _k, t) => {
-    const pts = e.points ?? [[0, 0], [200, 0]];
-    const d = pts.map((p, i) => `${i ? 'L' : 'M'} ${p[0]} ${p[1]}`).join(' ');
-    return <g><path d={d} stroke="#334155" strokeWidth={30} fill="none" strokeLinejoin="round" /><path d={d} stroke="#1E3A5F" strokeWidth={18} fill="none" strokeLinejoin="round" />{e.flow ? <path d={d} stroke={e.color ?? '#38BDF8'} strokeWidth={6} fill="none" strokeDasharray="20 22" strokeDashoffset={-t * 120} /> : null}</g>;
-  },
-  tank: (e, k) => {
-    const w = e.w ?? 260;
-    const h = e.h ?? 320;
-    const lvl = clamp01(e.level ?? 0.5) * ease(k);
+  engine: (e, _k, t) => {
+    const c = e.color ?? '#3F7F78';
     return (
-      <g>
-        <rect x={0} y={0} width={w} height={h} rx={18} fill="#1E293B" stroke={ink} strokeWidth={4} />
-        <rect x={6} y={h - 6 - (h - 12) * lvl} width={w - 12} height={(h - 12) * lvl} rx={12} fill={e.color ?? '#38BDF8'} opacity={0.85} />
-        <rect x={w / 2 - 30} y={-24} width={60} height={24} fill="#475569" stroke={ink} strokeWidth={2} />
+      <g transform={`translate(${0.7 * Math.sin(t * 47)} ${0.5 * Math.sin(t * 61)})`}>
+        <Shadow w={250} y={12} h={20} />
+        <path d="M -190 -222 H 190" stroke="#8D979F" strokeWidth={22} strokeLinecap="round" /><path d="M -190 -222 H 190" stroke="#DDE3E7" strokeWidth={6} strokeLinecap="round" transform="translate(0 -5)" opacity={0.7} />
+        {Array.from({length: 6}, (_, i) => <g key={i}><Shaded d={box(-185 + i * 64, -200, 50, 52)} fill="#A3ADB5" shade="rx-cyl" /><Shaded d={box(-168 + i * 64, -224 - 3 * Math.max(0, Math.sin(t * 9 + i * 1.05)), 16, 26)} fill="#C94A3A" shade="rx-cyl" sw={1.5} />{[-178, -142].map((x) => <circle key={x} cx={x + i * 64} cy={-156} r={3} fill="#4B555D" />)}</g>)}
+        <Shaded d={box(-200, -150, 400, 142)} fill={c} />
+        {Array.from({length: 6}, (_, i) => <g key={i}><Shaded d={box(-184 + i * 64, -84, 48, 58)} fill={c} shade="rx-side" sw={2} /><circle cx={-160 + i * 64} cy={-55} r={5} fill="#D5DBE0" stroke={ink} strokeWidth={1} /></g>)}
+        <Shaded d={box(-150, -136, 110, 34)} fill="#E8E2C8" sw={1.5} />{[0, 1, 2].map((i) => <circle key={i} cx={-130 + i * 34} cy={-119} r={9} fill="#fff" stroke={ink} strokeWidth={1.5} />)}
+        <path d="M 20 -120 H 180" stroke="#C6A23A" strokeWidth={9} /><path d="M 20 -122 H 180" stroke="#fff" strokeWidth={2} opacity={0.6} />
+        <Shaded d={box(-212, -10, 424, 20)} fill="#2C4A52" />
+        <circle cx={222} cy={-60} r={44} fill="#58656F" stroke={ink} strokeWidth={2} /><circle cx={222} cy={-60} r={44} fill="url(#rx-ball)" /><g transform={`translate(222 -60) rotate(${t * 420})`}>{[0, 60, 120].map((a) => <rect key={a} x={-34} y={-2.5} width={68} height={5} fill="#2A333B" transform={`rotate(${a})`} />)}</g>
       </g>
     );
   },
-  gauge: (e, k) => {
-    const v = clamp01(e.value ?? 0.6) * ease(k);
-    const a = -Math.PI * 1.2 + Math.PI * 1.4 * v;
+  pump: (_e, _k, t) => (
+    <g>
+      <Shadow w={84} y={66} h={12} />
+      <Shaded d={box(-62, 46, 124, 18)} fill="#3C4A57" /><Shaded d="M -34 48 L -24 20 H 24 L 34 48 Z" fill="#2F5F8A" />
+      <Shaded d={box(26, -58, 34, 34)} fill="#2F5F8A" shade="rx-cylv" /><Shaded d={box(56, -64, 9, 46)} fill="#8E99A3" shade="rx-cylv" sw={1.5} />
+      <circle r={52} fill="#2F5F8A" stroke={ink} strokeWidth={2} /><circle r={52} fill="url(#rx-ball)" /><circle r={38} fill="#0E1B28" stroke="#8FA2B3" strokeWidth={3} />
+      {/* impeller with motion-blur trails */}
+      {[0, 1, 2, 3].map((b) => <g key={b} transform={`rotate(${t * 520 - b * 9})`} opacity={[1, 0.34, 0.2, 0.1][b]}>{[0, 1, 2, 3, 4].map((i) => <path key={i} d="M 0 0 Q 17 -14 34 -6" stroke="#D5DEE6" strokeWidth={6.5} strokeLinecap="round" fill="none" transform={`rotate(${i * 72})`} />)}</g>)}
+      <circle r={9} fill="#D5DEE6" /><circle r={9} fill="url(#rx-ball)" />
+      {Array.from({length: 10}, (_, i) => <circle key={i} cx={45 * Math.cos((i / 10) * 6.283)} cy={45 * Math.sin((i / 10) * 6.283)} r={2.8} fill="#B8C4CE" />)}
+      <circle r={38} fill="url(#rx-glass)" />
+    </g>
+  ),
+  valve: (e, k) => {
+    const c = e.color ?? '#DC2626';
+    return <g><Shaded d={box(-34, -21, 9, 42)} fill="#8E99A3" shade="rx-cylv" sw={1.5} /><Shaded d={box(25, -21, 9, 42)} fill="#8E99A3" shade="rx-cylv" sw={1.5} /><Shaded d="M -26 -16 Q 0 -30 26 -16 L 26 16 Q 0 30 -26 16 Z" fill="#6C7884" shade="rx-cylv" /><Shaded d={box(-4, -54, 8, 34)} fill="#C3CCD4" shade="rx-cyl" sw={1} /><g transform={`translate(0 -56) scale(${0.55 + 0.45 * Math.abs(Math.cos(ease(clamp01(k)) * 6.28))} 1)`}><ellipse rx={30} ry={9} fill="none" stroke={ink} strokeWidth={9} /><ellipse rx={30} ry={9} fill="none" stroke={c} strokeWidth={6} /><path d="M -30 0 H 30" stroke={c} strokeWidth={5} /></g></g>;
+  },
+  pipe: (e, _k, t) => {
+    const pts = e.points ?? [[0, 0], [200, 0]];
+    const d = pts.map((p, i) => `${i ? 'L' : 'M'} ${p[0]} ${p[1]}`).join(' ');
+    const base = {d, fill: 'none', strokeLinejoin: 'round' as const, strokeLinecap: 'butt' as const};
     return (
       <g>
-        <circle r={70} fill="#0B1522" stroke="#CBD5E1" strokeWidth={6} />
-        {e.danger != null ? <path d={`M ${56 * Math.cos(-Math.PI * 1.2 + Math.PI * 1.4 * e.danger)} ${56 * Math.sin(-Math.PI * 1.2 + Math.PI * 1.4 * e.danger)} A 56 56 0 0 1 ${56 * Math.cos(Math.PI * 0.2)} ${56 * Math.sin(Math.PI * 0.2)}`} stroke="#EF4444" strokeWidth={10} fill="none" /> : null}
-        <line x1={0} y1={0} x2={52 * Math.cos(a)} y2={52 * Math.sin(a)} stroke="#F8FAFC" strokeWidth={6} strokeLinecap="round" />
-        <circle r={8} fill="#CBD5E1" />
-        {e.text ? <text y={40} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={20} fill="#CBD5E1">{e.text}</text> : null}
+        <path {...base} stroke="#000" strokeOpacity={0.25} strokeWidth={34} transform="translate(5 8)" />
+        <path {...base} stroke="#2B3743" strokeWidth={32} /><path {...base} stroke="#5B6B7A" strokeWidth={26} /><path {...base} stroke="#8D9DAC" strokeWidth={12} transform="translate(-3 -4)" /><path {...base} stroke="#E3EAF0" strokeWidth={3.5} transform="translate(-4 -7)" opacity={0.8} />
+        {pts.slice(1, -1).map((p, i) => <circle key={i} cx={p[0]} cy={p[1]} r={19} fill="#6C7B89" stroke="#2B3743" strokeWidth={3} />)}
+        {e.flow ? <g><path {...base} stroke="#06121E" strokeWidth={12} opacity={0.65} /><path {...base} stroke={e.color ?? '#38BDF8'} strokeWidth={10} strokeDasharray="26 16" strokeDashoffset={-t * 150} strokeLinecap="round" opacity={0.55} /><path {...base} stroke="#fff" strokeWidth={3} strokeDasharray="10 32" strokeDashoffset={-t * 150} opacity={0.75} /></g> : null}
+      </g>
+    );
+  },
+  tank: (e, k, t) => {
+    const w = e.w ?? 260;
+    const h = e.h ?? 320;
+    const lvl = clamp01(e.level ?? 0.5) * ease(k);
+    const c = e.color ?? '#38BDF8';
+    const y = h - 8 - (h - 16) * lvl;
+    const slosh = 5 * (1 - 0.6 * k);
+    let top = '';
+    for (let i = 0; i <= 14; i++) top += `${top ? 'L' : 'M'} ${(8 + (i / 14) * (w - 16)).toFixed(1)} ${(y + slosh * Math.sin(i * 0.8 + t * 3) + 1.5 * Math.sin(i * 2.1 - t * 4)).toFixed(1)} `;
+    return (
+      <g>
+        <rect x={6} y={10} width={w} height={h} rx={18} fill="#000" opacity={0.25} />
+        <rect x={0} y={0} width={w} height={h} rx={18} fill="#1A2733" stroke="#7D8D9B" strokeWidth={6} />
+        {lvl > 0.01 ? <g><path d={`${top} L ${w - 8} ${h - 20} Q ${w - 8} ${h - 8} ${w - 20} ${h - 8} L 20 ${h - 8} Q 8 ${h - 8} 8 ${h - 20} Z`} fill={c} opacity={0.82} /><path d={top} fill="none" stroke="#fff" strokeWidth={4} opacity={0.6} />{Array.from({length: 8}, (_, i) => { const q = (t * 0.3 + i / 8) % 1; return <circle key={i} cx={24 + ((i * 61) % (w - 48))} cy={h - 16 - (h - 24) * lvl * q} r={2 + (i % 3)} fill="#fff" opacity={0.4 * (1 - q)} />; })}</g> : null}
+        <rect x={3} y={3} width={w - 6} height={h - 6} rx={16} fill="url(#rx-cyl)" opacity={0.5} /><rect x={w * 0.09} y={16} width={w * 0.05} height={h - 32} rx={6} fill="#fff" opacity={0.16} />
+        {[0.25, 0.5, 0.75].map((q) => <line key={q} x1={w - 30} x2={w - 10} y1={h * q} y2={h * q} stroke="#E6EDF3" strokeWidth={3} opacity={0.7} />)}
+        <Shaded d={box(w / 2 - 30, -24, 60, 24)} fill="#5B6B7A" shade="rx-cyl" />
+      </g>
+    );
+  },
+  gauge: (e, k, t) => {
+    const v = clamp01(e.value ?? 0.6) * springy(k * 1.4, 1.3, 0.55) + 0.004 * sway(t * 6, e.x);
+    const A = (q: number) => -Math.PI * 1.2 + Math.PI * 1.4 * q;
+    const a = A(v);
+    return (
+      <g>
+        <circle cx={5} cy={8} r={76} fill="#000" opacity={0.28} />
+        <circle r={76} fill="#9AA7B3" /><circle r={76} fill="url(#rx-ball)" /><circle r={66} fill="#F7F8F5" stroke="#3B4650" strokeWidth={3} />
+        {e.danger != null ? <path d={`M ${54 * Math.cos(A(e.danger))} ${54 * Math.sin(A(e.danger))} A 54 54 0 0 1 ${54 * Math.cos(Math.PI * 0.2)} ${54 * Math.sin(Math.PI * 0.2)}`} stroke="#E23B34" strokeWidth={9} fill="none" /> : null}
+        {Array.from({length: 21}, (_, i) => { const b = A(i / 20); const r0 = i % 5 ? 53 : 47; return <line key={i} x1={60 * Math.cos(b)} y1={60 * Math.sin(b)} x2={r0 * Math.cos(b)} y2={r0 * Math.sin(b)} stroke="#1B2530" strokeWidth={i % 5 ? 1.8 : 3.4} />; })}
+        <line x1={3 - 12 * Math.cos(a)} y1={4 - 12 * Math.sin(a)} x2={3 + 48 * Math.cos(a)} y2={4 + 48 * Math.sin(a)} stroke="#000" strokeWidth={5} strokeLinecap="round" opacity={0.2} />
+        <line x1={-12 * Math.cos(a)} y1={-12 * Math.sin(a)} x2={50 * Math.cos(a)} y2={50 * Math.sin(a)} stroke="#C8201C" strokeWidth={5} strokeLinecap="round" />
+        <circle r={8} fill="#2A333B" /><circle r={8} fill="url(#rx-ball)" /><circle r={66} fill="url(#rx-glass)" />
+        {e.text ? <g><rect x={-(e.text.length * 11 + 18) / 2} y={80} width={e.text.length * 11 + 18} height={28} rx={7} fill="#0B1522" stroke="#8FA2B3" strokeWidth={1.5} /><text y={101} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={18} fill="#F1F5F9">{e.text}</text></g> : null}
       </g>
     );
   },
@@ -265,34 +363,45 @@ const SHAPES: Record<string, Draw> = {
   extinguisher: () => <g stroke={ink} strokeWidth={2}><rect x={-22} y={-90} width={44} height={110} rx={18} fill="#C62828" /><rect x={-10} y={-108} width={20} height={20} fill="#334155" /><path d="M 10 -100 Q 40 -110 44 -80" stroke="#334155" strokeWidth={6} fill="none" /></g>,
   fire: (e, _k, t) => {
     const s = e.size ?? 100;
-    const h = s * (1 + 0.15 * Math.sin(t * 9));
-    return <g><path d={`M ${-s * 0.5} 0 C ${-s * 0.6} ${-h * 0.5} ${-s * 0.1} ${-h * 0.6} 0 ${-h} C ${s * 0.15} ${-h * 0.6} ${s * 0.65} ${-h * 0.5} ${s * 0.5} 0 Z`} fill="#F97316" /><path d={`M ${-s * 0.28} 0 C ${-s * 0.3} ${-h * 0.35} 0 ${-h * 0.4} 0 ${-h * 0.66} C ${s * 0.1} ${-h * 0.4} ${s * 0.35} ${-h * 0.35} ${s * 0.28} 0 Z`} fill="#FDE047" /></g>;
+    const tongue = (x: number, w: number, h0: number, seed: number) => {
+      const h = h0 * (1 + 0.16 * sway(t * 7, seed));
+      const l = w * 0.35 * sway(t * 4.3, seed + 3);
+      return <path key={seed} d={`M ${x - w} 0 C ${x - w * 1.25} ${-h * 0.42} ${x - w * 0.35 + l * 0.5} ${-h * 0.55} ${x + l} ${-h} C ${x + w * 0.45 + l * 0.5} ${-h * 0.6} ${x + w * 1.3} ${-h * 0.42} ${x + w} 0 Z`} fill="url(#rx-flame)" />;
+    };
+    return (
+      <g>
+        <circle cy={-s * 0.4} r={s * 1.5} fill="url(#rx-glow-yellow)" opacity={0.3 + 0.05 * sway(t * 8)} />
+        {tongue(-s * 0.28, s * 0.2, s * 0.8, 1)}{tongue(s * 0.3, s * 0.19, s * 0.72, 5)}{tongue(0, s * 0.34, s * 1.25, 9)}{tongue(s * 0.05, s * 0.18, s * 0.7, 13)}
+        {Array.from({length: 9}, (_, i) => { const k = (t * 0.8 + i / 9) % 1; return <circle key={i} cx={s * 0.6 * Math.sin(i * 2.3 + k * 3)} cy={-s * (0.4 + 1.5 * k)} r={2.6 * (1 - k)} fill="#FFD98A" opacity={1 - k} />; })}
+      </g>
+    );
   },
-  smoke: (_e, _k, t) => <g>{Array.from({length: 12}, (_, i) => { const k = (t * 0.25 + i / 12) % 1; return <circle key={i} cx={30 * Math.sin(i * 2.1) + 60 * k * Math.sin(i)} cy={-k * 260} r={20 + 50 * k} fill="#64748B" opacity={0.5 * (1 - k)} />; })}</g>,
-  buoy: (e) => {
+  smoke: (_e, _k, t) => <g>{Array.from({length: 18}, (_, i) => { const k = (t * 0.17 + i / 18) % 1; return <circle key={i} cx={34 * Math.sin(i * 2.1) + 80 * k * k + 22 * k * sway(t, i)} cy={-k * 300} r={26 + 78 * k} fill="url(#rx-puff)" opacity={0.72 * Math.min(1, k * 6) * (1 - k)} />; })}</g>,
+  buoy: (e, _k, t) => {
     const k = e.variant ?? 'port';
     const col = k === 'starboard' ? '#16A34A' : k === 'port' ? '#DC2626' : k === 'special' ? '#EAB308' : '#111827';
     const top = k === 'starboard' ? <path d="M -16 -96 L 16 -96 L 0 -122 Z" fill={col} /> : k === 'port' ? <rect x={-14} y={-118} width={28} height={22} fill={col} /> : k.startsWith('n') ? <g fill="#111827"><path d="M -14 -100 L 14 -100 L 0 -122 Z" /><path d="M -14 -124 L 14 -124 L 0 -146 Z" /></g> : null;
     const body = k === 'north' || k === 'south' || k === 'east' || k === 'west' ? <g><rect x={-26} y={-90} width={52} height={45} fill={k === 'north' || k === 'east' ? '#111827' : '#EAB308'} /><rect x={-26} y={-45} width={52} height={45} fill={k === 'north' || k === 'east' ? '#EAB308' : '#111827'} /></g> : <path d="M -28 0 L -18 -90 L 18 -90 L 28 0 Z" fill={col} stroke={ink} strokeWidth={2} />;
-    return <g>{body}<rect x={-3} y={-96} width={6} height={10} fill="#334155" />{top}</g>;
+    const lit = Math.max(0, Math.sin(t * 3)) ** 6;
+    return <g transform={`rotate(${3.2 * sway(t * 1.3, e.x)})`}>{body}<path d="M -28 0 L -18 -90 L 18 -90 L 28 0 Z" fill="url(#rx-cyl)" /><rect x={-3} y={-96} width={6} height={10} fill="#334155" />{top}<circle cy={-92} r={26 * lit} fill={`url(#${glowId(col)})`} />{e._bg === 'sea' || e._bg === 'night' ? <Waterline half={34} draft={8} t={t} wake={false} night={e._bg === 'night'} /> : null}</g>;
   },
-  light: (e, _k, t) => <g><circle r={18} fill={e.color ?? '#FDE047'} /><circle r={18 + 30 * ((t * 0.8) % 1)} fill="none" stroke={e.color ?? '#FDE047'} strokeWidth={3} opacity={1 - ((t * 0.8) % 1)} /></g>,
+  light: (e, _k, t) => <g><Lamp r={15} color={e.color ?? '#FDE047'} t={t} /><circle r={18 + 30 * ((t * 0.8) % 1)} fill="none" stroke={e.color ?? '#FDE047'} strokeWidth={3} opacity={1 - ((t * 0.8) % 1)} /></g>,
   sector: (e) => {
     const r = e.r2 ?? 220;
-    const a0 = ((e.from ?? -112.5) - 90) * Math.PI / 180;
-    const a1 = ((e.to ?? 112.5) - 90) * Math.PI / 180;
-    const big = Math.abs((e.to ?? 112.5) - (e.from ?? -112.5)) > 180 ? 1 : 0;
+    const a0 = (Number(e.from ?? -112.5) - 90) * Math.PI / 180;
+    const a1 = (Number(e.to ?? 112.5) - 90) * Math.PI / 180;
+    const big = Math.abs(Number(e.to ?? 112.5) - Number(e.from ?? -112.5)) > 180 ? 1 : 0;
     return <path d={`M 0 0 L ${r * Math.cos(a0)} ${r * Math.sin(a0)} A ${r} ${r} 0 ${big} 1 ${r * Math.cos(a1)} ${r * Math.sin(a1)} Z`} fill={e.color ?? '#FDE047'} opacity={0.28} stroke={e.color ?? '#FDE047'} strokeWidth={2} />;
   },
-  compass: (_e, _k, t) => <g><circle r={90} fill="#F8FAFC" stroke={ink} strokeWidth={4} />{['N', 'E', 'S', 'W'].map((d, i) => <text key={d} x={68 * Math.sin(i * Math.PI / 2)} y={-68 * Math.cos(i * Math.PI / 2) + 9} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={24} fill={i ? ink : '#DC2626'}>{d}</text>)}<g transform={`rotate(${8 * Math.sin(t)})`}><path d="M 0 -50 L 10 0 L 0 50 L -10 0 Z" fill="#DC2626" /><path d="M 0 0 L 10 0 L 0 50 L -10 0 Z" fill={ink} /></g></g>,
+  compass: (_e, _k, t) => <g><circle cx={5} cy={8} r={98} fill="#000" opacity={0.25} /><circle r={98} fill="#A88A4C" /><circle r={98} fill="url(#rx-ball)" /><circle r={88} fill="#F8FAFC" stroke={ink} strokeWidth={2} />{Array.from({length: 36}, (_, i) => <line key={i} x1={86 * Math.cos(i * 0.17453)} y1={86 * Math.sin(i * 0.17453)} x2={(i % 9 ? 80 : 76) * Math.cos(i * 0.17453)} y2={(i % 9 ? 80 : 76) * Math.sin(i * 0.17453)} stroke={ink} strokeWidth={i % 9 ? 1.5 : 3} />)}{['N', 'E', 'S', 'W'].map((d, i) => <text key={d} x={68 * Math.sin(i * Math.PI / 2)} y={-68 * Math.cos(i * Math.PI / 2) + 9} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={24} fill={i ? ink : '#DC2626'}>{d}</text>)}<g transform={`rotate(${7 * sway(t * 1.1, 1)})`}><path d="M 0 -50 L 10 0 L 0 50 L -10 0 Z" fill="#DC2626" /><path d="M 0 0 L 10 0 L 0 50 L -10 0 Z" fill={ink} /></g></g>,
   radar: (_e, _k, t) => <g><circle r={120} fill="#022C22" stroke="#14532D" strokeWidth={5} />{[40, 80].map((r) => <circle key={r} r={r} fill="none" stroke="#2BD46B" strokeOpacity={0.35} />)}<line x1={0} y1={0} x2={120 * Math.sin(t * 2)} y2={-120 * Math.cos(t * 2)} stroke="#4ADE80" strokeWidth={4} /><circle cx={50} cy={-40} r={6} fill="#86EFAC" /><circle cx={-30} cy={60} r={6} fill="#86EFAC" /></g>,
   clock: (e, k) => {
     const h = (e.value ?? 0.5) * 24 * ease(clamp01(k));
     const a = (h / 24) * Math.PI * 2 - Math.PI / 2;
     return <g><circle r={90} fill="#0F172A" stroke="#CBD5E1" strokeWidth={6} />{Array.from({length: 24}, (_, i) => { const b = (i / 24) * Math.PI * 2 - Math.PI / 2; return <line key={i} x1={78 * Math.cos(b)} y1={78 * Math.sin(b)} x2={(i % 6 ? 70 : 62) * Math.cos(b)} y2={(i % 6 ? 70 : 62) * Math.sin(b)} stroke="#94A3B8" strokeWidth={i % 6 ? 2 : 4} />; })}<line x1={0} y1={0} x2={60 * Math.cos(a)} y2={60 * Math.sin(a)} stroke="#F8FAFC" strokeWidth={6} strokeLinecap="round" /><circle r={8} fill="#F8FAFC" /></g>;
   },
-  doc: (e) => <g><rect x={-80} y={-100} width={160} height={200} rx={8} fill="#FEF3C7" stroke="#D97706" strokeWidth={4} />{Array.from({length: 6}, (_, i) => <rect key={i} x={-58} y={-60 + i * 24} width={i % 2 ? 90 : 116} height={8} rx={4} fill="#D6B98C" />)}<text x={0} y={-74} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={18} fill="#92400E">{e.text ?? 'CERTIFICATE'}</text></g>,
-  container: (e) => <g><rect x={-80} y={-40} width={160} height={80} fill={e.color ?? '#C8463A'} stroke={ink} strokeWidth={3} />{Array.from({length: 7}, (_, i) => <line key={i} x1={-70 + i * 23} y1={-34} x2={-70 + i * 23} y2={34} stroke={ink} strokeOpacity={0.3} strokeWidth={3} />)}</g>,
+  doc: (e) => <g><rect x={-72} y={-90} width={160} height={200} rx={8} fill="#000" opacity={0.25} /><rect x={-80} y={-100} width={160} height={200} rx={5} fill="#FDFBF3" stroke="#B9B2A0" strokeWidth={1.5} /><rect x={-80} y={-100} width={160} height={200} rx={5} fill="url(#rx-shade)" opacity={0.22} />{Array.from({length: 6}, (_, i) => <rect key={i} x={-58} y={-60 + i * 24} width={i % 2 ? 90 : 116} height={8} rx={4} fill="#C3C8CC" />)}<text x={0} y={-74} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={18} fill="#1F3A5C">{e.text ?? 'CERTIFICATE'}</text></g>,
+  container: (e) => <g><rect x={-80} y={-40} width={160} height={80} fill={e.color ?? '#C8463A'} stroke={ink} strokeWidth={3} /><rect x={-80} y={-40} width={160} height={80} fill="url(#rx-shade)" />{Array.from({length: 7}, (_, i) => <line key={i} x1={-70 + i * 23} y1={-34} x2={-70 + i * 23} y2={34} stroke={ink} strokeOpacity={0.3} strokeWidth={3} />)}</g>,
   hatch: () => <g><rect x={-140} y={-30} width={280} height={30} fill="#2F5F8A" stroke={ink} strokeWidth={3} /><rect x={-150} y={0} width={300} height={14} fill="#334155" /></g>,
   ecdis: (e, _k, t) => <g><rect x={-170} y={-120} width={340} height={240} rx={14} fill="#020617" stroke="#334155" strokeWidth={6} /><rect x={-155} y={-105} width={310} height={210} fill="#0C4A6E" /><path d="M -155 60 C -60 20 0 90 155 30 L 155 105 L -155 105 Z" fill="#E9D8A6" /><path d="M -130 -70 L 120 0" stroke="#FF4FA3" strokeWidth={4} strokeDasharray="12 8" /><path d="M -155 40 C -60 0 0 70 155 10" stroke={e.color ?? '#38BDF8'} strokeWidth={4} fill="none" /><circle cx={-130 + ((t * 25) % 250)} cy={-70 + ((t * 25) % 250) * 0.28} r={8} fill="#F97316" /></g>,
 
@@ -316,9 +425,9 @@ const SHAPES: Record<string, Draw> = {
     const H = L * 0.13;
     const glow = (x: number, y: number, c: string, key: string, r = 13) => (
       <g key={key}>
-        <circle cx={x} cy={y} r={r * 3.2} fill={c} opacity={0.18 + 0.05 * Math.sin(t * 3)} />
-        <circle cx={x} cy={y} r={r} fill={c} />
-        <circle cx={x} cy={y} r={r * 0.45} fill="#FFFFFF" opacity={0.8} />
+        {/* broken reflection on the water */}
+        {Array.from({length: 7}, (_, i) => <ellipse key={i} cx={x + 5 * Math.sin(t * 2.6 + i * 1.7)} cy={14 + i * 13} rx={r * (0.5 + 0.12 * i) * (0.75 + 0.25 * Math.sin(t * 3.4 + i * 2))} ry={2.4} fill={c} opacity={0.5 * (1 - i / 7)} />)}
+        <circle cx={x} cy={y} r={r * (4.4 + 0.2 * sway(t * 3, x))} fill={`url(#${glowId(c)})`} /><circle cx={x} cy={y} r={r * 0.6} fill={c} /><circle cx={x} cy={y} r={r * 0.3} fill="#FFFFFF" />
       </g>
     );
     const col: Record<string, string> = {white: '#F8FAFC', red: '#FF3B3B', green: '#22E06B', yellow: '#FFD23F', blue: '#4FA3FF'};
@@ -348,7 +457,10 @@ const SHAPES: Record<string, Draw> = {
     if ((e.anchor ?? 0) >= 2) lights.push(glow(sternX * 0.85, -H - 10, col.white, 'an2', 11));
     return (
       <g opacity={0.35 + 0.65 * ease(clamp01(k * 1.5))}>
-        <path d={`M ${-half} ${-H} L ${half} ${-H} L ${half * 0.92} 0 L ${-half * 0.92} 0 Z`} fill="#0B1220" stroke="#1E293B" strokeWidth={3} />
+        <path d={`M ${-half} ${-H} L ${half} ${-H} L ${half * 0.92} 0 L ${-half * 0.92} 0 Z`} fill="#0A111D" stroke="#2C3D55" strokeWidth={2} />
+        <path d={`M ${-half * 0.98} ${-H} L ${half * 0.98} ${-H}`} stroke="#6E8BB5" strokeOpacity={0.5} strokeWidth={2} />
+        <rect x={sternX * 0.62 - half * 0.13} y={-H - 34} width={half * 0.26} height={34} fill="#0D1624" stroke="#2C3D55" strokeWidth={1.5} />
+        {[0, 1, 2].map((i) => <rect key={i} x={sternX * 0.62 - half * 0.1 + i * half * 0.075} y={-H - 26} width={half * 0.045} height={7} fill="#FFD98A" opacity={0.55} />)}
         <rect x={mast2X - 4} y={-H - 130} width={8} height={130} fill="#111827" />
         <rect x={mastX - 3} y={-H - 80} width={6} height={80} fill="#111827" />
         {(e.allround ?? []).length ? <rect x={(mastX + mast2X) / 2 - 4} y={-H - 190 - ((e.allround ?? []).length - 1) * 46} width={8} height={190 + ((e.allround ?? []).length - 1) * 46} fill="#111827" /> : null}
@@ -378,8 +490,8 @@ const SHAPES: Record<string, Draw> = {
     const w = Math.max(120, text.length * 19.5 + 52);
     const result = e.variant === 'result';
     return (
-      <g transform={`translate(${(1 - ease(clamp01(k * 2))) * -30} 0)`}>
-        <rect x={-w / 2} y={-34} width={w} height={64} rx={14} fill={result ? (e.color ?? accent) : '#0B1A2C'} stroke={e.color ?? accent} strokeWidth={3} />
+      <g transform={`translate(${(1 - springy(k * 0.9)) * -46} 0)`}>
+        <rect x={-w / 2 + 4} y={-26} width={w} height={64} rx={14} fill="#000" opacity={0.35} /><rect x={-w / 2} y={-34} width={w} height={64} rx={14} fill={result ? (e.color ?? accent) : '#0B1A2C'} stroke={e.color ?? accent} strokeWidth={3} />
         <text y={10} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={32} fill={result ? ink : '#F8FAFC'}>{text}</text>
       </g>
     );
@@ -421,7 +533,7 @@ const SHAPES: Record<string, Draw> = {
     const text = e.text ?? '';
     const w = Math.max(70, text.length * 18.5 + 40);
     const lead = e.to ? <line x1={0} y1={0} x2={(e.to[0] - e.x) * ease(clamp01(k * 1.6))} y2={(e.to[1] - e.y) * ease(clamp01(k * 1.6))} stroke={e.color ?? accent} strokeWidth={4} /> : null;
-    return <g>{lead}{e.to ? <circle cx={e.to[0] - e.x} cy={e.to[1] - e.y} r={8} fill={e.color ?? accent} opacity={clamp01(k * 2 - 0.8)} /> : null}<rect x={-w / 2} y={-28} width={w} height={52} rx={12} fill={e.color ?? accent} stroke={ink} strokeWidth={2} /><text y={10} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={28} fill={ink}>{text}</text></g>;
+    return <g>{lead}{e.to ? <circle cx={e.to[0] - e.x} cy={e.to[1] - e.y} r={8} fill={e.color ?? accent} opacity={clamp01(k * 2 - 0.8)} /> : null}<rect x={-w / 2 + 3} y={-21} width={w} height={52} rx={13} fill="#000" opacity={0.32} /><rect x={-w / 2} y={-28} width={w} height={52} rx={13} fill={e.color ?? accent} /><rect x={-w / 2} y={-28} width={w} height={52} rx={13} fill="url(#rx-shade)" opacity={0.38} /><rect x={-w / 2 + 1} y={-27} width={w - 2} height={50} rx={12} fill="none" stroke="#fff" strokeOpacity={0.5} strokeWidth={1.6} /><text y={10} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={28} fill={ink}>{text}</text></g>;
   },
   text: (e) => <text textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={900} fontSize={e.size ?? 56} fill={e.color ?? '#FFFFFF'} stroke={ink} strokeWidth={2} paintOrder="stroke">{e.text}</text>,
   zone: (e, _k, t) => {
@@ -431,9 +543,9 @@ const SHAPES: Record<string, Draw> = {
     return <circle r={e.r2 ?? 80} fill={c} opacity={pulse} stroke={c} strokeWidth={4} strokeDasharray="14 8" />;
   },
   ring: (e, k, t, accent) => <circle r={(e.r2 ?? 60) * (0.6 + 0.4 * ease(clamp01(k * 2))) + 4 * Math.sin(t * 5)} fill="none" stroke={e.color ?? accent} strokeWidth={7} />,
-  tick: (_e, k) => <g transform={`scale(${0.5 + 0.5 * ease(clamp01(k * 2))})`}><circle r={34} fill="#16A34A" /><path d="M -15 2 L -4 14 L 17 -12" stroke="#fff" strokeWidth={8} fill="none" strokeLinecap="round" /></g>,
-  cross: (_e, k) => <g transform={`scale(${0.5 + 0.5 * ease(clamp01(k * 2))})`}><circle r={34} fill="#DC2626" /><path d="M -13 -13 L 13 13 M 13 -13 L -13 13" stroke="#fff" strokeWidth={8} strokeLinecap="round" /></g>,
-  badge: (e, k, _t, accent) => <g transform={`scale(${0.6 + 0.4 * ease(clamp01(k * 2))})`}><circle r={30} fill={e.color ?? accent} stroke={ink} strokeWidth={3} /><text y={11} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={900} fontSize={32} fill={ink}>{e.text ?? '1'}</text></g>,
+  tick: (_e, k) => <g transform={`scale(${0.4 + 0.6 * springy(k * 0.9, 1.9, 0.5)})`}><circle cx={3} cy={6} r={35} fill="#000" opacity={0.3} /><circle r={34} fill="#16A34A" /><circle r={34} fill="url(#rx-ball)" opacity={0.6} /><path d="M -15 2 L -4 14 L 17 -12" stroke="#fff" strokeWidth={8} fill="none" strokeLinecap="round" /></g>,
+  cross: (_e, k) => <g transform={`scale(${0.4 + 0.6 * springy(k * 0.9, 1.9, 0.5)})`}><circle cx={3} cy={6} r={35} fill="#000" opacity={0.3} /><circle r={34} fill="#DC2626" /><circle r={34} fill="url(#rx-ball)" opacity={0.6} /><path d="M -13 -13 L 13 13 M 13 -13 L -13 13" stroke="#fff" strokeWidth={8} strokeLinecap="round" /></g>,
+  badge: (e, k, _t, accent) => <g transform={`scale(${0.4 + 0.6 * springy(k * 0.9, 1.9, 0.5)})`}><circle r={30} fill={e.color ?? accent} stroke={ink} strokeWidth={3} /><text y={11} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={900} fontSize={32} fill={ink}>{e.text ?? '1'}</text></g>,
   value: (e, k) => {
     const v = (e.from ?? 0) + ((e.to2 ?? 100) - (e.from ?? 0)) * ease(k);
     const s = v.toFixed(e.decimals ?? 0);
@@ -455,7 +567,7 @@ const SHAPES: Record<string, Draw> = {
 
 export const DIAGRAM_TYPES = Object.keys(SHAPES);
 
-const Element: React.FC<{e: DiagramEl; t: number; at: number; timing: SceneTiming; accent: string}> = ({e, t, at, timing, accent}) => {
+const Element: React.FC<{e: DiagramEl; t: number; at: number; timing: SceneTiming; accent: string; bg: string}> = ({e, t, at, timing, accent, bg}) => {
   // progress of the element's own animation: counters and movers take longer than a simple appear
   const dur = e.type === 'path' ? 2.6 : e.type === 'value' ? 1.4 : e.type === 'ladder' || e.type === 'tank' || e.type === 'gauge' ? 1.2 : 0.9;
   const k = clamp01((t - at) / dur);
@@ -472,16 +584,18 @@ const Element: React.FC<{e: DiagramEl; t: number; at: number; timing: SceneTimin
     x = x + (e.move.to[0] - x) * mk;
     y = y + (e.move.to[1] - y) * mk;
   }
-  const appear = e.anim === 'none' ? 1 : ease(clamp01(((t - at) / 0.9) * 2.2));
-  const pop = e.anim === 'pop' ? 0.6 + 0.4 * appear + 0.06 * Math.sin(Math.min(1, k * 2) * Math.PI) : 1;
-  const slide = e.anim === 'slide' ? (1 - appear) * 60 : 0;
+  const age = t - at;
+  const appear = e.anim === 'none' ? 1 : smoother(age / 0.36);
+  const sp = springy(age, 1.35, 0.7); // position and size follow a damped spring, opacity a short fade
+  const pop = e.anim === 'pop' ? 0.62 + 0.38 * springy(age, 1.7, 0.55) : 1;
+  const slide = e.anim === 'slide' ? (1 - sp) * 90 : e.anim === 'none' || e.anim === 'pop' ? 0 : (1 - sp) * 16;
   const pulse = e.pulse ? 1 + 0.05 * Math.sin(t * 5) : 1;
   const s = (e.s ?? 1) * pop * pulse;
   const draw = SHAPES[e.type];
   if (!draw) return null;
   return (
     <g transform={`translate(${x} ${y + slide}) rotate(${e.r ?? 0}) scale(${(e.flip ? -1 : 1) * s} ${s})`} opacity={appear * fadeOut}>
-      {draw(e, k, t, accent)}
+      {draw({...e, _bg: bg}, k, t, accent)}
     </g>
   );
 };
@@ -489,10 +603,17 @@ const Element: React.FC<{e: DiagramEl; t: number; at: number; timing: SceneTimin
 /** The diagram picture itself (also used for previews). */
 export const DiagramSvg: React.FC<{d: {bg?: string; elements: DiagramEl[]}; t: number; timing: SceneTiming; accent: string; width: number; height: number}> = ({d, t, timing, accent, width, height}) => {
   const times = diagramTimes(d.elements, timing);
+  const bg = d.bg ?? 'blueprint';
+  const cam = 1.004 + 0.026 * smoother(t / Math.max(1, timing.end - timing.start));
   return (
     <svg width={width} height={height} viewBox={`0 0 ${VW} ${VH}`} preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-      <Backdrop bg={d.bg ?? 'blueprint'} t={t} />
-      {d.elements.map((e, i) => <Element key={i} e={e} t={t} at={times[i]} timing={timing} accent={accent} />)}
+      <RealismDefs />
+      {/* slow push-in with a breath of hand-held drift: the frame is never dead, and never shakes */}
+      <g transform={`translate(${VW / 2 + 2.2 * sway(t * 0.6, 1)} ${VH / 2 + 1.6 * sway(t * 0.5, 4)}) scale(${cam}) translate(${-VW / 2} ${-VH / 2})`}>
+        <Backdrop bg={bg} t={t} />
+        {d.elements.map((e, i) => <Element key={i} e={e} t={t} at={times[i]} timing={timing} accent={accent} bg={bg} />)}
+      </g>
+      <rect width={VW} height={VH} fill="url(#rx-vignette)" />
     </svg>
   );
 };
