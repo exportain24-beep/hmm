@@ -50,6 +50,7 @@ export const buildMetadata = (spec: ContentSpec, timeline: Timeline, voiceId: st
   const li = [spec.title, '', spec.meta.description, '', `Relevant for: ${spec.audience.join(', ')}.`, '', `Source: ${spec.sources.map((s) => s.publisher ?? s.title).join('; ')}`, `More practical maritime knowledge: ${social.website}`, '', hashtagsFor(spec, 4).join(' ')].join('\n');
   const x = clip(`${clip(hook, 180)} ${hashtagsFor(spec, 2).join(' ')}`, 270);
 
+  if (spec.promo) return promoMetadata(spec, timeline, voiceId, publishSchedule, social.website);
   if (hasLink(fb) || hasLink(ig)) throw new Error('link found in a Facebook/Instagram caption after sanitising');
 
   const platforms: Record<PlatformId, PlatformMeta> = {
@@ -65,6 +66,36 @@ export const buildMetadata = (spec: ContentSpec, timeline: Timeline, voiceId: st
     targetAudience: spec.audience, source: spec.sources, sourceDate: spec.origin.sourceDate ?? spec.sources[0]?.date ?? null,
     script: narrationText(spec), voiceId, duration: timeline.totalSeconds, publishSchedule, platforms,
     seo: {primary: kw.primary, secondary: kw.secondary, semantic: kw.semantic, intent: intentOf(spec), tags: kw.tags, playlists: playlistFor(spec), categoryId: youtubeCategory(spec.pillar), titleCandidates},
+  };
+};
+
+/** Website-feature adverts: copy rules of kit/heymariner-video-maker (section 9) plus the owner's platform rules.
+ * Facebook / Instagram / TikTok: no link and no "heymariner.com" in the caption; the page and guide go in the first comment.
+ * YouTube, LinkedIn and X carry the page link (owner: links are fine there). */
+const promoMetadata = (spec: ContentSpec, timeline: Timeline, voiceId: string | null, publishSchedule: string | null, website: string): FullMetadata => {
+  const pr = spec.promo!;
+  const kw = keywordsFor(spec);
+  const sentences = spec.meta.description.trim();
+  const tags = [...new Set(['#HeyMariner', '#Seafarers', ...spec.meta.hashtags.map((h) => (h.startsWith('#') ? h : '#' + h).replace(/[^#A-Za-z0-9]/g, ''))])].slice(0, 5);
+  const isShort = spec.aspect === '9:16' && timeline.totalSeconds <= 180;
+  const comment = [pr.page, ...(pr.guideUrl && pr.guideUrl !== pr.page ? [`Step by step guide: ${pr.guideUrl}`] : [])].join('\n');
+  const noLink = (t: string) => sanitizeSocialCaption('facebook', t).replace(/heymariner\.com/gi, 'HeyMariner');
+  const social = noLink([pr.hook, '', sentences, '', `${pr.freeLine} Link in the comments.`, '', tags.join(' ')].join('\n'));
+  const yt = [sentences, '', `Open it: ${pr.page}`, ...(pr.guideUrl ? [`Guide: ${pr.guideUrl}`] : []), '', `${pr.freeLine} Works in the browser on phone, tablet and computer.`, '', pr.safety, '', 'Facts in this video:', ...pr.facts.map((f) => `• ${f.fact} (${f.source})`), '', `More: ${website}`, '', tags.join(' ')].join('\n');
+  const title = clip(spec.title, 90);
+  const platforms: Record<PlatformId, PlatformMeta> = {
+    youtube: {title: clip(`${spec.title}${isShort ? ' #Shorts' : ''}`, 100), caption: yt, hashtags: tags, keywords: kw.tags},
+    facebook: {title, caption: social, hashtags: tags, keywords: spec.meta.keywords.slice(0, 8), firstComment: comment},
+    instagram: {title, caption: social, hashtags: tags, keywords: spec.meta.keywords.slice(0, 8), firstComment: comment},
+    tiktok: {title: clip(spec.thumbnailText, 90), caption: clip(noLink(`${pr.hook} ${pr.freeLine} Link in bio. ${tags.join(' ')}`), 2000), hashtags: tags, keywords: spec.meta.keywords.slice(0, 5)},
+    linkedin: {title, caption: [spec.title, '', sentences, '', `${pr.freeLine} ${pr.page}`, '', pr.safety, '', tags.slice(0, 4).join(' ')].join('\n'), hashtags: tags, keywords: spec.meta.keywords.slice(0, 8)},
+    x: {title, caption: clip(`${clip(pr.hook, 150)} ${pr.freeLine} ${pr.page} ${tags.slice(0, 2).join(' ')}`, 270), hashtags: tags.slice(0, 2), keywords: spec.meta.keywords.slice(0, 4)},
+  };
+  if (hasLink(platforms.facebook.caption) || hasLink(platforms.instagram.caption) || hasLink(platforms.tiktok.caption)) throw new Error('link found in an advert caption for Facebook/Instagram/TikTok');
+  return {
+    id: spec.id, title, description: sentences, category: spec.pillar, template: spec.template, targetAudience: spec.audience, source: spec.sources,
+    sourceDate: spec.origin.sourceDate ?? null, script: narrationText(spec), voiceId, duration: timeline.totalSeconds, publishSchedule, platforms,
+    seo: {primary: kw.primary, secondary: kw.secondary, semantic: kw.semantic, intent: 'Navigational', tags: kw.tags, playlists: ['HeyMariner Tools'], categoryId: '28', titleCandidates: [spec.title]},
   };
 };
 

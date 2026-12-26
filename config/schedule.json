@@ -218,5 +218,58 @@
         }
       ]
     }
+  ],
+  "_promoComment": "Website-feature adverts (owner, 27 Dec 2026): 5 a day on top of the Shorts, from content/promo-queue, workflow promo-pipeline.yml. Even UTC hours, so they never share an hour with the Shorts.",
+  "promoSlots": [
+    {
+      "id": "p1",
+      "utcHour": 2,
+      "mode": "evergreen",
+      "stream": "promo",
+      "pillars": [
+        "heymariner"
+      ],
+      "label": "Advert 1 of 5 (08:00 Dhaka / 10:00 Manila)"
+    },
+    {
+      "id": "p2",
+      "utcHour": 6,
+      "mode": "evergreen",
+      "stream": "promo",
+      "pillars": [
+        "heymariner"
+      ],
+      "label": "Advert 2 of 5 (12:00 Dhaka / 07:00 CET)"
+    },
+    {
+      "id": "p3",
+      "utcHour": 12,
+      "mode": "evergreen",
+      "stream": "promo",
+      "pillars": [
+        "heymariner"
+      ],
+      "label": "Advert 3 of 5 (18:00 Dhaka / 13:00 CET / 07:00 New York)"
+    },
+    {
+      "id": "p4",
+      "utcHour": 16,
+      "mode": "evergreen",
+      "stream": "promo",
+      "pillars": [
+        "heymariner"
+      ],
+      "label": "Advert 4 of 5 (22:00 Dhaka / 17:00 CET / 11:00 New York)"
+    },
+    {
+      "id": "p5",
+      "utcHour": 22,
+      "mode": "evergreen",
+      "stream": "promo",
+      "pillars": [
+        "heymariner"
+      ],
+      "label": "Advert 5 of 5 (04:00 Dhaka / 06:00 Manila / 17:00 New York)"
+    }
   ]
 }

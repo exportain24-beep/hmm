@@ -1,0 +1,290 @@
+{
+  "id": "ad-2026-12-27-tides-window",
+  "template": "site-problem",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "OOW",
+    "Chief Officer",
+    "Master",
+    "Deck Cadet"
+  ],
+  "title": "When is there enough water at the berth? Tide window in 3 steps",
+  "thumbnailText": "ENOUGH WATER WHEN?",
+  "aspect": "9:16",
+  "mood": "curious",
+  "promo": {
+    "service": "Tide tables",
+    "guide": "tides",
+    "page": "https://heymariner.com/tides",
+    "guideUrl": "https://heymariner.com/guide/tides",
+    "style": "problem-solution",
+    "hook": "The berth is deep enough. But not all day.",
+    "safety": "For planning, not for navigation. Use your official tide tables.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "offline:2026-12-26.298b9d87",
+    "facts": [
+      {
+        "fact": "Height of tide needed = draught + clearance - charted depth",
+        "source": "guide tides, step 4"
+      },
+      {
+        "fact": "Type it under \"When is there enough water?\" and press \"Show the times\"",
+        "source": "guide tides, step 4"
+      },
+      {
+        "fact": "The next 7 days are open to all, as a tide table book sets them, high waters in bold",
+        "source": "guide tides, step 2; brief 6.6"
+      },
+      {
+        "fact": "\"Open PDF to print\" gives one A4 sheet",
+        "source": "guide tides, step 5"
+      },
+      {
+        "fact": "More than 5,800 tide places",
+        "source": "brief 6.6"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "t-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "ARRIVAL",
+      "heading": "Deep enough. But not all day.",
+      "narration": "The berth is deep enough. But not all day. When the tide falls, the water under your keel goes with it.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "quay",
+            "x": 860,
+            "y": 520,
+            "on": "berth"
+          },
+          {
+            "type": "ship",
+            "x": 430,
+            "y": 560,
+            "variant": "bulk",
+            "len": 500,
+            "on": "deep"
+          },
+          {
+            "type": "seabed",
+            "x": 0,
+            "y": 720,
+            "h": 30,
+            "on": "tide"
+          },
+          {
+            "type": "arrow",
+            "x": 120,
+            "y": 420,
+            "to": [
+              120,
+              540
+            ],
+            "color": "#C2410C",
+            "on": "falls"
+          },
+          {
+            "type": "dim",
+            "x": 230,
+            "y": 610,
+            "to": [
+              230,
+              712
+            ],
+            "text": "UNDER KEEL",
+            "on": "water"
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-sum",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "THE SUM",
+      "heading": "Height of tide you need",
+      "narration": "So first, the height of tide you need. Draught, plus the clearance you want, minus the charted depth.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 470,
+            "variant": "bulk",
+            "len": 460,
+            "view": "side"
+          },
+          {
+            "type": "seabed",
+            "x": 0,
+            "y": 690,
+            "h": 30
+          },
+          {
+            "type": "dim",
+            "x": 760,
+            "y": 400,
+            "to": [
+              760,
+              540
+            ],
+            "text": "DRAUGHT",
+            "on": "draught"
+          },
+          {
+            "type": "dim",
+            "x": 860,
+            "y": 540,
+            "to": [
+              860,
+              600
+            ],
+            "text": "CLEARANCE",
+            "on": "clearance"
+          },
+          {
+            "type": "dim",
+            "x": 180,
+            "y": 560,
+            "to": [
+              180,
+              682
+            ],
+            "text": "CHARTED DEPTH",
+            "on": "charted"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 140,
+            "text": "Draught + clearance - charted depth",
+            "on": "depth"
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-window",
+      "kind": "screen",
+      "beat": "example",
+      "label": "ON HEYMARINER",
+      "heading": "Your tidal window",
+      "narration": "On HeyMariner, open Tide tables and find your station. Type that height under When is there enough water, press Show the times, and you get the hours.",
+      "screen": {
+        "src": "kit/screens/tides-4.webp",
+        "style": "tilt",
+        "focus": {
+          "x": 292,
+          "y": 420,
+          "zoom": 1.25,
+          "on": "type"
+        },
+        "marks": [
+          {
+            "on": "type",
+            "x": 305,
+            "y": 290,
+            "w": 255,
+            "h": 70,
+            "label": "Type the height",
+            "step": 1
+          },
+          {
+            "on": "show",
+            "x": 24,
+            "y": 384,
+            "w": 537,
+            "h": 72,
+            "label": "Show the times",
+            "step": 2
+          },
+          {
+            "on": "hours",
+            "x": 24,
+            "y": 552,
+            "w": 537,
+            "h": 132,
+            "label": "Your hours",
+            "step": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-print",
+      "kind": "screen",
+      "beat": "takeaway",
+      "label": "FOR THE BRIDGE",
+      "heading": "A week of tides on one sheet",
+      "narration": "Need it on paper? Press Open PDF to print, and the next seven days fit on one A4 sheet.",
+      "screen": {
+        "src": "kit/screens/tides-5.webp",
+        "style": "float",
+        "focus": {
+          "x": 160,
+          "y": 305,
+          "zoom": 1.2,
+          "on": "press"
+        },
+        "marks": [
+          {
+            "on": "press",
+            "x": 22,
+            "y": 266,
+            "w": 266,
+            "h": 78,
+            "label": "Open PDF to print",
+            "step": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Tide tables. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner tide tables guide",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/tides"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-27",
+    "notes": "Every fact from the HeyMariner video kit (brief 6.6, guide tides steps 2, 4, 5). No live figures used."
+  },
+  "meta": {
+    "description": "Work out the height of tide you need, type it into HeyMariner's tide tables, and read the hours with enough water at the berth.",
+    "keywords": [
+      "tidal window",
+      "tide tables",
+      "under keel clearance",
+      "height of tide",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#Tides",
+      "#Navigation",
+      "#DeckOfficer"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-tides-window"
+  }
+}

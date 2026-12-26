@@ -8,10 +8,16 @@ import {specFromNews, specFromTopic} from './script.ts';
 import {validateSpec} from './spec.ts';
 
 type Slot = {id: string; utcHour: number; mode: 'news-first' | 'evergreen'; pillars: string[]};
-type Schedule = {graceHours: number; leadMinutes?: number; slots: Slot[]; slotsFrom?: {from: string; slots: Slot[]}[]};
+type Schedule = {graceHours: number; leadMinutes?: number; slots: Slot[]; slotsFrom?: {from: string; slots: Slot[]}[]; promoSlots?: Slot[]};
+
+/** Two independent streams share this code: the educational Shorts ("edu", content/queue) and the
+ * website-feature adverts ("promo", content/promo-queue, config schedule.promoSlots; owner 27 Dec 2026). */
+export const isPromo = () => process.env.STREAM === 'promo';
+export const queueDir = () => (isPromo() ? 'content/promo-queue' : 'content/queue');
 
 /** The slots of a UTC day: the newest slotsFrom entry whose start date has come, else the base slots. */
-export const slotsOn = (sch: Pick<Schedule, 'slots' | 'slotsFrom'>, now = new Date()): Slot[] => {
+export const slotsOn = (sch: Pick<Schedule, 'slots' | 'slotsFrom'> & {promoSlots?: Slot[]}, now = new Date()): Slot[] => {
+  if (isPromo()) return sch.promoSlots ?? [];
   const day = now.toISOString().slice(0, 10);
   const started = (sch.slotsFrom ?? []).filter((x) => x.from <= day).sort((a, b) => a.from.localeCompare(b.from));
   return started.at(-1)?.slots ?? sch.slots;
@@ -23,7 +29,7 @@ export const dueSlot = (now = new Date()): Slot | null => {
   const done = state.slots();
   const day = now.toISOString().slice(0, 10);
   // one-off launch slots (exact UTC times)
-  for (const o of sch.oneOff ?? []) {
+  for (const o of isPromo() ? [] : sch.oneOff ?? []) {
     const at = Date.parse(o.at);
     if (now.getTime() >= at - 5 * 60_000 && now.getTime() < at + sch.graceHours * 3.6e6 && !done[o.id]) return {id: o.id, utcHour: new Date(at).getUTCHours(), mode: 'evergreen', pillars: o.pillars};
   }
@@ -73,9 +79,9 @@ const loadDir = (dir: string): {file: string; spec: ContentSpec}[] =>
   existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.json')).sort().map((f) => ({file: `${dir}/${f}`, spec: readJson<ContentSpec>(`${dir}/${f}`)})) : [];
 
 export const loadBank = () => loadDir(p('content/bank'));
-export const loadQueue = () => loadDir(p('content/queue'));
+export const loadQueue = () => loadDir(p(queueDir()));
 export const findSpec = (id: string): ContentSpec | null =>
-  [...loadDir(p('content/queue')), ...(existsSync(p('content/queue/done')) ? loadDir(p('content/queue/done')) : []), ...loadBank(), ...(existsSync(p('content/preview')) ? loadDir(p('content/preview')) : [])].find((x) => x.spec.id === id)?.spec ?? null;
+  ['content/queue', 'content/queue/done', 'content/promo-queue', 'content/promo-queue/done', 'content/bank', 'content/preview'].flatMap((d) => loadDir(p(d))).find((x) => x.spec.id === id)?.spec ?? null;
 
 const alreadyProduced = (id: string) => Boolean(state.published()[id]);
 
@@ -83,12 +89,14 @@ export type Plan = {spec: ContentSpec; reason: string; queueFile?: string} | {sp
 
 export const choose = async (slot: Slot | null, opts: {research: boolean}): Promise<Plan> => {
   // 1. hand-fed queue (a Claude scheduled task or a human can drop a spec in content/queue)
-  for (const q of loadDir(p('content/queue'))) {
+  for (const q of loadDir(p(queueDir()))) {
     if (alreadyProduced(q.spec.id)) continue;
     const errors = validateSpec(q.spec);
     if (errors.length) { log('plan', `queue item ${q.spec.id} is invalid, skipped`, errors.slice(0, 5)); continue; }
     return {spec: q.spec, reason: 'queued spec', queueFile: q.file};
   }
+  // adverts come only from their own queue (written each day by the ad desk from the live site feed)
+  if (isPromo()) return {spec: null, reason: 'no advert script in content/promo-queue yet'};
   // 2. verified news (only for slots configured as news-first; the daily educational schedule has none)
   const mode = slot?.mode ?? 'evergreen';
   if (mode === 'news-first') {
@@ -137,7 +145,7 @@ export const choose = async (slot: Slot | null, opts: {research: boolean}): Prom
 };
 
 export const archiveQueueFile = (file: string) => {
-  const dir = p('content/queue/done');
+  const dir = `${file.split('/').slice(0, -1).join('/')}/done`;
   mkdirSync(dir, {recursive: true});
   renameSync(file, `${dir}/${file.split('/').pop()}`);
 };

@@ -35,7 +35,7 @@ export const VISUAL_KINDS = ['colreg3d', 'contour3d', 'zoc3d', 'radar', 'ukc', '
 
 /** Visual element per scene (endcard excluded): the scene's own graphic kind, or its backdrop motif. */
 export const visualsOf = (spec: ContentSpec): string[] =>
-  spec.scenes.filter((s) => s.kind !== 'endcard').map((s) => (s.kind === 'diagram' ? `diagram:${s.id}:${[...new Set((s.diagram?.elements ?? []).map((e) => e.type))].sort().join('+')}` : s.kind === 'toon' ? `toon:${s.toon?.set ?? 'deck'}` : VISUAL_KINDS.includes(s.kind) ? `kind:${s.kind}` : `motif:${pickMotif(spec, s)}`));
+  spec.scenes.filter((s) => s.kind !== 'endcard').map((s) => (s.kind === 'screen' ? `screen:${s.screen?.src ?? ''}:${s.screen?.style ?? 'phone'}` : s.kind === 'diagram' ? `diagram:${s.id}:${[...new Set((s.diagram?.elements ?? []).map((e) => e.type))].sort().join('+')}` : s.kind === 'toon' ? `toon:${s.toon?.set ?? 'deck'}` : VISUAL_KINDS.includes(s.kind) ? `kind:${s.kind}` : `motif:${pickMotif(spec, s)}`));
 
 /** Problems with how a video's visuals repeat inside itself and against recent videos. */
 export const varietyProblems = (spec: ContentSpec, recent: ContentSpec[]): string[] => {
@@ -59,6 +59,7 @@ export const varietyProblems = (spec: ContentSpec, recent: ContentSpec[]): strin
 /** Owner's rules for new videos (15 Nov 2026): no cartoon humans (toon), and every content scene shows a
  * detailed 2D picture of what the voice says (diagram) or a dedicated technical visual; text-only scenes are out. */
 export const styleProblems = (spec: ContentSpec): string[] => {
+  if (spec.promo) return promoProblems(spec);
   const out: string[] = [];
   const TEXT_ONLY = ['term', 'statement', 'bullets', 'qa', 'checklist', 'compare', 'stat', 'timeline'];
   spec.scenes.forEach((s, i) => {
@@ -85,5 +86,34 @@ export const styleProblems = (spec: ContentSpec): string[] => {
     if (c.contentType && !TYPES.includes(c.contentType)) out.push(`concept.contentType "${c.contentType}" is not one of the 30 content types`);
     if (!Array.isArray(c.relatedTopics) || c.relatedTopics.length < 3 || c.relatedTopics.length > 5) out.push('concept.relatedTopics needs 3-5 next topics');
   }
+  return out;
+};
+
+/** Rules for website-feature adverts (owner, 27 Dec 2026; kit/heymariner-video-maker/SKILL.md). */
+export const PROMO_STYLES = ['walkthrough', 'problem-solution', 'new-feature', 'calculator', 'teaser', 'comparison', 'lesson-to-tool'] as const;
+export const promoProblems = (spec: ContentSpec): string[] => {
+  const out: string[] = [];
+  const pr = spec.promo!;
+  if (!spec.template.startsWith('site-')) out.push(`template "${spec.template}": adverts use a site-* template`);
+  if (!PROMO_STYLES.includes(pr.style)) out.push(`promo.style "${pr.style}" (use ${PROMO_STYLES.join(', ')})`);
+  for (const k of ['service', 'guide', 'page', 'hook', 'safety', 'freeLine', 'kitVersion'] as const) if (!pr[k]) out.push(`promo.${k} is missing`);
+  if (pr.page && !/^https:\/\/heymariner\.com\//.test(pr.page)) out.push('promo.page must be a https://heymariner.com/ address');
+  if (!pr.facts?.length || pr.facts.some((f) => !f.fact || !f.source)) out.push('promo.facts: every fact needs its source (brief 6.x, guide + step, or live feed + time)');
+  if (spec.scenes.some((s) => s.kind === 'toon')) out.push('no toon scenes');
+  const screens = spec.scenes.filter((s) => s.kind === 'screen').length;
+  if (screens < 1) out.push('an advert shows the real site: at least one "screen" scene');
+  const visual = spec.scenes.filter((s) => ['screen', 'diagram'].includes(s.kind)).length;
+  if (visual < Math.min(2, spec.scenes.length - 2)) out.push('at least 2 screen or diagram scenes');
+  const chars = spec.scenes.reduce((a, s) => a + s.narration.trim().length, 0);
+  const [lo, hi] = pr.style === 'teaser' ? [170, 380] : [420, 820];
+  if (chars < lo || chars > hi) out.push(`narration is ${chars} characters: a ${pr.style} advert is ${lo}-${hi} (teaser 12-20 s, others 30-45 s)`);
+  const end = spec.scenes.at(-1);
+  if (end?.kind !== 'endcard') out.push('last scene must be the end card');
+  if (end && !/heymariner\.com/i.test(end.narration)) out.push('the end card narration must say "heymariner.com"');
+  const all = spec.scenes.map((s) => `${s.narration} ${s.heading ?? ''} ${s.body ?? ''}`).join(' ');
+  const BANNED = /\b(official|approved|certified|guaranteed|number one|#1|best in the world|used by thousands|100% accurate|revolutionary|game-changer|unlock|seamless|cutting-edge|ultimate|dive in|elevate|empower|download (our|the) app)\b/i;
+  const m = all.match(BANNED);
+  if (m) out.push(`"${m[0]}" is not allowed in HeyMariner adverts (truth rules of the kit)`);
+  if (/replaces? (your )?(ecdis|navtex|radar|official charts)/i.test(all)) out.push('never say HeyMariner replaces ECDIS, charts, NAVTEX or radar');
   return out;
 };

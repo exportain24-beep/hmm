@@ -1,8 +1,9 @@
+import {existsSync} from 'node:fs';
 // Validation of a ContentSpec before any money (voice) or CPU (render) is spent.
 import type {ContentSpec, SceneSpec} from '../shared/types.ts';
 import {MOTIFS} from '../shared/types.ts';
 import {BUDGET, SCENE_KINDS, TEMPLATES} from '../shared/templates.ts';
-import {config} from './lib.ts';
+import {config, p} from './lib.ts';
 
 const NEEDS_ITEMS = new Set(['bullets', 'checklist', 'compare', 'timeline']);
 const VISUAL_FOR: Record<string, string> = {colreg3d: 'colreg', contour3d: 'safety-contour', zoc3d: 'zoc', radar: 'radar', ukc: 'ukc'};
@@ -23,7 +24,7 @@ export const validateSpec = (s: ContentSpec): string[] => {
   if (!s.factCheck || !['verified', 'unverified'].includes(s.factCheck.status)) e.push('factCheck.status missing');
   const sc = s.scenes ?? [];
   if (sc.length < 3 || sc.length > 12) e.push('scenes: need 3 to 12');
-  if (sc[0]?.kind !== 'hook') e.push('first scene must be a hook (no logo intro)');
+  if (sc[0]?.kind !== 'hook' && !(s.promo && ['diagram', 'screen'].includes(sc[0]?.kind ?? ''))) e.push('first scene must be a hook (no logo intro)');
   if (sc[sc.length - 1]?.kind !== 'endcard') e.push('last scene must be an endcard');
   const ids = new Set<string>();
   let chars = 0;
@@ -102,6 +103,25 @@ export const validateSpec = (s: ContentSpec): string[] => {
         if (b.fx && !FX.includes(b.fx)) e.push(`${at}: toon beat fx "${b.fx}"`);
         if ((b.who ?? 0) >= Math.max(1, tn?.cast?.length ?? 1)) e.push(`${at}: toon beat who=${b.who} has no cast member`);
       }
+    }
+    if (x.kind === 'screen') {
+      const sc2 = x.screen;
+      if (!sc2?.src || !/^kit\/screens\/[a-z0-9-]+\.webp$/.test(sc2.src)) e.push(`${at}: screen.src must be "kit/screens/<name>.webp" (a real screenshot from the kit or the daily site pull)`);
+      else if (!existsSync(p('public', sc2.src))) e.push(`${at}: screenshot ${sc2.src} is not in public/ (run the HeyMariner site pull, or pick one that is there)`);
+      if (sc2?.style && !['phone', 'tilt', 'float'].includes(sc2.style)) e.push(`${at}: screen.style "${sc2.style}"`);
+      const inImg = (o: {x: number; y: number; w?: number; h?: number}) => o.x >= 0 && o.y >= 0 && o.x + (o.w ?? 0) <= 585 && o.y + (o.h ?? 0) <= 840;
+      if (sc2?.focus && (!inImg(sc2.focus) || (sc2.focus.zoom ?? 1) > 1.9)) e.push(`${at}: screen.focus must be inside 585x840 with zoom <= 1.9`);
+      const words = n.toLowerCase().replace(/[^a-z0-9' ]/g, ' ').split(/\s+/);
+      let wpos = 0;
+      for (const [j, m] of (sc2?.marks ?? []).entries()) {
+        if (!inImg(m)) e.push(`${at}: screen mark ${j} is outside the 585x840 screenshot`);
+        const w0 = (m.on ?? '').toLowerCase().replace(/[^a-z0-9']/g, ' ').trim().split(/\s+/)[0] ?? '';
+        const k = words.indexOf(w0, wpos);
+        if (!w0 || k < 0) e.push(`${at}: screen mark ${j} "on": "${m.on}" is not a word of the narration (in order)`);
+        else wpos = k + 1;
+        if ((m.label ?? '').length > 26) e.push(`${at}: screen mark ${j} label longer than 26 characters`);
+      }
+      if ((sc2?.marks?.length ?? 0) > 4) e.push(`${at}: more than 4 marks on one screen`);
     }
     const want = VISUAL_FOR[x.kind];
     if (want && x.visual?.type !== want) e.push(`${at}: needs visual.type "${want}"`);

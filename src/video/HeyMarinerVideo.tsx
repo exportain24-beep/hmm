@@ -14,6 +14,7 @@ import {Colreg3DScene} from './three/Colreg3D';
 import {Contour3DScene, Zoc3DScene} from './three/Seabed3D';
 import {ToonScene} from './scenes/toon';
 import {DiagramScene} from './scenes/illustration';
+import {ScreenScene} from './scenes/screen';
 
 ensureFonts();
 
@@ -35,6 +36,7 @@ export const SCENES: Record<SceneKind, React.FC<SceneProps>> = {
   ukc: UkcScene,
   toon: ToonScene,
   diagram: DiagramScene,
+  screen: ScreenScene,
   takeaway: TakeawayScene,
   endcard: EndCardScene,
 };

@@ -37,7 +37,9 @@ jobs:
             git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" || echo "::warning::could not push lockfile"
           fi
       - name: Validate content bank
-        run: npm run pipeline -- validate
+        run: |
+          npm run pipeline -- validate
+          npm run pipeline -- validate --stream promo
       - name: Unit tests
         run: npm test
       - name: Typecheck

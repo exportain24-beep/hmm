@@ -14,7 +14,7 @@ export const PLAYLISTS: Record<string, string> = {
   news: 'Maritime News', regulation: 'Maritime Regulations', safety: 'Maritime Safety', deck: 'Deck Officer Knowledge',
   engine: 'Marine Engineering', equipment: 'Maritime Equipment', terminology: 'Maritime Terminology', colreg: 'COLREG Explained',
   'ship-type': 'Ship Operations', career: 'Seafarer Career', technology: 'Maritime Technology', market: 'Maritime Insights',
-  environment: 'Green Shipping', history: 'Maritime Facts',
+  environment: 'Green Shipping', history: 'Maritime Facts', heymariner: 'HeyMariner Tools',
 };
 const SERIES_PLAYLIST: Record<string, string> = {'One Minute Mariner': 'One Minute Mariner', 'Know Your Equipment': 'Know Your Equipment', 'Maritime Term of the Day': 'Maritime Terminology', 'Who Gives Way?': 'COLREG Explained'};
 export const playlistFor = (spec: ContentSpec): string[] => {
@@ -55,6 +55,7 @@ const PILLAR_TAGS: Partial<Record<Pillar, string[]>> = {
   safety: ['#MaritimeSafety', '#SafetyAtSea', '#ShipSafety'],
   terminology: ['#MaritimeTerms', '#MaritimeEducation'],
   news: ['#ShippingNews', '#MaritimeNews'],
+  heymariner: ['#HeyMariner', '#Seafarers'],
 };
 /** Topic-specific hashtags, never one fixed block. */
 export const hashtagsFor = (spec: ContentSpec, n: number, extra: string[] = []): string[] => {

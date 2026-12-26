@@ -59,6 +59,21 @@ export const setFacebookThumb = async (videoId: string, thumb: string): Promise<
   return false;
 };
 
+/** The link of an advert goes in the first comment, never in the caption (owner rule + kit). Best effort:
+ * a missing comment permission is logged, the post itself stays up. Facebook may need a moment after publishing. */
+const firstComment = async (objectId: string, message: string, token: string, stage: string) => {
+  for (let i = 0; i < 4; i++) {
+    try {
+      const r = await call<{id: string}>(graph(`${objectId}/comments`), {message, access_token: token}, 'POST', stage, 0);
+      log(stage, `first comment posted (${r.id})`);
+      return;
+    } catch (e) {
+      log(stage, `first comment not posted yet: ${(e as Error).message.slice(0, 200)}`);
+      await sleep(15000);
+    }
+  }
+};
+
 export const FacebookPublisher: Publisher = {
   id: 'facebook',
   requiredEnv: ['META_ACCESS_TOKEN', 'META_PAGE_ID'],
@@ -73,6 +88,7 @@ export const FacebookPublisher: Publisher = {
     await rupload(start.upload_url, token, file, 'facebook');
     const m = meta.platforms.facebook;
     await call<{success: boolean}>(graph(`${page}/video_reels`), {upload_phase: 'finish', video_id: start.video_id, video_state: 'PUBLISHED', description: sanitizeSocialCaption('facebook', m.caption), title: m.title, access_token: token}, 'POST', 'facebook', 0);
+    if (m.firstComment) await firstComment(start.video_id, m.firstComment, token, 'facebook');
     if (thumb) { try { await setFacebookThumb(start.video_id, thumb); } catch (e) { log('facebook', `cover failed: ${(e as Error).message.slice(0, 160)}`); } }
     return {id: start.video_id, url: `https://www.facebook.com/reel/${start.video_id}`};
   },
@@ -130,6 +146,8 @@ export const InstagramPublisher: Publisher = {
       creation = c.id;
     }
     const pub = await call<{id: string}>(graph(`${ig}/media_publish`), {creation_id: creation, access_token: token}, 'POST', 'instagram', 0);
+    const fc = meta.platforms.instagram.firstComment;
+    if (fc) await firstComment(pub.id, fc, token, 'instagram');
     return {id: pub.id};
   },
 };

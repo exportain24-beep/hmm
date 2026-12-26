@@ -6,15 +6,16 @@ export type TemplateId =
   | 'educational-explainer' | 'equipment-explained' | 'maritime-term' | 'navigation-scenario'
   | 'colreg-scenario' | 'ship-type' | 'one-minute-mariner' | 'maritime-fact'
   | 'market-insight' | 'technology-update' | 'environmental-update' | 'career-advice'
-  | 'seafarer-tip' | 'maritime-history' | 'accident-lesson' | 'heymariner-insight';
+  | 'seafarer-tip' | 'maritime-history' | 'accident-lesson' | 'heymariner-insight'
+  | 'site-walkthrough' | 'site-problem' | 'site-new' | 'site-calculator' | 'site-teaser' | 'site-compare' | 'site-lesson';
 
 export type Pillar =
   | 'news' | 'regulation' | 'safety' | 'deck' | 'engine' | 'equipment' | 'terminology'
-  | 'colreg' | 'ship-type' | 'career' | 'technology' | 'market' | 'environment' | 'history';
+  | 'colreg' | 'ship-type' | 'career' | 'technology' | 'market' | 'environment' | 'history' | 'heymariner';
 
 export type SceneKind =
   | 'hook' | 'term' | 'statement' | 'bullets' | 'qa' | 'checklist' | 'compare' | 'stat'
-  | 'timeline' | 'colreg3d' | 'contour3d' | 'zoc3d' | 'radar' | 'ukc' | 'toon' | 'diagram' | 'takeaway' | 'endcard';
+  | 'timeline' | 'colreg3d' | 'contour3d' | 'zoc3d' | 'radar' | 'ukc' | 'toon' | 'diagram' | 'screen' | 'takeaway' | 'endcard';
 
 export type Visual =
   | {type: 'colreg'; scenario: 'crossing' | 'head-on' | 'overtaking'}
@@ -47,8 +48,49 @@ export type SceneSpec = {
   toon?: ToonSpec;
   /** kind "diagram": a detailed ship-related 2D explainer that builds up word by word. */
   diagram?: DiagramSpec;
+  /** kind "screen": a real HeyMariner screenshot from the video kit in a phone, with word-timed marks. */
+  screen?: ScreenSpec;
   /** lesson step this scene carries (docs/CONTENT-ARCHITECT-SPEC.md): hook > context > explain > example > mistake > takeaway */
   beat?: 'hook' | 'context' | 'explain' | 'example' | 'mistake' | 'takeaway' | 'endcard';
+};
+
+/** A screenshot of heymariner.com (585 x 840 px, from kit/ or the daily site pull). Coordinates are image pixels. */
+export type ScreenSpec = {
+  /** path under public/, e.g. "kit/screens/tides-4.webp" */
+  src: string;
+  /** phone (default), tilt (phone turned in 3D), float (the screen alone with a teal glow) */
+  style?: 'phone' | 'tilt' | 'float';
+  /** dark kit navy (default) or light kit blue ground */
+  tone?: 'dark' | 'light';
+  /** 16:9 only: which side the phone stands on */
+  side?: 'left' | 'right';
+  /** slow camera push to this point of the screenshot, starting on the word `on` */
+  focus?: {x: number; y: number; zoom?: number; on?: string};
+  /** orange outlines round real parts of the screen, appearing on the spoken word; label = step tag beside it */
+  marks?: {on: string; x: number; y: number; w: number; h: number; label?: string; step?: number}[];
+};
+
+/** Website feature advert (HeyMariner promo stream, owner 27 Dec 2026). */
+export type PromoMeta = {
+  /** service name as the site calls it, e.g. "Tide tables" */
+  service: string;
+  /** guide slug, e.g. "tides" */
+  guide: string;
+  /** full page address, e.g. https://heymariner.com/tides */
+  page: string;
+  /** guide address when there is one */
+  guideUrl?: string;
+  /** the ad style of the day; all five differ every day */
+  style: 'walkthrough' | 'problem-solution' | 'new-feature' | 'calculator' | 'teaser' | 'comparison' | 'lesson-to-tool';
+  hook: string;
+  /** the safety line of the service (brief section 6) */
+  safety: string;
+  /** "Free, no account needed." or "Free." (route downloads / tide tables for any dates) */
+  freeLine: string;
+  /** feed version the facts came from, or "offline:<kit version>" */
+  kitVersion: string;
+  /** facts with their source: brief 6.x, guide + step, or live feed + time */
+  facts: {fact: string; source: string}[];
 };
 
 /** Concept metadata (docs/CONTENT-ARCHITECT-SPEC.md sections 16-18). */
@@ -156,6 +198,8 @@ export type ContentSpec = {
   level?: 'L1' | 'L2' | 'L3' | 'L4' | 'L5';
   /** concept metadata, required for new videos */
   concept?: ConceptMeta;
+  /** set on website-feature adverts (content/promo-queue); these skip the lesson rules and follow kit/heymariner-video-maker */
+  promo?: PromoMeta;
   audience: string[];
   title: string;
   /** Short line for thumbnails (max ~28 chars). */
@@ -200,7 +244,7 @@ export type VideoProps = {
 
 export type PlatformId = 'youtube' | 'facebook' | 'instagram' | 'tiktok' | 'linkedin' | 'x';
 
-export type PlatformMeta = {title: string; caption: string; hashtags: string[]; keywords: string[]};
+export type PlatformMeta = {title: string; caption: string; hashtags: string[]; keywords: string[]; /** posted as the first comment (adverts: the link, which never goes in a Facebook/Instagram caption) */ firstComment?: string};
 
 export type Metadata = {
   id: string;

@@ -10,7 +10,7 @@ import {copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, 
 import {config, env, isAutoPublish, isCardsEnabled, isDryRun, isPipelineEnabled, log, p, PipelineError, run, setOutput, state, summary, writeJson} from './lib.ts';
 import {llmProvider} from './llm.ts';
 import {buildMetadata, uploadKit} from './metadata.ts';
-import {archiveQueueFile, choose, dueSlot, findSpec, loadBank, loadQueue, markSlot, slotPublishAt, slotsOn, upcomingSlots} from './plan.ts';
+import {archiveQueueFile, choose, dueSlot, isPromo, queueDir, findSpec, loadBank, loadQueue, markSlot, slotPublishAt, slotsOn, upcomingSlots} from './plan.ts';
 import {makeThumbnail, produce} from './produce.ts';
 import {estimateTimeline} from '../shared/estimate.ts';
 import {styleProblems, varietyProblems} from '../shared/motifs.ts';
@@ -34,8 +34,8 @@ const cmdRun = async () => {
   log('pipeline', 'started', {dryRun: isDryRun(), autoPublish: isAutoPublish(), llm: llmProvider()});
   const id = arg('id');
   const slotId = arg('slot');
-  const sch = config<{slots: {id: string; utcHour: number; mode: 'news-first' | 'evergreen'; pillars: string[]}[]; slotsFrom?: Parameters<typeof slotsOn>[0]['slotsFrom']; oneOff?: {id: string; at: string; pillars: string[]}[]}>('schedule');
-  const slots = [...slotsOn(sch), ...(sch.oneOff ?? []).map((o) => ({id: o.id, utcHour: new Date(o.at).getUTCHours(), mode: 'evergreen' as const, pillars: o.pillars}))];
+  const sch = config<Parameters<typeof slotsOn>[0] & {oneOff?: {id: string; at: string; pillars: string[]}[]}>('schedule');
+  const slots = [...slotsOn(sch), ...(isPromo() ? [] : sch.oneOff ?? []).map((o) => ({id: o.id, utcHour: new Date(o.at).getUTCHours(), mode: 'evergreen' as const, pillars: o.pillars}))];
   const slot = slotId ? slots.find((s) => s.id === slotId) ?? null : null;
   if (slotId && !slot) log('plan', `unknown slot "${slotId}": no pillar preference`);
 
@@ -218,6 +218,7 @@ const cmdHeal = async () => {
 
 const main = async () => {
   const cmd = process.argv[2];
+  if (arg('stream')) process.env.STREAM = arg('stream');
   if (cmd === 'research') {
     const items = await runResearch();
     summary(`### Research\n\n${items.slice(0, 12).map((i) => `- **${i.score}** ${i.title} (${i.sourceName})`).join('\n') || 'no items'}\n`);
@@ -257,13 +258,14 @@ const main = async () => {
     await cmdRun();
   } else if (cmd === 'validate') {
     let bad = 0;
-    const queue = existsSync(p('content/queue')) ? readdirSync(p('content/queue')).filter((f) => f.endsWith('.json')).map((f) => ({spec: JSON.parse(readFileSync(p('content/queue', f), 'utf8'))})) : [];
+    const qd = queueDir();
+    const queue = existsSync(p(qd)) ? readdirSync(p(qd)).filter((f) => f.endsWith('.json')).map((f) => ({spec: JSON.parse(readFileSync(p(qd, f), 'utf8'))})) : [];
     // visual variety: each queued video against the last 6 published videos and the queued ones before it
-    const recent = Object.entries(state.published()).sort((a, b) => String(a[1].producedAt ?? '').localeCompare(String(b[1].producedAt ?? ''))).slice(-6).map(([id]) => findSpec(id)).filter((x): x is NonNullable<typeof x> => Boolean(x));
+    const recent = Object.entries(state.published()).filter(([id]) => id.startsWith('ad-') === isPromo()).sort((a, b) => String(a[1].producedAt ?? '').localeCompare(String(b[1].producedAt ?? ''))).slice(-6).map(([id]) => findSpec(id)).filter((x): x is NonNullable<typeof x> => Boolean(x));
     const pending = queue.filter((q) => !state.published()[q.spec.id]).sort((a, b) => String(a.spec.id).localeCompare(String(b.spec.id)));
     const variety = new Map<string, string[]>();
     pending.forEach((q, i) => variety.set(q.spec.id, [...styleProblems(q.spec), ...varietyProblems(q.spec, [...recent, ...pending.slice(0, i).map((x) => x.spec)].slice(-6))]));
-    for (const b of [...loadBank(), ...queue]) {
+    for (const b of [...(isPromo() ? [] : loadBank()), ...queue]) {
       const e = [...validateSpec(b.spec), ...(variety.get(b.spec.id) ?? []).map((x) => `variety: ${x}`)];
       console.log(`${e.length ? 'FAIL' : 'ok  '} ${b.spec.id}${e.length ? '\n   - ' + e.join('\n   - ') : ''}`);
       if (e.length) bad++;

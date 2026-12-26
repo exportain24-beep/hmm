@@ -38,9 +38,17 @@ export const TEMPLATES: Record<TemplateId, TemplateDef> = {
   'maritime-history': T({id: 'maritime-history', badge: 'MARITIME HISTORY', accent: 'amber', mood: 'epic', voiceProfile: 'narrator', pillars: ['history'], flow: ['hook', 'timeline', 'statement', 'takeaway', 'endcard'], seconds: [40, 90]}),
   'accident-lesson': T({id: 'accident-lesson', badge: 'LESSONS LEARNED', accent: 'amber', mood: 'tense', voiceProfile: 'narrator', pillars: ['safety'], flow: ['hook', 'statement', 'bullets', 'checklist', 'takeaway', 'endcard'], seconds: [45, 90]}),
   'heymariner-insight': T({id: 'heymariner-insight', badge: 'MARITIME INSIGHT', accent: 'teal', mood: 'hopeful', voiceProfile: 'narrator', pillars: ['deck', 'engine', 'market', 'technology'], flow: ['hook', 'statement', 'bullets', 'takeaway', 'endcard'], seconds: [35, 75]}),
+  // Website-feature adverts (owner, 27 Dec 2026): 5 a day, each in a different one of these styles.
+  'site-walkthrough': T({id: 'site-walkthrough', badge: 'HEYMARINER TOOLS', series: 'HeyMariner Tools', accent: 'teal', mood: 'hopeful', voiceProfile: 'narrator', pillars: ['heymariner'], flow: ['hook', 'statement', 'screen', 'screen', 'screen', 'endcard'], seconds: [28, 50]}),
+  'site-problem': T({id: 'site-problem', badge: 'FIX IT FASTER', series: 'HeyMariner Tools', accent: 'amber', mood: 'curious', voiceProfile: 'narrator', pillars: ['heymariner'], flow: ['hook', 'diagram', 'screen', 'screen', 'endcard'], seconds: [28, 50]}),
+  'site-new': T({id: 'site-new', badge: 'NEW ON HEYMARINER', series: 'New on HeyMariner', accent: 'green', mood: 'upbeat', voiceProfile: 'narrator', pillars: ['heymariner'], flow: ['hook', 'screen', 'screen', 'takeaway', 'endcard'], seconds: [20, 45]}),
+  'site-calculator': T({id: 'site-calculator', badge: 'DO THE SUM', series: 'HeyMariner Tools', accent: 'teal', mood: 'curious', voiceProfile: 'narrator', pillars: ['heymariner'], flow: ['hook', 'diagram', 'screen', 'takeaway', 'endcard'], seconds: [28, 50]}),
+  'site-teaser': T({id: 'site-teaser', badge: 'HEYMARINER', series: 'HeyMariner Tools', accent: 'amber', mood: 'upbeat', voiceProfile: 'narrator', pillars: ['heymariner'], flow: ['hook', 'screen', 'endcard'], seconds: [12, 24]}),
+  'site-compare': T({id: 'site-compare', badge: 'OLD WAY / NEW WAY', series: 'HeyMariner Tools', accent: 'green', mood: 'hopeful', voiceProfile: 'narrator', pillars: ['heymariner'], flow: ['hook', 'diagram', 'screen', 'screen', 'endcard'], seconds: [28, 50]}),
+  'site-lesson': T({id: 'site-lesson', badge: 'LEARN IT, THEN USE IT', series: 'HeyMariner Tools', accent: 'teal', mood: 'curious', voiceProfile: 'narrator', pillars: ['heymariner'], flow: ['hook', 'diagram', 'diagram', 'screen', 'endcard'], seconds: [30, 55]}),
 };
 
-export const SCENE_KINDS: SceneKind[] = ['hook', 'term', 'statement', 'bullets', 'qa', 'checklist', 'compare', 'stat', 'timeline', 'colreg3d', 'contour3d', 'zoc3d', 'radar', 'ukc', 'toon', 'diagram', 'takeaway', 'endcard'];
+export const SCENE_KINDS: SceneKind[] = ['hook', 'term', 'statement', 'bullets', 'qa', 'checklist', 'compare', 'stat', 'timeline', 'colreg3d', 'contour3d', 'zoc3d', 'radar', 'ukc', 'toon', 'diagram', 'screen', 'takeaway', 'endcard'];
 export const THREE_D_KINDS: SceneKind[] = ['colreg3d', 'contour3d', 'zoc3d', 'toon'];
 
 /** Text budgets (characters). Components auto-shrink a little, the validator rejects anything beyond this. */

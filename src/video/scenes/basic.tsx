@@ -235,9 +235,10 @@ export const EndCardScene: React.FC<SceneProps> = ({spec, scene, timing, accent,
           {logo ? <Logo height={260 * L.u} logo={logo} accent={accent} /> : <Mark size={210 * L.u} accent={accent} />}
         </div>
         {logo ? null : <div style={{fontFamily: FONT_HEAD, fontWeight: 800, fontSize: 112 * L.u, letterSpacing: -3, color: C.white, opacity: b, lineHeight: 1, textShadow: shadow}}>Hey<span style={{color: accent}}>Mariner</span></div>}
-        <div style={{fontFamily: FONT_BODY, fontWeight: 600, fontSize: 40 * L.u, color: C.white, opacity: b, textShadow: shadow}}>{BRAND.tagline}</div>
+        <div style={{fontFamily: FONT_BODY, fontWeight: 600, fontSize: 40 * L.u, color: C.white, opacity: b, textShadow: shadow, textAlign: 'center', maxWidth: width - 2 * L.margin}}>{spec.promo ? (scene.body ?? spec.promo.freeLine) : BRAND.tagline}</div>
         <div style={{background: accent, color: C.deep, fontFamily: FONT_HEAD, fontWeight: 700, fontSize: 42 * L.u, padding: `${16 * L.u}px ${40 * L.u}px`, borderRadius: 60 * L.u, opacity: c, transform: `translateY(${(1 - c) * 24}px)`}}>{BRAND.website}</div>
-        <div style={{fontFamily: FONT_BODY, fontWeight: 600, fontSize: 32 * L.u, color: C.white, opacity: c, textShadow: shadow}}>{SOCIAL.handles.instagram} on every platform</div>
+        <div style={{fontFamily: FONT_BODY, fontWeight: 600, fontSize: 32 * L.u, color: C.white, opacity: c, textShadow: shadow}}>{spec.promo ? 'In your browser. No app to install.' : `${SOCIAL.handles.instagram} on every platform`}</div>
+        {spec.promo ? <div style={{fontFamily: FONT_BODY, fontWeight: 500, fontSize: 26 * L.u, color: C.mist, opacity: c * 0.95, textAlign: 'center', maxWidth: width - 2 * L.margin - 80 * L.u, marginTop: 10 * L.u, textShadow: shadow}}>{spec.promo.safety}</div> : null}
       </div>
     </AbsoluteFill>
   );
