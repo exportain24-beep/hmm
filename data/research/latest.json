@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:24:45.070Z",
+  "updatedAt": "2026-12-26T20:24:56.515Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -24,7 +24,7 @@
       "publishedAt": "2026-12-26T16:52:00.000Z",
       "score": 64,
       "scores": {
-        "recency": 0.94,
+        "recency": 0.92,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -48,7 +48,7 @@
       "publishedAt": "2026-12-26T08:19:24.000Z",
       "score": 63,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -120,7 +120,7 @@
       "publishedAt": "2026-12-26T17:01:00.000Z",
       "score": 49,
       "scores": {
-        "recency": 0.95,
+        "recency": 0.92,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -142,30 +142,6 @@
       "url": "https://maritime-executive.com/article/crowley-supports-future-maritime-professionals-with-2026-scholarship-awards",
       "summary": "Crowley has named 17 students from seven U.S. maritime academies as recipients of its 2026 Thomas B. Crowley Sr. Memorial Scholarship, continuing the...",
       "publishedAt": "2026-12-26T16:19:00.000Z",
-      "score": 48,
-      "scores": {
-        "recency": 0.93,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "84120aad4467eac22c42c4a2183b163fdc3bc9c9",
-      "storyKey": "3b8cbaf9bd15892604aefabda377d4f7825c10b6",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Smart Ship Hub on Its Way to 900 Contracted Vessels as Demand Grows",
-      "url": "https://maritime-executive.com/article/smart-ship-hub-on-its-way-to-900-contracted-vessels-as-demand-grows",
-      "summary": "Leading maritime intelligence platform Smart Ship Hub (SSH) technology is now on its way to being deployed to 900 vessels across shipowners, operators...",
-      "publishedAt": "2026-12-26T15:21:00.000Z",
       "score": 48,
       "scores": {
         "recency": 0.91,
@@ -192,7 +168,7 @@
       "publishedAt": "2026-12-24T21:51:50.000Z",
       "score": 48,
       "scores": {
-        "recency": 0.35,
+        "recency": 0.34,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -228,6 +204,30 @@
       }
     },
     {
+      "fingerprint": "84120aad4467eac22c42c4a2183b163fdc3bc9c9",
+      "storyKey": "3b8cbaf9bd15892604aefabda377d4f7825c10b6",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Smart Ship Hub on Its Way to 900 Contracted Vessels as Demand Grows",
+      "url": "https://maritime-executive.com/article/smart-ship-hub-on-its-way-to-900-contracted-vessels-as-demand-grows",
+      "summary": "Leading maritime intelligence platform Smart Ship Hub (SSH) technology is now on its way to being deployed to 900 vessels across shipowners, operators...",
+      "publishedAt": "2026-12-26T15:21:00.000Z",
+      "score": 47,
+      "scores": {
+        "recency": 0.89,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "3af2b07589caa14194f9618e2f6087d68a182b8a",
       "storyKey": "e7502f603923ed78253a37b530b25d40d0a59609",
       "sourceId": "marineinsight",
@@ -240,7 +240,7 @@
       "publishedAt": "2026-12-26T08:17:54.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -264,7 +264,7 @@
       "publishedAt": "2026-12-26T08:20:07.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -288,7 +288,7 @@
       "publishedAt": "2026-12-26T03:18:00.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.69,
+        "recency": 0.67,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -312,7 +312,7 @@
       "publishedAt": "2026-12-24T17:31:49.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.32,
+        "recency": 0.31,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -336,7 +336,7 @@
       "publishedAt": "2026-12-24T15:25:33.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.3,
+        "recency": 0.29,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -360,33 +360,9 @@
       "publishedAt": "2026-12-24T20:45:51.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.34,
+        "recency": 0.33,
         "reliability": 0.85,
         "maritimeRelevance": 1,
-        "educationalValue": 0.5,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "c6c1236ff3fc5efb74d5dc8e02c5c8268ae3c0b1",
-      "storyKey": "c63e409e06c781f5f48009d885fb82ae58ce851c",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "199-Metre Car Carrier Stops Just Metres From Türkiye's Coast After Reported Rudder Jam",
-      "url": "https://www.marineinsight.com/car-carrier-viking-queen-near-miss-turkiye/?utm_source=rss utm_medium=rss utm_campaign=car-carrier-viking-queen-near-miss-turkiye",
-      "summary": "The 199-metre car carrier Viking Queen stopped just metres from Türkiye's coast off Yalova on December 24 after its rudder reportedly jammed.",
-      "publishedAt": "2026-12-26T08:18:37.000Z",
-      "score": 40,
-      "scores": {
-        "recency": 0.77,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 0,
@@ -408,7 +384,7 @@
       "publishedAt": "2026-12-26T08:16:38.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -444,22 +420,22 @@
       }
     },
     {
-      "fingerprint": "dcc0fe0f1d5e6d8fb42efafb6b80adb46ef8089a",
-      "storyKey": "dbaecc168e6416ff32d34f4ee2b730cf42831f78",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
+      "fingerprint": "c6c1236ff3fc5efb74d5dc8e02c5c8268ae3c0b1",
+      "storyKey": "c63e409e06c781f5f48009d885fb82ae58ce851c",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
       "tier": "press",
       "reliability": 0.85,
-      "title": "Trump Signs Congressional Override of California's Vessel Emissions Rules",
-      "url": "https://maritime-executive.com/article/trump-signs-congressional-override-of-california-s-vessel-emissions-rules",
-      "summary": "President Donald Trump has signed a pair of congressional resolutions that roll back California's two best-known shipping emissions regulations - the...",
-      "publishedAt": "2026-12-25T04:43:19.000Z",
+      "title": "199-Metre Car Carrier Stops Just Metres From Türkiye's Coast After Reported Rudder Jam",
+      "url": "https://www.marineinsight.com/car-carrier-viking-queen-near-miss-turkiye/?utm_source=rss utm_medium=rss utm_campaign=car-carrier-viking-queen-near-miss-turkiye",
+      "summary": "The 199-metre car carrier Viking Queen stopped just metres from Türkiye's coast off Yalova on December 24 after its rudder reportedly jammed.",
+      "publishedAt": "2026-12-26T08:18:37.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.41,
+        "recency": 0.76,
         "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
@@ -480,9 +456,33 @@
       "publishedAt": "2026-12-26T18:01:20.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.95,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "dcc0fe0f1d5e6d8fb42efafb6b80adb46ef8089a",
+      "storyKey": "dbaecc168e6416ff32d34f4ee2b730cf42831f78",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Trump Signs Congressional Override of California's Vessel Emissions Rules",
+      "url": "https://maritime-executive.com/article/trump-signs-congressional-override-of-california-s-vessel-emissions-rules",
+      "summary": "President Donald Trump has signed a pair of congressional resolutions that roll back California's two best-known shipping emissions regulations - the...",
+      "publishedAt": "2026-12-25T04:43:19.000Z",
+      "score": 38,
+      "scores": {
+        "recency": 0.4,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -528,7 +528,7 @@
       "publishedAt": "2026-12-24T13:12:07.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.29,
+        "recency": 0.28,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -552,7 +552,7 @@
       "publishedAt": "2026-12-24T19:44:06.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.33,
+        "recency": 0.32,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -576,7 +576,7 @@
       "publishedAt": "2026-12-24T13:10:04.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.29,
+        "recency": 0.28,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -600,7 +600,7 @@
       "publishedAt": "2026-12-24T13:14:33.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.29,
+        "recency": 0.28,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -624,7 +624,7 @@
       "publishedAt": "2026-12-23T20:54:21.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.2,
+        "recency": 0.19,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -648,7 +648,7 @@
       "publishedAt": "2026-12-23T20:40:17.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.2,
+        "recency": 0.19,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -708,30 +708,6 @@
       }
     },
     {
-      "fingerprint": "dd622e962a90ff2c37112d937f8a146ab279a8db",
-      "storyKey": "847c281af1de565c9949d4ac1b0b43a9fc6a08fb",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Spain Removes All 7,000 Tonnes Of Diesel From Capsized Tanker Med Emre",
-      "url": "https://www.marineinsight.com/med-emre-diesel-removed-cartagena/?utm_source=rss utm_medium=rss utm_campaign=med-emre-diesel-removed-cartagena",
-      "summary": "Salvage teams in Cartagena have pumped all 7,000 tonnes of diesel from the overturned tanker Med Emre without righting it.",
-      "publishedAt": "2026-12-26T08:19:50.000Z",
-      "score": 35,
-      "scores": {
-        "recency": 0.77,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "49ebbf58b0078db12f9a6900d75a90bf798360d9",
       "storyKey": "4b9e564bfaeb76a1039958c80541ba20634edf11",
       "sourceId": "marineinsight",
@@ -744,60 +720,12 @@
       "publishedAt": "2026-12-26T08:19:00.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "cc7f26bb2e1e36a11e02713955be47d86fe8cc22",
-      "storyKey": "414cafc31522a4ec7bd8b0b07382ba042ca59984",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Marshall Islands-Flagged Ship Barred From Sailing After Damaging 30 Metres Of German Pier",
-      "url": "https://www.marineinsight.com/ship-sailing-ban-brake-pier-damage/?utm_source=rss utm_medium=rss utm_campaign=ship-sailing-ban-brake-pier-damage",
-      "summary": "A Marshall Islands-flagged ship that damaged 30 metres of pier in Brake, Germany, is barred from sailing until its class confirms it is fit to sail.",
-      "publishedAt": "2026-12-26T08:15:54.000Z",
-      "score": 35,
-      "scores": {
-        "recency": 0.77,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "380411880bfd03f3de7cea82c4c3dd3c7ce4091a",
-      "storyKey": "79f6b1138d175ce595e57a33c340530bed0f9bb5",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Iraq Suffers Over $700 Million In Damage Following Attacks On Oil Tankers",
-      "url": "https://www.marineinsight.com/iraq-700-million-damage-tanker-attacks/?utm_source=rss utm_medium=rss utm_campaign=iraq-700-million-damage-tanker-attacks",
-      "summary": "Iraq has suffered over $700 million in damage from drone attacks on oil tankers, a government spokesperson said, with 13 drones used in just a few days.",
-      "publishedAt": "2026-12-26T08:15:22.000Z",
-      "score": 35,
-      "scores": {
-        "recency": 0.77,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -816,7 +744,7 @@
       "publishedAt": "2026-12-25T03:50:00.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -840,12 +768,84 @@
       "publishedAt": "2026-12-25T03:47:00.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "dd622e962a90ff2c37112d937f8a146ab279a8db",
+      "storyKey": "847c281af1de565c9949d4ac1b0b43a9fc6a08fb",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Spain Removes All 7,000 Tonnes Of Diesel From Capsized Tanker Med Emre",
+      "url": "https://www.marineinsight.com/med-emre-diesel-removed-cartagena/?utm_source=rss utm_medium=rss utm_campaign=med-emre-diesel-removed-cartagena",
+      "summary": "Salvage teams in Cartagena have pumped all 7,000 tonnes of diesel from the overturned tanker Med Emre without righting it.",
+      "publishedAt": "2026-12-26T08:19:50.000Z",
+      "score": 34,
+      "scores": {
+        "recency": 0.76,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "cc7f26bb2e1e36a11e02713955be47d86fe8cc22",
+      "storyKey": "414cafc31522a4ec7bd8b0b07382ba042ca59984",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Marshall Islands-Flagged Ship Barred From Sailing After Damaging 30 Metres Of German Pier",
+      "url": "https://www.marineinsight.com/ship-sailing-ban-brake-pier-damage/?utm_source=rss utm_medium=rss utm_campaign=ship-sailing-ban-brake-pier-damage",
+      "summary": "A Marshall Islands-flagged ship that damaged 30 metres of pier in Brake, Germany, is barred from sailing until its class confirms it is fit to sail.",
+      "publishedAt": "2026-12-26T08:15:54.000Z",
+      "score": 34,
+      "scores": {
+        "recency": 0.76,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "380411880bfd03f3de7cea82c4c3dd3c7ce4091a",
+      "storyKey": "79f6b1138d175ce595e57a33c340530bed0f9bb5",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Iraq Suffers Over $700 Million In Damage Following Attacks On Oil Tankers",
+      "url": "https://www.marineinsight.com/iraq-700-million-damage-tanker-attacks/?utm_source=rss utm_medium=rss utm_campaign=iraq-700-million-damage-tanker-attacks",
+      "summary": "Iraq has suffered over $700 million in damage from drone attacks on oil tankers, a government spokesperson said, with 13 drones used in just a few days.",
+      "publishedAt": "2026-12-26T08:15:22.000Z",
+      "score": 34,
+      "scores": {
+        "recency": 0.76,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -888,7 +888,7 @@
       "publishedAt": "2026-12-26T03:20:00.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.69,
+        "recency": 0.67,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -912,7 +912,7 @@
       "publishedAt": "2026-12-26T03:19:00.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.69,
+        "recency": 0.67,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -936,7 +936,7 @@
       "publishedAt": "2026-12-25T03:49:00.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -960,7 +960,7 @@
       "publishedAt": "2026-12-26T08:16:17.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1032,7 +1032,7 @@
       "publishedAt": "2026-12-24T13:15:07.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.29,
+        "recency": 0.28,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1080,7 +1080,7 @@
       "publishedAt": "2026-12-24T15:30:36.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.3,
+        "recency": 0.29,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1104,34 +1104,10 @@
       "publishedAt": "2026-12-24T18:00:00.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.32,
+        "recency": 0.31,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "7b1f131383a9a1d92867fe76717cc64f51ccf996",
-      "storyKey": "069389a156115a1471f6453b1346d9ac833c8ae5",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Happy Holidays From The Maritime Executive",
-      "url": "https://maritime-executive.com/article/happy-holidays-from-the-maritime-executive-3",
-      "summary": "Season's greetings from The Maritime Executive! Thank you for visiting our website, subscribing to our newsletter and reading our magazine. Whether yo...",
-      "publishedAt": "2026-12-25T13:12:29.000Z",
-      "score": 30,
-      "scores": {
-        "recency": 0.5,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
@@ -1164,6 +1140,30 @@
       }
     },
     {
+      "fingerprint": "7b1f131383a9a1d92867fe76717cc64f51ccf996",
+      "storyKey": "069389a156115a1471f6453b1346d9ac833c8ae5",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Happy Holidays From The Maritime Executive",
+      "url": "https://maritime-executive.com/article/happy-holidays-from-the-maritime-executive-3",
+      "summary": "Season's greetings from The Maritime Executive! Thank you for visiting our website, subscribing to our newsletter and reading our magazine. Whether yo...",
+      "publishedAt": "2026-12-25T13:12:29.000Z",
+      "score": 29,
+      "scores": {
+        "recency": 0.49,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "664e1c99e1e47b52882b5b74e043fce98ab7da4a",
       "storyKey": "a06c596712c2fcc3a1f4f304d7ff960a1d74495f",
       "sourceId": "marex",
@@ -1176,7 +1176,7 @@
       "publishedAt": "2026-12-25T03:53:00.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1272,7 +1272,7 @@
       "publishedAt": "2026-12-24T15:34:37.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.3,
+        "recency": 0.29,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1320,7 +1320,7 @@
       "publishedAt": "2026-12-24T18:09:00.000Z",
       "score": 26,
       "scores": {
-        "recency": 0.32,
+        "recency": 0.31,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1344,7 +1344,7 @@
       "publishedAt": "2026-12-24T13:05:05.000Z",
       "score": 26,
       "scores": {
-        "recency": 0.29,
+        "recency": 0.28,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1390,9 +1390,9 @@
       "url": "https://maritime-executive.com/article/austal-usa-delivers-final-epf-to-navy",
       "summary": "Just one week after successfully completing acceptance trials, Austal USA and U.S. Navy representatives signed official documentation aboard USNS Lans...",
       "publishedAt": "2026-12-25T03:51:00.000Z",
-      "score": 23,
+      "score": 22,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1414,9 +1414,9 @@
       "url": "https://maritime-executive.com/article/k-line-achieves-company-wide-three-100s-targets-in-generative-ai-use",
       "summary": "Kawasaki Kisen Kaisha, Ltd. (\"K\" LINE), in its company-wide target declared in February 2026, \"100 Changes the Future of Work,\" set the \"Three 100s\" a...",
       "publishedAt": "2026-12-25T03:48:00.000Z",
-      "score": 23,
+      "score": 22,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1536,7 +1536,7 @@
       "publishedAt": "2026-12-24T18:16:00.000Z",
       "score": 21,
       "scores": {
-        "recency": 0.32,
+        "recency": 0.31,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1560,7 +1560,7 @@
       "publishedAt": "2026-12-24T18:12:00.000Z",
       "score": 21,
       "scores": {
-        "recency": 0.32,
+        "recency": 0.31,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
