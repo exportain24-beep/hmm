@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:56:06.274Z",
+  "updatedAt": "2026-12-26T21:24:59.496Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -24,7 +24,7 @@
       "publishedAt": "2026-12-26T16:52:00.000Z",
       "score": 64,
       "scores": {
-        "recency": 0.91,
+        "recency": 0.9,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -48,7 +48,7 @@
       "publishedAt": "2026-12-26T08:19:24.000Z",
       "score": 63,
       "scores": {
-        "recency": 0.75,
+        "recency": 0.74,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -120,7 +120,7 @@
       "publishedAt": "2026-12-26T17:01:00.000Z",
       "score": 48,
       "scores": {
-        "recency": 0.91,
+        "recency": 0.9,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -144,7 +144,7 @@
       "publishedAt": "2026-12-24T21:51:50.000Z",
       "score": 48,
       "scores": {
-        "recency": 0.34,
+        "recency": 0.33,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -192,7 +192,7 @@
       "publishedAt": "2026-12-26T16:19:00.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.89,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -216,7 +216,7 @@
       "publishedAt": "2026-12-26T15:21:00.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.88,
+        "recency": 0.87,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -240,7 +240,7 @@
       "publishedAt": "2026-12-26T08:20:07.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.75,
+        "recency": 0.74,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -264,7 +264,7 @@
       "publishedAt": "2026-12-26T08:17:54.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.75,
+        "recency": 0.74,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -288,7 +288,7 @@
       "publishedAt": "2026-12-26T03:18:00.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.67,
+        "recency": 0.66,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -336,7 +336,7 @@
       "publishedAt": "2026-12-24T20:45:51.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.33,
+        "recency": 0.32,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -408,7 +408,7 @@
       "publishedAt": "2026-12-26T08:18:37.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.75,
+        "recency": 0.74,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -432,7 +432,7 @@
       "publishedAt": "2026-12-26T08:16:38.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.75,
+        "recency": 0.74,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -504,7 +504,7 @@
       "publishedAt": "2026-12-24T13:12:07.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.28,
+        "recency": 0.27,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -528,7 +528,7 @@
       "publishedAt": "2026-12-26T18:01:20.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.93,
+        "recency": 0.92,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -576,7 +576,7 @@
       "publishedAt": "2026-12-24T13:10:04.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.28,
+        "recency": 0.27,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -600,7 +600,7 @@
       "publishedAt": "2026-12-24T13:14:33.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.28,
+        "recency": 0.27,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -624,7 +624,7 @@
       "publishedAt": "2026-12-26T08:19:00.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.75,
+        "recency": 0.74,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -648,7 +648,7 @@
       "publishedAt": "2026-12-25T03:50:00.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -672,7 +672,7 @@
       "publishedAt": "2026-12-25T03:47:00.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -696,7 +696,7 @@
       "publishedAt": "2026-12-26T08:19:50.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.75,
+        "recency": 0.74,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -720,7 +720,7 @@
       "publishedAt": "2026-12-26T08:15:54.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.75,
+        "recency": 0.74,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -744,7 +744,7 @@
       "publishedAt": "2026-12-26T08:15:22.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.75,
+        "recency": 0.74,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -780,54 +780,6 @@
       }
     },
     {
-      "fingerprint": "3880eedeb374ae1ac32865ffa935066f8c38c82e",
-      "storyKey": "fdb500d854c05ad87423a2dcb4bcc847435232a6",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Beyond the Sea: -14% Fuel Use for a Chemical Tanker With a 1/4-Scale Kite",
-      "url": "https://maritime-executive.com/article/beyond-the-sea-14-fuel-use-for-a-chemical-tanker-with-a-1-4-scale-kite",
-      "summary": "The M/T Huemul chemical tanker (161.12 meters), operated by Ultranav off the west coast of South America, conducted another series of sea trials with...",
-      "publishedAt": "2026-12-26T03:20:00.000Z",
-      "score": 33,
-      "scores": {
-        "recency": 0.67,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "988086bdf2b36a0953dd6a0fd52bd3cb5b14e9db",
-      "storyKey": "b126d5258fcf02340355ff0fe5939c2b4af85054",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Panos G. Moraitis Acquires Greek Yacht Brokerage Aris Drivas Yachting",
-      "url": "https://maritime-executive.com/article/panos-g-moraitis-acquires-greek-yacht-brokerage-aris-drivas-yachting",
-      "summary": "Aris Drivas Yachting, one of the oldest yacht brokerages in the world, has a new owner 54 years after it was founded. Maritime entrepreneur Panos G. M...",
-      "publishedAt": "2026-12-26T03:19:00.000Z",
-      "score": 33,
-      "scores": {
-        "recency": 0.67,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "b5f89e8bb72877a016d55e9c47f68a8844ea75ec",
       "storyKey": "e4e585e418fd40367eab2fff6b099f096fd6cd2f",
       "sourceId": "marex",
@@ -840,7 +792,7 @@
       "publishedAt": "2026-12-25T03:49:00.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -864,7 +816,7 @@
       "publishedAt": "2026-12-26T08:16:17.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.75,
+        "recency": 0.74,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -891,6 +843,54 @@
         "recency": 0.19,
         "reliability": 0.75,
         "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "3880eedeb374ae1ac32865ffa935066f8c38c82e",
+      "storyKey": "fdb500d854c05ad87423a2dcb4bcc847435232a6",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Beyond the Sea: -14% Fuel Use for a Chemical Tanker With a 1/4-Scale Kite",
+      "url": "https://maritime-executive.com/article/beyond-the-sea-14-fuel-use-for-a-chemical-tanker-with-a-1-4-scale-kite",
+      "summary": "The M/T Huemul chemical tanker (161.12 meters), operated by Ultranav off the west coast of South America, conducted another series of sea trials with...",
+      "publishedAt": "2026-12-26T03:20:00.000Z",
+      "score": 32,
+      "scores": {
+        "recency": 0.66,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "988086bdf2b36a0953dd6a0fd52bd3cb5b14e9db",
+      "storyKey": "b126d5258fcf02340355ff0fe5939c2b4af85054",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Panos G. Moraitis Acquires Greek Yacht Brokerage Aris Drivas Yachting",
+      "url": "https://maritime-executive.com/article/panos-g-moraitis-acquires-greek-yacht-brokerage-aris-drivas-yachting",
+      "summary": "Aris Drivas Yachting, one of the oldest yacht brokerages in the world, has a new owner 54 years after it was founded. Maritime entrepreneur Panos G. M...",
+      "publishedAt": "2026-12-26T03:19:00.000Z",
+      "score": 32,
+      "scores": {
+        "recency": 0.66,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -936,7 +936,7 @@
       "publishedAt": "2026-12-24T13:15:07.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.28,
+        "recency": 0.27,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1008,7 +1008,7 @@
       "publishedAt": "2026-12-24T18:00:00.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.31,
+        "recency": 0.3,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -1056,7 +1056,7 @@
       "publishedAt": "2026-12-25T03:53:00.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1140,30 +1140,6 @@
       }
     },
     {
-      "fingerprint": "5722429440d04b8c3d1b92c68516ab69504735f2",
-      "storyKey": "c3c516c4bda60148ff50d4fb340081f333ad1ace",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
-      "url": "https://splash247.com/saipem-and-subsea-7-backers-extend-merger-pact-into-2027/",
-      "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s Siem Industries signed the amendment to extend the memorandum of understanding, originally signed",
-      "publishedAt": "2026-12-24T15:34:37.000Z",
-      "score": 27,
-      "scores": {
-        "recency": 0.29,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0.5,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "e230e7bef2f131d09386b9cc0cc7279a4f8afb23",
       "storyKey": "b3a8d36cc4b0ef6ff0a586e93658960d305355d3",
       "sourceId": "hellenic",
@@ -1184,6 +1160,30 @@
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "5722429440d04b8c3d1b92c68516ab69504735f2",
+      "storyKey": "c3c516c4bda60148ff50d4fb340081f333ad1ace",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
+      "url": "https://splash247.com/saipem-and-subsea-7-backers-extend-merger-pact-into-2027/",
+      "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s Siem Industries signed the amendment to extend the memorandum of understanding, originally signed",
+      "publishedAt": "2026-12-24T15:34:37.000Z",
+      "score": 26,
+      "scores": {
+        "recency": 0.29,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0.5,
         "corroboratingOutlets": 1
       }
     },
@@ -1224,7 +1224,7 @@
       "publishedAt": "2026-12-24T13:05:05.000Z",
       "score": 26,
       "scores": {
-        "recency": 0.28,
+        "recency": 0.27,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1272,7 +1272,7 @@
       "publishedAt": "2026-12-25T03:51:00.000Z",
       "score": 22,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1296,7 +1296,7 @@
       "publishedAt": "2026-12-25T03:48:00.000Z",
       "score": 22,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1380,30 +1380,6 @@
       }
     },
     {
-      "fingerprint": "eee75f9095ee3dbbf20569227beedd6e4537ee7f",
-      "storyKey": "64ce0d936259f7521d17e15b28042b2e0a64026e",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Eldorado Drilling strikes deal for SFL semisub",
-      "url": "https://splash247.com/eldorado-drilling-strikes-deal-for-sfl-semisub/",
-      "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price. The deal is subject to customary closing conditions, with SFL expecting to wrap up the sale by the end",
-      "publishedAt": "2026-12-24T15:40:11.000Z",
-      "score": 21,
-      "scores": {
-        "recency": 0.29,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "e2ecfc409d5d028a4690d15c370dc7450195affd",
       "storyKey": "637e16243c394f7ae1ff613ca9bdf58fbb3ae9e9",
       "sourceId": "marex",
@@ -1471,6 +1447,30 @@
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "eee75f9095ee3dbbf20569227beedd6e4537ee7f",
+      "storyKey": "64ce0d936259f7521d17e15b28042b2e0a64026e",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Eldorado Drilling strikes deal for SFL semisub",
+      "url": "https://splash247.com/eldorado-drilling-strikes-deal-for-sfl-semisub/",
+      "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price. The deal is subject to customary closing conditions, with SFL expecting to wrap up the sale by the end",
+      "publishedAt": "2026-12-24T15:40:11.000Z",
+      "score": 20,
+      "scores": {
+        "recency": 0.29,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
