@@ -1,0 +1,1509 @@
+{
+ "version": "2026-12-26.365ec553",
+ "readAt": "26 Dec 2026, 17:51 UTC",
+ "screens": [
+  {
+   "src": "kit/screens/account-1.webp",
+   "guide": "account",
+   "service": null,
+   "page": "https://heymariner.com/account",
+   "step": 1,
+   "title": "Fill in name, email and password",
+   "text": "Open the page with the person sign at the top. Rank is optional. On a ship’s computer tick “This is a shared computer”, and you are signed out when the browser closes. Then press “Create my free account”."
+  },
+  {
+   "src": null,
+   "guide": "account",
+   "service": null,
+   "page": "https://heymariner.com/account",
+   "step": 2,
+   "title": "Keep your recovery code",
+   "text": "The page now shows a code of 16 letters and numbers. Write it down or take a screenshot. With it you can set a new password without email. It is shown only once."
+  },
+  {
+   "src": null,
+   "guide": "account",
+   "service": null,
+   "page": "https://heymariner.com/account",
+   "step": 3,
+   "title": "Confirm your email",
+   "text": "We send a letter with a link. Open it on any device. Look in the spam folder when it does not come within a few minutes."
+  },
+  {
+   "src": null,
+   "guide": "account",
+   "service": null,
+   "page": "https://heymariner.com/account",
+   "step": 4,
+   "title": "Add your details",
+   "text": "On your account page you can add a photo, phone and country, and choose which letters you want. All of it can stay empty."
+  },
+  {
+   "src": "kit/screens/account-5.webp",
+   "guide": "account",
+   "service": null,
+   "page": "https://heymariner.com/account",
+   "step": 5,
+   "title": "Sign in next time",
+   "text": "Open the same page and press “Sign in”. Type your email and password, and press “Sign in” under them."
+  },
+  {
+   "src": "kit/screens/beaufort-1.webp",
+   "guide": "beaufort",
+   "service": null,
+   "page": "https://heymariner.com/tools/beaufort-scale",
+   "step": 1,
+   "title": "Type the wind speed",
+   "text": "Give the mean wind in knots. You get the force, its name, the probable wave height and the look of the sea."
+  },
+  {
+   "src": "kit/screens/beaufort-2.webp",
+   "guide": "beaufort",
+   "service": null,
+   "page": "https://heymariner.com/tools/beaufort-scale",
+   "step": 2,
+   "title": "Read the whole table",
+   "text": "It goes from force 0 to 12. Pull it to the left to read what the sea looks like."
+  },
+  {
+   "src": "kit/screens/bridge-notes-1.webp",
+   "guide": "bridge-notes",
+   "service": "Bridge Notes",
+   "page": "https://heymariner.com/notes",
+   "step": 1,
+   "title": "Open a note",
+   "text": "The newest stands at the top. Touch its title to read all of it, or to see the answer to a question."
+  },
+  {
+   "src": "kit/screens/bridge-notes-2.webp",
+   "guide": "bridge-notes",
+   "service": "Bridge Notes",
+   "page": "https://heymariner.com/notes",
+   "step": 2,
+   "title": "Go to the lessons behind it",
+   "text": "The button under a note opens the lessons of the rank it belongs to."
+  },
+  {
+   "src": "kit/screens/calculators-1.webp",
+   "guide": "calculators",
+   "service": "Ship calculators",
+   "page": "https://heymariner.com/tools",
+   "step": 1,
+   "title": "Choose a calculator",
+   "text": "They stand in groups: navigation, weather, stability and depth, fuel and emissions, units."
+  },
+  {
+   "src": "kit/screens/calculators-2.webp",
+   "guide": "calculators",
+   "service": "Ship calculators",
+   "page": "https://heymariner.com/tools",
+   "step": 2,
+   "title": "Type your figures",
+   "text": "The page opens with an example in it. Type over it, and the answer changes while you type. Positions can be typed like 12 34.5 N."
+  },
+  {
+   "src": "kit/screens/calculators-3.webp",
+   "guide": "calculators",
+   "service": "Ship calculators",
+   "page": "https://heymariner.com/tools",
+   "step": 3,
+   "title": "Check the worked example",
+   "text": "Every page has the formula and one example with numbers. Work it through once and you can trust, or doubt, the answer."
+  },
+  {
+   "src": "kit/screens/calculators-4.webp",
+   "guide": "calculators",
+   "service": "Ship calculators",
+   "page": "https://heymariner.com/tools",
+   "step": 4,
+   "title": "Read the common mistakes",
+   "text": "They tell where officers go wrong with this sum."
+  },
+  {
+   "src": "kit/screens/careers-1.webp",
+   "guide": "careers",
+   "service": "Careers",
+   "page": "https://heymariner.com/careers",
+   "step": 1,
+   "title": "Find your ladder",
+   "text": "The page shows the way up on deck, in the engine room and to a job ashore, with the certificates on the way."
+  },
+  {
+   "src": "kit/screens/careers-2.webp",
+   "guide": "careers",
+   "service": "Careers",
+   "page": "https://heymariner.com/careers",
+   "step": 2,
+   "title": "Open the lessons for your rank",
+   "text": "They stand under “Free services for this topic”."
+  },
+  {
+   "src": "kit/screens/chart-position-1.webp",
+   "guide": "chart-position",
+   "service": null,
+   "page": "https://heymariner.com/weather",
+   "step": 1,
+   "title": "Press the button with the crosshair",
+   "text": "It stands at the right side of the chart and is called “Go to a position or a light”."
+  },
+  {
+   "src": "kit/screens/chart-position-2.webp",
+   "guide": "chart-position",
+   "service": null,
+   "page": "https://heymariner.com/weather",
+   "step": 2,
+   "title": "Type a position",
+   "text": "Write it like 49 30.0 N, 007 30.0 W, or in decimal degrees. Then press “Show it on the chart”."
+  },
+  {
+   "src": "kit/screens/chart-position-3.webp",
+   "guide": "chart-position",
+   "service": null,
+   "page": "https://heymariner.com/weather",
+   "step": 3,
+   "title": "Read the position and the weather",
+   "text": "The chart goes there. The panel shows the position and the forecast for it. When you touch any other place, you get the position of that place. With a mouse, the position under the pointer stands on the chart."
+  },
+  {
+   "src": "kit/screens/chart-position-4.webp",
+   "guide": "chart-position",
+   "service": null,
+   "page": "https://heymariner.com/weather",
+   "step": 4,
+   "title": "Or find a light",
+   "text": "Type its name or its number in the List of Lights, for example Bishop Rock or A0002. Press “Find the light”."
+  },
+  {
+   "src": "kit/screens/chart-position-5.webp",
+   "guide": "chart-position",
+   "service": null,
+   "page": "https://heymariner.com/weather",
+   "step": 5,
+   "title": "Choose the light from the list",
+   "text": "Several lights can have the same name. Compare the number and the position."
+  },
+  {
+   "src": "kit/screens/chart-position-6.webp",
+   "guide": "chart-position",
+   "service": null,
+   "page": "https://heymariner.com/weather",
+   "step": 6,
+   "title": "Read the card of the light",
+   "text": "You see the character, the phases, the height, the range and the structure. “Over horizon” is the distance at which the light comes up for an eye 20 m above the sea."
+  },
+  {
+   "src": "kit/screens/chart-position-7.webp",
+   "guide": "chart-position",
+   "service": null,
+   "page": "https://heymariner.com/weather",
+   "step": 7,
+   "title": "See the sectors",
+   "text": "For a light with sectors the card gives the bearings of each colour, and the chart draws them. Zoom in close and the sectors of all lights round you are drawn."
+  },
+  {
+   "src": "kit/screens/cii-1.webp",
+   "guide": "cii",
+   "service": null,
+   "page": "https://heymariner.com/tools/cii-calculator",
+   "step": 1,
+   "title": "Choose the ship type and type her size",
+   "text": "Give deadweight or gross tonnage as the type asks, and the miles sailed in the year. Choose the year."
+  },
+  {
+   "src": "kit/screens/cii-2.webp",
+   "guide": "cii",
+   "service": null,
+   "page": "https://heymariner.com/tools/cii-calculator",
+   "step": 2,
+   "title": "Type the fuel of the year",
+   "text": "Give each fuel in tonnes and leave the others empty. The dark field shows the rating, and the fuel left before a D."
+  },
+  {
+   "src": "kit/screens/compass-error-1.webp",
+   "guide": "compass-error",
+   "service": null,
+   "page": "https://heymariner.com/tools/compass-error-calculator",
+   "step": 1,
+   "title": "Type both bearings",
+   "text": "The true bearing from the azimuth or transit, and the bearing you read on the compass."
+  },
+  {
+   "src": "kit/screens/compass-error-2.webp",
+   "guide": "compass-error",
+   "service": null,
+   "page": "https://heymariner.com/tools/compass-error-calculator",
+   "step": 2,
+   "title": "Add the variation",
+   "text": "Type the variation for the place and year, and choose East or West. The answer below gives the error, the deviation, and the error if it was the gyro."
+  },
+  {
+   "src": "kit/screens/contact-1.webp",
+   "guide": "contact",
+   "service": null,
+   "page": "https://heymariner.com/contact",
+   "step": 1,
+   "title": "Choose who should get it",
+   "text": "Take the desk that fits your question."
+  },
+  {
+   "src": "kit/screens/contact-2.webp",
+   "guide": "contact",
+   "service": null,
+   "page": "https://heymariner.com/contact",
+   "step": 2,
+   "title": "Write it and open your email app",
+   "text": "Give the address of the page if it is about a page. Press “Open email app”: your message is ready there, and you send it yourself."
+  },
+  {
+   "src": "kit/screens/dictionary-1.webp",
+   "guide": "dictionary",
+   "service": "Dictionary",
+   "page": "https://heymariner.com/dictionary",
+   "step": 1,
+   "title": "Go through the list",
+   "text": "The words stand in the order of the alphabet, each with a short meaning."
+  },
+  {
+   "src": "kit/screens/dictionary-2.webp",
+   "guide": "dictionary",
+   "service": "Dictionary",
+   "page": "https://heymariner.com/dictionary",
+   "step": 2,
+   "title": "Or search for the word",
+   "text": "Type it in the search of the site, for example laycan. Dictionary words come under “Rules and terms”."
+  },
+  {
+   "src": "kit/screens/download-route-1.webp",
+   "guide": "download-route",
+   "service": null,
+   "page": "https://heymariner.com/route-exchange/search",
+   "step": 1,
+   "title": "Choose the ports and your ECDIS",
+   "text": "Type both ports, then choose the maker and type of your ECDIS. Leave the ports empty to see all routes."
+  },
+  {
+   "src": "kit/screens/download-route-2.webp",
+   "guide": "download-route",
+   "service": null,
+   "page": "https://heymariner.com/route-exchange/search",
+   "step": 2,
+   "title": "Open a route",
+   "text": "The list shows the ports, the distance and the ECDIS that made the route. Touch the name to open it."
+  },
+  {
+   "src": "kit/screens/download-route-3.webp",
+   "guide": "download-route",
+   "service": null,
+   "page": "https://heymariner.com/route-exchange/search",
+   "step": 3,
+   "title": "Look at the track and the waypoints",
+   "text": "Everyone sees the chart and the first third of the waypoints. The rest is in the file that you download."
+  },
+  {
+   "src": "kit/screens/download-route-4.webp",
+   "guide": "download-route",
+   "service": null,
+   "page": "https://heymariner.com/route-exchange/search",
+   "step": 4,
+   "title": "Open the download",
+   "text": "Press “I have shared already” and sign in. If you have not shared yet, press the button to share two routes. You get one ZIP file with the formats for your ECDIS."
+  },
+  {
+   "src": null,
+   "guide": "download-route",
+   "service": null,
+   "page": "https://heymariner.com/route-exchange/search",
+   "step": 5,
+   "title": "Import it and check it again",
+   "text": "Import from USB as your maker describes, then run the ECDIS route check with your own safety depth, safety contour and cross track limits. A shared route is a reference, not a passage plan."
+  },
+  {
+   "src": "kit/screens/eca-1.webp",
+   "guide": "eca",
+   "service": "ECA map",
+   "page": "https://heymariner.com/emission-control-areas",
+   "step": 1,
+   "title": "Type your position",
+   "text": "Give latitude and longitude, for example 36 05.0 N and 004 20.0 W, and press Check."
+  },
+  {
+   "src": "kit/screens/eca-2.webp",
+   "guide": "eca",
+   "service": "ECA map",
+   "page": "https://heymariner.com/emission-control-areas",
+   "step": 2,
+   "title": "Look at the dates",
+   "text": "The table lists every area with the day from which its limits count."
+  },
+  {
+   "src": "kit/screens/eca-3.webp",
+   "guide": "eca",
+   "service": "ECA map",
+   "page": "https://heymariner.com/emission-control-areas",
+   "step": 3,
+   "title": "Fill in the change-over",
+   "text": "Fuel in the system, consumption during the change, sulphur of the old and the new fuel, and the entry time. You get the hours you need and the latest time to start."
+  },
+  {
+   "src": null,
+   "guide": "eca",
+   "service": "ECA map",
+   "page": "https://heymariner.com/emission-control-areas",
+   "step": 4,
+   "title": "Follow your own procedure",
+   "text": "The sum assumes that the fuels mix fully. The ship’s change-over procedure and the maker’s limits on temperature change come first."
+  },
+  {
+   "src": "kit/screens/ecdis-1.webp",
+   "guide": "ecdis",
+   "service": "ECDIS makers",
+   "page": "https://heymariner.com/route-exchange/ecdis",
+   "step": 1,
+   "title": "Find your maker",
+   "text": "The makers stand in the order of the alphabet. Under each name you see its types."
+  },
+  {
+   "src": "kit/screens/ecdis-2.webp",
+   "guide": "ecdis",
+   "service": "ECDIS makers",
+   "page": "https://heymariner.com/route-exchange/ecdis",
+   "step": 2,
+   "title": "See the routes for this ECDIS",
+   "text": "Press “Routes for this ECDIS” under the name. The list opens with your maker already chosen."
+  },
+  {
+   "src": "kit/screens/ecdis-3.webp",
+   "guide": "ecdis",
+   "service": "ECDIS makers",
+   "page": "https://heymariner.com/route-exchange/ecdis",
+   "step": 3,
+   "title": "When the import fails",
+   "text": "Open the RTZ guide and go to “When the import fails”. It lists the usual causes and what to do."
+  },
+  {
+   "src": "kit/screens/eta-1.webp",
+   "guide": "eta",
+   "service": null,
+   "page": "https://heymariner.com/tools/speed-distance-time-eta",
+   "step": 1,
+   "title": "Type distance and speed",
+   "text": "Give the distance to go and the speed over the ground. Add the departure in UTC to get the ETA."
+  },
+  {
+   "src": "kit/screens/eta-2.webp",
+   "guide": "eta",
+   "service": null,
+   "page": "https://heymariner.com/tools/speed-distance-time-eta",
+   "step": 2,
+   "title": "Or type the hours you have",
+   "text": "Then the answer also has the speed you need. The steaming time stands in the dark field."
+  },
+  {
+   "src": "kit/screens/first-steps-1.webp",
+   "guide": "first-steps",
+   "service": null,
+   "page": "https://heymariner.com/services",
+   "step": 1,
+   "title": "Open the menu",
+   "text": "On a phone, press Menu at the top. The bar at the bottom goes straight to Voyage, Warnings and Weather. On a computer the groups are in the top line."
+  },
+  {
+   "src": "kit/screens/first-steps-2.webp",
+   "guide": "first-steps",
+   "service": null,
+   "page": "https://heymariner.com/services",
+   "step": 2,
+   "title": "Choose a service",
+   "text": "The services stand in groups. “All services” opens one page with every service and what it does."
+  },
+  {
+   "src": "kit/screens/first-steps-3.webp",
+   "guide": "first-steps",
+   "service": null,
+   "page": "https://heymariner.com/services",
+   "step": 3,
+   "title": "Or ask on the home page",
+   "text": "Choose Voyage, Port, Ship, Warning or Article in the box at the top. Type what you want to know and press the button. For a voyage it is “Show the way”."
+  },
+  {
+   "src": "kit/screens/first-steps-4.webp",
+   "guide": "first-steps",
+   "service": null,
+   "page": "https://heymariner.com/services",
+   "step": 4,
+   "title": "Look at the sign “Live”",
+   "text": "Pages with live data show how old the data is. A green dot means live. “Delayed” means that the source is late: check the time before you use it."
+  },
+  {
+   "src": "kit/screens/first-steps-5.webp",
+   "guide": "first-steps",
+   "service": null,
+   "page": "https://heymariner.com/services",
+   "step": 5,
+   "title": "On a slow line, read first",
+   "text": "Text and tables come first. A chart opens by itself on a fast line only. On a slow line press “Open the live 3D chart” when you want it."
+  },
+  {
+   "src": "kit/screens/first-steps-6.webp",
+   "guide": "first-steps",
+   "service": null,
+   "page": "https://heymariner.com/services",
+   "step": 6,
+   "title": "Open the guide of a page",
+   "text": "Many pages have the link “How to use this page, step by step”. It opens the guide for that page."
+  },
+  {
+   "src": null,
+   "guide": "first-steps",
+   "service": null,
+   "page": "https://heymariner.com/services",
+   "step": 7,
+   "title": "Use it without an account",
+   "text": "You can close the window that offers an account. You need an account to download a shared route, and to choose any dates in the tide tables."
+  },
+  {
+   "src": null,
+   "guide": "first-steps",
+   "service": null,
+   "page": "https://heymariner.com/services",
+   "step": 8,
+   "title": "Keep it on the home screen",
+   "text": "In the browser menu of your phone choose “Add to Home screen”. HeyMariner then opens like an app. It still needs internet for new data."
+  },
+  {
+   "src": "kit/screens/flags-1.webp",
+   "guide": "flags",
+   "service": "Flags and signals",
+   "page": "https://heymariner.com/tools/nautical-flags",
+   "step": 1,
+   "title": "Write a name",
+   "text": "Type a word or call sign and the flags appear. Tick the box if you have only one set on board: substitutes are used then."
+  },
+  {
+   "src": "kit/screens/flags-2.webp",
+   "guide": "flags",
+   "service": "Flags and signals",
+   "page": "https://heymariner.com/tools/nautical-flags",
+   "step": 2,
+   "title": "Save the hoist",
+   "text": "Press “Save as a picture” to keep it on your phone or to send it."
+  },
+  {
+   "src": "kit/screens/flags-3.webp",
+   "guide": "flags",
+   "service": "Flags and signals",
+   "page": "https://heymariner.com/tools/nautical-flags",
+   "step": 3,
+   "title": "Look up a flag you see",
+   "text": "Search by colour or meaning, for example “yellow” or “pilot”."
+  },
+  {
+   "src": "kit/screens/flags-4.webp",
+   "guide": "flags",
+   "service": "Flags and signals",
+   "page": "https://heymariner.com/tools/nautical-flags",
+   "step": 4,
+   "title": "Do the quiz",
+   "text": "Press “Start the quiz” and choose the letter of each flag. A few rounds a day are enough before an exam."
+  },
+  {
+   "src": "kit/screens/fuel-change-over-1.webp",
+   "guide": "fuel-change-over",
+   "service": null,
+   "page": "https://heymariner.com/tools/fuel-change-over-calculator",
+   "step": 1,
+   "title": "Type the fuel figures",
+   "text": "Fuel in the system, consumption during the change, and the sulphur of the old and the new fuel."
+  },
+  {
+   "src": "kit/screens/fuel-change-over-2.webp",
+   "guide": "fuel-change-over",
+   "service": null,
+   "page": "https://heymariner.com/tools/fuel-change-over-calculator",
+   "step": 2,
+   "title": "Add entry time and margin",
+   "text": "Give the time you enter the area in UTC, and a safety margin in hours. The dark field shows the hours you need, and the time to start."
+  },
+  {
+   "src": "kit/screens/gm-1.webp",
+   "guide": "gm",
+   "service": null,
+   "page": "https://heymariner.com/tools/metacentric-height-calculator",
+   "step": 1,
+   "title": "Type KM, KG and displacement",
+   "text": "KM comes from the hydrostatic tables for your draught. Add the free surface moments of the slack tanks."
+  },
+  {
+   "src": "kit/screens/gm-2.webp",
+   "guide": "gm",
+   "service": null,
+   "page": "https://heymariner.com/tools/metacentric-height-calculator",
+   "step": 2,
+   "title": "Add beam, draught and length",
+   "text": "With them you also get the rolling period. The dark field shows the fluid GM first."
+  },
+  {
+   "src": "kit/screens/great-circle-1.webp",
+   "guide": "great-circle",
+   "service": null,
+   "page": "https://heymariner.com/tools/great-circle-distance-calculator",
+   "step": 1,
+   "title": "Type the two positions",
+   "text": "Latitude and longitude of the start, then of the end. Write them like 34 50.0 N and 139 50.0 E."
+  },
+  {
+   "src": "kit/screens/great-circle-2.webp",
+   "guide": "great-circle",
+   "service": null,
+   "page": "https://heymariner.com/tools/great-circle-distance-calculator",
+   "step": 2,
+   "title": "Read the answer under the fields",
+   "text": "You see the distance, both courses, the rhumb line and the highest latitude of the circle. The line does not go round land or ice: check it on the chart."
+  },
+  {
+   "src": "kit/screens/learn-1.webp",
+   "guide": "learn",
+   "service": "Learning Path",
+   "page": "https://heymariner.com/learn",
+   "step": 1,
+   "title": "Choose your rank",
+   "text": "The Learning Path starts with deck or engine and goes from cadet and rating to master and chief engineer."
+  },
+  {
+   "src": "kit/screens/learn-2.webp",
+   "guide": "learn",
+   "service": "Learning Path",
+   "page": "https://heymariner.com/learn",
+   "step": 2,
+   "title": "Take one step at a time",
+   "text": "The list of steps stands at the top. Touch one to go to its lessons. Each lesson is short."
+  },
+  {
+   "src": "kit/screens/learn-3.webp",
+   "guide": "learn",
+   "service": "Learning Path",
+   "page": "https://heymariner.com/learn",
+   "step": 3,
+   "title": "Read the full guides",
+   "text": "The links at the end lead to the longer study guides, and to the next rank."
+  },
+  {
+   "src": "kit/screens/live-ships-1.webp",
+   "guide": "live-ships",
+   "service": "Live ship map",
+   "page": "https://heymariner.com/live-ships",
+   "step": 1,
+   "title": "Search the ship",
+   "text": "Type name, IMO, MMSI or call sign and press “Find ship”. When several fit, choose from the list."
+  },
+  {
+   "src": "kit/screens/live-ships-2.webp",
+   "guide": "live-ships",
+   "service": "Live ship map",
+   "page": "https://heymariner.com/live-ships",
+   "step": 2,
+   "title": "Or look at the map",
+   "text": "Touch a ship on the map to see her. “Types” shows or hides kinds of ships, such as tankers or fishing boats."
+  },
+  {
+   "src": "kit/screens/live-ships-3.webp",
+   "guide": "live-ships",
+   "service": "Live ship map",
+   "page": "https://heymariner.com/live-ships",
+   "step": 3,
+   "title": "Read her voyage",
+   "text": "Her page shows where she comes from and goes to, the latest position with its age, vessel particulars, speed and port calls."
+  },
+  {
+   "src": "kit/screens/live-ships-4.webp",
+   "guide": "live-ships",
+   "service": "Live ship map",
+   "page": "https://heymariner.com/live-ships",
+   "step": 4,
+   "title": "Add her to My ships",
+   "text": "Press “Add to my ships” to follow her."
+  },
+  {
+   "src": "kit/screens/live-ships-5.webp",
+   "guide": "live-ships",
+   "service": "Live ship map",
+   "page": "https://heymariner.com/live-ships",
+   "step": 5,
+   "title": "Add a photo",
+   "text": "Press “Add a photo” and choose a picture that you took yourself. It needs no account."
+  },
+  {
+   "src": "kit/screens/metarea-1.webp",
+   "guide": "metarea",
+   "service": "METAREA bulletins",
+   "page": "https://heymariner.com/weather/metarea",
+   "step": 1,
+   "title": "Choose your METAREA once",
+   "text": "Pick it from the list, or press “Use my position”. The page remembers it on this device."
+  },
+  {
+   "src": "kit/screens/metarea-2.webp",
+   "guide": "metarea",
+   "service": "METAREA bulletins",
+   "page": "https://heymariner.com/weather/metarea",
+   "step": 2,
+   "title": "Open the bulletins",
+   "text": "Each bulletin has its time of issue. Touch it to read the full text as the weather service sent it. Copy takes the text."
+  },
+  {
+   "src": "kit/screens/metarea-3.webp",
+   "guide": "metarea",
+   "service": "METAREA bulletins",
+   "page": "https://heymariner.com/weather/metarea",
+   "step": 3,
+   "title": "Look at “Gales and storms now”",
+   "text": "It lists all areas where a gale or storm warning is in force."
+  },
+  {
+   "src": "kit/screens/my-ships-1.webp",
+   "guide": "my-ships",
+   "service": "My ships",
+   "page": "https://heymariner.com/my-ships",
+   "step": 1,
+   "title": "Add a ship",
+   "text": "Type her name, IMO or MMSI and press Find, or press “Add to my ships” on the page of any ship. You can keep 30."
+  },
+  {
+   "src": null,
+   "guide": "my-ships",
+   "service": "My ships",
+   "page": "https://heymariner.com/my-ships",
+   "step": 2,
+   "title": "Come back whenever you like",
+   "text": "The page brings the newest position and the weather round each ship by itself."
+  },
+  {
+   "src": "kit/screens/navarea-1.webp",
+   "guide": "navarea",
+   "service": null,
+   "page": "https://heymariner.com/navigational-warnings/navarea",
+   "step": 1,
+   "title": "Touch your sea on the map",
+   "text": "The map shows all 21 areas with their numbers. Touch one to open its page."
+  },
+  {
+   "src": "kit/screens/navarea-2.webp",
+   "guide": "navarea",
+   "service": null,
+   "page": "https://heymariner.com/navigational-warnings/navarea",
+   "step": 2,
+   "title": "Or ask by port",
+   "text": "Type the name of a port and press Find."
+  },
+  {
+   "src": "kit/screens/navarea-3.webp",
+   "guide": "navarea",
+   "service": null,
+   "page": "https://heymariner.com/navigational-warnings/navarea",
+   "step": 3,
+   "title": "Read the answer",
+   "text": "You get the NAVAREA of the port. Touch it to read the warnings in force there."
+  },
+  {
+   "src": "kit/screens/news-1.webp",
+   "guide": "news",
+   "service": "Maritime news",
+   "page": "https://heymariner.com/news",
+   "step": 1,
+   "title": "Choose what to see",
+   "text": "Everything, News, Guides or Video. The newest is at the top."
+  },
+  {
+   "src": "kit/screens/news-2.webp",
+   "guide": "news",
+   "service": "Maritime news",
+   "page": "https://heymariner.com/news",
+   "step": 2,
+   "title": "Search the articles",
+   "text": "Type a word and press Search."
+  },
+  {
+   "src": "kit/screens/news-3.webp",
+   "guide": "news",
+   "service": "Maritime news",
+   "page": "https://heymariner.com/news",
+   "step": 3,
+   "title": "Read the week on one page",
+   "text": "The weekly digest lists what was published this week, the monthly brief the whole month. You find both in the menu and on the page “Follow HeyMariner”."
+  },
+  {
+   "src": "kit/screens/newsletter-1.webp",
+   "guide": "newsletter",
+   "service": null,
+   "page": "https://heymariner.com/newsletter",
+   "step": 1,
+   "title": "Give your email",
+   "text": "Go down to “Get it by email” and type your address."
+  },
+  {
+   "src": "kit/screens/newsletter-2.webp",
+   "guide": "newsletter",
+   "service": null,
+   "page": "https://heymariner.com/newsletter",
+   "step": 2,
+   "title": "Choose how often and press Subscribe",
+   "text": "We then send one letter to check the address. Open its link and press “Yes, send it to me”. Without that nothing more is sent."
+  },
+  {
+   "src": "kit/screens/newsletter-3.webp",
+   "guide": "newsletter",
+   "service": null,
+   "page": "https://heymariner.com/newsletter",
+   "step": 3,
+   "title": "Or use a feed reader",
+   "text": "Copy the address under “RSS feed” into your reader. It lists every new article and needs no email."
+  },
+  {
+   "src": null,
+   "guide": "newsletter",
+   "service": null,
+   "page": "https://heymariner.com/newsletter",
+   "step": 4,
+   "title": "Stop at any time",
+   "text": "Every letter has a link at the end that stops it at once."
+  },
+  {
+   "src": "kit/screens/noon-report-1.webp",
+   "guide": "noon-report",
+   "service": "Noon report",
+   "page": "https://heymariner.com/noon-report",
+   "step": 1,
+   "title": "Fill in the voyage once",
+   "text": "Ship, voyage number, propeller pitch, and the miles to go at the first entry. The page keeps them on this device."
+  },
+  {
+   "src": "kit/screens/noon-report-2.webp",
+   "guide": "noon-report",
+   "service": "Noon report",
+   "page": "https://heymariner.com/noon-report",
+   "step": 2,
+   "title": "Add the figures of the day",
+   "text": "Time in UTC, position, average rpm and fuel used. Leave the miles empty and they are measured from the last position."
+  },
+  {
+   "src": "kit/screens/noon-report-3.webp",
+   "guide": "noon-report",
+   "service": "Noon report",
+   "page": "https://heymariner.com/noon-report",
+   "step": 3,
+   "title": "Press “Add entry”",
+   "text": "Unsure how it looks? Press “Show me an example” first. It fills in a voyage that is not real."
+  },
+  {
+   "src": "kit/screens/noon-report-4.webp",
+   "guide": "noon-report",
+   "service": "Noon report",
+   "page": "https://heymariner.com/noon-report",
+   "step": 4,
+   "title": "Read the voyage so far",
+   "text": "The table shows speed, slip, fuel, CO₂ and ETA for each day. Pull it to the left to see all of it."
+  },
+  {
+   "src": "kit/screens/noon-report-5.webp",
+   "guide": "noon-report",
+   "service": "Noon report",
+   "page": "https://heymariner.com/noon-report",
+   "step": 5,
+   "title": "Copy the message",
+   "text": "Press “Copy message” and paste it into your email, or take all entries as CSV for Excel."
+  },
+  {
+   "src": "kit/screens/notices-1.webp",
+   "guide": "notices",
+   "service": null,
+   "page": "https://heymariner.com/navigational-warnings/notices-to-mariners",
+   "step": 1,
+   "title": "See the edition of this week",
+   "text": "The number of the week stands at the top of the page."
+  },
+  {
+   "src": "kit/screens/notices-2.webp",
+   "guide": "notices",
+   "service": null,
+   "page": "https://heymariner.com/navigational-warnings/notices-to-mariners",
+   "step": 2,
+   "title": "Count the weeks you missed",
+   "text": "Type the day your charts were last corrected and press Show. The page lists the editions that are still to do."
+  },
+  {
+   "src": "kit/screens/notices-3.webp",
+   "guide": "notices",
+   "service": null,
+   "page": "https://heymariner.com/navigational-warnings/notices-to-mariners",
+   "step": 3,
+   "title": "Read how to correct a chart",
+   "text": "The steps go from finding the notice to writing its number and year on the chart. ENC on the ECDIS has its own part."
+  },
+  {
+   "src": "kit/screens/notices-4.webp",
+   "guide": "notices",
+   "service": null,
+   "page": "https://heymariner.com/navigational-warnings/notices-to-mariners",
+   "step": 4,
+   "title": "Get the official notices",
+   "text": "The links go to the free pages of the hydrographic offices. The correction itself comes from there, not from us."
+  },
+  {
+   "src": "kit/screens/parts-of-a-ship-1.webp",
+   "guide": "parts-of-a-ship",
+   "service": null,
+   "page": "https://heymariner.com/ships/parts-of-a-ship",
+   "step": 1,
+   "title": "Touch a number on the drawing",
+   "text": "The page goes to the name of that part and tells what it is for."
+  },
+  {
+   "src": "kit/screens/parts-of-a-ship-2.webp",
+   "guide": "parts-of-a-ship",
+   "service": null,
+   "page": "https://heymariner.com/ships/parts-of-a-ship",
+   "step": 2,
+   "title": "Save the drawing",
+   "text": "Press “Save the labelled diagram” for a picture to print or to use in class."
+  },
+  {
+   "src": "kit/screens/parts-of-a-ship-3.webp",
+   "guide": "parts-of-a-ship",
+   "service": null,
+   "page": "https://heymariner.com/ships/parts-of-a-ship",
+   "step": 3,
+   "title": "Test yourself",
+   "text": "Press “Start the quiz”. It shows a part and four names. Choose the right one."
+  },
+  {
+   "src": "kit/screens/phonetic-1.webp",
+   "guide": "phonetic",
+   "service": null,
+   "page": "https://heymariner.com/tools/phonetic-alphabet",
+   "step": 1,
+   "title": "Type the name or call sign",
+   "text": "You get the word for each letter and figure, how to say it, and the Morse code."
+  },
+  {
+   "src": "kit/screens/phonetic-2.webp",
+   "guide": "phonetic",
+   "service": null,
+   "page": "https://heymariner.com/tools/phonetic-alphabet",
+   "step": 2,
+   "title": "Read how to use it on the radio",
+   "text": "The page gives an example of a call, and the common mistakes."
+  },
+  {
+   "src": "kit/screens/ports-1.webp",
+   "guide": "ports",
+   "service": "Ports of the world",
+   "page": "https://heymariner.com/world-ports",
+   "step": 1,
+   "title": "Search by name or UN/LOCODE",
+   "text": "Type a name such as Santos or a code such as BRSSZ, and choose the port."
+  },
+  {
+   "src": "kit/screens/ports-2.webp",
+   "guide": "ports",
+   "service": "Ports of the world",
+   "page": "https://heymariner.com/world-ports",
+   "step": 2,
+   "title": "Or press “Near me”",
+   "text": "It lists the ports round your position. The phone asks if it may give the position: say yes."
+  },
+  {
+   "src": "kit/screens/ports-3.webp",
+   "guide": "ports",
+   "service": "Ports of the world",
+   "page": "https://heymariner.com/world-ports",
+   "step": 3,
+   "title": "Read “At a glance”",
+   "text": "Depths, largest ship, shelter, NAVAREA and the sulphur limit. The index gives depths in steps, so ask the agent for the draught of the day. Some ports are not in the index and have no such figures."
+  },
+  {
+   "src": "kit/screens/ports-4.webp",
+   "guide": "ports",
+   "service": "Ports of the world",
+   "page": "https://heymariner.com/world-ports",
+   "step": 4,
+   "title": "Go to “Pilots, VHF and port contacts”",
+   "text": "It is laid out like a radio signals book: Pilots, Vessel traffic service, Port, Coastguard, Locks. Each entry has channel, telephone, hours and position where they are known. For some ports you also find facts from the port’s own documents."
+  },
+  {
+   "src": "kit/screens/ports-5.webp",
+   "guide": "ports",
+   "service": "Ports of the world",
+   "page": "https://heymariner.com/world-ports",
+   "step": 5,
+   "title": "See tides, weather and warnings",
+   "text": "Further down are the next tides, two days of weather, and every navigational warning within 60 miles."
+  },
+  {
+   "src": "kit/screens/ports-6.webp",
+   "guide": "ports",
+   "service": "Ports of the world",
+   "page": "https://heymariner.com/world-ports",
+   "step": 6,
+   "title": "Check it against the books",
+   "text": "Compare with the corrected ALRS Volume 6, Sailing Directions and the agent’s message. The list of books is on the page."
+  },
+  {
+   "src": "kit/screens/regulations-1.webp",
+   "guide": "regulations",
+   "service": "IMO regulations",
+   "page": "https://heymariner.com/regulations",
+   "step": 1,
+   "title": "Find the convention",
+   "text": "Each one has its short name and what it covers."
+  },
+  {
+   "src": "kit/screens/regulations-2.webp",
+   "guide": "regulations",
+   "service": "IMO regulations",
+   "page": "https://heymariner.com/regulations",
+   "step": 2,
+   "title": "Use the services that go with it",
+   "text": "Under “Free services for this topic” are the ECA map, the CII calculator, the sanctions check and more."
+  },
+  {
+   "src": null,
+   "guide": "route-check",
+   "service": "Route check",
+   "page": "https://heymariner.com/navigational-warnings/route-check",
+   "step": 1,
+   "title": "Export the route from the ECDIS",
+   "text": "Save the route as RTZ on a USB stick that your ship allows, and bring it to the computer with internet. Follow the cyber security rules of your company."
+  },
+  {
+   "src": "kit/screens/route-check-2.webp",
+   "guide": "route-check",
+   "service": "Route check",
+   "page": "https://heymariner.com/navigational-warnings/route-check",
+   "step": 2,
+   "title": "Choose the file",
+   "text": "Press “Choose a file” and take the route. The name of the file appears in the button."
+  },
+  {
+   "src": "kit/screens/route-check-3.webp",
+   "guide": "route-check",
+   "service": "Route check",
+   "page": "https://heymariner.com/navigational-warnings/route-check",
+   "step": 3,
+   "title": "Set speed, departure and distance",
+   "text": "Type the speed you plan and the departure in UTC. Empty means now. “Warnings within” sets how far from the track we look: 25 nm is a good start."
+  },
+  {
+   "src": "kit/screens/route-check-4.webp",
+   "guide": "route-check",
+   "service": "Route check",
+   "page": "https://heymariner.com/navigational-warnings/route-check",
+   "step": 4,
+   "title": "Press “Check my route”",
+   "text": "The result opens under the form. This can take some seconds."
+  },
+  {
+   "src": "kit/screens/route-check-5.webp",
+   "guide": "route-check",
+   "service": "Route check",
+   "page": "https://heymariner.com/navigational-warnings/route-check",
+   "step": 5,
+   "title": "Go to the part you need",
+   "text": "The links Warnings, Weather, Ports and tides, Lights and Waypoints jump to each part of the report."
+  },
+  {
+   "src": "kit/screens/route-check-6.webp",
+   "guide": "route-check",
+   "service": "Route check",
+   "page": "https://heymariner.com/navigational-warnings/route-check",
+   "step": 6,
+   "title": "Take it with you",
+   "text": "“Report and warnings (ZIP)” saves the report and the full text of every warning on the track. “Print” makes a paper copy for the passage plan file."
+  },
+  {
+   "src": "kit/screens/route-exchange-1.webp",
+   "guide": "route-exchange",
+   "service": "Route Exchange",
+   "page": "https://heymariner.com/route-exchange",
+   "step": 1,
+   "title": "Choose Download or Share",
+   "text": "Under Download you type two ports and your ECDIS to find a route. Under Share you give a route of your own."
+  },
+  {
+   "src": "kit/screens/route-exchange-2.webp",
+   "guide": "route-exchange",
+   "service": "Route Exchange",
+   "page": "https://heymariner.com/route-exchange",
+   "step": 2,
+   "title": "See which files your ECDIS gets",
+   "text": "Choose the maker of your ECDIS. The page shows which files are in the pack for it."
+  },
+  {
+   "src": "kit/screens/route-exchange-3.webp",
+   "guide": "route-exchange",
+   "service": "Route Exchange",
+   "page": "https://heymariner.com/route-exchange",
+   "step": 3,
+   "title": "Ask for a route that is missing",
+   "text": "Go to the form for a request, type the two ports and press “Ask for this route”. Other mariners see the request and can share the route."
+  },
+  {
+   "src": "kit/screens/sanctions-check-1.webp",
+   "guide": "sanctions-check",
+   "service": "Sanctions check",
+   "page": "https://heymariner.com/sanctions-check",
+   "step": 1,
+   "title": "Type the IMO number",
+   "text": "It is the safest search, because names change. A name, MMSI or company works too. Then press Check."
+  },
+  {
+   "src": "kit/screens/sanctions-check-2.webp",
+   "guide": "sanctions-check",
+   "service": "Sanctions check",
+   "page": "https://heymariner.com/sanctions-check",
+   "step": 2,
+   "title": "Read the entry",
+   "text": "It names the list, the programme and the other names. Press “official entry” to read it at the source."
+  },
+  {
+   "src": "kit/screens/sanctions-check-3.webp",
+   "guide": "sanctions-check",
+   "service": "Sanctions check",
+   "page": "https://heymariner.com/sanctions-check",
+   "step": 3,
+   "title": "No entry is not a clearance",
+   "text": "A ship can be linked to a listed owner. For charter and bunker decisions ask the company’s compliance office."
+  },
+  {
+   "src": "kit/screens/sea-route-1.webp",
+   "guide": "sea-route",
+   "service": "Sea route planner",
+   "page": "https://heymariner.com/sea-route",
+   "step": 1,
+   "title": "Type the first port and choose it from the list",
+   "text": "A name or a UN/LOCODE works. At sea already? Press “Start from a position at sea” and type your position."
+  },
+  {
+   "src": "kit/screens/sea-route-2.webp",
+   "guide": "sea-route",
+   "service": "Sea route planner",
+   "page": "https://heymariner.com/sea-route",
+   "step": 2,
+   "title": "Type the second port, speed and fuel",
+   "text": "Departure is in UTC. Empty means now. Add tonnes of fuel a day to get the fuel of the voyage."
+  },
+  {
+   "src": "kit/screens/sea-route-3.webp",
+   "guide": "sea-route",
+   "service": "Sea route planner",
+   "page": "https://heymariner.com/sea-route",
+   "step": 3,
+   "title": "Keep out of a canal or strait",
+   "text": "Tick what you do not want to use, for example the Malacca Strait, and the way changes."
+  },
+  {
+   "src": "kit/screens/sea-route-4.webp",
+   "guide": "sea-route",
+   "service": "Sea route planner",
+   "page": "https://heymariner.com/sea-route",
+   "step": 4,
+   "title": "Press “Find the route”",
+   "text": "The answer opens on a new page. You can keep or send its address."
+  },
+  {
+   "src": "kit/screens/sea-route-5.webp",
+   "guide": "sea-route",
+   "service": "Sea route planner",
+   "page": "https://heymariner.com/sea-route",
+   "step": 5,
+   "title": "Read distance, time and ETA",
+   "text": "The figures stand at the top. The chart and the weather on the way are below."
+  },
+  {
+   "src": "kit/screens/sea-route-6.webp",
+   "guide": "sea-route",
+   "service": "Sea route planner",
+   "page": "https://heymariner.com/sea-route",
+   "step": 6,
+   "title": "Compare the days of departure",
+   "text": "“When to sail” compares departure days by the weather. “Other ways to go” shows the longer ways."
+  },
+  {
+   "src": "kit/screens/sea-route-7.webp",
+   "guide": "sea-route",
+   "service": "Sea route planner",
+   "page": "https://heymariner.com/sea-route",
+   "step": 7,
+   "title": "Save the draft",
+   "text": "Take it as RTZ, CSV, GPX or KML. It is a draft along shipping lanes: check every leg on corrected charts before use."
+  },
+  {
+   "src": "kit/screens/sea-weather-1.webp",
+   "guide": "sea-weather",
+   "service": null,
+   "page": "https://heymariner.com/weather/sea/arabian-sea-bengal",
+   "step": 1,
+   "title": "Choose your sea",
+   "text": "On the weather page go down to “Weather at sea now” and touch the name of the sea."
+  },
+  {
+   "src": "kit/screens/sea-weather-2.webp",
+   "guide": "sea-weather",
+   "service": null,
+   "page": "https://heymariner.com/weather/sea/arabian-sea-bengal",
+   "step": 2,
+   "title": "Read the places in it",
+   "text": "Each place has the wind and sea of now, and the strongest wind of the forecast with its time."
+  },
+  {
+   "src": "kit/screens/sea-weather-3.webp",
+   "guide": "sea-weather",
+   "service": null,
+   "page": "https://heymariner.com/weather/sea/arabian-sea-bengal",
+   "step": 3,
+   "title": "Open all hours",
+   "text": "Press “All hours of the forecast”. The table shows wind, gusts, direction and sea for every step."
+  },
+  {
+   "src": "kit/screens/search-1.webp",
+   "guide": "search",
+   "service": null,
+   "page": "https://heymariner.com/search",
+   "step": 1,
+   "title": "Start on the home page",
+   "text": "Choose “Article” in the box at the top and type a word. You can also open the search from the menu."
+  },
+  {
+   "src": "kit/screens/search-2.webp",
+   "guide": "search",
+   "service": null,
+   "page": "https://heymariner.com/search",
+   "step": 2,
+   "title": "Make the search narrower",
+   "text": "On the search page choose a subject or a date. Then press Search."
+  },
+  {
+   "src": "kit/screens/search-3.webp",
+   "guide": "search",
+   "service": null,
+   "page": "https://heymariner.com/search",
+   "step": 3,
+   "title": "Read “Rules and terms” too",
+   "text": "Under this title you find conventions and dictionary words that fit your search. Touch one to open it."
+  },
+  {
+   "src": "kit/screens/share-route-1.webp",
+   "guide": "share-route",
+   "service": null,
+   "page": "https://heymariner.com/route-exchange/upload",
+   "step": 1,
+   "title": "Choose the route file",
+   "text": "We read the waypoints and fill in the ports when we can."
+  },
+  {
+   "src": "kit/screens/share-route-2.webp",
+   "guide": "share-route",
+   "service": null,
+   "page": "https://heymariner.com/route-exchange/upload",
+   "step": 2,
+   "title": "Check the ports",
+   "text": "Correct “From port” and “To port” when they are wrong. Terminal or berth is optional, and helps others a lot."
+  },
+  {
+   "src": "kit/screens/share-route-3.webp",
+   "guide": "share-route",
+   "service": null,
+   "page": "https://heymariner.com/route-exchange/upload",
+   "step": 3,
+   "title": "Choose the ECDIS that made it",
+   "text": "Take the maker and the type from the plate or the About page of the ECDIS. Others choose their files by it."
+  },
+  {
+   "src": "kit/screens/share-route-4.webp",
+   "guide": "share-route",
+   "service": null,
+   "page": "https://heymariner.com/route-exchange/upload",
+   "step": 4,
+   "title": "Add user maps",
+   "text": "You can add up to 5 user charts or maps that belong to the route, each up to 5 MB: reporting points, pilot stations, notes."
+  },
+  {
+   "src": "kit/screens/share-route-5.webp",
+   "guide": "share-route",
+   "service": null,
+   "page": "https://heymariner.com/route-exchange/upload",
+   "step": 5,
+   "title": "Agree and send it",
+   "text": "Read the rules, tick the box and press “Share this route”. The ship’s name, IMO number, MMSI, voyage and times are taken out of RTZ files. With an account your name, rank and country stand with the route, or only rank and country if you choose so. You get a private link to change or remove the route later. Keep it."
+  },
+  {
+   "src": "kit/screens/squat-ukc-1.webp",
+   "guide": "squat-ukc",
+   "service": null,
+   "page": "https://heymariner.com/tools/ship-squat-ukc-calculator",
+   "step": 1,
+   "title": "Type the ship and the speed",
+   "text": "Block coefficient, speed through the water, deepest draught, charted depth and height of tide."
+  },
+  {
+   "src": "kit/screens/squat-ukc-2.webp",
+   "guide": "squat-ukc",
+   "service": null,
+   "page": "https://heymariner.com/tools/ship-squat-ukc-calculator",
+   "step": 2,
+   "title": "Choose the kind of water",
+   "text": "Open shallow water or a narrow channel: in a channel the squat is about double. The answer shows the clearance when stopped and under way."
+  },
+  {
+   "src": "kit/screens/storms-1.webp",
+   "guide": "storms",
+   "service": "Tropical storms",
+   "page": "https://heymariner.com/weather/storms",
+   "step": 1,
+   "title": "See if a storm is active",
+   "text": "The top of the page names every active storm and the age of the last bulletin. Open a storm for its track and gale field."
+  },
+  {
+   "src": "kit/screens/storms-2.webp",
+   "guide": "storms",
+   "service": "Tropical storms",
+   "page": "https://heymariner.com/weather/storms",
+   "step": 2,
+   "title": "Give your position, course and speed",
+   "text": "Go to “Which course keeps you clear?”. Choose the storm, or “From my own bulletin” and type its figures. Then type your own."
+  },
+  {
+   "src": "kit/screens/storms-3.webp",
+   "guide": "storms",
+   "service": "Tropical storms",
+   "page": "https://heymariner.com/weather/storms",
+   "step": 3,
+   "title": "Compare the courses",
+   "text": "The answer shows how close the centre comes and on which side you are. The ring shows every course at your speed: red goes into the gale field, yellow is inside the error of the forecast, green keeps clear."
+  },
+  {
+   "src": null,
+   "guide": "storms",
+   "service": "Tropical storms",
+   "page": "https://heymariner.com/weather/storms",
+   "step": 4,
+   "title": "Do it again with every bulletin",
+   "text": "Forecast tracks change. Repeat the check when a new bulletin comes, and keep the official warnings of the METAREA in front of you."
+  },
+  {
+   "src": "kit/screens/study-guides-1.webp",
+   "guide": "study-guides",
+   "service": "Study guides",
+   "page": "https://heymariner.com/education",
+   "step": 1,
+   "title": "Choose a guide",
+   "text": "Go down to “Articles” and touch a title. The pages about safety, ships, technology, history and green shipping work the same way."
+  },
+  {
+   "src": "kit/screens/study-guides-2.webp",
+   "guide": "study-guides",
+   "service": "Study guides",
+   "page": "https://heymariner.com/education",
+   "step": 2,
+   "title": "Go through the parts",
+   "text": "Each part has its own title, and the important figures stand in lists."
+  },
+  {
+   "src": "kit/screens/study-guides-3.webp",
+   "guide": "study-guides",
+   "service": "Study guides",
+   "page": "https://heymariner.com/education",
+   "step": 3,
+   "title": "Repeat the key points",
+   "text": "Many guides end with “Key Takeaways”. Read them again before an exam."
+  },
+  {
+   "src": "kit/screens/tides-1.webp",
+   "guide": "tides",
+   "service": "Tide tables",
+   "page": "https://heymariner.com/tides",
+   "step": 1,
+   "title": "Find the station",
+   "text": "Type the port, or press “Near me”. Take the station closest to your berth."
+  },
+  {
+   "src": "kit/screens/tides-2.webp",
+   "guide": "tides",
+   "service": "Tide tables",
+   "page": "https://heymariner.com/tides",
+   "step": 2,
+   "title": "Read the table and the curve",
+   "text": "The table has the next 7 days as a tide table book sets them: day, time, height in metres, high waters in bold. The curve shows today. “Show UTC” changes the times."
+  },
+  {
+   "src": "kit/screens/tides-3.webp",
+   "guide": "tides",
+   "service": "Tide tables",
+   "page": "https://heymariner.com/tides",
+   "step": 3,
+   "title": "Get the height at a time",
+   "text": "Go to “Height at any time”, give date and time, and press “Show the height”."
+  },
+  {
+   "src": "kit/screens/tides-4.webp",
+   "guide": "tides",
+   "service": "Tide tables",
+   "page": "https://heymariner.com/tides",
+   "step": 4,
+   "title": "Find the tidal window",
+   "text": "Work out the height you need: draught + clearance − charted depth. Type it under “When is there enough water?”, press “Show the times”, and you get the hours."
+  },
+  {
+   "src": "kit/screens/tides-5.webp",
+   "guide": "tides",
+   "service": "Tide tables",
+   "page": "https://heymariner.com/tides",
+   "step": 5,
+   "title": "Open the PDF and print it",
+   "text": "Press “Open PDF to print”. The PDF opens in a new tab as one A4 sheet. On a computer the print window follows; on a phone use the share or print button of the reader."
+  },
+  {
+   "src": "kit/screens/tides-6.webp",
+   "guide": "tides",
+   "service": "Tide tables",
+   "page": "https://heymariner.com/tides",
+   "step": 6,
+   "title": "Take other dates or a whole year",
+   "text": "Press “Sign in to choose dates”. With the free account you can take any dates up to a year. “Tables of the whole year” gives three months on one sheet."
+  },
+  {
+   "src": "kit/screens/true-wind-1.webp",
+   "guide": "true-wind",
+   "service": null,
+   "page": "https://heymariner.com/tools/true-wind-calculator",
+   "step": 1,
+   "title": "Type heading, speed and wind angle",
+   "text": "Give the true heading and the speed of the ship. Choose the side of the wind, and type its angle from the bow."
+  },
+  {
+   "src": "kit/screens/true-wind-2.webp",
+   "guide": "true-wind",
+   "service": null,
+   "page": "https://heymariner.com/tools/true-wind-calculator",
+   "step": 2,
+   "title": "Type the relative wind speed",
+   "text": "Take it from the anemometer in knots. The dark field shows where the true wind comes from, its speed and force."
+  },
+  {
+   "src": "kit/screens/units-1.webp",
+   "guide": "units",
+   "service": null,
+   "page": "https://heymariner.com/tools/knots-to-kmh",
+   "step": 1,
+   "title": "Choose the unit",
+   "text": "On the page of the calculators go to “Units” and touch the one you need."
+  },
+  {
+   "src": "kit/screens/units-2.webp",
+   "guide": "units",
+   "service": null,
+   "page": "https://heymariner.com/tools/knots-to-kmh",
+   "step": 2,
+   "title": "Type the number",
+   "text": "The answer changes at once. Below it you find the formula and a table."
+  },
+  {
+   "src": "kit/screens/warnings-1.webp",
+   "guide": "warnings",
+   "service": "Navigational warnings",
+   "page": "https://heymariner.com/navigational-warnings",
+   "step": 1,
+   "title": "Open your NAVAREA",
+   "text": "Touch an area on the chart, or choose it from the list of all 21 under the chart."
+  },
+  {
+   "src": "kit/screens/warnings-2.webp",
+   "guide": "warnings",
+   "service": "Navigational warnings",
+   "page": "https://heymariner.com/navigational-warnings",
+   "step": 2,
+   "title": "Narrow the list",
+   "text": "Type a word or number, or choose a subject such as firing or wreck, and press Show."
+  },
+  {
+   "src": "kit/screens/warnings-3.webp",
+   "guide": "warnings",
+   "service": "Navigational warnings",
+   "page": "https://heymariner.com/navigational-warnings",
+   "step": 3,
+   "title": "Open a warning and copy it",
+   "text": "Touch the warning to open its own page, then press Copy. The text is as it was sent, ready for a log or an email."
+  },
+  {
+   "src": "kit/screens/warnings-4.webp",
+   "guide": "warnings",
+   "service": "Navigational warnings",
+   "page": "https://heymariner.com/navigational-warnings",
+   "step": 4,
+   "title": "Take the whole list",
+   "text": "On the page of an area, “Download all” gives a ZIP with every warning of the area. It needs no account."
+  },
+  {
+   "src": "kit/screens/warnings-5.webp",
+   "guide": "warnings",
+   "service": "Navigational warnings",
+   "page": "https://heymariner.com/navigational-warnings",
+   "step": 5,
+   "title": "Choose what the chart shows",
+   "text": "Press “Layers” to switch warnings, area limits, storms and weather on or off. Each kind of warning has its colour: the key is under the chart."
+  },
+  {
+   "src": "kit/screens/weather-1.webp",
+   "guide": "weather",
+   "service": "Marine weather",
+   "page": "https://heymariner.com/weather",
+   "step": 1,
+   "title": "Choose what to see",
+   "text": "Press the first button on the chart. It is named after the layer on show, such as Wind. Choose waves, swell, pressure, visibility and more, and tick what else to draw."
+  },
+  {
+   "src": "kit/screens/weather-2.webp",
+   "guide": "weather",
+   "service": "Marine weather",
+   "page": "https://heymariner.com/weather",
+   "step": 2,
+   "title": "Move through time",
+   "text": "Press play, or pull the slider under the chart. The date and hour are in UTC."
+  },
+  {
+   "src": "kit/screens/weather-3.webp",
+   "guide": "weather",
+   "service": "Marine weather",
+   "page": "https://heymariner.com/weather",
+   "step": 3,
+   "title": "Touch a place",
+   "text": "You get the forecast for that place as a table: wind, gusts, sea, swell, rain and visibility."
+  },
+  {
+   "src": "kit/screens/weather-4.webp",
+   "guide": "weather",
+   "service": "Marine weather",
+   "page": "https://heymariner.com/weather",
+   "step": 4,
+   "title": "Choose “Weather on my route”",
+   "text": "Open the first button again and go down to the end of the list. On a small phone the colour scale can lie over the last line: choose None first, and the scale goes away."
+  },
+  {
+   "src": "kit/screens/weather-5.webp",
+   "guide": "weather",
+   "service": "Marine weather",
+   "page": "https://heymariner.com/weather",
+   "step": 5,
+   "title": "Give your route file",
+   "text": "Choose the file, type speed and departure in UTC, and press “Show the weather”. The file is read once and not kept."
+  },
+  {
+   "src": "kit/screens/weather-6.webp",
+   "guide": "weather",
+   "service": "Marine weather",
+   "page": "https://heymariner.com/weather",
+   "step": 6,
+   "title": "Read the weather along the track",
+   "text": "The first line has the strongest wind and the highest sea. The table gives wind, gusts and sea for each time on the way."
+  }
+ ]
+}
