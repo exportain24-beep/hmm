@@ -52,7 +52,7 @@ const make = (platform: 'tiktok' | 'linkedin' | 'x'): Publisher => ({
     const mine = ch.filter((c) => SERVICE[platform].includes(c.service.toLowerCase()));
     for (const c of mine) {
       // a channel can be listed and still be disconnected: posts are refused until the owner reconnects it
-      const st = await gql<{channel: {isDisconnected?: boolean}}>('query C($input: ChannelInput!) { channel(input: $input) { isDisconnected } }', {input: {id: c.id}}, 1).catch((e) => ({channel: {}, err: (e as Error).message}));
+      const st = await gql<{channel: {isDisconnected?: boolean}}>('query C($input: ChannelInput!) { channel(input: $input) { isDisconnected } }', {input: {id: c.id}}, 1).catch((e) => ({channel: {isDisconnected: false}, err: (e as Error).message}));
       if (st.channel?.isDisconnected) throw new PipelineError('buffer', `${platform} channel ${c.name} is DISCONNECTED: reconnect it in Buffer`);
       if ('err' in st) return `channel: ${c.name} (connection state unknown: ${String(st.err).slice(0, 120)})`;
     }
