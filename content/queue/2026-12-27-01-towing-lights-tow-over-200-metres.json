@@ -1,0 +1,505 @@
+{
+  "id": "2026-12-27-towing-lights-tow-over-200-metres",
+  "template": "colreg-scenario",
+  "pillar": "colreg",
+  "series": "COLREG Night Navigation",
+  "level": "L2",
+  "audience": [
+    "OOW",
+    "Deck Cadet",
+    "Second Officer"
+  ],
+  "title": "Three white masthead lights in a line: COLREG Rule 24 towing lights explained",
+  "thumbnailText": "THREE WHITE LIGHTS?",
+  "aspect": "9:16",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "hook",
+      "label": "NIGHT NAVIGATION",
+      "heading": "Three white lights in a line. What is she?",
+      "motif": "lighthouse",
+      "beat": "hook",
+      "narration": "Three white lights, one above the other. Read them wrong, and you steer for something you cannot see."
+    },
+    {
+      "id": "tow-ctx",
+      "kind": "diagram",
+      "label": "THE SITUATION",
+      "heading": "Three masthead lights and a green",
+      "narration": "You are the OOW at night. On your port bow: three white masthead lights in a vertical line, and a green sidelight.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 500,
+            "y": 600,
+            "bearing": 20,
+            "len": 460,
+            "status": "towing-long"
+          },
+          {
+            "type": "ring",
+            "x": 535,
+            "y": 426,
+            "r2": 85,
+            "on": "three"
+          },
+          {
+            "type": "label",
+            "x": 230,
+            "y": 250,
+            "text": "3 MASTHEAD LIGHTS",
+            "to": [
+              510,
+              400
+            ],
+            "on": "masthead"
+          },
+          {
+            "type": "ring",
+            "x": 543,
+            "y": 522,
+            "r2": 32,
+            "color": "#22E06B",
+            "on": "green"
+          },
+          {
+            "type": "label",
+            "x": 790,
+            "y": 640,
+            "text": "GREEN SIDELIGHT",
+            "to": [
+              560,
+              525
+            ],
+            "on": "sidelight"
+          }
+        ]
+      },
+      "beat": "context"
+    },
+    {
+      "id": "tow-rule",
+      "kind": "diagram",
+      "label": "RULE 24(a)",
+      "heading": "Two lights, or three for a long tow",
+      "narration": "Rule 24: a vessel towing astern shows two masthead lights in a vertical line. If the tow is over 200 metres, from her stern to its end, she shows three.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 720,
+            "y": 580,
+            "bearing": 90,
+            "len": 300,
+            "status": "towing-long"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 150,
+            "text": "RULE 24(a)",
+            "on": "rule"
+          },
+          {
+            "type": "label",
+            "x": 300,
+            "y": 300,
+            "text": "TWO: UP TO 200 m",
+            "on": "two"
+          },
+          {
+            "type": "nightvessel",
+            "x": 230,
+            "y": 600,
+            "bearing": 90,
+            "len": 260,
+            "masthead": 0,
+            "sidelights": true,
+            "stern": false,
+            "on": "tow"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                575,
+                580
+              ],
+              [
+                470,
+                625
+              ],
+              [
+                362,
+                600
+              ]
+            ],
+            "color": "#94A3B8",
+            "on": "tow"
+          },
+          {
+            "type": "dim",
+            "x": 362,
+            "y": 700,
+            "to": [
+              575,
+              700
+            ],
+            "text": "OVER 200 m",
+            "on": "200"
+          },
+          {
+            "type": "ring",
+            "x": 787,
+            "y": 427,
+            "r2": 80,
+            "on": "three"
+          }
+        ]
+      },
+      "beat": "explain"
+    },
+    {
+      "id": "tow-astern",
+      "kind": "diagram",
+      "label": "FROM ASTERN AND BY DAY",
+      "heading": "Yellow towing light, diamond by day",
+      "narration": "From astern: her sternlight, with a yellow towing light above it. By day, a tow over 200 metres means a diamond on tug and tow.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 300,
+            "y": 600,
+            "bearing": 180,
+            "len": 380,
+            "status": "towing-long"
+          },
+          {
+            "type": "label",
+            "x": 560,
+            "y": 660,
+            "text": "STERNLIGHT",
+            "to": [
+              327,
+              570
+            ],
+            "on": "sternlight"
+          },
+          {
+            "type": "ring",
+            "x": 327,
+            "y": 550,
+            "r2": 60,
+            "color": "#FFD23F",
+            "on": "yellow"
+          },
+          {
+            "type": "label",
+            "x": 560,
+            "y": 430,
+            "text": "TOWING LIGHT",
+            "to": [
+              327,
+              530
+            ],
+            "on": "towing"
+          },
+          {
+            "type": "label",
+            "x": 780,
+            "y": 560,
+            "text": "TOW OVER 200 m",
+            "on": "200"
+          },
+          {
+            "type": "dayshape",
+            "x": 780,
+            "y": 250,
+            "shapes": [
+              "diamond"
+            ],
+            "on": "diamond"
+          }
+        ]
+      },
+      "beat": "explain"
+    },
+    {
+      "id": "tow-example",
+      "kind": "diagram",
+      "label": "WHAT YOU DO",
+      "heading": "Never steer for the gap",
+      "narration": "Her green sidelight shows her starboard side. The tow follows astern on a dark towline. Whatever you do, never steer for the gap between tug and tow.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 680,
+            "y": 470,
+            "bearing": 70,
+            "len": 300,
+            "status": "towing-long"
+          },
+          {
+            "type": "ring",
+            "x": 727,
+            "y": 413,
+            "r2": 34,
+            "color": "#22E06B",
+            "on": "green"
+          },
+          {
+            "type": "nightvessel",
+            "x": 230,
+            "y": 500,
+            "bearing": 70,
+            "len": 260,
+            "masthead": 0,
+            "sidelights": true,
+            "stern": false,
+            "on": "tow"
+          },
+          {
+            "type": "label",
+            "x": 440,
+            "y": 260,
+            "text": "DARK TOWLINE",
+            "to": [
+              440,
+              480
+            ],
+            "on": "dark"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                540,
+                470
+              ],
+              [
+                440,
+                500
+              ],
+              [
+                352,
+                500
+              ]
+            ],
+            "color": "#94A3B8",
+            "on": "towline"
+          },
+          {
+            "type": "cross",
+            "x": 440,
+            "y": 690,
+            "on": "never"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                370,
+                400
+              ],
+              [
+                520,
+                400
+              ],
+              [
+                520,
+                560
+              ],
+              [
+                370,
+                560
+              ]
+            ],
+            "color": "#EF4444",
+            "on": "gap"
+          }
+        ]
+      },
+      "beat": "example"
+    },
+    {
+      "id": "tow-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "Watching the tug, missing the tow",
+      "narration": "The common mistake: watching only the tug. The tow can sit low and be hard to see, and the towline is invisible in the dark.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 720,
+            "y": 560,
+            "bearing": 90,
+            "len": 280,
+            "status": "towing-long"
+          },
+          {
+            "type": "cross",
+            "x": 720,
+            "y": 260,
+            "on": "only"
+          },
+          {
+            "type": "nightvessel",
+            "x": 250,
+            "y": 590,
+            "bearing": 90,
+            "len": 300,
+            "masthead": 0,
+            "sidelights": true,
+            "stern": false,
+            "on": "tow"
+          },
+          {
+            "type": "label",
+            "x": 260,
+            "y": 300,
+            "text": "LOW, HARD TO SEE",
+            "to": [
+              250,
+              540
+            ],
+            "on": "low"
+          },
+          {
+            "type": "ring",
+            "x": 250,
+            "y": 560,
+            "r2": 110,
+            "on": "hard"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                590,
+                560
+              ],
+              [
+                490,
+                610
+              ],
+              [
+                390,
+                590
+              ]
+            ],
+            "color": "#94A3B8",
+            "on": "towline"
+          }
+        ]
+      },
+      "beat": "mistake"
+    },
+    {
+      "id": "take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "Three in a line: a tow over 200 m astern",
+      "motif": "voyage",
+      "beat": "takeaway",
+      "narration": "Three white lights in a line: a tow over 200 metres. Find the tow before you pass."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "COLREG Rule 24: Towing and pushing",
+      "publisher": "IALA COLREG",
+      "url": "https://www.ialacolreg.com/en/colreg/rule-24"
+    },
+    {
+      "title": "Convention on the International Regulations for Preventing Collisions at Sea (COLREGs)",
+      "publisher": "IMO",
+      "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+    },
+    {
+      "title": "33 CFR 83.24 Towing and pushing (Rule 24)",
+      "publisher": "Cornell LII",
+      "url": "https://www.law.cornell.edu/cfr/text/33/83.24"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-27",
+    "notes": "COLREG Rule 24(a): power-driven vessel towing astern shows, instead of the Rule 23(a)(i) or (ii) masthead light, two masthead lights in a vertical line; three when the length of the tow, measured from the stern of the towing vessel to the after end of the tow, exceeds 200 m; sidelights; sternlight; a towing light in a vertical line above the sternlight; a diamond shape where it can best be seen when the tow exceeds 200 m. Rule 24(e): vessel or object towed shows sidelights, sternlight and, when the tow exceeds 200 m, a diamond shape. Rule 21: towing light is a yellow light with the same characteristics as the sternlight. Towing alone gives no stand-on privilege (not listed in Rule 18); the Short gives no give-way verdict. \"Hard to see\" describes visual detection, not a rule. Renderer draws the towing vessel without the optional after masthead light."
+  },
+  "meta": {
+    "description": "How to identify a vessel towing at night under COLREG Rule 24: two white masthead lights in a vertical line for a tow up to 200 metres, three when the tow is longer, with a yellow towing light above the sternlight and a diamond shape by day. The tow sits astern on a towline you cannot see, so never steer for the gap between tug and tow.",
+    "keywords": [
+      "COLREG Rule 24",
+      "towing lights",
+      "three masthead lights",
+      "tow over 200 metres",
+      "yellow towing light",
+      "diamond day shape",
+      "navigation lights at night",
+      "OOW night watch"
+    ],
+    "hashtags": [
+      "#COLREG",
+      "#NavigationLights",
+      "#OOW",
+      "#Seamanship",
+      "#MaritimeEducation"
+    ],
+    "question": "Have you ever had to work out where the tow was on a dark night?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Navigation",
+    "category": "COLREG",
+    "subcategory": "Lights and shapes",
+    "concept": "Identify a power-driven vessel towing at night",
+    "microConcept": "Three masthead lights in a vertical line mean a tow longer than 200 m; yellow towing light above the sternlight; diamond shape by day",
+    "contentType": "Night Navigation Challenge",
+    "audience": "Cadet / OOW",
+    "department": "deck",
+    "knowledgeLevel": "Beginner",
+    "shipType": "Tugs and towing vessels (seen from any ship)",
+    "regulation": "COLREG Rules 21, 24",
+    "equipment": "Navigation lights, day shapes",
+    "operationalStage": "Navigation watch",
+    "safetyCriticality": "high",
+    "series": "COLREG Night Navigation",
+    "episode": 4,
+    "keyTakeaway": "Three white masthead lights in a line mean a tow over 200 metres: find the tow before you pass.",
+    "commonMistake": "Watching only the tug and steering for the gap between the tug and its tow.",
+    "relatedTopics": [
+      "Pushing ahead and towing alongside lights (Rule 24(c))",
+      "Partly submerged towed objects (Rule 24(g))",
+      "Towing vessel restricted in ability to manoeuvre",
+      "Vessel towing: who gives way?"
+    ]
+  }
+}

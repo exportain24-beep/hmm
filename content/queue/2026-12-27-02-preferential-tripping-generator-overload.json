@@ -1,0 +1,500 @@
+{
+  "id": "2026-12-27-preferential-tripping-generator-overload",
+  "template": "educational-explainer",
+  "pillar": "engine",
+  "series": "Engine Room Emergencies",
+  "level": "L3",
+  "audience": [
+    "Junior Engineer",
+    "Second Engineer",
+    "ETO",
+    "Engine Cadet"
+  ],
+  "title": "Preferential tripping: how load shedding stops a blackout when a generator trips",
+  "thumbnailText": "156% ON ONE GENERATOR",
+  "aspect": "9:16",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "hook",
+      "label": "ENGINE ROOM",
+      "heading": "One generator trips. The other hits 156%.",
+      "motif": "generator",
+      "beat": "hook",
+      "narration": "One generator trips. The other jumps to 156 percent. In seconds you shed load, or the ship goes dark."
+    },
+    {
+      "id": "pt-ctx",
+      "kind": "diagram",
+      "label": "THE SITUATION",
+      "heading": "Two sets in parallel, then one trips",
+      "narration": "You are the duty engineer. Two 900 kilowatt generators share 1,400 kilowatts. Then number two trips.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 270,
+            "y": 640,
+            "s": 0.62
+          },
+          {
+            "type": "engine",
+            "x": 720,
+            "y": 640,
+            "s": 0.62
+          },
+          {
+            "type": "text",
+            "x": 270,
+            "y": 360,
+            "text": "DG 1",
+            "size": 44
+          },
+          {
+            "type": "text",
+            "x": 720,
+            "y": 360,
+            "text": "DG 2",
+            "size": 44
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 140,
+            "text": "900 kW EACH",
+            "on": "900"
+          },
+          {
+            "type": "value",
+            "x": 500,
+            "y": 240,
+            "from": 0,
+            "to2": 1400,
+            "unit": " kW",
+            "decimals": 0,
+            "on": "1,400"
+          },
+          {
+            "type": "cross",
+            "x": 720,
+            "y": 470,
+            "on": "trips"
+          }
+        ]
+      },
+      "beat": "context"
+    },
+    {
+      "id": "pt-why",
+      "kind": "diagram",
+      "label": "WHY IT MATTERS",
+      "heading": "One set left: 156 % load",
+      "narration": "The survivor carries all 1,400. Over its 900 kilowatt rating, that is 156 percent. Without help, its breaker opens: blackout.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "gauge",
+            "x": 500,
+            "y": 300,
+            "value": 0.95,
+            "danger": 0.7,
+            "text": "DG 1 LOAD",
+            "on": "survivor"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 480,
+            "text": "LOAD = 1,400 / 900 kW",
+            "on": "1,400"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 580,
+            "text": "= 156 % OF RATING",
+            "variant": "result",
+            "on": "156"
+          },
+          {
+            "type": "cross",
+            "x": 500,
+            "y": 700,
+            "on": "breaker"
+          },
+          {
+            "type": "label",
+            "x": 780,
+            "y": 700,
+            "text": "BLACKOUT",
+            "color": "#EF4444",
+            "on": "blackout"
+          }
+        ]
+      },
+      "beat": "explain"
+    },
+    {
+      "id": "pt-how",
+      "kind": "diagram",
+      "label": "PREFERENTIAL TRIPS",
+      "heading": "Non-essential loads go first, in stages",
+      "narration": "SOLAS requires load shedding against sustained overload. Preferential trips open non-essential feeders in timed stages, such as galley, air conditioning and fans. Steering stays on.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "label",
+            "x": 500,
+            "y": 110,
+            "text": "SOLAS II-1 REG 41",
+            "on": "solas"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                100,
+                230
+              ],
+              [
+                900,
+                230
+              ]
+            ],
+            "color": "#FDE047",
+            "on": "trips"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                200,
+                230
+              ],
+              [
+                200,
+                420
+              ]
+            ],
+            "color": "#94A3B8",
+            "on": "feeders"
+          },
+          {
+            "type": "cross",
+            "x": 200,
+            "y": 470,
+            "on": "galley"
+          },
+          {
+            "type": "label",
+            "x": 200,
+            "y": 560,
+            "text": "GALLEY",
+            "on": "galley"
+          },
+          {
+            "type": "cross",
+            "x": 410,
+            "y": 470,
+            "on": "air"
+          },
+          {
+            "type": "label",
+            "x": 410,
+            "y": 640,
+            "text": "A/C",
+            "on": "conditioning"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                410,
+                230
+              ],
+              [
+                410,
+                420
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                620,
+                230
+              ],
+              [
+                620,
+                420
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "cross",
+            "x": 620,
+            "y": 470,
+            "on": "fans"
+          },
+          {
+            "type": "label",
+            "x": 620,
+            "y": 560,
+            "text": "FANS",
+            "on": "fans"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                830,
+                230
+              ],
+              [
+                830,
+                420
+              ]
+            ],
+            "color": "#22C55E",
+            "flow": true,
+            "on": "steering"
+          },
+          {
+            "type": "tick",
+            "x": 830,
+            "y": 470,
+            "on": "steering"
+          },
+          {
+            "type": "text",
+            "x": 830,
+            "y": 590,
+            "text": "STEERING",
+            "size": 34,
+            "on": "stays"
+          }
+        ]
+      },
+      "beat": "explain"
+    },
+    {
+      "id": "pt-calc",
+      "kind": "diagram",
+      "label": "WORKED EXAMPLE",
+      "heading": "Shed 550 kW: back to 94 %",
+      "narration": "Illustrative: galley 150, air conditioning 250, fans 150 kilowatts. Shed 550, and DG 1 carries 850: 94 percent. Lights stay on while you start the standby set.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "label",
+            "x": 500,
+            "y": 110,
+            "text": "ILLUSTRATIVE DATA",
+            "color": "#FDE047",
+            "on": "illustrative"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 250,
+            "text": "SHED: 150 + 250 + 150 = 550 kW",
+            "on": "galley"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 370,
+            "text": "1,400 - 550 = 850 kW",
+            "on": "shed"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 490,
+            "text": "850 / 900 = 94 %",
+            "variant": "result",
+            "on": "94"
+          },
+          {
+            "type": "value",
+            "x": 500,
+            "y": 640,
+            "from": 156,
+            "to2": 94,
+            "unit": " %",
+            "decimals": 0,
+            "on": "lights"
+          }
+        ]
+      },
+      "beat": "example"
+    },
+    {
+      "id": "pt-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "Loads back before the standby set",
+      "narration": "The common mistake: switching galley and air conditioning back on before the standby set is on the board. The overload returns.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 300,
+            "y": 650,
+            "s": 0.6
+          },
+          {
+            "type": "text",
+            "x": 300,
+            "y": 380,
+            "text": "DG 1",
+            "size": 44
+          },
+          {
+            "type": "cross",
+            "x": 300,
+            "y": 200,
+            "on": "switching"
+          },
+          {
+            "type": "label",
+            "x": 740,
+            "y": 240,
+            "text": "STANDBY FIRST",
+            "color": "#FDE047",
+            "on": "standby"
+          },
+          {
+            "type": "gauge",
+            "x": 740,
+            "y": 470,
+            "value": 0.95,
+            "danger": 0.7,
+            "text": "DG 1 LOAD",
+            "on": "overload"
+          },
+          {
+            "type": "value",
+            "x": 740,
+            "y": 650,
+            "from": 94,
+            "to2": 156,
+            "unit": " %",
+            "decimals": 0,
+            "on": "returns"
+          }
+        ]
+      },
+      "beat": "mistake"
+    },
+    {
+      "id": "take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "Shed load, restore power, then reconnect",
+      "motif": "pump",
+      "beat": "takeaway",
+      "narration": "Shed load, bring the standby set on, then reconnect loads one at a time."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Merchant Shipping (Cargo Ship Construction) Regulations 1997, regulation 54: main source of electrical power (implements SOLAS II-1/41)",
+      "publisher": "legislation.gov.uk",
+      "url": "https://legislation.gov.uk/uksi/1998/2514/regulation/54/data.html"
+    },
+    {
+      "title": "Preferential trips on ship: construction and working",
+      "publisher": "Marine Insight",
+      "url": "https://www.marineinsight.com/marine-safety/preferential-trips-on-ship-construction-and-working/"
+    },
+    {
+      "title": "Loss of propulsion: guidance",
+      "publisher": "Bureau Veritas",
+      "url": "https://cdn1-marine-offshore.bureauveritas.com/sites/g/files/zypfnx136/files/media/document/PropulsionLoss_FINAL_web_0.pdf"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-27",
+    "notes": "Main source of electrical power with at least two generating sets, and load shedding or other equivalent arrangements to protect the generators against sustained overload: SOLAS II-1/41 as implemented in UK SI 1998/2514 reg. 54(1), (4)(a). Preferential trips disconnect non-essential loads (e.g. air conditioning, ventilation fans, galley) in time-delayed stages so the generator breaker does not trip (Marine Insight; stage times such as 5/10/15 s are design examples and not quoted). Loads per stage and settings are ship-specific: the Short says \"for example\" and labels the figures illustrative. Arithmetic: 1400/900 = 155.6 % (156 %); 150+250+150 = 550; 1400-550 = 850; 850/900 = 94.4 % (94 %). Restoring loads before the standby set is paralleled re-creates the overload (arithmetic consequence)."
+  },
+  "meta": {
+    "description": "What preferential tripping does when one of two generators in parallel trips: the survivor jumps to 156 percent of its rating, and load shedding opens non-essential feeders such as galley, air conditioning and fans in timed stages to stop a blackout. A worked example with illustrative loads shows the load falling back to 94 percent, and why loads go back on only after the standby set is on the board.",
+    "keywords": [
+      "preferential tripping",
+      "preferential trip",
+      "load shedding",
+      "generator overload",
+      "blackout prevention",
+      "marine electrical system",
+      "SOLAS II-1 regulation 41",
+      "marine engineering",
+      "generator load calculation"
+    ],
+    "hashtags": [
+      "#MarineEngineering",
+      "#EngineRoom",
+      "#ShipElectrical",
+      "#Blackout",
+      "#MarineEngineer"
+    ],
+    "question": "Which loads are on the first preferential trip stage on your ship?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Engineering",
+    "category": "Electrical systems",
+    "subcategory": "Main switchboard protection",
+    "concept": "Preferential tripping and load shedding",
+    "microConcept": "After one of two parallel generators trips, staged shedding of non-essential loads brings the survivor back within its rating",
+    "contentType": "Engine Room Concept",
+    "audience": "Junior Engineer / Second Engineer / ETO",
+    "department": "engine",
+    "knowledgeLevel": "Intermediate",
+    "shipType": "All",
+    "regulation": "SOLAS II-1/41 (load shedding against sustained overload); class rules",
+    "equipment": "Main switchboard, generator breakers, preferential trip relays",
+    "calculation": "Generator load % = total load / generator rating",
+    "operationalStage": "At sea / manoeuvring",
+    "safetyCriticality": "high",
+    "series": "Engine Room Emergencies",
+    "episode": 3,
+    "keyTakeaway": "Shed load, bring the standby set on the board, then reconnect loads one at a time.",
+    "commonMistake": "Reconnecting the shed loads before the standby generator is on the board, which brings the overload back.",
+    "relatedTopics": [
+      "Blackout recovery sequence",
+      "Generator load sharing in parallel",
+      "Synchronising a generator to the busbar",
+      "Reverse power trip"
+    ]
+  }
+}
