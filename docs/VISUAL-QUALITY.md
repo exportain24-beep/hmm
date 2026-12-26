@@ -13,3 +13,7 @@ The diagram renderer draws light, metal, water, glass, bloom and spring motion b
 - Give things a job: `flow` on pipes, `level` on tanks, `value` on gauges, `move` or `path` with `mover: "ship"`, so something meaningful moves
   every 1-2 seconds.
 - Keep everything inside x 40-960, y 40-760: the camera pushes in by about 3 %.
+- **The voice leads the camera (27 Dec 2026).** The renderer frames only what has appeared so far (up to 1.4x closer) and pulls back
+  as each new `on` word is spoken. So: give the main object **no `on`** (it stands there from the first frame, never an empty backdrop),
+  then let details arrive word by word, near the main object first and far away last. Group related things close together; a lone label in
+  a far corner forces the camera wide and makes everything small.

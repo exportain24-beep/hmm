@@ -5,6 +5,7 @@ import {AbsoluteFill} from 'remotion';
 import type {DiagramEl, SceneSpec, SceneTiming} from '../../shared/types';
 import {Title, useScene, type SceneProps} from '../components/SceneShell';
 import {C, clamp01, FONT_BODY, FONT_HEAD} from '../theme';
+import {viewAt, viewKeys} from './framing';
 import {glowId, Lamp, RealismDefs, SeaScape, Shadow, smoother, springy, sway, Waterline} from './realism';
 
 const VW = 1000;
@@ -356,7 +357,7 @@ const SHAPES: Record<string, Draw> = {
     <g>
       <rect x={-50} y={-80} width={100} height={160} rx={16} fill="#F5C518" stroke={ink} strokeWidth={3} />
       <rect x={-38} y={-62} width={76} height={50} rx={6} fill="#0B2236" />
-      <text x={0} y={-28} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={24} fill={e.color ?? '#3FD38A'}>{e.text ?? '20.9%'}</text>
+      <text x={0} y={-28} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={Math.min(24, 98 / Math.max(1, (e.text ?? '20.9%').length))} fill={e.color ?? '#3FD38A'}>{e.text ?? '20.9%'}</text>
       <circle cx={0} cy={30} r={14} fill={e.color === '#EF4444' && Math.sin(t * 10) > 0 ? '#EF4444' : '#334155'} />
     </g>
   ),
@@ -400,7 +401,7 @@ const SHAPES: Record<string, Draw> = {
     const a = (h / 24) * Math.PI * 2 - Math.PI / 2;
     return <g><circle r={90} fill="#0F172A" stroke="#CBD5E1" strokeWidth={6} />{Array.from({length: 24}, (_, i) => { const b = (i / 24) * Math.PI * 2 - Math.PI / 2; return <line key={i} x1={78 * Math.cos(b)} y1={78 * Math.sin(b)} x2={(i % 6 ? 70 : 62) * Math.cos(b)} y2={(i % 6 ? 70 : 62) * Math.sin(b)} stroke="#94A3B8" strokeWidth={i % 6 ? 2 : 4} />; })}<line x1={0} y1={0} x2={60 * Math.cos(a)} y2={60 * Math.sin(a)} stroke="#F8FAFC" strokeWidth={6} strokeLinecap="round" /><circle r={8} fill="#F8FAFC" /></g>;
   },
-  doc: (e) => <g><rect x={-72} y={-90} width={160} height={200} rx={8} fill="#000" opacity={0.25} /><rect x={-80} y={-100} width={160} height={200} rx={5} fill="#FDFBF3" stroke="#B9B2A0" strokeWidth={1.5} /><rect x={-80} y={-100} width={160} height={200} rx={5} fill="url(#rx-shade)" opacity={0.22} />{Array.from({length: 6}, (_, i) => <rect key={i} x={-58} y={-60 + i * 24} width={i % 2 ? 90 : 116} height={8} rx={4} fill="#C3C8CC" />)}<text x={0} y={-74} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={18} fill="#1F3A5C">{e.text ?? 'CERTIFICATE'}</text></g>,
+  doc: (e) => <g><rect x={-72} y={-90} width={160} height={200} rx={8} fill="#000" opacity={0.25} /><rect x={-80} y={-100} width={160} height={200} rx={5} fill="#FDFBF3" stroke="#B9B2A0" strokeWidth={1.5} /><rect x={-80} y={-100} width={160} height={200} rx={5} fill="url(#rx-shade)" opacity={0.22} />{Array.from({length: 6}, (_, i) => <rect key={i} x={-58} y={-60 + i * 24} width={i % 2 ? 90 : 116} height={8} rx={4} fill="#C3C8CC" />)}<text x={0} y={-74} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={Math.min(18, 205 / Math.max(1, (e.text ?? 'CERTIFICATE').length))} fill="#1F3A5C">{e.text ?? 'CERTIFICATE'}</text></g>,
   container: (e) => <g><rect x={-80} y={-40} width={160} height={80} fill={e.color ?? '#C8463A'} stroke={ink} strokeWidth={3} /><rect x={-80} y={-40} width={160} height={80} fill="url(#rx-shade)" />{Array.from({length: 7}, (_, i) => <line key={i} x1={-70 + i * 23} y1={-34} x2={-70 + i * 23} y2={34} stroke={ink} strokeOpacity={0.3} strokeWidth={3} />)}</g>,
   hatch: () => <g><rect x={-140} y={-30} width={280} height={30} fill="#2F5F8A" stroke={ink} strokeWidth={3} /><rect x={-150} y={0} width={300} height={14} fill="#334155" /></g>,
   ecdis: (e, _k, t) => <g><rect x={-170} y={-120} width={340} height={240} rx={14} fill="#020617" stroke="#334155" strokeWidth={6} /><rect x={-155} y={-105} width={310} height={210} fill="#0C4A6E" /><path d="M -155 60 C -60 20 0 90 155 30 L 155 105 L -155 105 Z" fill="#E9D8A6" /><path d="M -130 -70 L 120 0" stroke="#FF4FA3" strokeWidth={4} strokeDasharray="12 8" /><path d="M -155 40 C -60 0 0 70 155 10" stroke={e.color ?? '#38BDF8'} strokeWidth={4} fill="none" /><circle cx={-130 + ((t * 25) % 250)} cy={-70 + ((t * 25) % 250) * 0.28} r={8} fill="#F97316" /></g>,
@@ -604,12 +605,13 @@ const Element: React.FC<{e: DiagramEl; t: number; at: number; timing: SceneTimin
 export const DiagramSvg: React.FC<{d: {bg?: string; elements: DiagramEl[]}; t: number; timing: SceneTiming; accent: string; width: number; height: number}> = ({d, t, timing, accent, width, height}) => {
   const times = diagramTimes(d.elements, timing);
   const bg = d.bg ?? 'blueprint';
+  const view = viewAt(viewKeys(d.elements, times), t);
   const cam = 1.004 + 0.026 * smoother(t / Math.max(1, timing.end - timing.start));
   return (
     <svg width={width} height={height} viewBox={`0 0 ${VW} ${VH}`} preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
       <RealismDefs />
-      {/* slow push-in with a breath of hand-held drift: the frame is never dead, and never shakes */}
-      <g transform={`translate(${VW / 2 + 2.2 * sway(t * 0.6, 1)} ${VH / 2 + 1.6 * sway(t * 0.5, 4)}) scale(${cam}) translate(${-VW / 2} ${-VH / 2})`}>
+      {/* the voice leads the camera (framing.ts); on top of it a slow push-in with a breath of hand-held drift: the frame is never dead, and never shakes */}
+      <g transform={`translate(${VW / 2 + 2.2 * sway(t * 0.6, 1)} ${VH / 2 + 1.6 * sway(t * 0.5, 4)}) scale(${cam * view.zoom}) translate(${-view.cx} ${-view.cy})`}>
         <Backdrop bg={bg} t={t} />
         {d.elements.map((e, i) => <Element key={i} e={e} t={t} at={times[i]} timing={timing} accent={accent} bg={bg} />)}
       </g>
