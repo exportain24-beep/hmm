@@ -21,8 +21,9 @@ test('every bank spec is valid and verified', () => {
   }
 });
 
-test('all 20 templates are registered', () => {
-  assert.equal(Object.keys(TEMPLATES).length, 20);
+test('all 27 templates are registered (20 lesson + 7 website-advert styles)', () => {
+  assert.equal(Object.keys(TEMPLATES).length, 27);
+  assert.equal(Object.keys(TEMPLATES).filter((k) => k.startsWith('site-')).length, 7);
 });
 
 test('validator rejects logo intros, missing sources and broken cues', () => {
@@ -109,4 +110,13 @@ test('Facebook and Instagram captions never carry a link', () => {
   assert.equal(hasLink(m.platforms.facebook.caption), false);
   assert.equal(hasLink(m.platforms.instagram.caption), false);
   assert.ok(m.platforms.tiktok.hashtags.length >= 10);
+});
+
+test('promo stream: own slots p1-p5 and own queue, never mixed with the Shorts', () => {
+  process.env.STREAM = 'promo';
+  try {
+    assert.deepEqual(slotsOn(schedule as never).map((s) => s.id), ['p1', 'p2', 'p3', 'p4', 'p5']);
+    assert.equal(dueSlot(new Date('2026-01-05T11:00:00Z'))?.id, 'p3');
+  } finally { delete process.env.STREAM; }
+  assert.ok(!slotsOn(schedule as never, new Date('2026-12-28T00:00:00Z')).some((s) => s.id.startsWith('p')));
 });
