@@ -1,1170 +1,1247 @@
 {
-  "_comment": "Master events maintained by the intelligence desk (see docs/INTELLIGENCE-ENGINE.md). One entry per real-world event; reports from several sources are clustered into it.",
-  "events": {
-    "HM-2026-111201": {
-      "eventId": "HM-2026-111201",
-      "slug": "imo-hormuz-enforcement-call",
-      "type": "imo",
-      "title": "IMO Urges Hormuz Rule Enforcement",
-      "location": "STRAIT OF HORMUZ",
-      "eventDate": "11 NOV 2026",
-      "sources": [
-        {
-          "title": "IMO Chief Calls for Strict Enforcement of SOLAS Rules in Strait of Hormuz",
-          "publisher": "gCaptain",
-          "url": "https://gcaptain.com/imo-chief-calls-for-strict-enforcement-of-solas-rules-in-strait-of-hormuz/",
-          "date": "2026-11-11"
-        },
-        {
-          "title": "IMO Chief Calls For Enforcement Of Maritime Rules In Strait Of Hormuz After 25 Seafarers Die In 133 Incidents",
-          "publisher": "Marine Insight",
-          "url": "https://www.marineinsight.com/imo-chief-calls-for-enforcement-of-maritime-rules-in-strait-of-hormuz-after-25-seafarers-die-in-133-incidents/",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "IMO Calls for All Parties in Hormuz Crisis to Respect Seafarer Safety",
-          "publisher": "The Maritime Executive",
-          "url": "https://maritime-executive.com/article/imo-calls-for-all-parties-in-hormuz-crisis-to-respect-seafarer-safety",
-          "date": "2026-11-12"
-        }
-      ],
-      "verifiedFacts": [
-        "IMO SG statement 11 Nov 2026 urging flag, port and coastal states to enforce rules",
-        "133 confirmed incidents involving merchant vessels as of 10 Nov",
-        "At least 25 seafarers killed since 28 Feb",
-        "Cited substandard ships, concealed IMO numbers, fraudulent registration and false flags"
-      ],
-      "unverifiedClaims": [
-        "Attribution of individual attacks"
-      ],
-      "verificationStatus": "CORROBORATED",
-      "priorityScore": 80,
-      "cardFile": "content/cards/queue/2026-11-12T2122-imo-hormuz-enforcement-call.json",
-      "publishAtUtc": "2026-11-12T21:22:00Z",
-      "published": false,
-      "updatedAt": "2026-11-12T20:55:00Z"
+ "_comment": "Master events maintained by the intelligence desk (see docs/INTELLIGENCE-ENGINE.md). One entry per real-world event; reports from several sources are clustered into it.",
+ "events": {
+  "HM-2026-111201": {
+   "eventId": "HM-2026-111201",
+   "slug": "imo-hormuz-enforcement-call",
+   "type": "imo",
+   "title": "IMO Urges Hormuz Rule Enforcement",
+   "location": "STRAIT OF HORMUZ",
+   "eventDate": "11 NOV 2026",
+   "sources": [
+    {
+     "title": "IMO Chief Calls for Strict Enforcement of SOLAS Rules in Strait of Hormuz",
+     "publisher": "gCaptain",
+     "url": "https://gcaptain.com/imo-chief-calls-for-strict-enforcement-of-solas-rules-in-strait-of-hormuz/",
+     "date": "2026-11-11"
     },
-    "HM-2026-111202": {
-      "eventId": "HM-2026-111202",
-      "slug": "maersk-cincinnati-yantian-crane-strike",
-      "type": "incident",
-      "title": "Maersk Boxship Topples Crane at Yantian",
-      "location": "YANTIAN, SHENZHEN",
-      "eventDate": "9 NOV 2026",
-      "sources": [
-        {
-          "title": "Crane overturned",
-          "publisher": "Vertikal.net",
-          "url": "https://vertikal.net/en/news/story/49651/crane-overturned",
-          "date": "2026-11-11"
-        },
-        {
-          "title": "Containership Maersk Cincinnati Knocks Down Crane While Berthing at Yantian",
-          "publisher": "DataPortuaria",
-          "url": "https://dataportuaria.com/en/destacadas/containership-maersk-cincinnati-knocks-down-crane-while-berthing-at-yantian-5fb510",
-          "date": "2026-11-10"
-        },
-        {
-          "title": "15,516 TEU Container Ship Hits And Topples Ship-To-Shore Crane At Yantian Port In China",
-          "publisher": "Marine Insight",
-          "url": "https://www.marineinsight.com/15516-teu-container-ship-hits-and-topples-ship-to-shore-crane-at-yantian-port-in-china/",
-          "date": "2026-11-12"
-        }
-      ],
-      "verifiedFacts": [
-        "Maersk Cincinnati, 15,516 TEU, Singapore flag, built 2024",
-        "Struck STS crane while berthing at Yantian on 9 Nov 2026",
-        "Crane toppled onto stacked containers",
-        "No injuries reported",
-        "Yantian District Emergency Management Bureau investigating"
-      ],
-      "unverifiedClaims": [
-        "Wind gusts as cause (reported, not confirmed)",
-        "Extent of port disruption"
-      ],
-      "verificationStatus": "CORROBORATED",
-      "priorityScore": 78,
-      "cardFile": "content/cards/queue/2026-11-12T2222-maersk-cincinnati-yantian-crane-strike.json",
-      "publishAtUtc": "2026-11-12T22:22:00Z",
-      "published": false,
-      "updatedAt": "2026-11-12T20:55:00Z"
+    {
+     "title": "IMO Chief Calls For Enforcement Of Maritime Rules In Strait Of Hormuz After 25 Seafarers Die In 133 Incidents",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/imo-chief-calls-for-enforcement-of-maritime-rules-in-strait-of-hormuz-after-25-seafarers-die-in-133-incidents/",
+     "date": "2026-11-12"
     },
-    "HM-2026-111203": {
-      "eventId": "HM-2026-111203",
-      "slug": "singapore-strait-three-robberies-november",
-      "type": "security",
-      "title": "Three Robberies Hit Singapore Strait",
-      "location": "SINGAPORE STRAIT",
-      "eventDate": "10 NOV 2026",
-      "sources": [
-        {
-          "title": "ReCAAP warns of further Singapore Strait robberies after three November boardings",
-          "publisher": "Baird Maritime",
-          "url": "https://www.bairdmaritime.com/security/incidents/piracy/singapore-strait-robberies-prompt-alert",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "One Of The World's Busiest Shipping Lanes Sees Three Robberies In Eight Days",
-          "publisher": "Marine Insight",
-          "url": "https://www.marineinsight.com/one-of-the-worlds-busiest-shipping-lanes-sees-three-robberies-in-eight-days/",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Two incidents of armed robbery against ships in Asia Nov 3-9: ReCAAP",
-          "publisher": "Shipping Telegraph",
-          "url": "https://shippingtelegraph.com/piracy-news/two-incidents-of-armed-robbery-against-ships-in-asia-nov-3-9-recaap/"
-        }
-      ],
-      "verifiedFacts": [
-        "Star Calypso boarded 2 Nov 21:25, engine spares stolen, crew member tied up with minor injury",
-        "APJ Priti 2 boarded 4 Nov 23:35, nothing stolen",
-        "Tanker boarded 10 Nov 02:40, engine spares stolen",
-        "All in eastbound lane of Singapore Strait TSS"
-      ],
-      "unverifiedClaims": [
-        "Name and flag of the tanker boarded on 10 Nov"
-      ],
-      "verificationStatus": "CORROBORATED",
-      "priorityScore": 74,
-      "cardFile": "content/cards/queue/2026-11-12T2322-singapore-strait-three-robberies-november.json",
-      "publishAtUtc": "2026-11-12T23:22:00Z",
-      "published": false,
-      "updatedAt": "2026-11-12T20:55:00Z"
-    },
-    "HM-2026-111204": {
-      "eventId": "HM-2026-111204",
-      "slug": "panama-canal-50-foot-draft-34-slots",
-      "type": "navigation",
-      "title": "Panama Canal Restores 50-Foot Draft",
-      "location": "PANAMA CANAL",
-      "eventDate": "9 NOV 2026",
-      "sources": [
-        {
-          "title": "Panama Canal Raises Daily Transit Capacity as Water Conditions Improve",
-          "publisher": "gCaptain",
-          "url": "https://gcaptain.com/panama-canal-raises-daily-transit-capacity-as-water-conditions-improve/",
-          "date": "2026-11-11"
-        },
-        {
-          "title": "Panama Canal Raises Daily Transits To 34 And Restores 50-Foot Neopanamax Draft As Water Levels Recover",
-          "publisher": "Marine Insight",
-          "url": "https://www.marineinsight.com/panama-canal-raises-daily-transits-to-34-and-restores-50-foot-neopanamax-draft-as-water-levels-recover/",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Panama Canal announces increase in draft and daily transit (October 2026 step)",
-          "publisher": "Panama Canal Authority",
-          "url": "https://pancanal.com/en/panama-canal-announces-increase-in-draft-and-daily-transit/",
-          "date": "2026-09-28"
-        }
-      ],
-      "verifiedFacts": [
-        "Advisory issued 9 Nov 2026",
-        "Neopanamax max draft 15.24 m (50 ft) effective immediately",
-        "Daily slots 33 to 34 (24 Panamax, 10 Neopanamax)",
-        "Previous step: 49 ft in October 2026"
-      ],
-      "unverifiedClaims": [],
-      "verificationStatus": "CORROBORATED",
-      "priorityScore": 70,
-      "cardFile": "content/cards/queue/2026-11-13T0022-panama-canal-50-foot-draft-34-slots.json",
-      "publishAtUtc": "2026-11-13T00:22:00Z",
-      "published": false,
-      "updatedAt": "2026-11-12T20:55:00Z"
-    },
-    "HM-2026-111205": {
-      "eventId": "HM-2026-111205",
-      "slug": "maersk-it-security-incident-legacy-system",
-      "type": "technology",
-      "title": "Maersk Confirms IT Security Incident",
-      "location": "COPENHAGEN",
-      "eventDate": "11 NOV 2026",
-      "sources": [
-        {
-          "title": "IT security incident",
-          "publisher": "A.P. Moller - Maersk",
-          "url": "https://www.maersk.com/news/articles/2026/11/11/it-security-incident",
-          "date": "2026-11-11"
-        },
-        {
-          "title": "Shipping giant Maersk probes IT security incident, data theft",
-          "publisher": "The Register",
-          "url": "https://www.theregister.com/security/2026/11/11/shipping-giant-maersk-probes-it-security-incident-data-theft/5309096",
-          "date": "2026-11-11"
-        },
-        {
-          "title": "Maersk investigates data breach involving legacy IT system",
-          "publisher": "Smart Maritime Network",
-          "url": "https://smartmaritimenetwork.com/2026/11/12/maersk-investigates-data-breach-involving-legacy-it-system",
-          "date": "2026-11-12"
-        }
-      ],
-      "verifiedFacts": [
-        "Maersk statement 11 Nov 2026",
-        "Unauthorised access and data extraction from one local legacy system from a previous acquisition",
-        "No expected disruption to customer operations",
-        "Investigation ongoing"
-      ],
-      "unverifiedClaims": [
-        "Hacker group's claims about volume and type of stolen data",
-        "Ransom demand reports"
-      ],
-      "verificationStatus": "VERIFIED",
-      "priorityScore": 66,
-      "cardFile": "content/cards/queue/2026-11-13T0122-maersk-it-security-incident-legacy-system.json",
-      "publishAtUtc": "2026-11-13T01:22:00Z",
-      "published": false,
-      "updatedAt": "2026-11-12T20:55:00Z"
-    },
-    "HM-2026-111206": {
-      "eventId": "HM-2026-111206",
-      "slug": "amsa-bans-wooyang-venus-rest-hours",
-      "type": "psc",
-      "title": "AMSA Bans Bulker Over False Rest Hours",
-      "location": "NEWCASTLE, AUSTRALIA",
-      "eventDate": "3 NOV 2026",
-      "sources": [
-        {
-          "title": "Australia Bans Bulk Carrier Over Repeated Falsification of Crew Rest Records",
-          "publisher": "gCaptain",
-          "url": "https://gcaptain.com/australia-bans-bulk-carrier-over-repeated-falsification-of-crew-rest-records/",
-          "date": "2026-11-03"
-        },
-        {
-          "title": "AMSA bans vessel over repeatedly falsifying seafarer hours of work and rest records",
-          "publisher": "Marine Business News",
-          "url": "https://www.marinebusinessnews.com.au/2026/11/amsa-bans-vessel-over-repeatedly-falsifying-seafarer-hours-of-work-and-rest-records/",
-          "date": "2026-11-09"
-        },
-        {
-          "title": "AMSA bans bulk carrier over repeated falsification of seafarer work and rest records",
-          "publisher": "SAFETY4SEA",
-          "url": "https://safety4sea.com/amsa-bans-bulk-carrier-over-repeated-falsification-of-seafarer-work-and-rest-records/"
-        }
-      ],
-      "verifiedFacts": [
-        "Wooyang Venus, Marshall Islands flag, bulk carrier",
-        "PSC inspection Newcastle 29 Oct 2026 after MLC complaint",
-        "Falsified work and rest records",
-        "90-day ban under section 246 Navigation Act 2012",
-        "Third detention for hours records (Dec 2023, Aug 2026)"
-      ],
-      "unverifiedClaims": [],
-      "verificationStatus": "CORROBORATED",
-      "priorityScore": 62,
-      "cardFile": "content/cards/queue/2026-11-13T0222-amsa-bans-wooyang-venus-rest-hours.json",
-      "publishAtUtc": "2026-11-13T02:22:00Z",
-      "published": false,
-      "updatedAt": "2026-11-12T20:55:00Z"
-    },
-    "HM-2026-111207": {
-      "eventId": "HM-2026-111207",
-      "slug": "hormuz-tanker-projectile-strikes-nov-10-11",
-      "type": "incident",
-      "title": "Projectiles Hit Tankers Around Hormuz",
-      "location": "STRAIT OF HORMUZ",
-      "eventDate": "10-11 NOV 2026",
-      "sources": [
-        {
-          "title": "Tanker Ablaze Off UAE as More Attacks Rattle Gulf Shipping",
-          "publisher": "gCaptain",
-          "url": "https://gcaptain.com/tanker-ablaze-off-uae-as-more-attacks-rattle-gulf-shipping/",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Three Tankers Attacked in Two Days in Strait of Hormuz Crisis",
-          "publisher": "The Maritime Executive",
-          "url": "https://maritime-executive.com/article/three-tankers-attacked-in-two-days-in-strait-of-hormuz-crisis",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "All Crew Safe After Tanker Struck off UAE Coast",
-          "publisher": "MarineLink",
-          "url": "https://www.marinelink.com/news/crew-safe-tanker-struck-off-uae-coast-544332",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Sinokor-linked VLCCs attacked: four injured in first attack, second sees tanker evacuated off UAE",
-          "publisher": "Riviera Maritime Media",
-          "url": "https://www.rivieramm.com/news-content-hub/sinokor-linked-vlccs-attacked-four-injured-in-first-attack-second-sees-tanker-evacuated-off-uae-90563",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "All 19 Indian Seafarers Safe After Oil Tanker Hit By Projectile Off UAE Port",
-          "publisher": "Marine Insight",
-          "url": "https://www.marineinsight.com/all-19-indian-seafarers-safe-after-oil-tanker-hit-by-projectile-off-uae-port/",
-          "date": "2026-11-13"
-        }
-      ],
-      "verifiedFacts": [
-        "Dominica Prosperity, Liberia-flag crude tanker, struck in engine room by unidentified projectile ~1800 UTC 11 Nov 2026, ~14 nm NW of Ras Al Khaimah (UKMTO)",
-        "All 22 crew (19 Indian) evacuated by UAE Coast Guard, no injuries (UAE CG / India shipping minister)",
-        "Fire; firefighting ongoing when UKMTO warning issued 12 Nov",
-        "NCC Fajr struck ~0200 UTC 11 Nov north of Khasab, Oman; crew safe (JMIC 12 Nov advisory, Omani authorities)",
-        "Fujairah Energy struck 10 Nov eastbound in Arabian Gulf; crew injured and taken ashore (JMIC)",
-        "Unidentified tanker struck 10 Nov ~19 nm NE of Lima, Oman; crew safe, no pollution reported (JMIC)",
-        "JMIC counts 181 maritime security incidents since 1 March",
-        "Dominica Prosperity: 297,274 dwt, operator Sinokor, manager Anglo-Eastern (Equasis via Riviera); Ambrey: hit on stern, no injuries or pollution reported"
-      ],
-      "unverifiedClaims": [
-        "Attribution of the individual strikes (JMIC has not identified perpetrators)",
-        "Operator of Dominica Prosperity (Sinokor per MARISKS via Reuters)",
-        "Pollution / extent of damage on Dominica Prosperity",
-        "IRGC navy claim (13 Nov) that an LNG tanker struck a naval mine and exploded in Hormuz"
-      ],
-      "conflicts": [
-        "Fujairah Energy injured count: '4 injured' (MarEx citing India) vs 'multiple' (JMIC)"
-      ],
-      "verificationStatus": "CORROBORATED",
-      "priorityScore": 75,
-      "scoreBreakdown": {
-        "recency": 14,
-        "safety": 18,
-        "operational": 14,
-        "regulatory": 4,
-        "human": 7,
-        "industry": 9,
-        "source": 9
-      },
-      "status": "queued",
-      "cardFile": "content/cards/queue/2026-11-13T2022-hormuz-four-tankers-struck-projectiles.json",
-      "published": false,
-      "notes": "Not breaking (<90, no fatalities). Candidate for the 13 Nov 08:22 slot if a free-licence photo is found and an update (damage/pollution) emerges; related to published HM-2026-111201. 13 Nov 07:20: no materially new verified information found this run; not carded (bridge-strike incident chosen for 08:22 as fresher). 13 Nov 13:10: IRGC claim of an LNG tanker mine explosion in Hormuz (Reuters via Hellenic Shipping News) is unverified, single-party claim; not carded. 13 Nov 19:05: carded for 20:22 slot (score 75, recency reduced to 14 as events are 2-3 days old); IRGC LNG mine claim still unconfirmed by UKMTO/JMIC (gCaptain/Reuters 13 Nov: no vessel details) and excluded.",
-      "updatedAt": "2026-11-13T19:05:00Z",
-      "versions": [
-        {
-          "version": 1,
-          "type": "security",
-          "cardFile": "content/cards/queue/2026-11-13T2022-hormuz-four-tankers-struck-projectiles.json",
-          "publishAtUtc": "2026-11-13T20:22:00Z",
-          "createdAt": "2026-11-13T19:05:00Z"
-        }
-      ]
-    },
-    "HM-2026-111301": {
-      "eventId": "HM-2026-111301",
-      "slug": "strategic-alliance-tacony-palmyra-bridge-strike",
-      "type": "incident",
-      "title": "Bulk Carrier Strikes Delaware River Bridge",
-      "location": "PHILADELPHIA, USA",
-      "eventDate": "12 NOV 2026",
-      "sources": [
-        {
-          "title": "Cargo ship strikes bridge between New Jersey and Philadelphia, causing traffic backup",
-          "publisher": "Associated Press (via WKYT)",
-          "url": "https://www.wkyt.com/2026/11/13/cargo-ship-strikes-bridge-between-new-jersey-philadelphia-causing-traffic-backup/",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "Singapore-flagged cargo ship strikes US bridge",
-          "publisher": "Splash247",
-          "url": "https://splash247.com/singapore-flagged-cargo-ship-strikes-us-bridge/",
-          "date": "2026-11-13"
-        }
-      ],
-      "verifiedFacts": [
-        "Strategic Alliance (Singapore flag, 180 m / 591 ft, built 2013, handysize bulk carrier) struck the Tacony-Palmyra Bridge ~13:15 local 12 Nov 2026 (USCG via AP; Splash247)",
-        "Drawbridge was open for ship passage at the time (AP)",
-        "No injuries reported (AP)",
-        "Ship moored at Kinder Morgan facility, Bristol PA; USCG inspection team on site (USCG via AP)",
-        "Bridge reopened Thursday evening with a lane closure (Burlington County Bridge Commission Police via AP)"
-      ],
-      "unverifiedClaims": [
-        "Extent of bridge damage (state Rep. Neilson said span was 'unable to close')",
-        "Cause of the allision"
-      ],
-      "conflicts": [],
-      "verificationStatus": "CORROBORATED",
-      "priorityScore": 69,
-      "scoreBreakdown": {
-        "recency": 20,
-        "safety": 13,
-        "operational": 12,
-        "regulatory": 5,
-        "human": 3,
-        "industry": 7,
-        "source": 9
-      },
-      "status": "queued",
-      "cardFile": "content/cards/queue/2026-11-13T0822-strategic-alliance-tacony-palmyra-bridge-strike.json",
-      "published": false,
-      "notes": "Queued for 13 Nov 08:22 slot. Representative PD photo (US Navy 1944, cargo ship under bridge); the Commons photo of a bulk carrier at this bridge (File:Bufflehead-Tacony-MT.jpg) was not used because its licence could not be checked this run. UPDATE card only if NTSB/USCG findings or significant damage details emerge.",
-      "versions": [
-        {
-          "at": "2026-11-13T07:20:00Z",
-          "change": "created; card queued"
-        }
-      ],
-      "updatedAt": "2026-11-13T07:20:00Z"
-    },
-    "HM-2026-111302": {
-      "eventId": "HM-2026-111302",
-      "slug": "jiangsu-steel-cargo-ship-sinks-14-rescued",
-      "type": "incident",
-      "title": "14 Crew Rescued as Cargo Ship Sinks",
-      "location": "OFF JIANGSU, CHINA",
-      "eventDate": "9 NOV 2026",
-      "sources": [
-        {
-          "title": "14 rescued after cargo ship sinks off east China coast",
-          "publisher": "Bastille Post",
-          "url": "https://www.bastillepost.com/global/article/6345138-14-rescued-after-cargo-ship-sinks-off-east-china-coast",
-          "date": "2026-11-10"
-        },
-        {
-          "title": "14 Seafarers Rescued After Chinese Bulk Carrier Sinks In Yellow Sea",
-          "publisher": "Marine Insight",
-          "url": "https://www.marineinsight.com/14-seafarers-rescued-after-chinese-bulk-carrier-sinks-in-yellow-sea/",
-          "date": "2026-11-13"
-        }
-      ],
-      "verifiedFacts": [
-        "Steel-laden Chinese cargo ship sank ~20 nm NE of Binhai Port, Yancheng, Jiangsu, morning of Mon 9 Nov 2026 (Bastille Post citing Donghai Rescue Bureau; Marine Insight)",
-        "High winds and heavy waves flooded two starboard compartments; severe list, distress signal, then sinking during a severe cold wave (Bastille Post)",
-        "Eight crew went into the water (Bastille Post)",
-        "Donghai Rescue Bureau sent a rescue vessel and two helicopters; gale-force winds, 4 m waves (Bastille Post)",
-        "All 14 crew rescued (Bastille Post; Marine Insight)"
-      ],
-      "unverifiedClaims": [
-        "Vessel name and ship type (Marine Insight: Chinese-flagged bulk carrier; Bastille Post: cargo ship)",
-        "Any pollution"
-      ],
-      "conflicts": [],
-      "verificationStatus": "CORROBORATED",
-      "priorityScore": 58,
-      "scoreBreakdown": {
-        "recency": 12,
-        "safety": 17,
-        "operational": 7,
-        "regulatory": 3,
-        "human": 8,
-        "industry": 4,
-        "source": 7
-      },
-      "status": "queued",
-      "cardFile": "content/cards/queue/2026-11-13T1422-jiangsu-steel-cargo-ship-sinks-14-rescued.json",
-      "published": false,
-      "notes": "Queued for 13 Nov 14:22 slot. Representative PD USCG rescue photo (Commons pages could not be opened this run; licence follows from USCG authorship, VIRIN G-). UPDATE only with investigation findings or vessel identity plus material new facts.",
-      "versions": [
-        {
-          "at": "2026-11-13T13:10:00Z",
-          "change": "created; card queued"
-        }
-      ],
-      "updatedAt": "2026-11-13T13:10:00Z"
-    },
-    "HM-2026-111401": {
-      "eventId": "HM-2026-111401",
-      "slug": "atlantic-asphalt-capsizes-american-heritage-new-orleans",
-      "type": "incident",
-      "title": "Tanker Capsizes Riverboat at New Orleans",
-      "location": "NEW ORLEANS, USA",
-      "eventDate": "13 NOV 2026",
-      "sources": [
-        {
-          "title": "Miracle on the Mississippi: All Accounted For After Tanker Capsizes Cruise Ship in New Orleans",
-          "publisher": "gCaptain",
-          "url": "https://gcaptain.com/miracle-on-the-mississippi-all-accounted-for-after-tanker-capsizes-cruise-ship-in-new-orleans/",
-          "date": "2026-11-14"
-        },
-        {
-          "title": "New Orleans tanker collision capsizes cruise ship with 129 passengers",
-          "publisher": "Interesting Engineering",
-          "url": "https://interestingengineering.com/transportation/new-orleans-tanker-cruise-ship-collision",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision",
-          "publisher": "ABC News",
-          "url": "https://abcnews.com/US/vessel-collision-port-new-orleans-emergency-crews-responding/story?id=138119847",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "Tanker 'lost control' before colliding with river cruise ship near Port of New Orleans, mayor says",
-          "publisher": "CNN",
-          "url": "https://www.cnn.com/2026/11/13/us/live-news/new-orleans-cruise-ship-crash",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "BREAKING: Tanker strikes cruise vessel in New Orleans, causing it to capsize",
-          "publisher": "Marine Log",
-          "url": "https://www.marinelog.com/news/breaking-tanker-strikes-cruise-vessel-in-new-orleans-causing-it-to-capsize/",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "What we know about the American Heritage cruise ship struck by tanker in New Orleans",
-          "publisher": "WDSU",
-          "url": "https://www.wdsu.com/article/new-orleans-mississippi-river-cruise-ship-collision-what-we-know/74426415",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "Federal investigations underway into tanker crash with cruise ship",
-          "publisher": "Yahoo News",
-          "url": "https://www.yahoo.com/news/us/articles/live-ntsb-hold-briefing-tankers-222449673.html",
-          "date": "2026-11-14"
-        },
-        {
-          "title": "National Transportation Safety Board begins investigation into cruise ship collision",
-          "publisher": "WDSU",
-          "url": "https://www.wdsu.com/article/national-transportation-safety-board-investigation-cruise-ship-collision/74431635",
-          "date": "2026-11-14"
-        },
-        {
-          "title": "US court orders arrest of tanker after New Orleans cruise ship collision",
-          "publisher": "Splash247",
-          "url": "https://splash247.com/us-court-orders-arrest-of-tanker-after-new-orleans-cruise-ship-collision/",
-          "date": "2026-11-15"
-        },
-        {
-          "title": "New Orleans port sues to get control of tanker that crashed into cruise ship on Mississippi River",
-          "publisher": "NBC News",
-          "url": "https://www.nbcnews.com/news/us-news/new-orleans-port-sues-get-control-tanker-crashed-cruise-ship-mississip-rcna609362",
-          "date": "2026-11-14"
-        },
-        {
-          "title": "NTSB says tanker suffered 'steering casualty' before New Orleans riverboat crash",
-          "publisher": "Fox News",
-          "url": "https://www.foxnews.com/us/ntsb-details-warning-whistles-emergency-orders-before-tanker-collision-capsized-new-orleans-riverboat",
-          "date": "2026-11-15"
-        },
-        {
-          "title": "Officials investigating steering of tanker in New Orleans riverboat collision: NTSB",
-          "publisher": "ABC News",
-          "url": "https://abcnews.com/US/officials-investigating-steering-tanker-new-orleans-riverboat-collision/story?id=138167031",
-          "date": "2026-11-15"
-        },
-        {
-          "title": "Steering Problem On Tanker Caused Collision In New Orleans",
-          "publisher": "gCaptain (Reuters)",
-          "url": "https://gcaptain.com/steering-problem-on-tanker-caused-collision-in-new-orleans/",
-          "date": "2026-11-15"
-        },
-        {
-          "title": "Steering failure blamed for New Orleans tanker-cruise ship collision",
-          "publisher": "Splash247",
-          "url": "https://splash247.com/steering-failure-blamed-for-new-orleans-tanker-cruise-ship-collision/",
-          "date": "2026-11-16"
-        },
-        {
-          "title": "NTSB: Tanker That Hit New Orleans Riverboat Suffered a Steering Failure",
-          "publisher": "The Maritime Executive",
-          "url": "https://maritime-executive.com/article/ntsb-tanker-that-hit-new-orleans-riverboat-suffered-a-steering-failure",
-          "date": "2026-11-16"
-        }
-      ],
-      "verifiedFacts": [
-        "Asphalt/bitumen tanker Atlantic Asphalt struck American Cruise Lines' moored riverboat American Heritage on the Mississippi at New Orleans, near the Crescent City Connection, ~12:30 local on Fri 13 Nov 2026 (USCG via Interesting Engineering; gCaptain; ABC)",
-        "The riverboat overturned and was partly submerged (Interesting Engineering; gCaptain; Marine Log)",
-        "About 129 passengers aboard; all passengers and crew accounted for, SAR ended (Interesting Engineering; gCaptain; ABC)",
-        "32 people treated by LCMC Health (30 passengers, two officers who went into the water), non-critical (Interesting Engineering; Marine Insight-type summary in research feed)",
-        "USCG and New Orleans Fire Department (three-alarm, 23 units) responded (Interesting Engineering)",
-        "Port NOLA described the event as an allision; American Heritage had docked ~2 hours earlier for disembarkation at 1350 Port of New Orleans Place (WDSU)",
-        "NTSB leads the investigation with USCG under MOU; 16 investigators on site for ~7 days; tanker VDR recovered; preliminary report within 30 days, final 18-24 months; no cause determined (NTSB briefing 14 Nov via WDSU, Yahoo News)",
-        "American Heritage lies on its side in ~25 ft of water; salvage after conditions confirmed safe (NTSB via Yahoo News)",
-        "Port of New Orleans sued the tanker's owners for more than $1m; federal court (E.D. La.) authorised arrest of Atlantic Asphalt (Splash247; NBC News; Yahoo-linked coverage)",
-        "NTSB briefing 15 Nov (DeLeeuw, Barnum): preliminary VDR data shows a steering casualty with the rudder remaining to starboard; tanker veered to the east bank; casualty ~12:26, impact ~12:28 local (Fox, ABC, Reuters/gCaptain, MarEx, Splash247)",
-        "VDR (9+ h) captured whistle, VHF requests for assistance, anchor orders and emergency shiphandling orders; riverboat capsized ~22 min after impact (NTSB via Fox, ABC)",
-        "American Heritage ~140 passengers + 50 crew; Atlantic Asphalt 19 crew; all accounted for (NTSB/officials via Fox, ABC)",
-        "NTSB: 'steering casualty' does not establish root cause; tanker crew interviews from 16 Nov; preliminary report in ~30 days; last on-site briefing (Fox)"
-      ],
-      "unverifiedClaims": [
-        "Tanker lost power/control before impact (mayor per CNN; emergency source) - cause under investigation",
-        "Tanker flag Marshall Islands and 17,764 dwt, built 2017 (single trade-media summary)",
-        "Any pollution or river closure",
-        "Eight people still hospitalised (single linked report, 14 Nov)",
-        "Root cause of the steering casualty (mechanical/electrical/hydraulic/human) - under NTSB investigation"
-      ],
-      "conflicts": [
-        "Some outlets say 'sunk', others 'capsized/partly submerged'; use capsized",
-        "Some headlines say steering failure 'caused' the collision; NTSB says the term does not establish cause - card follows NTSB wording"
-      ],
-      "verificationStatus": "CORROBORATED",
-      "priorityScore": 82,
-      "scoreBreakdown": {
-        "recency": 20,
-        "safety": 19,
-        "operational": 12,
-        "regulatory": 5,
-        "human": 9,
-        "industry": 8,
-        "source": 9
-      },
-      "status": "queued",
-      "cardFile": "content/cards/queue/2026-11-16T0822-ntsb-atlantic-asphalt-rudder-stuck-starboard.json",
-      "published": false,
-      "notes": "Card queued for 08:22 UTC slot 14 Nov. No official USCG/NTSB cause yet; Commons photo of actual vessel not verifiable this run, so CC0 representative New Orleans riverboat photo used. Watch for NTSB launch, cause, salvage/river restrictions -> UPDATE card only if material. 15 Nov 07:20: UPDATE card (NTSB investigation, VDR recovered, port lawsuit and vessel arrest) queued for 08:22Z, score 66. Next update only for NTSB preliminary report/cause, salvage or river restrictions. 16 Nov 07:10: UPDATE card (NTSB: steering casualty, rudder to starboard ~2 min before impact) queued for 08:22Z, score 72. Next update only for NTSB preliminary report, root cause or salvage/river restrictions.",
-      "versions": [
-        {
-          "at": "2026-11-14T03:55:00Z",
-          "change": "created as candidate; no card (quota 0)"
-        },
-        {
-          "at": "2026-11-14T07:05:00Z",
-          "change": "incident card queued for 2026-11-14T08:22Z"
-        },
-        {
-          "at": "2026-11-15T07:20:00Z",
-          "change": "UPDATE card queued for 2026-11-15T08:22Z: NTSB probe, VDR recovered, Port NOLA lawsuit, tanker arrest"
-        },
-        {
-          "at": "2026-11-16T07:10:00Z",
-          "change": "UPDATE card queued for 2026-11-16T08:22Z: NTSB preliminary VDR finding of steering casualty"
-        }
-      ],
-      "updatedAt": "2026-11-16T07:10:00Z",
-      "updateScore": 72,
-      "updateScoreBreakdown": {
-        "recency": 18,
-        "safety": 16,
-        "operational": 12,
-        "regulatory": 4,
-        "human": 6,
-        "industry": 6,
-        "source": 10
-      }
-    },
-    "HM-2026-111402": {
-      "eventId": "HM-2026-111402",
-      "slug": "msc-poesia-uscg-detention-miami",
-      "type": "psc",
-      "title": "MSC Poesia Cleared After 11-Day USCG Hold",
-      "location": "MIAMI, USA",
-      "eventDate": "1-12 NOV 2026",
-      "sources": [
-        {
-          "title": "U.S. Coast Guard Detains MSC Cruise Ship in Miami",
-          "publisher": "gCaptain",
-          "url": "https://gcaptain.com/u-s-coast-guard-detains-msc-cruise-ship-in-miami/",
-          "date": "2026-11-03"
-        },
-        {
-          "title": "Coast Guard launches criminal investigation into MSC Poesia cruise ship over potential \"magic pipe\"",
-          "publisher": "CBS News",
-          "url": "https://www.cbsnews.com/news/coast-guard-msc-poesia-criminal-investigation-potential-magic-pipe/",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "Coast Guard Opens Criminal Probe Into MSC Poesia Over Alleged \"Magic Pipe\"",
-          "publisher": "Cruise Hive",
-          "url": "https://www.cruisehive.com/coast-guard-opens-criminal-probe-into-msc-poesia-over-alleged-magic-pipe/223581",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "Report: Coast Guard Investigates Possible \"Magic Pipe\" Case on MSC Poesia",
-          "publisher": "The Maritime Executive",
-          "url": "https://maritime-executive.com/article/report-coast-guard-investigates-possible-magic-pipe-case-on-msc-poesia",
-          "date": "2026-11-14"
-        }
-      ],
-      "verifiedFacts": [
-        "USCG Sector Miami detained Panama-flag cruise ship MSC Poesia at PortMiami on Sun 1 Nov 2026 during an expanded port state control examination (USCG statement via gCaptain)",
-        "USCG identified deficiencies with systems on board; specifics not published (CBS; Cruise Hive)",
-        "MSC called it a 'regulatory matter' and cancelled the 11-night Caribbean voyage; guests offered full refunds (MSC via NBC/gCaptain)",
-        "Ship cleared to depart / departed PortMiami Thu 12 Nov 2026 on a 10-night Eastern Caribbean cruise (CBS; Cruise Hive)",
-        "Ship: built 2008, 92,627 GT, Musica class, 294 m (gCaptain)"
-      ],
-      "unverifiedClaims": [
-        "USCG criminal investigation into possible 'magic pipe' illegal oil discharge via grey water system (one anonymous US official via CBS 13 Nov; echoed by Cruise Hive, Maritime Executive, Seatrade)",
-        "More than 2,000 people aboard during detention (unnamed source via CBS)"
-      ],
-      "conflicts": [],
-      "verificationStatus": "CORROBORATED",
-      "priorityScore": 65,
-      "scoreBreakdown": {
-        "recency": 13,
-        "safety": 8,
-        "operational": 10,
-        "regulatory": 14,
-        "human": 4,
-        "industry": 8,
-        "source": 8
-      },
-      "status": "queued",
-      "cardFile": "content/cards/queue/2026-11-14T1422-msc-poesia-uscg-detention-miami.json",
-      "published": false,
-      "notes": "Detention itself dates from 1 Nov; news hook is release on 12 Nov plus reported criminal probe (13-14 Nov). Probe kept as unconfirmed. Representative USCG public-domain image used: Wikimedia Commons file pages were unreachable this run so a free licence for a photo of MSC Poesia could not be checked. 15 Nov 15:50: Marine Insight (15 Nov) repeats criminal-probe report; still single anonymous-official sourcing, no USCG/DOJ statement. No UPDATE card.",
-      "versions": [
-        {
-          "at": "2026-11-14T13:20:00Z",
-          "change": "created; card queued for 14:22 UTC"
-        }
-      ],
-      "updatedAt": "2026-11-14T13:20:00Z"
-    },
-    "HM-2026-111403": {
-      "eventId": "HM-2026-111403",
-      "slug": "iran-claims-tankers-hit-mines-hormuz-nov-13-14",
-      "type": "security",
-      "title": "Iran Claims Tankers Hit Mines in Hormuz",
-      "location": "STRAIT OF HORMUZ",
-      "eventDate": "13-14 NOV 2026",
-      "sources": [
-        {
-          "title": "Oil Tanker On Fire After Hitting Mine In Hormuz",
-          "publisher": "gCaptain (Reuters)",
-          "url": "https://gcaptain.com/oil-tanker-on-fire-after-hitting-mine-in-hormuz/",
-          "date": "2026-11-14"
-        },
-        {
-          "title": "Iran says three tankers hit by mines in Hormuz on fire",
-          "publisher": "Middle East Eye",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-three-tankers-hit-mines-hormuz-fire",
-          "date": "2026-11-14"
-        },
-        {
-          "title": "Iran's navy says oil tanker on fire after hitting mine in Hormuz",
-          "publisher": "Al Arabiya",
-          "url": "https://english.alarabiya.net/News/middle-east/2026/11/14/iran-s-navy-says-oil-tanker-on-fire-after-hitting-mine-in-hormuz",
-          "date": "2026-11-14"
-        },
-        {
-          "title": "Iran Says Tanker Carrying LNG Hit Mine, Suffered Explosion in Hormuz",
-          "publisher": "gCaptain",
-          "url": "https://gcaptain.com/iran-says-tanker-carrying-lng-hit-mine-",
-          "date": "2026-11-13"
-        }
-      ],
-      "verifiedFacts": [
-        "Iranian state media carried statements by Iran's navy and IRGC navy on 14 Nov 2026 saying tankers struck naval mines in/near the Strait of Hormuz (Reuters via gCaptain; MEE; Al Arabiya)",
-        "UKMTO weekly summary (to 11 Nov): at least 7 tankers attacked around Hormuz in a week, threat level severe, traffic ~65% below pre-war (MEE 14 Nov)"
-      ],
-      "unverifiedClaims": [
-        "IRGC: two oil tankers (one a supertanker) exploded and caught fire after hitting a mine in the south of the strait while on an unauthorised route with AIS off",
-        "Iran navy: one tanker east of the strait caught fire after a mine strike",
-        "IRGC footage 13 Nov: LNG/gas carrier hit a mine",
-        "Vessel names, flags, crew status, casualties - none published"
-      ],
-      "conflicts": [
-        "Iranian navy and IRGC statements differ on number and location of vessels; Reuters could not verify; no UKMTO/JMIC/owner confirmation found"
-      ],
-      "verificationStatus": "UNCONFIRMED",
-      "priorityScore": 52,
-      "scoreBreakdown": {
-        "recency": 20,
-        "safety": 12,
-        "operational": 8,
-        "regulatory": 0,
-        "human": 2,
-        "industry": 6,
-        "source": 4
-      },
-      "status": "monitoring",
-      "published": false,
-      "notes": "Rejected for publication: incidents rest only on Iranian state statements, no vessel identified, no independent confirmation. Re-score if UKMTO/JMIC/owner confirms; then treat as new incident or UPDATE to HM-2026-111207 cluster. 14 Nov 21:50: desk run, quota 0; no UKMTO/JMIC/CENTCOM confirmation of the 13-14 Nov mine claims found. gCaptain \"U.S. rejects Iran's mine claim\" (El Gaia) dates from 14 Sep 2026, not this event; excluded as old. Still monitoring, not carded. 15 Nov 00:50: desk run, quota 0; searches still show no UKMTO/JMIC/owner confirmation of the 13-14 Nov mine claims. Monitoring. 15 Nov 07:20: desk run; still no UKMTO/JMIC/CENTCOM/owner confirmation of the 13-14 Nov mine claims found. Monitoring, not carded. 15 Nov 09:50: desk run, quota 0 (next slot 14:22 outside window); still no UKMTO/JMIC/CENTCOM/owner confirmation found. Monitoring, not carded. 15 Nov 12:50: desk run, quota 1 (14:22 slot); still no UKMTO/JMIC/CENTCOM/owner confirmation (latest JMIC advisory found is Update 113, 12 Nov). Monitoring, not carded. Slot left empty: no fresh candidate scored >=55 (CCC 12 OCCS item dates from Sep session; Oman grounding unnamed/undated; MSC Poesia 'magic pipe' single-source). 15 Nov 15:50: desk run, quota 0; Marine Insight re-reported the Iranian mine claim (15 Nov 14:48) but still no UKMTO/JMIC/owner confirmation or vessel identity found. Monitoring. 16 Nov 22:00: Hellenic/AP 16 Nov repeats Iran state TV claim of three tankers hitting mines; still no UKMTO/JMIC/owner confirmation or vessel names. Monitoring.",
-      "versions": [
-        {
-          "at": "2026-11-14T19:10:00Z",
-          "change": "created; not published (UNCONFIRMED, score 52)"
-        },
-        {
-          "at": "2026-11-15T19:05:00Z",
-          "change": "IRGC 15 Nov claims a supertanker sank after a mine strike; still no independent confirmation; possible link to UKMTO 205-26 tracked under HM-2026-111501"
-        },
-        {
-          "at": "2026-11-16T19:05:00Z",
-          "change": "re-checked: new IRGC claim of a 2m-barrel supertanker mine strike/sinking reported by media; still Iranian claims only, no vessel named or independent confirmation; remains UNCONFIRMED, not published"
-        }
-      ],
-      "updatedAt": "2026-11-16T19:05:00Z"
-    },
-    "HM-2026-111404": {
-      "eventId": "HM-2026-111404",
-      "slug": "uscg-safety-alert-air-draft-antenna",
-      "type": "safety",
-      "title": "USCG Warns: Verify Air Draft Before Bridges",
-      "location": "UNITED STATES",
-      "eventDate": "10 NOV 2026",
-      "sources": [
-        {
-          "title": "USCG Warns Shipowners to Verify Air Draft, Avoid Bridge Strike",
-          "publisher": "MarineLink",
-          "url": "https://www.marinelink.com/news/uscg-warns-shipowners-verify-air-draft-544274",
-          "date": "2026-11-10"
-        },
-        {
-          "title": "USCG issues safety alert on vessel air draft calculations following bridge contact",
-          "publisher": "Shipping Matters",
-          "url": "https://shippingmatters.ca/uscg-issues-safety-alert-on-vessel-air-draft-calculations-following-bridge-contact/",
-          "date": "2026-11-12"
-        }
-      ],
-      "verifiedFacts": [
-        "USCG Marine Safety Alert 17-26 issued 10 Nov 2026; developed by Sector Los Angeles-Long Beach, distributed by Office of Investigations and Casualty Analysis (MarineLink)",
-        "Deep-draft vessel struck a bridge although voyage planning showed sufficient clearance (MarineLink; Shipping Matters)",
-        "Outdated plans omitted an installed MF/HF tiltable antenna; pilot given understated air draft; antenna not lowered (MarineLink; Shipping Matters)",
-        "Recommendations: air-draft verification in SMS, current drawings, retire superseded plans, procedures for movable equipment, positive confirmation before overhead-clearance transits"
-      ],
-      "unverifiedClaims": [
-        "Vessel name, bridge and date of the underlying allision not published"
-      ],
-      "conflicts": [],
-      "verificationStatus": "CORROBORATED",
-      "priorityScore": 72,
-      "scoreBreakdown": {
-        "recency": 12,
-        "safety": 18,
-        "operational": 13,
-        "regulatory": 8,
-        "human": 5,
-        "industry": 6,
-        "source": 10
-      },
-      "status": "queued",
-      "cardFile": "content/cards/queue/2026-11-14T2022-uscg-safety-alert-air-draft-antenna.json",
-      "published": false,
-      "notes": "Related context: Delaware River bridge strike HM-2026-111301 (not the incident behind the alert). Wikimedia Commons file pages unreachable this run; reused previously verified public-domain US Navy bridge-transit photo, representative.",
-      "versions": [
-        {
-          "at": "2026-11-14T19:10:00Z",
-          "change": "created; safety card queued for 2026-11-14T20:22Z"
-        }
-      ],
-      "updatedAt": "2026-11-14T19:10:00Z"
-    },
-    "HM-2026-111501": {
-      "eventId": "HM-2026-111501",
-      "slug": "ukmto-tanker-attacked-before-hormuz",
-      "type": "security",
-      "title": "UKMTO: Tanker Attacked Before Entering Hormuz",
-      "location": "ARABIAN GULF / HORMUZ",
-      "eventDate": "15 NOV 2026",
-      "sources": [
-        {
-          "title": "Indian shipping authorities report attack on tanker in Arabian Gulf near Hormuz, crew safe: UKMTO",
-          "publisher": "IANS",
-          "url": "https://ianslive.in/indian-shipping-authorities-report-attack-on-tanker-in-arabian-gulf-near-hormuz-crew-safe-ukmto--20261115185702",
-          "date": "2026-11-15"
-        },
-        {
-          "title": "Indian shipping authorities report tanker attack east of Strait of Hormuz",
-          "publisher": "Arab Times",
-          "url": "https://www.arabtimesonline.com/news/indian-shipping-authorities-report-tanker-attack-east-of-strait-of-hormuz/",
-          "date": "2026-11-15"
-        },
-        {
-          "title": "Iran says supertanker carrying oil sinks in Hormuz Strait",
-          "publisher": "RTE (AFP)",
-          "url": "https://www.rte.ie/news/middle-east/2026/1115/1599293-iran-tanker-hormuz/",
-          "date": "2026-11-15"
-        },
-        {
-          "title": "Iran Reports Supertanker Carrying 2 Million Barrels of Oil Sinks After Mine Explosion in Gulf",
-          "publisher": "Gulf News (AFP)",
-          "url": "https://gulfnews.com/world/mena/iran-says-supertanker-with-2-million-barrels-of-oil-sank-in-gulf-1.500748289",
-          "date": "2026-11-15"
-        }
-      ],
-      "verifiedFacts": [
-        "UKMTO warning 205-26 (15 Nov 2026): tanker attacked while eastbound in the Arabian Gulf before entering the Strait of Hormuz, reported by Indian shipping authorities (IANS; Arab Times; AFP)",
-        "Crew accounted for and safe (UKMTO)",
-        "Damage and environmental impact unknown (UKMTO)"
-      ],
-      "unverifiedClaims": [
-        "IRGC (state TV): supertanker carrying >2 million bbl crude sank after hitting a mine and catching fire; one of two tankers on an 'unauthorised route' in southern strait",
-        "Vessel name, flag, exact position"
-      ],
-      "conflicts": [
-        "UKMTO: unclear whether the Indian-reported attack and the IRGC sinking claim are the same incident"
-      ],
-      "verificationStatus": "CORROBORATED",
-      "priorityScore": 70,
-      "scoreBreakdown": {
-        "recency": 20,
-        "safety": 15,
-        "operational": 12,
-        "regulatory": 2,
-        "human": 4,
-        "industry": 8,
-        "source": 9
-      },
-      "status": "queued",
-      "cardFile": "content/cards/queue/2026-11-15T2022-ukmto-tanker-attacked-before-hormuz.json",
-      "publishAtUtc": "2026-11-15T20:22:00Z",
-      "published": false,
-      "notes": "Related: HM-2026-111403 (Iranian mine claims 13-14 Nov, monitoring) and HM-2026-111207. Commons unreachable from desk; reused previously verified public-domain US Navy Persian Gulf tanker-escort photo, representative.",
-      "versions": [
-        {
-          "at": "2026-11-15T19:05:00Z",
-          "change": "created; security card queued for 2026-11-15T20:22Z"
-        }
-      ],
-      "updatedAt": "2026-11-15T19:05:00Z"
-    },
-    "HM-2026-111502": {
-      "eventId": "HM-2026-111502",
-      "slug": "drones-strike-three-ships-sulina-black-sea",
-      "type": "security",
-      "title": "Drones Strike Three Ships Near Sulina Canal",
-      "location": "BLACK SEA / ROMANIA",
-      "eventDate": "14 NOV 2026",
-      "sources": [
-        {
-          "title": "Three Ships Struck By Drones In Black Sea Near Romanian Shipping Canal",
-          "publisher": "gCaptain (Reuters)",
-          "url": "https://gcaptain.com/three-ships-struck-by-drones-in-black-sea-near-romanian-shipping-canal/",
-          "date": "2026-11-15"
-        },
-        {
-          "title": "Three commercial vessels struck by drones near Romania's Black Sea, PM says",
-          "publisher": "Euronews",
-          "url": "https://www.euronews.com/2026/11/15/three-commercial-vessels-struck-by-drones-near-romanias-black-sea-pm-says",
-          "date": "2026-11-15"
-        },
-        {
-          "title": "Romanian PM Condemns Drone Strikes on 3 Commercial Ships Near Danube Delta",
-          "publisher": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/90181",
-          "date": "2026-11-15"
-        },
-        {
-          "title": "Three More Ships Hit by Drone Strikes off Coast of Romania",
-          "publisher": "The Maritime Executive",
-          "url": "https://maritime-executive.com/article/three-more-ships-hit-by-drone-strikes-off-coast-of-romania",
-          "date": "2026-11-16"
-        }
-      ],
-      "verifiedFacts": [
-        "Drones struck three commercial ships near the Sulina canal late on Sat 14 Nov 2026; PM Luca Niculescu announced it 15 Nov; fighter jets scrambled twice (Reuters via gCaptain; Euronews; Kyiv Post)",
-        "Defence Minister Stefan Radu Oprea named Evia Petrol V (Greek-flag oil/chemical tanker), Marsol (St Kitts & Nevis bulk carrier), Ali Najafov (oil products tanker); Evia Petrol V and Marsol hit 4-5 nm SE of Sulina canal inside Romanian territorial waters (Reuters via gCaptain; Euronews)",
-        "No casualties; crews controlled fires on board (Oprea via Reuters, Euronews)",
-        "Separate: Palau-flag general cargo ship Larissa 1 hit late Fri 13 Nov in Romanian waters, crane damaged, no injuries; investigated by Romanian military, Naval Forces, Coast Guard, Interior Ministry (Reuters/Digi24 via gCaptain; Kyiv Post)",
-        "Russia denies targeting Ukraine's neighbours; Romania did not name the launcher (Reuters; Euronews)"
-      ],
-      "unverifiedClaims": [
-        "Attribution of the drones",
-        "Ali Najafov flag (St Kitts & Nevis per Reuters, not stated by Euronews)",
-        "Extent of damage to each ship"
-      ],
-      "conflicts": [
-        "Several similar Black Sea drone incidents in Oct 2026; must not be conflated with this one"
-      ],
-      "verificationStatus": "CORROBORATED",
-      "priorityScore": 66,
-      "scoreBreakdown": {
-        "recency": 13,
-        "safety": 16,
-        "operational": 13,
-        "regulatory": 2,
-        "human": 6,
-        "industry": 7,
-        "source": 9
-      },
-      "status": "queued",
-      "published": false,
-      "notes": "Quota 0 at 21:50Z run (no slot before 00:48Z); below breaking threshold 90. Candidate for 16 Nov 08:22Z slot once ship details/casualties confirmed by a second source. 16 Nov 07:10: corroborated (Reuters, Euronews, Kyiv Post, MarEx); event date corrected to 14 Nov. Not carded this run: no free-licence photo could be verified (Wikimedia Commons unreachable from this run) and the single 08:22Z slot went to the NTSB update. Candidate for 14:22Z if a verified photo is found. 16 Nov 13:10: facts re-checked against Reuters via gCaptain; carded for 14:22Z slot (recency reduced to 13, event 14 Nov). Photo: previously verified public-domain U.S. Navy tanker photo on Commons, marked representative (Commons not reachable this run to verify a Black Sea image).",
-      "versions": [
-        {
-          "at": "2026-11-15T21:55:00Z",
-          "change": "created; monitoring"
-        },
-        {
-          "at": "2026-11-16T07:10:00Z",
-          "change": "facts corroborated, ship names added, eventDate corrected 15->14 Nov; still monitoring (no verified photo)"
-        },
-        {
-          "at": "2026-11-16T13:10:00Z",
-          "change": "queued card drones-strike-three-ships-sulina for 2026-11-16T14:22Z; score 66"
-        }
-      ],
-      "updatedAt": "2026-11-16T13:10:00Z",
-      "cardId": "drones-strike-three-ships-sulina"
-    },
-    "HM-2026-111601": {
-      "eventId": "HM-2026-111601",
-      "slug": "eu-irini-boards-false-flag-tanker-midag",
-      "type": "regulation",
-      "title": "EU Navy Exposes False Flag on Tanker Midag",
-      "location": "MEDITERRANEAN SEA",
-      "eventDate": "13 NOV 2026",
-      "sources": [
-        {
-          "title": "EU forces board suspected Russian shadow fleet tanker in Mediterranean, Kallas says",
-          "publisher": "The Kyiv Independent",
-          "url": "https://kyivindependent.com/eu-forces-board-suspected-russian-shadow-fleet-tanker-in-mediterranean-kallas-says/",
-          "date": "2026-11-15"
-        },
-        {
-          "title": "EU Forces Board Russian Shadow Fleet Tanker MV MIDAG Sailing Under False Flag",
-          "publisher": "Militarnyi",
-          "url": "https://militarnyi.com/en/news/eu-forces-board-russian-shadow-fleet-tanker-mv-midag-sailing-under-false-flag/",
-          "date": "2026-11-15"
-        },
-        {
-          "title": "Kallas: EU forces from Operation EUNAVFOR MED IRINI boarded a suspected Russian shadow fleet tanker",
-          "publisher": "CGTN",
-          "url": "https://news.cgtn.com/news/2026-11-15/news-1S5P68BEnaE/p.html",
-          "date": "2026-11-15"
-        },
-        {
-          "title": "EU Forces Board Oil Tanker Suspected Of Sailing Under False Flag In Mediterranean Sea",
-          "publisher": "Marine Insight",
-          "url": "https://www.marineinsight.com/eu-forces-board-oil-tanker-suspected-of-sailing-under-false-flag-in-mediterranean-sea/",
-          "date": "2026-11-16"
-        }
-      ],
-      "verifiedFacts": [
-        "EUNAVFOR MED IRINI personnel boarded the tanker MIDAG in the Mediterranean on 13 Nov 2026 (Kallas statement via Kyiv Independent, Militarnyi, CGTN)",
-        "Boarding conducted under UNCLOS Article 110; confirmed the vessel was sailing under a false flag (Kallas statement)",
-        "Kallas announced it 15 Nov; EU foreign ministers due 16 Nov to approve new Russia sanctions listings incl. shadow fleet supporters (Kyiv Independent, CGTN)"
-      ],
-      "unverifiedClaims": [
-        "Claimed flag Zimbabwe (MarineTraffic/AIS as cited by Militarnyi and Kyiv Independent)",
-        "IMO 9266841 and 241 m length (MarineTraffic data cited by outlets)",
-        "Any detention, diversion or further action - not reported",
-        "Adoption of 16 Nov sanctions listings - not yet confirmed"
-      ],
-      "conflicts": [],
-      "verificationStatus": "CORROBORATED",
-      "priorityScore": 61,
-      "scoreBreakdown": {
-        "recency": 14,
-        "safety": 5,
-        "operational": 10,
-        "regulatory": 13,
-        "human": 2,
-        "industry": 8,
-        "source": 9
-      },
-      "status": "queued",
-      "published": false,
-      "notes": "Event 13 Nov, announced 15 Nov, MarEx/Marine Insight 16 Nov. Carded for 20:22Z slot. Photo: previously verified public-domain USCG boarding photo, representative (Commons unreachable this run).",
-      "versions": [
-        {
-          "at": "2026-11-16T19:05:00Z",
-          "change": "created; queued card eu-irini-boards-false-flag-tanker-midag for 2026-11-16T20:22Z; score 61"
-        }
-      ],
-      "updatedAt": "2026-11-16T19:05:00Z",
-      "cardId": "eu-irini-boards-false-flag-tanker-midag"
-    },
-    "HM-2026-111602": {
-      "eventId": "HM-2026-111602",
-      "slug": "betul-8-capsizes-off-bulgaria-sea-drones",
-      "type": "incident",
-      "title": "Betul 8 Capsizes Off Bulgaria, 12 Rescued",
-      "location": "BLACK SEA, BULGARIA",
-      "eventDate": "16 NOV 2026",
-      "sources": [
-        {
-          "title": "All 12 Crew Members Rescued After Cargo Ship Capsizes in Bulgarian Black Sea Waters",
-          "publisher": "BTA (Bulgarian state news agency)",
-          "url": "https://www.bta.bg/en/news/bulgaria/1247572-all-12-crew-members-rescued-after-cargo-ship-capsizes-in-bulgarian-black-sea-wat",
-          "date": "2026-11-16"
-        },
-        {
-          "title": "12 crew members rescued after cargo ship capsizes off Bulgaria following suspected drone strike",
-          "publisher": "Euronews",
-          "url": "https://www.euronews.com/2026/11/16/12-crew-members-rescued-after-cargo-ship-capsizes-off-bulgaria-following-suspected-drone-s",
-          "date": "2026-11-16"
-        },
-        {
-          "title": "Cargo ship capsizes off Bulgaria's Black Sea coast",
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/16/cargo-ship-capsizes-off-bulgarias-black-sea-coast",
-          "date": "2026-11-16"
-        },
-        {
-          "title": "Bulgaria Rescues 12 Crew as Attacked Cargo Ship Capsizes",
-          "publisher": "The Maritime Executive",
-          "url": "https://maritime-executive.com/article/bulgaria-rescues-12-crew-as-attacked-cargo-ship-capsizes",
-          "date": "2026-11-16"
-        },
-        {
-          "title": "Cargo Ship Capsizes Off Bulgaria After Reported Sea Drone Attack",
-          "publisher": "gCaptain",
-          "url": "https://gcaptain.com/cargo-ship-capsizes-off-bulgaria-after-reported-sea-drone-attack/",
-          "date": "2026-11-16"
-        }
-      ],
-      "verifiedFacts": [
-        "Somali-flagged cargo ship Betul 8, Tulcea (Romania) to Egypt with bulk wheat, capsized in Bulgaria's EEZ on 16 Nov 2026 (Bulgarian Ministry of Transport via BTA; Euronews)",
-        "Distress call shortly after 09:00 local; all 12 crew winched from two life rafts by Bulgarian Air Force Cougar helicopters and flown to Chaika naval air base, Varna; one minor head cut (BTA)",
-        "MRCC Varna coordinated; four MCM Black Sea task group vessels (2 BG, 1 RO, 1 TR) deployed; naval vessel sampling water for pollution and collecting any drone debris (BTA; Euronews)",
-        "Vessel IMO 8817198 (MaritimeOptima / Magicport vessel registers)"
-      ],
-      "unverifiedClaims": [
-        "Crew say two sea drones struck the ship; authorities say cause to be determined after questioning crew",
-        "Attribution to Russia suspected by media, not confirmed"
-      ],
-      "conflicts": [
-        "Cargo quantity: BTA text says about three tonnes, Euronews almost 3,000 tonnes - do not state quantity",
-        "Position: ~40 nm SE of Cape Kaliakra vs ~60 nm E of Cape Galata (BTA gives both)"
-      ],
-      "verificationStatus": "CORROBORATED",
-      "priorityScore": 81,
-      "scoreBreakdown": {
-        "recency": 20,
-        "safety": 18,
-        "operational": 13,
-        "regulatory": 4,
-        "human": 8,
-        "industry": 9,
-        "source": 9
-      },
-      "status": "queued",
-      "published": false,
-      "last_updated": "2026-11-17T06:55Z",
-      "notes": "16 Nov 22:00 desk run: quota 0 (next slot 17 Nov 08:22 UTC). Score 81 < breakingMinScore 90 (no fatalities, cause unconfirmed), so no breaking card. Eligible incident card for next slot if no fresher higher-priority event; cause must be framed as crew-reported sea drones. Separate from HM-2026-111502 (Sulina drones).",
-      "cardFile": "content/cards/queue/2026-11-17T0822-betul-8-capsizes-off-bulgaria-12-rescued.json",
-      "publishAtUtc": "2026-11-17T08:22:00Z",
-      "versions": [
-        {
-          "at": "2026-11-17T06:55:00Z",
-          "change": "incident card queued for 2026-11-17T08:22Z (picked over HM-2026-111701, 76)"
-        }
-      ]
-    },
-    "HM-2026-111701": {
-      "eventId": "HM-2026-111701",
-      "slug": "ukmto-two-tankers-attacked-hormuz-16-nov",
-      "type": "incident",
-      "title": "Two Tankers Hit Near Hormuz, One Disabled",
-      "location": "STRAIT OF HORMUZ",
-      "eventDate": "16 NOV 2026",
-      "sources": [
-        {
-          "title": "UKMTO Reports Two Tanker Attacks in Strait of Hormuz",
-          "publisher": "gCaptain",
-          "url": "https://gcaptain.com/ukmto-reports-two-tanker-attacks-in-strait-of-hormuz/",
-          "date": "2026-11-16"
-        },
-        {
-          "title": "Two Tankers Hit Near Strait of Hormuz, One Disabled",
-          "publisher": "The Maritime Executive",
-          "url": "https://maritime-executive.com/article/two-tankers-hit-near-strait-of-hormuz-one-disabled",
-          "date": "2026-11-16"
-        },
-        {
-          "title": "Two attacks on tankers reported near Strait of Hormuz - UK Maritime Trade Operations",
-          "publisher": "Ukrainian News",
-          "url": "https://ukranews.com/en/news/1166206-two-attacks-on-tankers-reported-near-strait-of-hormuz-uk-maritime-trade-operations",
-          "date": "2026-11-16"
-        }
-      ],
-      "verifiedFacts": [
-        "UKMTO issued two separate warnings on 16 Nov 2026 of tankers attacked in/near the Strait of Hormuz (gCaptain; MarEx; Ukrainian News citing UKMTO)",
-        "Both incidents reported engine-room fires; one vessel left disabled (UKMTO via gCaptain; MarEx headline)"
-      ],
-      "unverifiedClaims": [
-        "Vessel names, flags, weapon type and casualties not confirmed at 03:50 UTC 17 Nov",
-        "MarEx reports one tanker was on Iran's 'non-compliance' list - single source"
-      ],
-      "conflicts": [],
-      "verificationStatus": "CORROBORATED",
-      "priorityScore": 76,
-      "scoreBreakdown": {
-        "recency": 19,
-        "safety": 17,
-        "operational": 13,
-        "regulatory": 4,
-        "human": 6,
-        "industry": 9,
-        "source": 8
-      },
-      "status": "candidate",
-      "published": false,
-      "last_updated": "2026-11-17T06:55Z",
-      "notes": "17 Nov 03:50 desk run: quota 0 (next slot 08:22 UTC). Score 76 < 90, no breaking card. Distinct from HM-2026-111403 (Iran mine claims) and HM-2026-111501 (15 Nov). Next run: compare with HM-2026-111602 (Betul 8, 81) for the 08:22 slot; confirm vessel names via UKMTO/JMIC before writing; avoid back-to-back Hormuz cards. 17 Nov 06:55 desk run: 08:22 slot went to Betul 8 (81); Hormuz remains candidate for 14:22 if vessel names confirmed."
+    {
+     "title": "IMO Calls for All Parties in Hormuz Crisis to Respect Seafarer Safety",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/imo-calls-for-all-parties-in-hormuz-crisis-to-respect-seafarer-safety",
+     "date": "2026-11-12"
     }
+   ],
+   "verifiedFacts": [
+    "IMO SG statement 11 Nov 2026 urging flag, port and coastal states to enforce rules",
+    "133 confirmed incidents involving merchant vessels as of 10 Nov",
+    "At least 25 seafarers killed since 28 Feb",
+    "Cited substandard ships, concealed IMO numbers, fraudulent registration and false flags"
+   ],
+   "unverifiedClaims": [
+    "Attribution of individual attacks"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 80,
+   "cardFile": "content/cards/queue/2026-11-12T2122-imo-hormuz-enforcement-call.json",
+   "publishAtUtc": "2026-11-12T21:22:00Z",
+   "published": false,
+   "updatedAt": "2026-11-12T20:55:00Z"
+  },
+  "HM-2026-111202": {
+   "eventId": "HM-2026-111202",
+   "slug": "maersk-cincinnati-yantian-crane-strike",
+   "type": "incident",
+   "title": "Maersk Boxship Topples Crane at Yantian",
+   "location": "YANTIAN, SHENZHEN",
+   "eventDate": "9 NOV 2026",
+   "sources": [
+    {
+     "title": "Crane overturned",
+     "publisher": "Vertikal.net",
+     "url": "https://vertikal.net/en/news/story/49651/crane-overturned",
+     "date": "2026-11-11"
+    },
+    {
+     "title": "Containership Maersk Cincinnati Knocks Down Crane While Berthing at Yantian",
+     "publisher": "DataPortuaria",
+     "url": "https://dataportuaria.com/en/destacadas/containership-maersk-cincinnati-knocks-down-crane-while-berthing-at-yantian-5fb510",
+     "date": "2026-11-10"
+    },
+    {
+     "title": "15,516 TEU Container Ship Hits And Topples Ship-To-Shore Crane At Yantian Port In China",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/15516-teu-container-ship-hits-and-topples-ship-to-shore-crane-at-yantian-port-in-china/",
+     "date": "2026-11-12"
+    }
+   ],
+   "verifiedFacts": [
+    "Maersk Cincinnati, 15,516 TEU, Singapore flag, built 2024",
+    "Struck STS crane while berthing at Yantian on 9 Nov 2026",
+    "Crane toppled onto stacked containers",
+    "No injuries reported",
+    "Yantian District Emergency Management Bureau investigating"
+   ],
+   "unverifiedClaims": [
+    "Wind gusts as cause (reported, not confirmed)",
+    "Extent of port disruption"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 78,
+   "cardFile": "content/cards/queue/2026-11-12T2222-maersk-cincinnati-yantian-crane-strike.json",
+   "publishAtUtc": "2026-11-12T22:22:00Z",
+   "published": false,
+   "updatedAt": "2026-11-12T20:55:00Z"
+  },
+  "HM-2026-111203": {
+   "eventId": "HM-2026-111203",
+   "slug": "singapore-strait-three-robberies-november",
+   "type": "security",
+   "title": "Three Robberies Hit Singapore Strait",
+   "location": "SINGAPORE STRAIT",
+   "eventDate": "10 NOV 2026",
+   "sources": [
+    {
+     "title": "ReCAAP warns of further Singapore Strait robberies after three November boardings",
+     "publisher": "Baird Maritime",
+     "url": "https://www.bairdmaritime.com/security/incidents/piracy/singapore-strait-robberies-prompt-alert",
+     "date": "2026-11-12"
+    },
+    {
+     "title": "One Of The World's Busiest Shipping Lanes Sees Three Robberies In Eight Days",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/one-of-the-worlds-busiest-shipping-lanes-sees-three-robberies-in-eight-days/",
+     "date": "2026-11-12"
+    },
+    {
+     "title": "Two incidents of armed robbery against ships in Asia Nov 3-9: ReCAAP",
+     "publisher": "Shipping Telegraph",
+     "url": "https://shippingtelegraph.com/piracy-news/two-incidents-of-armed-robbery-against-ships-in-asia-nov-3-9-recaap/"
+    }
+   ],
+   "verifiedFacts": [
+    "Star Calypso boarded 2 Nov 21:25, engine spares stolen, crew member tied up with minor injury",
+    "APJ Priti 2 boarded 4 Nov 23:35, nothing stolen",
+    "Tanker boarded 10 Nov 02:40, engine spares stolen",
+    "All in eastbound lane of Singapore Strait TSS"
+   ],
+   "unverifiedClaims": [
+    "Name and flag of the tanker boarded on 10 Nov"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 74,
+   "cardFile": "content/cards/queue/2026-11-12T2322-singapore-strait-three-robberies-november.json",
+   "publishAtUtc": "2026-11-12T23:22:00Z",
+   "published": false,
+   "updatedAt": "2026-11-12T20:55:00Z"
+  },
+  "HM-2026-111204": {
+   "eventId": "HM-2026-111204",
+   "slug": "panama-canal-50-foot-draft-34-slots",
+   "type": "navigation",
+   "title": "Panama Canal Restores 50-Foot Draft",
+   "location": "PANAMA CANAL",
+   "eventDate": "9 NOV 2026",
+   "sources": [
+    {
+     "title": "Panama Canal Raises Daily Transit Capacity as Water Conditions Improve",
+     "publisher": "gCaptain",
+     "url": "https://gcaptain.com/panama-canal-raises-daily-transit-capacity-as-water-conditions-improve/",
+     "date": "2026-11-11"
+    },
+    {
+     "title": "Panama Canal Raises Daily Transits To 34 And Restores 50-Foot Neopanamax Draft As Water Levels Recover",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/panama-canal-raises-daily-transits-to-34-and-restores-50-foot-neopanamax-draft-as-water-levels-recover/",
+     "date": "2026-11-12"
+    },
+    {
+     "title": "Panama Canal announces increase in draft and daily transit (October 2026 step)",
+     "publisher": "Panama Canal Authority",
+     "url": "https://pancanal.com/en/panama-canal-announces-increase-in-draft-and-daily-transit/",
+     "date": "2026-09-28"
+    }
+   ],
+   "verifiedFacts": [
+    "Advisory issued 9 Nov 2026",
+    "Neopanamax max draft 15.24 m (50 ft) effective immediately",
+    "Daily slots 33 to 34 (24 Panamax, 10 Neopanamax)",
+    "Previous step: 49 ft in October 2026"
+   ],
+   "unverifiedClaims": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 70,
+   "cardFile": "content/cards/queue/2026-11-13T0022-panama-canal-50-foot-draft-34-slots.json",
+   "publishAtUtc": "2026-11-13T00:22:00Z",
+   "published": false,
+   "updatedAt": "2026-11-12T20:55:00Z"
+  },
+  "HM-2026-111205": {
+   "eventId": "HM-2026-111205",
+   "slug": "maersk-it-security-incident-legacy-system",
+   "type": "technology",
+   "title": "Maersk Confirms IT Security Incident",
+   "location": "COPENHAGEN",
+   "eventDate": "11 NOV 2026",
+   "sources": [
+    {
+     "title": "IT security incident",
+     "publisher": "A.P. Moller - Maersk",
+     "url": "https://www.maersk.com/news/articles/2026/11/11/it-security-incident",
+     "date": "2026-11-11"
+    },
+    {
+     "title": "Shipping giant Maersk probes IT security incident, data theft",
+     "publisher": "The Register",
+     "url": "https://www.theregister.com/security/2026/11/11/shipping-giant-maersk-probes-it-security-incident-data-theft/5309096",
+     "date": "2026-11-11"
+    },
+    {
+     "title": "Maersk investigates data breach involving legacy IT system",
+     "publisher": "Smart Maritime Network",
+     "url": "https://smartmaritimenetwork.com/2026/11/12/maersk-investigates-data-breach-involving-legacy-it-system",
+     "date": "2026-11-12"
+    }
+   ],
+   "verifiedFacts": [
+    "Maersk statement 11 Nov 2026",
+    "Unauthorised access and data extraction from one local legacy system from a previous acquisition",
+    "No expected disruption to customer operations",
+    "Investigation ongoing"
+   ],
+   "unverifiedClaims": [
+    "Hacker group's claims about volume and type of stolen data",
+    "Ransom demand reports"
+   ],
+   "verificationStatus": "VERIFIED",
+   "priorityScore": 66,
+   "cardFile": "content/cards/queue/2026-11-13T0122-maersk-it-security-incident-legacy-system.json",
+   "publishAtUtc": "2026-11-13T01:22:00Z",
+   "published": false,
+   "updatedAt": "2026-11-12T20:55:00Z"
+  },
+  "HM-2026-111206": {
+   "eventId": "HM-2026-111206",
+   "slug": "amsa-bans-wooyang-venus-rest-hours",
+   "type": "psc",
+   "title": "AMSA Bans Bulker Over False Rest Hours",
+   "location": "NEWCASTLE, AUSTRALIA",
+   "eventDate": "3 NOV 2026",
+   "sources": [
+    {
+     "title": "Australia Bans Bulk Carrier Over Repeated Falsification of Crew Rest Records",
+     "publisher": "gCaptain",
+     "url": "https://gcaptain.com/australia-bans-bulk-carrier-over-repeated-falsification-of-crew-rest-records/",
+     "date": "2026-11-03"
+    },
+    {
+     "title": "AMSA bans vessel over repeatedly falsifying seafarer hours of work and rest records",
+     "publisher": "Marine Business News",
+     "url": "https://www.marinebusinessnews.com.au/2026/11/amsa-bans-vessel-over-repeatedly-falsifying-seafarer-hours-of-work-and-rest-records/",
+     "date": "2026-11-09"
+    },
+    {
+     "title": "AMSA bans bulk carrier over repeated falsification of seafarer work and rest records",
+     "publisher": "SAFETY4SEA",
+     "url": "https://safety4sea.com/amsa-bans-bulk-carrier-over-repeated-falsification-of-seafarer-work-and-rest-records/"
+    }
+   ],
+   "verifiedFacts": [
+    "Wooyang Venus, Marshall Islands flag, bulk carrier",
+    "PSC inspection Newcastle 29 Oct 2026 after MLC complaint",
+    "Falsified work and rest records",
+    "90-day ban under section 246 Navigation Act 2012",
+    "Third detention for hours records (Dec 2023, Aug 2026)"
+   ],
+   "unverifiedClaims": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 62,
+   "cardFile": "content/cards/queue/2026-11-13T0222-amsa-bans-wooyang-venus-rest-hours.json",
+   "publishAtUtc": "2026-11-13T02:22:00Z",
+   "published": false,
+   "updatedAt": "2026-11-12T20:55:00Z"
+  },
+  "HM-2026-111207": {
+   "eventId": "HM-2026-111207",
+   "slug": "hormuz-tanker-projectile-strikes-nov-10-11",
+   "type": "incident",
+   "title": "Projectiles Hit Tankers Around Hormuz",
+   "location": "STRAIT OF HORMUZ",
+   "eventDate": "10-11 NOV 2026",
+   "sources": [
+    {
+     "title": "Tanker Ablaze Off UAE as More Attacks Rattle Gulf Shipping",
+     "publisher": "gCaptain",
+     "url": "https://gcaptain.com/tanker-ablaze-off-uae-as-more-attacks-rattle-gulf-shipping/",
+     "date": "2026-11-12"
+    },
+    {
+     "title": "Three Tankers Attacked in Two Days in Strait of Hormuz Crisis",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/three-tankers-attacked-in-two-days-in-strait-of-hormuz-crisis",
+     "date": "2026-11-12"
+    },
+    {
+     "title": "All Crew Safe After Tanker Struck off UAE Coast",
+     "publisher": "MarineLink",
+     "url": "https://www.marinelink.com/news/crew-safe-tanker-struck-off-uae-coast-544332",
+     "date": "2026-11-12"
+    },
+    {
+     "title": "Sinokor-linked VLCCs attacked: four injured in first attack, second sees tanker evacuated off UAE",
+     "publisher": "Riviera Maritime Media",
+     "url": "https://www.rivieramm.com/news-content-hub/sinokor-linked-vlccs-attacked-four-injured-in-first-attack-second-sees-tanker-evacuated-off-uae-90563",
+     "date": "2026-11-12"
+    },
+    {
+     "title": "All 19 Indian Seafarers Safe After Oil Tanker Hit By Projectile Off UAE Port",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/all-19-indian-seafarers-safe-after-oil-tanker-hit-by-projectile-off-uae-port/",
+     "date": "2026-11-13"
+    }
+   ],
+   "verifiedFacts": [
+    "Dominica Prosperity, Liberia-flag crude tanker, struck in engine room by unidentified projectile ~1800 UTC 11 Nov 2026, ~14 nm NW of Ras Al Khaimah (UKMTO)",
+    "All 22 crew (19 Indian) evacuated by UAE Coast Guard, no injuries (UAE CG / India shipping minister)",
+    "Fire; firefighting ongoing when UKMTO warning issued 12 Nov",
+    "NCC Fajr struck ~0200 UTC 11 Nov north of Khasab, Oman; crew safe (JMIC 12 Nov advisory, Omani authorities)",
+    "Fujairah Energy struck 10 Nov eastbound in Arabian Gulf; crew injured and taken ashore (JMIC)",
+    "Unidentified tanker struck 10 Nov ~19 nm NE of Lima, Oman; crew safe, no pollution reported (JMIC)",
+    "JMIC counts 181 maritime security incidents since 1 March",
+    "Dominica Prosperity: 297,274 dwt, operator Sinokor, manager Anglo-Eastern (Equasis via Riviera); Ambrey: hit on stern, no injuries or pollution reported"
+   ],
+   "unverifiedClaims": [
+    "Attribution of the individual strikes (JMIC has not identified perpetrators)",
+    "Operator of Dominica Prosperity (Sinokor per MARISKS via Reuters)",
+    "Pollution / extent of damage on Dominica Prosperity",
+    "IRGC navy claim (13 Nov) that an LNG tanker struck a naval mine and exploded in Hormuz"
+   ],
+   "conflicts": [
+    "Fujairah Energy injured count: '4 injured' (MarEx citing India) vs 'multiple' (JMIC)"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 75,
+   "scoreBreakdown": {
+    "recency": 14,
+    "safety": 18,
+    "operational": 14,
+    "regulatory": 4,
+    "human": 7,
+    "industry": 9,
+    "source": 9
+   },
+   "status": "queued",
+   "cardFile": "content/cards/queue/2026-11-13T2022-hormuz-four-tankers-struck-projectiles.json",
+   "published": false,
+   "notes": "Not breaking (<90, no fatalities). Candidate for the 13 Nov 08:22 slot if a free-licence photo is found and an update (damage/pollution) emerges; related to published HM-2026-111201. 13 Nov 07:20: no materially new verified information found this run; not carded (bridge-strike incident chosen for 08:22 as fresher). 13 Nov 13:10: IRGC claim of an LNG tanker mine explosion in Hormuz (Reuters via Hellenic Shipping News) is unverified, single-party claim; not carded. 13 Nov 19:05: carded for 20:22 slot (score 75, recency reduced to 14 as events are 2-3 days old); IRGC LNG mine claim still unconfirmed by UKMTO/JMIC (gCaptain/Reuters 13 Nov: no vessel details) and excluded.",
+   "updatedAt": "2026-11-13T19:05:00Z",
+   "versions": [
+    {
+     "version": 1,
+     "type": "security",
+     "cardFile": "content/cards/queue/2026-11-13T2022-hormuz-four-tankers-struck-projectiles.json",
+     "publishAtUtc": "2026-11-13T20:22:00Z",
+     "createdAt": "2026-11-13T19:05:00Z"
+    }
+   ]
+  },
+  "HM-2026-111301": {
+   "eventId": "HM-2026-111301",
+   "slug": "strategic-alliance-tacony-palmyra-bridge-strike",
+   "type": "incident",
+   "title": "Bulk Carrier Strikes Delaware River Bridge",
+   "location": "PHILADELPHIA, USA",
+   "eventDate": "12 NOV 2026",
+   "sources": [
+    {
+     "title": "Cargo ship strikes bridge between New Jersey and Philadelphia, causing traffic backup",
+     "publisher": "Associated Press (via WKYT)",
+     "url": "https://www.wkyt.com/2026/11/13/cargo-ship-strikes-bridge-between-new-jersey-philadelphia-causing-traffic-backup/",
+     "date": "2026-11-13"
+    },
+    {
+     "title": "Singapore-flagged cargo ship strikes US bridge",
+     "publisher": "Splash247",
+     "url": "https://splash247.com/singapore-flagged-cargo-ship-strikes-us-bridge/",
+     "date": "2026-11-13"
+    }
+   ],
+   "verifiedFacts": [
+    "Strategic Alliance (Singapore flag, 180 m / 591 ft, built 2013, handysize bulk carrier) struck the Tacony-Palmyra Bridge ~13:15 local 12 Nov 2026 (USCG via AP; Splash247)",
+    "Drawbridge was open for ship passage at the time (AP)",
+    "No injuries reported (AP)",
+    "Ship moored at Kinder Morgan facility, Bristol PA; USCG inspection team on site (USCG via AP)",
+    "Bridge reopened Thursday evening with a lane closure (Burlington County Bridge Commission Police via AP)"
+   ],
+   "unverifiedClaims": [
+    "Extent of bridge damage (state Rep. Neilson said span was 'unable to close')",
+    "Cause of the allision"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 69,
+   "scoreBreakdown": {
+    "recency": 20,
+    "safety": 13,
+    "operational": 12,
+    "regulatory": 5,
+    "human": 3,
+    "industry": 7,
+    "source": 9
+   },
+   "status": "queued",
+   "cardFile": "content/cards/queue/2026-11-13T0822-strategic-alliance-tacony-palmyra-bridge-strike.json",
+   "published": false,
+   "notes": "Queued for 13 Nov 08:22 slot. Representative PD photo (US Navy 1944, cargo ship under bridge); the Commons photo of a bulk carrier at this bridge (File:Bufflehead-Tacony-MT.jpg) was not used because its licence could not be checked this run. UPDATE card only if NTSB/USCG findings or significant damage details emerge.",
+   "versions": [
+    {
+     "at": "2026-11-13T07:20:00Z",
+     "change": "created; card queued"
+    }
+   ],
+   "updatedAt": "2026-11-13T07:20:00Z"
+  },
+  "HM-2026-111302": {
+   "eventId": "HM-2026-111302",
+   "slug": "jiangsu-steel-cargo-ship-sinks-14-rescued",
+   "type": "incident",
+   "title": "14 Crew Rescued as Cargo Ship Sinks",
+   "location": "OFF JIANGSU, CHINA",
+   "eventDate": "9 NOV 2026",
+   "sources": [
+    {
+     "title": "14 rescued after cargo ship sinks off east China coast",
+     "publisher": "Bastille Post",
+     "url": "https://www.bastillepost.com/global/article/6345138-14-rescued-after-cargo-ship-sinks-off-east-china-coast",
+     "date": "2026-11-10"
+    },
+    {
+     "title": "14 Seafarers Rescued After Chinese Bulk Carrier Sinks In Yellow Sea",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/14-seafarers-rescued-after-chinese-bulk-carrier-sinks-in-yellow-sea/",
+     "date": "2026-11-13"
+    }
+   ],
+   "verifiedFacts": [
+    "Steel-laden Chinese cargo ship sank ~20 nm NE of Binhai Port, Yancheng, Jiangsu, morning of Mon 9 Nov 2026 (Bastille Post citing Donghai Rescue Bureau; Marine Insight)",
+    "High winds and heavy waves flooded two starboard compartments; severe list, distress signal, then sinking during a severe cold wave (Bastille Post)",
+    "Eight crew went into the water (Bastille Post)",
+    "Donghai Rescue Bureau sent a rescue vessel and two helicopters; gale-force winds, 4 m waves (Bastille Post)",
+    "All 14 crew rescued (Bastille Post; Marine Insight)"
+   ],
+   "unverifiedClaims": [
+    "Vessel name and ship type (Marine Insight: Chinese-flagged bulk carrier; Bastille Post: cargo ship)",
+    "Any pollution"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 58,
+   "scoreBreakdown": {
+    "recency": 12,
+    "safety": 17,
+    "operational": 7,
+    "regulatory": 3,
+    "human": 8,
+    "industry": 4,
+    "source": 7
+   },
+   "status": "queued",
+   "cardFile": "content/cards/queue/2026-11-13T1422-jiangsu-steel-cargo-ship-sinks-14-rescued.json",
+   "published": false,
+   "notes": "Queued for 13 Nov 14:22 slot. Representative PD USCG rescue photo (Commons pages could not be opened this run; licence follows from USCG authorship, VIRIN G-). UPDATE only with investigation findings or vessel identity plus material new facts.",
+   "versions": [
+    {
+     "at": "2026-11-13T13:10:00Z",
+     "change": "created; card queued"
+    }
+   ],
+   "updatedAt": "2026-11-13T13:10:00Z"
+  },
+  "HM-2026-111401": {
+   "eventId": "HM-2026-111401",
+   "slug": "atlantic-asphalt-capsizes-american-heritage-new-orleans",
+   "type": "incident",
+   "title": "Tanker Capsizes Riverboat at New Orleans",
+   "location": "NEW ORLEANS, USA",
+   "eventDate": "13 NOV 2026",
+   "sources": [
+    {
+     "title": "Miracle on the Mississippi: All Accounted For After Tanker Capsizes Cruise Ship in New Orleans",
+     "publisher": "gCaptain",
+     "url": "https://gcaptain.com/miracle-on-the-mississippi-all-accounted-for-after-tanker-capsizes-cruise-ship-in-new-orleans/",
+     "date": "2026-11-14"
+    },
+    {
+     "title": "New Orleans tanker collision capsizes cruise ship with 129 passengers",
+     "publisher": "Interesting Engineering",
+     "url": "https://interestingengineering.com/transportation/new-orleans-tanker-cruise-ship-collision",
+     "date": "2026-11-13"
+    },
+    {
+     "title": "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision",
+     "publisher": "ABC News",
+     "url": "https://abcnews.com/US/vessel-collision-port-new-orleans-emergency-crews-responding/story?id=138119847",
+     "date": "2026-11-13"
+    },
+    {
+     "title": "Tanker 'lost control' before colliding with river cruise ship near Port of New Orleans, mayor says",
+     "publisher": "CNN",
+     "url": "https://www.cnn.com/2026/11/13/us/live-news/new-orleans-cruise-ship-crash",
+     "date": "2026-11-13"
+    },
+    {
+     "title": "BREAKING: Tanker strikes cruise vessel in New Orleans, causing it to capsize",
+     "publisher": "Marine Log",
+     "url": "https://www.marinelog.com/news/breaking-tanker-strikes-cruise-vessel-in-new-orleans-causing-it-to-capsize/",
+     "date": "2026-11-13"
+    },
+    {
+     "title": "What we know about the American Heritage cruise ship struck by tanker in New Orleans",
+     "publisher": "WDSU",
+     "url": "https://www.wdsu.com/article/new-orleans-mississippi-river-cruise-ship-collision-what-we-know/74426415",
+     "date": "2026-11-13"
+    },
+    {
+     "title": "Federal investigations underway into tanker crash with cruise ship",
+     "publisher": "Yahoo News",
+     "url": "https://www.yahoo.com/news/us/articles/live-ntsb-hold-briefing-tankers-222449673.html",
+     "date": "2026-11-14"
+    },
+    {
+     "title": "National Transportation Safety Board begins investigation into cruise ship collision",
+     "publisher": "WDSU",
+     "url": "https://www.wdsu.com/article/national-transportation-safety-board-investigation-cruise-ship-collision/74431635",
+     "date": "2026-11-14"
+    },
+    {
+     "title": "US court orders arrest of tanker after New Orleans cruise ship collision",
+     "publisher": "Splash247",
+     "url": "https://splash247.com/us-court-orders-arrest-of-tanker-after-new-orleans-cruise-ship-collision/",
+     "date": "2026-11-15"
+    },
+    {
+     "title": "New Orleans port sues to get control of tanker that crashed into cruise ship on Mississippi River",
+     "publisher": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/new-orleans-port-sues-get-control-tanker-crashed-cruise-ship-mississip-rcna609362",
+     "date": "2026-11-14"
+    },
+    {
+     "title": "NTSB says tanker suffered 'steering casualty' before New Orleans riverboat crash",
+     "publisher": "Fox News",
+     "url": "https://www.foxnews.com/us/ntsb-details-warning-whistles-emergency-orders-before-tanker-collision-capsized-new-orleans-riverboat",
+     "date": "2026-11-15"
+    },
+    {
+     "title": "Officials investigating steering of tanker in New Orleans riverboat collision: NTSB",
+     "publisher": "ABC News",
+     "url": "https://abcnews.com/US/officials-investigating-steering-tanker-new-orleans-riverboat-collision/story?id=138167031",
+     "date": "2026-11-15"
+    },
+    {
+     "title": "Steering Problem On Tanker Caused Collision In New Orleans",
+     "publisher": "gCaptain (Reuters)",
+     "url": "https://gcaptain.com/steering-problem-on-tanker-caused-collision-in-new-orleans/",
+     "date": "2026-11-15"
+    },
+    {
+     "title": "Steering failure blamed for New Orleans tanker-cruise ship collision",
+     "publisher": "Splash247",
+     "url": "https://splash247.com/steering-failure-blamed-for-new-orleans-tanker-cruise-ship-collision/",
+     "date": "2026-11-16"
+    },
+    {
+     "title": "NTSB: Tanker That Hit New Orleans Riverboat Suffered a Steering Failure",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/ntsb-tanker-that-hit-new-orleans-riverboat-suffered-a-steering-failure",
+     "date": "2026-11-16"
+    }
+   ],
+   "verifiedFacts": [
+    "Asphalt/bitumen tanker Atlantic Asphalt struck American Cruise Lines' moored riverboat American Heritage on the Mississippi at New Orleans, near the Crescent City Connection, ~12:30 local on Fri 13 Nov 2026 (USCG via Interesting Engineering; gCaptain; ABC)",
+    "The riverboat overturned and was partly submerged (Interesting Engineering; gCaptain; Marine Log)",
+    "About 129 passengers aboard; all passengers and crew accounted for, SAR ended (Interesting Engineering; gCaptain; ABC)",
+    "32 people treated by LCMC Health (30 passengers, two officers who went into the water), non-critical (Interesting Engineering; Marine Insight-type summary in research feed)",
+    "USCG and New Orleans Fire Department (three-alarm, 23 units) responded (Interesting Engineering)",
+    "Port NOLA described the event as an allision; American Heritage had docked ~2 hours earlier for disembarkation at 1350 Port of New Orleans Place (WDSU)",
+    "NTSB leads the investigation with USCG under MOU; 16 investigators on site for ~7 days; tanker VDR recovered; preliminary report within 30 days, final 18-24 months; no cause determined (NTSB briefing 14 Nov via WDSU, Yahoo News)",
+    "American Heritage lies on its side in ~25 ft of water; salvage after conditions confirmed safe (NTSB via Yahoo News)",
+    "Port of New Orleans sued the tanker's owners for more than $1m; federal court (E.D. La.) authorised arrest of Atlantic Asphalt (Splash247; NBC News; Yahoo-linked coverage)",
+    "NTSB briefing 15 Nov (DeLeeuw, Barnum): preliminary VDR data shows a steering casualty with the rudder remaining to starboard; tanker veered to the east bank; casualty ~12:26, impact ~12:28 local (Fox, ABC, Reuters/gCaptain, MarEx, Splash247)",
+    "VDR (9+ h) captured whistle, VHF requests for assistance, anchor orders and emergency shiphandling orders; riverboat capsized ~22 min after impact (NTSB via Fox, ABC)",
+    "American Heritage ~140 passengers + 50 crew; Atlantic Asphalt 19 crew; all accounted for (NTSB/officials via Fox, ABC)",
+    "NTSB: 'steering casualty' does not establish root cause; tanker crew interviews from 16 Nov; preliminary report in ~30 days; last on-site briefing (Fox)"
+   ],
+   "unverifiedClaims": [
+    "Tanker lost power/control before impact (mayor per CNN; emergency source) - cause under investigation",
+    "Tanker flag Marshall Islands and 17,764 dwt, built 2017 (single trade-media summary)",
+    "Any pollution or river closure",
+    "Eight people still hospitalised (single linked report, 14 Nov)",
+    "Root cause of the steering casualty (mechanical/electrical/hydraulic/human) - under NTSB investigation"
+   ],
+   "conflicts": [
+    "Some outlets say 'sunk', others 'capsized/partly submerged'; use capsized",
+    "Some headlines say steering failure 'caused' the collision; NTSB says the term does not establish cause - card follows NTSB wording"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 82,
+   "scoreBreakdown": {
+    "recency": 20,
+    "safety": 19,
+    "operational": 12,
+    "regulatory": 5,
+    "human": 9,
+    "industry": 8,
+    "source": 9
+   },
+   "status": "queued",
+   "cardFile": "content/cards/queue/2026-11-16T0822-ntsb-atlantic-asphalt-rudder-stuck-starboard.json",
+   "published": false,
+   "notes": "Card queued for 08:22 UTC slot 14 Nov. No official USCG/NTSB cause yet; Commons photo of actual vessel not verifiable this run, so CC0 representative New Orleans riverboat photo used. Watch for NTSB launch, cause, salvage/river restrictions -> UPDATE card only if material. 15 Nov 07:20: UPDATE card (NTSB investigation, VDR recovered, port lawsuit and vessel arrest) queued for 08:22Z, score 66. Next update only for NTSB preliminary report/cause, salvage or river restrictions. 16 Nov 07:10: UPDATE card (NTSB: steering casualty, rudder to starboard ~2 min before impact) queued for 08:22Z, score 72. Next update only for NTSB preliminary report, root cause or salvage/river restrictions.",
+   "versions": [
+    {
+     "at": "2026-11-14T03:55:00Z",
+     "change": "created as candidate; no card (quota 0)"
+    },
+    {
+     "at": "2026-11-14T07:05:00Z",
+     "change": "incident card queued for 2026-11-14T08:22Z"
+    },
+    {
+     "at": "2026-11-15T07:20:00Z",
+     "change": "UPDATE card queued for 2026-11-15T08:22Z: NTSB probe, VDR recovered, Port NOLA lawsuit, tanker arrest"
+    },
+    {
+     "at": "2026-11-16T07:10:00Z",
+     "change": "UPDATE card queued for 2026-11-16T08:22Z: NTSB preliminary VDR finding of steering casualty"
+    }
+   ],
+   "updatedAt": "2026-11-16T07:10:00Z",
+   "updateScore": 72,
+   "updateScoreBreakdown": {
+    "recency": 18,
+    "safety": 16,
+    "operational": 12,
+    "regulatory": 4,
+    "human": 6,
+    "industry": 6,
+    "source": 10
+   }
+  },
+  "HM-2026-111402": {
+   "eventId": "HM-2026-111402",
+   "slug": "msc-poesia-uscg-detention-miami",
+   "type": "psc",
+   "title": "MSC Poesia Cleared After 11-Day USCG Hold",
+   "location": "MIAMI, USA",
+   "eventDate": "1-12 NOV 2026",
+   "sources": [
+    {
+     "title": "U.S. Coast Guard Detains MSC Cruise Ship in Miami",
+     "publisher": "gCaptain",
+     "url": "https://gcaptain.com/u-s-coast-guard-detains-msc-cruise-ship-in-miami/",
+     "date": "2026-11-03"
+    },
+    {
+     "title": "Coast Guard launches criminal investigation into MSC Poesia cruise ship over potential \"magic pipe\"",
+     "publisher": "CBS News",
+     "url": "https://www.cbsnews.com/news/coast-guard-msc-poesia-criminal-investigation-potential-magic-pipe/",
+     "date": "2026-11-13"
+    },
+    {
+     "title": "Coast Guard Opens Criminal Probe Into MSC Poesia Over Alleged \"Magic Pipe\"",
+     "publisher": "Cruise Hive",
+     "url": "https://www.cruisehive.com/coast-guard-opens-criminal-probe-into-msc-poesia-over-alleged-magic-pipe/223581",
+     "date": "2026-11-13"
+    },
+    {
+     "title": "Report: Coast Guard Investigates Possible \"Magic Pipe\" Case on MSC Poesia",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/report-coast-guard-investigates-possible-magic-pipe-case-on-msc-poesia",
+     "date": "2026-11-14"
+    }
+   ],
+   "verifiedFacts": [
+    "USCG Sector Miami detained Panama-flag cruise ship MSC Poesia at PortMiami on Sun 1 Nov 2026 during an expanded port state control examination (USCG statement via gCaptain)",
+    "USCG identified deficiencies with systems on board; specifics not published (CBS; Cruise Hive)",
+    "MSC called it a 'regulatory matter' and cancelled the 11-night Caribbean voyage; guests offered full refunds (MSC via NBC/gCaptain)",
+    "Ship cleared to depart / departed PortMiami Thu 12 Nov 2026 on a 10-night Eastern Caribbean cruise (CBS; Cruise Hive)",
+    "Ship: built 2008, 92,627 GT, Musica class, 294 m (gCaptain)"
+   ],
+   "unverifiedClaims": [
+    "USCG criminal investigation into possible 'magic pipe' illegal oil discharge via grey water system (one anonymous US official via CBS 13 Nov; echoed by Cruise Hive, Maritime Executive, Seatrade)",
+    "More than 2,000 people aboard during detention (unnamed source via CBS)"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 65,
+   "scoreBreakdown": {
+    "recency": 13,
+    "safety": 8,
+    "operational": 10,
+    "regulatory": 14,
+    "human": 4,
+    "industry": 8,
+    "source": 8
+   },
+   "status": "queued",
+   "cardFile": "content/cards/queue/2026-11-14T1422-msc-poesia-uscg-detention-miami.json",
+   "published": false,
+   "notes": "Detention itself dates from 1 Nov; news hook is release on 12 Nov plus reported criminal probe (13-14 Nov). Probe kept as unconfirmed. Representative USCG public-domain image used: Wikimedia Commons file pages were unreachable this run so a free licence for a photo of MSC Poesia could not be checked. 15 Nov 15:50: Marine Insight (15 Nov) repeats criminal-probe report; still single anonymous-official sourcing, no USCG/DOJ statement. No UPDATE card.",
+   "versions": [
+    {
+     "at": "2026-11-14T13:20:00Z",
+     "change": "created; card queued for 14:22 UTC"
+    }
+   ],
+   "updatedAt": "2026-11-14T13:20:00Z"
+  },
+  "HM-2026-111403": {
+   "eventId": "HM-2026-111403",
+   "slug": "iran-claims-tankers-hit-mines-hormuz-nov-13-14",
+   "type": "security",
+   "title": "Iran Claims Tankers Hit Mines in Hormuz",
+   "location": "STRAIT OF HORMUZ",
+   "eventDate": "13-14 NOV 2026",
+   "sources": [
+    {
+     "title": "Oil Tanker On Fire After Hitting Mine In Hormuz",
+     "publisher": "gCaptain (Reuters)",
+     "url": "https://gcaptain.com/oil-tanker-on-fire-after-hitting-mine-in-hormuz/",
+     "date": "2026-11-14"
+    },
+    {
+     "title": "Iran says three tankers hit by mines in Hormuz on fire",
+     "publisher": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-three-tankers-hit-mines-hormuz-fire",
+     "date": "2026-11-14"
+    },
+    {
+     "title": "Iran's navy says oil tanker on fire after hitting mine in Hormuz",
+     "publisher": "Al Arabiya",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/11/14/iran-s-navy-says-oil-tanker-on-fire-after-hitting-mine-in-hormuz",
+     "date": "2026-11-14"
+    },
+    {
+     "title": "Iran Says Tanker Carrying LNG Hit Mine, Suffered Explosion in Hormuz",
+     "publisher": "gCaptain",
+     "url": "https://gcaptain.com/iran-says-tanker-carrying-lng-hit-mine-",
+     "date": "2026-11-13"
+    }
+   ],
+   "verifiedFacts": [
+    "Iranian state media carried statements by Iran's navy and IRGC navy on 14 Nov 2026 saying tankers struck naval mines in/near the Strait of Hormuz (Reuters via gCaptain; MEE; Al Arabiya)",
+    "UKMTO weekly summary (to 11 Nov): at least 7 tankers attacked around Hormuz in a week, threat level severe, traffic ~65% below pre-war (MEE 14 Nov)"
+   ],
+   "unverifiedClaims": [
+    "IRGC: two oil tankers (one a supertanker) exploded and caught fire after hitting a mine in the south of the strait while on an unauthorised route with AIS off",
+    "Iran navy: one tanker east of the strait caught fire after a mine strike",
+    "IRGC footage 13 Nov: LNG/gas carrier hit a mine",
+    "Vessel names, flags, crew status, casualties - none published"
+   ],
+   "conflicts": [
+    "Iranian navy and IRGC statements differ on number and location of vessels; Reuters could not verify; no UKMTO/JMIC/owner confirmation found"
+   ],
+   "verificationStatus": "UNCONFIRMED",
+   "priorityScore": 52,
+   "scoreBreakdown": {
+    "recency": 20,
+    "safety": 12,
+    "operational": 8,
+    "regulatory": 0,
+    "human": 2,
+    "industry": 6,
+    "source": 4
+   },
+   "status": "monitoring",
+   "published": false,
+   "notes": "Rejected for publication: incidents rest only on Iranian state statements, no vessel identified, no independent confirmation. Re-score if UKMTO/JMIC/owner confirms; then treat as new incident or UPDATE to HM-2026-111207 cluster. 14 Nov 21:50: desk run, quota 0; no UKMTO/JMIC/CENTCOM confirmation of the 13-14 Nov mine claims found. gCaptain \"U.S. rejects Iran's mine claim\" (El Gaia) dates from 14 Sep 2026, not this event; excluded as old. Still monitoring, not carded. 15 Nov 00:50: desk run, quota 0; searches still show no UKMTO/JMIC/owner confirmation of the 13-14 Nov mine claims. Monitoring. 15 Nov 07:20: desk run; still no UKMTO/JMIC/CENTCOM/owner confirmation of the 13-14 Nov mine claims found. Monitoring, not carded. 15 Nov 09:50: desk run, quota 0 (next slot 14:22 outside window); still no UKMTO/JMIC/CENTCOM/owner confirmation found. Monitoring, not carded. 15 Nov 12:50: desk run, quota 1 (14:22 slot); still no UKMTO/JMIC/CENTCOM/owner confirmation (latest JMIC advisory found is Update 113, 12 Nov). Monitoring, not carded. Slot left empty: no fresh candidate scored >=55 (CCC 12 OCCS item dates from Sep session; Oman grounding unnamed/undated; MSC Poesia 'magic pipe' single-source). 15 Nov 15:50: desk run, quota 0; Marine Insight re-reported the Iranian mine claim (15 Nov 14:48) but still no UKMTO/JMIC/owner confirmation or vessel identity found. Monitoring. 16 Nov 22:00: Hellenic/AP 16 Nov repeats Iran state TV claim of three tankers hitting mines; still no UKMTO/JMIC/owner confirmation or vessel names. Monitoring.",
+   "versions": [
+    {
+     "at": "2026-11-14T19:10:00Z",
+     "change": "created; not published (UNCONFIRMED, score 52)"
+    },
+    {
+     "at": "2026-11-15T19:05:00Z",
+     "change": "IRGC 15 Nov claims a supertanker sank after a mine strike; still no independent confirmation; possible link to UKMTO 205-26 tracked under HM-2026-111501"
+    },
+    {
+     "at": "2026-11-16T19:05:00Z",
+     "change": "re-checked: new IRGC claim of a 2m-barrel supertanker mine strike/sinking reported by media; still Iranian claims only, no vessel named or independent confirmation; remains UNCONFIRMED, not published"
+    }
+   ],
+   "updatedAt": "2026-11-16T19:05:00Z"
+  },
+  "HM-2026-111404": {
+   "eventId": "HM-2026-111404",
+   "slug": "uscg-safety-alert-air-draft-antenna",
+   "type": "safety",
+   "title": "USCG Warns: Verify Air Draft Before Bridges",
+   "location": "UNITED STATES",
+   "eventDate": "10 NOV 2026",
+   "sources": [
+    {
+     "title": "USCG Warns Shipowners to Verify Air Draft, Avoid Bridge Strike",
+     "publisher": "MarineLink",
+     "url": "https://www.marinelink.com/news/uscg-warns-shipowners-verify-air-draft-544274",
+     "date": "2026-11-10"
+    },
+    {
+     "title": "USCG issues safety alert on vessel air draft calculations following bridge contact",
+     "publisher": "Shipping Matters",
+     "url": "https://shippingmatters.ca/uscg-issues-safety-alert-on-vessel-air-draft-calculations-following-bridge-contact/",
+     "date": "2026-11-12"
+    }
+   ],
+   "verifiedFacts": [
+    "USCG Marine Safety Alert 17-26 issued 10 Nov 2026; developed by Sector Los Angeles-Long Beach, distributed by Office of Investigations and Casualty Analysis (MarineLink)",
+    "Deep-draft vessel struck a bridge although voyage planning showed sufficient clearance (MarineLink; Shipping Matters)",
+    "Outdated plans omitted an installed MF/HF tiltable antenna; pilot given understated air draft; antenna not lowered (MarineLink; Shipping Matters)",
+    "Recommendations: air-draft verification in SMS, current drawings, retire superseded plans, procedures for movable equipment, positive confirmation before overhead-clearance transits"
+   ],
+   "unverifiedClaims": [
+    "Vessel name, bridge and date of the underlying allision not published"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 72,
+   "scoreBreakdown": {
+    "recency": 12,
+    "safety": 18,
+    "operational": 13,
+    "regulatory": 8,
+    "human": 5,
+    "industry": 6,
+    "source": 10
+   },
+   "status": "queued",
+   "cardFile": "content/cards/queue/2026-11-14T2022-uscg-safety-alert-air-draft-antenna.json",
+   "published": false,
+   "notes": "Related context: Delaware River bridge strike HM-2026-111301 (not the incident behind the alert). Wikimedia Commons file pages unreachable this run; reused previously verified public-domain US Navy bridge-transit photo, representative.",
+   "versions": [
+    {
+     "at": "2026-11-14T19:10:00Z",
+     "change": "created; safety card queued for 2026-11-14T20:22Z"
+    }
+   ],
+   "updatedAt": "2026-11-14T19:10:00Z"
+  },
+  "HM-2026-111501": {
+   "eventId": "HM-2026-111501",
+   "slug": "ukmto-tanker-attacked-before-hormuz",
+   "type": "security",
+   "title": "UKMTO: Tanker Attacked Before Entering Hormuz",
+   "location": "ARABIAN GULF / HORMUZ",
+   "eventDate": "15 NOV 2026",
+   "sources": [
+    {
+     "title": "Indian shipping authorities report attack on tanker in Arabian Gulf near Hormuz, crew safe: UKMTO",
+     "publisher": "IANS",
+     "url": "https://ianslive.in/indian-shipping-authorities-report-attack-on-tanker-in-arabian-gulf-near-hormuz-crew-safe-ukmto--20261115185702",
+     "date": "2026-11-15"
+    },
+    {
+     "title": "Indian shipping authorities report tanker attack east of Strait of Hormuz",
+     "publisher": "Arab Times",
+     "url": "https://www.arabtimesonline.com/news/indian-shipping-authorities-report-tanker-attack-east-of-strait-of-hormuz/",
+     "date": "2026-11-15"
+    },
+    {
+     "title": "Iran says supertanker carrying oil sinks in Hormuz Strait",
+     "publisher": "RTE (AFP)",
+     "url": "https://www.rte.ie/news/middle-east/2026/1115/1599293-iran-tanker-hormuz/",
+     "date": "2026-11-15"
+    },
+    {
+     "title": "Iran Reports Supertanker Carrying 2 Million Barrels of Oil Sinks After Mine Explosion in Gulf",
+     "publisher": "Gulf News (AFP)",
+     "url": "https://gulfnews.com/world/mena/iran-says-supertanker-with-2-million-barrels-of-oil-sank-in-gulf-1.500748289",
+     "date": "2026-11-15"
+    }
+   ],
+   "verifiedFacts": [
+    "UKMTO warning 205-26 (15 Nov 2026): tanker attacked while eastbound in the Arabian Gulf before entering the Strait of Hormuz, reported by Indian shipping authorities (IANS; Arab Times; AFP)",
+    "Crew accounted for and safe (UKMTO)",
+    "Damage and environmental impact unknown (UKMTO)"
+   ],
+   "unverifiedClaims": [
+    "IRGC (state TV): supertanker carrying >2 million bbl crude sank after hitting a mine and catching fire; one of two tankers on an 'unauthorised route' in southern strait",
+    "Vessel name, flag, exact position"
+   ],
+   "conflicts": [
+    "UKMTO: unclear whether the Indian-reported attack and the IRGC sinking claim are the same incident"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 70,
+   "scoreBreakdown": {
+    "recency": 20,
+    "safety": 15,
+    "operational": 12,
+    "regulatory": 2,
+    "human": 4,
+    "industry": 8,
+    "source": 9
+   },
+   "status": "queued",
+   "cardFile": "content/cards/queue/2026-11-15T2022-ukmto-tanker-attacked-before-hormuz.json",
+   "publishAtUtc": "2026-11-15T20:22:00Z",
+   "published": false,
+   "notes": "Related: HM-2026-111403 (Iranian mine claims 13-14 Nov, monitoring) and HM-2026-111207. Commons unreachable from desk; reused previously verified public-domain US Navy Persian Gulf tanker-escort photo, representative.",
+   "versions": [
+    {
+     "at": "2026-11-15T19:05:00Z",
+     "change": "created; security card queued for 2026-11-15T20:22Z"
+    }
+   ],
+   "updatedAt": "2026-11-15T19:05:00Z"
+  },
+  "HM-2026-111502": {
+   "eventId": "HM-2026-111502",
+   "slug": "drones-strike-three-ships-sulina-black-sea",
+   "type": "security",
+   "title": "Drones Strike Three Ships Near Sulina Canal",
+   "location": "BLACK SEA / ROMANIA",
+   "eventDate": "14 NOV 2026",
+   "sources": [
+    {
+     "title": "Three Ships Struck By Drones In Black Sea Near Romanian Shipping Canal",
+     "publisher": "gCaptain (Reuters)",
+     "url": "https://gcaptain.com/three-ships-struck-by-drones-in-black-sea-near-romanian-shipping-canal/",
+     "date": "2026-11-15"
+    },
+    {
+     "title": "Three commercial vessels struck by drones near Romania's Black Sea, PM says",
+     "publisher": "Euronews",
+     "url": "https://www.euronews.com/2026/11/15/three-commercial-vessels-struck-by-drones-near-romanias-black-sea-pm-says",
+     "date": "2026-11-15"
+    },
+    {
+     "title": "Romanian PM Condemns Drone Strikes on 3 Commercial Ships Near Danube Delta",
+     "publisher": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/90181",
+     "date": "2026-11-15"
+    },
+    {
+     "title": "Three More Ships Hit by Drone Strikes off Coast of Romania",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/three-more-ships-hit-by-drone-strikes-off-coast-of-romania",
+     "date": "2026-11-16"
+    }
+   ],
+   "verifiedFacts": [
+    "Drones struck three commercial ships near the Sulina canal late on Sat 14 Nov 2026; PM Luca Niculescu announced it 15 Nov; fighter jets scrambled twice (Reuters via gCaptain; Euronews; Kyiv Post)",
+    "Defence Minister Stefan Radu Oprea named Evia Petrol V (Greek-flag oil/chemical tanker), Marsol (St Kitts & Nevis bulk carrier), Ali Najafov (oil products tanker); Evia Petrol V and Marsol hit 4-5 nm SE of Sulina canal inside Romanian territorial waters (Reuters via gCaptain; Euronews)",
+    "No casualties; crews controlled fires on board (Oprea via Reuters, Euronews)",
+    "Separate: Palau-flag general cargo ship Larissa 1 hit late Fri 13 Nov in Romanian waters, crane damaged, no injuries; investigated by Romanian military, Naval Forces, Coast Guard, Interior Ministry (Reuters/Digi24 via gCaptain; Kyiv Post)",
+    "Russia denies targeting Ukraine's neighbours; Romania did not name the launcher (Reuters; Euronews)"
+   ],
+   "unverifiedClaims": [
+    "Attribution of the drones",
+    "Ali Najafov flag (St Kitts & Nevis per Reuters, not stated by Euronews)",
+    "Extent of damage to each ship"
+   ],
+   "conflicts": [
+    "Several similar Black Sea drone incidents in Oct 2026; must not be conflated with this one"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 66,
+   "scoreBreakdown": {
+    "recency": 13,
+    "safety": 16,
+    "operational": 13,
+    "regulatory": 2,
+    "human": 6,
+    "industry": 7,
+    "source": 9
+   },
+   "status": "queued",
+   "published": false,
+   "notes": "Quota 0 at 21:50Z run (no slot before 00:48Z); below breaking threshold 90. Candidate for 16 Nov 08:22Z slot once ship details/casualties confirmed by a second source. 16 Nov 07:10: corroborated (Reuters, Euronews, Kyiv Post, MarEx); event date corrected to 14 Nov. Not carded this run: no free-licence photo could be verified (Wikimedia Commons unreachable from this run) and the single 08:22Z slot went to the NTSB update. Candidate for 14:22Z if a verified photo is found. 16 Nov 13:10: facts re-checked against Reuters via gCaptain; carded for 14:22Z slot (recency reduced to 13, event 14 Nov). Photo: previously verified public-domain U.S. Navy tanker photo on Commons, marked representative (Commons not reachable this run to verify a Black Sea image).",
+   "versions": [
+    {
+     "at": "2026-11-15T21:55:00Z",
+     "change": "created; monitoring"
+    },
+    {
+     "at": "2026-11-16T07:10:00Z",
+     "change": "facts corroborated, ship names added, eventDate corrected 15->14 Nov; still monitoring (no verified photo)"
+    },
+    {
+     "at": "2026-11-16T13:10:00Z",
+     "change": "queued card drones-strike-three-ships-sulina for 2026-11-16T14:22Z; score 66"
+    }
+   ],
+   "updatedAt": "2026-11-16T13:10:00Z",
+   "cardId": "drones-strike-three-ships-sulina"
+  },
+  "HM-2026-111601": {
+   "eventId": "HM-2026-111601",
+   "slug": "eu-irini-boards-false-flag-tanker-midag",
+   "type": "regulation",
+   "title": "EU Navy Exposes False Flag on Tanker Midag",
+   "location": "MEDITERRANEAN SEA",
+   "eventDate": "13 NOV 2026",
+   "sources": [
+    {
+     "title": "EU forces board suspected Russian shadow fleet tanker in Mediterranean, Kallas says",
+     "publisher": "The Kyiv Independent",
+     "url": "https://kyivindependent.com/eu-forces-board-suspected-russian-shadow-fleet-tanker-in-mediterranean-kallas-says/",
+     "date": "2026-11-15"
+    },
+    {
+     "title": "EU Forces Board Russian Shadow Fleet Tanker MV MIDAG Sailing Under False Flag",
+     "publisher": "Militarnyi",
+     "url": "https://militarnyi.com/en/news/eu-forces-board-russian-shadow-fleet-tanker-mv-midag-sailing-under-false-flag/",
+     "date": "2026-11-15"
+    },
+    {
+     "title": "Kallas: EU forces from Operation EUNAVFOR MED IRINI boarded a suspected Russian shadow fleet tanker",
+     "publisher": "CGTN",
+     "url": "https://news.cgtn.com/news/2026-11-15/news-1S5P68BEnaE/p.html",
+     "date": "2026-11-15"
+    },
+    {
+     "title": "EU Forces Board Oil Tanker Suspected Of Sailing Under False Flag In Mediterranean Sea",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/eu-forces-board-oil-tanker-suspected-of-sailing-under-false-flag-in-mediterranean-sea/",
+     "date": "2026-11-16"
+    }
+   ],
+   "verifiedFacts": [
+    "EUNAVFOR MED IRINI personnel boarded the tanker MIDAG in the Mediterranean on 13 Nov 2026 (Kallas statement via Kyiv Independent, Militarnyi, CGTN)",
+    "Boarding conducted under UNCLOS Article 110; confirmed the vessel was sailing under a false flag (Kallas statement)",
+    "Kallas announced it 15 Nov; EU foreign ministers due 16 Nov to approve new Russia sanctions listings incl. shadow fleet supporters (Kyiv Independent, CGTN)"
+   ],
+   "unverifiedClaims": [
+    "Claimed flag Zimbabwe (MarineTraffic/AIS as cited by Militarnyi and Kyiv Independent)",
+    "IMO 9266841 and 241 m length (MarineTraffic data cited by outlets)",
+    "Any detention, diversion or further action - not reported",
+    "Adoption of 16 Nov sanctions listings - not yet confirmed"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 61,
+   "scoreBreakdown": {
+    "recency": 14,
+    "safety": 5,
+    "operational": 10,
+    "regulatory": 13,
+    "human": 2,
+    "industry": 8,
+    "source": 9
+   },
+   "status": "queued",
+   "published": false,
+   "notes": "Event 13 Nov, announced 15 Nov, MarEx/Marine Insight 16 Nov. Carded for 20:22Z slot. Photo: previously verified public-domain USCG boarding photo, representative (Commons unreachable this run).",
+   "versions": [
+    {
+     "at": "2026-11-16T19:05:00Z",
+     "change": "created; queued card eu-irini-boards-false-flag-tanker-midag for 2026-11-16T20:22Z; score 61"
+    }
+   ],
+   "updatedAt": "2026-11-16T19:05:00Z",
+   "cardId": "eu-irini-boards-false-flag-tanker-midag"
+  },
+  "HM-2026-111602": {
+   "eventId": "HM-2026-111602",
+   "slug": "betul-8-capsizes-off-bulgaria-sea-drones",
+   "type": "incident",
+   "title": "Betul 8 Capsizes Off Bulgaria, 12 Rescued",
+   "location": "BLACK SEA, BULGARIA",
+   "eventDate": "16 NOV 2026",
+   "sources": [
+    {
+     "title": "All 12 Crew Members Rescued After Cargo Ship Capsizes in Bulgarian Black Sea Waters",
+     "publisher": "BTA (Bulgarian state news agency)",
+     "url": "https://www.bta.bg/en/news/bulgaria/1247572-all-12-crew-members-rescued-after-cargo-ship-capsizes-in-bulgarian-black-sea-wat",
+     "date": "2026-11-16"
+    },
+    {
+     "title": "12 crew members rescued after cargo ship capsizes off Bulgaria following suspected drone strike",
+     "publisher": "Euronews",
+     "url": "https://www.euronews.com/2026/11/16/12-crew-members-rescued-after-cargo-ship-capsizes-off-bulgaria-following-suspected-drone-s",
+     "date": "2026-11-16"
+    },
+    {
+     "title": "Cargo ship capsizes off Bulgaria's Black Sea coast",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/16/cargo-ship-capsizes-off-bulgarias-black-sea-coast",
+     "date": "2026-11-16"
+    },
+    {
+     "title": "Bulgaria Rescues 12 Crew as Attacked Cargo Ship Capsizes",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/bulgaria-rescues-12-crew-as-attacked-cargo-ship-capsizes",
+     "date": "2026-11-16"
+    },
+    {
+     "title": "Cargo Ship Capsizes Off Bulgaria After Reported Sea Drone Attack",
+     "publisher": "gCaptain",
+     "url": "https://gcaptain.com/cargo-ship-capsizes-off-bulgaria-after-reported-sea-drone-attack/",
+     "date": "2026-11-16"
+    }
+   ],
+   "verifiedFacts": [
+    "Somali-flagged cargo ship Betul 8, Tulcea (Romania) to Egypt with bulk wheat, capsized in Bulgaria's EEZ on 16 Nov 2026 (Bulgarian Ministry of Transport via BTA; Euronews)",
+    "Distress call shortly after 09:00 local; all 12 crew winched from two life rafts by Bulgarian Air Force Cougar helicopters and flown to Chaika naval air base, Varna; one minor head cut (BTA)",
+    "MRCC Varna coordinated; four MCM Black Sea task group vessels (2 BG, 1 RO, 1 TR) deployed; naval vessel sampling water for pollution and collecting any drone debris (BTA; Euronews)",
+    "Vessel IMO 8817198 (MaritimeOptima / Magicport vessel registers)"
+   ],
+   "unverifiedClaims": [
+    "Crew say two sea drones struck the ship; authorities say cause to be determined after questioning crew",
+    "Attribution to Russia suspected by media, not confirmed"
+   ],
+   "conflicts": [
+    "Cargo quantity: BTA text says about three tonnes, Euronews almost 3,000 tonnes - do not state quantity",
+    "Position: ~40 nm SE of Cape Kaliakra vs ~60 nm E of Cape Galata (BTA gives both)"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 81,
+   "scoreBreakdown": {
+    "recency": 20,
+    "safety": 18,
+    "operational": 13,
+    "regulatory": 4,
+    "human": 8,
+    "industry": 9,
+    "source": 9
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-11-17T06:55Z",
+   "notes": "16 Nov 22:00 desk run: quota 0 (next slot 17 Nov 08:22 UTC). Score 81 < breakingMinScore 90 (no fatalities, cause unconfirmed), so no breaking card. Eligible incident card for next slot if no fresher higher-priority event; cause must be framed as crew-reported sea drones. Separate from HM-2026-111502 (Sulina drones).",
+   "cardFile": "content/cards/queue/2026-11-17T0822-betul-8-capsizes-off-bulgaria-12-rescued.json",
+   "publishAtUtc": "2026-11-17T08:22:00Z",
+   "versions": [
+    {
+     "at": "2026-11-17T06:55:00Z",
+     "change": "incident card queued for 2026-11-17T08:22Z (picked over HM-2026-111701, 76)"
+    }
+   ]
+  },
+  "HM-2026-111701": {
+   "eventId": "HM-2026-111701",
+   "slug": "ukmto-two-tankers-attacked-hormuz-16-nov",
+   "type": "incident",
+   "title": "Two Tankers Hit Near Hormuz, One Disabled",
+   "location": "STRAIT OF HORMUZ",
+   "eventDate": "16 NOV 2026",
+   "sources": [
+    {
+     "title": "UKMTO Reports Two Tanker Attacks in Strait of Hormuz",
+     "publisher": "gCaptain",
+     "url": "https://gcaptain.com/ukmto-reports-two-tanker-attacks-in-strait-of-hormuz/",
+     "date": "2026-11-16"
+    },
+    {
+     "title": "Two Tankers Hit Near Strait of Hormuz, One Disabled",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/two-tankers-hit-near-strait-of-hormuz-one-disabled",
+     "date": "2026-11-16"
+    },
+    {
+     "title": "Two attacks on tankers reported near Strait of Hormuz - UK Maritime Trade Operations",
+     "publisher": "Ukrainian News",
+     "url": "https://ukranews.com/en/news/1166206-two-attacks-on-tankers-reported-near-strait-of-hormuz-uk-maritime-trade-operations",
+     "date": "2026-11-16"
+    }
+   ],
+   "verifiedFacts": [
+    "UKMTO issued two separate warnings on 16 Nov 2026 of tankers attacked in/near the Strait of Hormuz (gCaptain; MarEx; Ukrainian News citing UKMTO)",
+    "Both incidents reported engine-room fires; one vessel left disabled (UKMTO via gCaptain; MarEx headline)"
+   ],
+   "unverifiedClaims": [
+    "Vessel names, flags, weapon type and casualties not confirmed at 03:50 UTC 17 Nov",
+    "MarEx reports one tanker was on Iran's 'non-compliance' list - single source"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 76,
+   "scoreBreakdown": {
+    "recency": 19,
+    "safety": 17,
+    "operational": 13,
+    "regulatory": 4,
+    "human": 6,
+    "industry": 9,
+    "source": 8
+   },
+   "status": "candidate",
+   "published": false,
+   "last_updated": "2026-11-17T06:55Z",
+   "notes": "17 Nov 03:50 desk run: quota 0 (next slot 08:22 UTC). Score 76 < 90, no breaking card. Distinct from HM-2026-111403 (Iran mine claims) and HM-2026-111501 (15 Nov). Next run: compare with HM-2026-111602 (Betul 8, 81) for the 08:22 slot; confirm vessel names via UKMTO/JMIC before writing; avoid back-to-back Hormuz cards. 17 Nov 06:55 desk run: 08:22 slot went to Betul 8 (81); Hormuz remains candidate for 14:22 if vessel names confirmed."
+  },
+  "HM-2026-122601": {
+   "eventId": "HM-2026-122601",
+   "slug": "tankers-collide-off-jindo-oil-spill",
+   "type": "incident",
+   "title": "Two Tankers Collide Off Korea, Oil Spilled",
+   "location": "OFF JINDO, SOUTH KOREA",
+   "eventDate": "25 DEC 2026",
+   "sources": [
+    {
+     "title": "Oil spill off Jindo prompts tanker collision investigation",
+     "publisher": "Korea JoongAng Daily (Yonhap, citing Mokpo Coast Guard)",
+     "url": "https://www.koreajoongangdaily.com/korea/oil-spill-off-jindo-prompts-tanker-collision-investigation/13040826",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "Ship collision off Jindo spills an estimated 422,000 litres of fuel oil; captain and mate placed under investigation",
+     "publisher": "The Kyunghyang Shinmun (Yonhap, citing Korea Coast Guard)",
+     "url": "https://www.khan.co.kr/en/article/202612261837007/",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "Two tankers collide off South Korea's southwestern coast, causing oil spill",
+     "publisher": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10980296",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "Korea Coast Guard Responds After Tankers Collide on Southern Coast",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/korea-coast-guard-responds-after-tankers-collide-on-southern-coast",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "2 Tankers Collide Off South Korea On Christmas Day Triggering Oil Spill",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/tankers-collide-south-korea-oil-spill/",
+     "date": "2026-12-26"
+    }
+   ],
+   "verifiedFacts": [
+    "Collision about 04:20 local 25 Dec 2026, 3.7 km south of Donggeocha Island, Jindo County (Korea Coast Guard via Yonhap; Korea Herald; MarEx)",
+    "4,060-ton chemical tanker and 7,333-ton petroleum products tanker (JoongAng; Kyunghyang)",
+    "Port-side fuel tank near stern holed; est. 422,000 L of 645,000 L bunker C spilled (Coast Guard estimate via Yonhap)",
+    "35 crew aboard both ships, none injured (JoongAng; Marine Insight)",
+    "Damaged tanker reached Mokpo ~21:30 25 Dec, hole temporarily sealed; no coastal/fishery damage reported as of 26 Dec",
+    "Chemical tanker master and product tanker third mate under investigation (Marine Environment Management Act)"
+   ],
+   "unverifiedClaims": [
+    "Vessel names not published",
+    "Level 3 response (single source)",
+    "22 vessels and 3 aircraft deployed (Yonhap via JoongAng only)",
+    "Both vessels at fault (preliminary Coast Guard view)"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 72,
+   "scoreBreakdown": {
+    "recency": 17,
+    "safety": 15,
+    "operational": 11,
+    "regulatory": 6,
+    "human": 5,
+    "industry": 8,
+    "source": 10
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-26T19:05Z",
+   "versions": [
+    {
+     "card": "tankers-collide-off-jindo-oil-spill",
+     "publishAtUtc": "2026-12-26T20:22:00Z",
+     "at": "2026-12-26T19:05Z"
+    }
+   ],
+   "notes": "26 Dec 18:48 desk run: quota 1 (20:22 slot). Selected over Gulf/Oman tanker attacks (24 Dec, older, needs casualty confirmation) and Viking Queen rudder jam near-miss (single source). UPDATE card only if spill impact or investigation findings change materially."
   }
+ }
 }

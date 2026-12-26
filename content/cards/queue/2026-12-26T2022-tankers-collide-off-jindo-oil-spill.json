@@ -1,0 +1,41 @@
+{
+  "id": "tankers-collide-off-jindo-oil-spill",
+  "type": "incident",
+  "headline": "Two Tankers Collide Off Korea, Oil Spilled",
+  "headlineAccent": "Oil Spilled",
+  "subheadline": "Coast Guard probes course change and safe distance",
+  "location": "OFF JINDO, SOUTH KOREA",
+  "dateLabel": "25 DEC 2026",
+  "insight": "A 4,060-ton chemical tanker and a 7,333-ton product tanker collided off Jindo. Korea Coast Guard estimates 422,000 litres of bunker C spilled; all 35 crew unhurt.",
+  "publishAtUtc": "2026-12-26T20:22:00Z",
+  "eventId": "HM-2026-122601",
+  "priorityScore": 72,
+  "pillar": "safety",
+  "audience": ["Master", "Chief Officer", "OOW", "DPA", "Ship Manager", "Marine Superintendent"],
+  "sources": [
+    {"title": "Oil spill off Jindo prompts tanker collision investigation", "publisher": "Korea JoongAng Daily (Yonhap, citing Mokpo Coast Guard)", "url": "https://www.koreajoongangdaily.com/korea/oil-spill-off-jindo-prompts-tanker-collision-investigation/13040826", "date": "2026-12-26"},
+    {"title": "Ship collision off Jindo spills an estimated 422,000 litres of fuel oil; captain and mate placed under investigation", "publisher": "The Kyunghyang Shinmun (Yonhap, citing Korea Coast Guard)", "url": "https://www.khan.co.kr/en/article/202612261837007/", "date": "2026-12-26"},
+    {"title": "Two tankers collide off South Korea's southwestern coast, causing oil spill", "publisher": "The Korea Herald", "url": "https://www.koreaherald.com/article/10980296", "date": "2026-12-25"},
+    {"title": "Korea Coast Guard Responds After Tankers Collide on Southern Coast", "publisher": "The Maritime Executive", "url": "https://maritime-executive.com/article/korea-coast-guard-responds-after-tankers-collide-on-southern-coast", "date": "2026-12-26"},
+    {"title": "2 Tankers Collide Off South Korea On Christmas Day Triggering Oil Spill", "publisher": "Marine Insight", "url": "https://www.marineinsight.com/tankers-collide-south-korea-oil-spill/", "date": "2026-12-26"}
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-26T19:05:00Z",
+    "notes": "CORROBORATED: Korea Coast Guard / Mokpo Coast Guard via Yonhap (JoongAng Daily, Kyunghyang), Korea Herald, MarEx, Marine Insight. Collision about 04:20 local on 25 Dec 2026, 3.7 km south of Donggeocha Island, Jindo County, South Jeolla; 4,060-ton chemical tanker and 7,333-ton petroleum products tanker (both Korean-flagged small tankers per MarEx). Port-side fuel tank near the stern holed (5 m x 6.8 m); of 645,000 L bunker C, an estimated 422,000 L spilled (Coast Guard estimate). 35 crew on the two ships, none injured. Damaged tanker reached Mokpo about 21:30 on 25 Dec and the hole was temporarily sealed. As of 26 Dec no pollution damage reported at fishing grounds, farms or coast. Coast Guard investigating the chemical tanker's sudden course change; chemical tanker's master and product tanker's third mate under investigation under the Marine Environment Management Act. Not stated: vessel names (not published by sources), response level (single source), fault attribution (preliminary). Event date 25 Dec shown; card published 26 Dec, not presented as new today."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US_Navy_060429-N-8959T-088_Two_offshore_skimmers_tow_an_oil_containment_boom_across_the_water_during_an_oil_spill_and_recovery_proof_of_concept_demonstration.jpg?width=1600",
+    "credit": "U.S. Navy / Wikimedia Commons",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "A 4,060-ton chemical tanker and a 7,333-ton petroleum products tanker collided at about 04:20 local time on 25 December 2026, 3.7 km south of Donggeocha Island off Jindo County, South Korea. The collision holed the product tanker's port-side fuel tank near the stern, and the Korea Coast Guard estimates that about 422,000 litres of the 645,000 litres of bunker C fuel oil on board spilled into the sea; none of the 35 crew on the two ships was injured. The damaged tanker was moved to Mokpo, where the hole was temporarily sealed, and no pollution damage to fishing grounds, fish farms or the coast had been reported as of 26 December. The Coast Guard is investigating why the chemical tanker suddenly changed course, and has placed the chemical tanker's master and the product tanker's third mate under investigation under the Marine Environment Management Act.",
+    "keywords": ["tanker collision", "oil spill", "Jindo", "Korea Coast Guard", "bunker fuel", "COLREG"],
+    "hashtags": ["#MaritimeSafety", "#OilSpill", "#Collision", "#SouthKorea", "#ShippingNews"],
+    "question": "Coastal traffic at 04:20: when did your bridge team last agree a minimum CPA for close-quarters situations?",
+    "altText": "Representative public-domain U.S. Navy photo of two skimmer boats towing an oil containment boom, with HeyMariner incident card text on two tankers colliding off Jindo, South Korea on 25 December 2026 and an estimated 422,000 litres of fuel oil spilled."
+  }
+}
