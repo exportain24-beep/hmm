@@ -10,7 +10,7 @@ import {copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, 
 import {config, env, isAutoPublish, isCardsEnabled, isDryRun, isPipelineEnabled, log, p, PipelineError, run, setOutput, state, summary, writeJson} from './lib.ts';
 import {llmProvider} from './llm.ts';
 import {buildMetadata, uploadKit} from './metadata.ts';
-import {archiveQueueFile, choose, dueSlot, findSpec, loadBank, loadQueue, markSlot, slotPublishAt} from './plan.ts';
+import {archiveQueueFile, choose, dueSlot, findSpec, loadBank, loadQueue, markSlot, slotPublishAt, slotsOn, upcomingSlots} from './plan.ts';
 import {makeThumbnail, produce} from './produce.ts';
 import {estimateTimeline} from '../shared/estimate.ts';
 import {styleProblems, varietyProblems} from '../shared/motifs.ts';
@@ -34,8 +34,8 @@ const cmdRun = async () => {
   log('pipeline', 'started', {dryRun: isDryRun(), autoPublish: isAutoPublish(), llm: llmProvider()});
   const id = arg('id');
   const slotId = arg('slot');
-  const sch = config<{slots: {id: string; utcHour: number; mode: 'news-first' | 'evergreen'; pillars: string[]}[]; oneOff?: {id: string; at: string; pillars: string[]}[]}>('schedule');
-  const slots = [...sch.slots, ...(sch.oneOff ?? []).map((o) => ({id: o.id, utcHour: new Date(o.at).getUTCHours(), mode: 'evergreen' as const, pillars: o.pillars}))];
+  const sch = config<{slots: {id: string; utcHour: number; mode: 'news-first' | 'evergreen'; pillars: string[]}[]; slotsFrom?: Parameters<typeof slotsOn>[0]['slotsFrom']; oneOff?: {id: string; at: string; pillars: string[]}[]}>('schedule');
+  const slots = [...slotsOn(sch), ...(sch.oneOff ?? []).map((o) => ({id: o.id, utcHour: new Date(o.at).getUTCHours(), mode: 'evergreen' as const, pillars: o.pillars}))];
   const slot = slotId ? slots.find((s) => s.id === slotId) ?? null : null;
   if (slotId && !slot) log('plan', `unknown slot "${slotId}": no pillar preference`);
 
@@ -178,6 +178,11 @@ const main = async () => {
     const slot = enabled ? dueSlot() : null;
     log('schedule', enabled ? (slot ? `slot due: ${slot.id}` : 'no slot due') : 'scheduled production is off (PIPELINE_ENABLED / config/runtime.json)');
     setOutput('slot', slot?.id ?? '');
+  } else if (cmd === 'queue-need') {
+    // how many new Shorts the video desk has to write: open slots in the next N hours minus scripts already waiting
+    const slots = upcomingSlots(Number(arg('hours') ?? 20));
+    const waiting = loadQueue().filter((q) => !state.published()[q.spec.id] && validateSpec(q.spec).length === 0).length;
+    console.log(`open slots: ${slots.map((d) => d.toISOString().slice(5, 16)).join(', ') || 'none'}\nscripts waiting: ${waiting}\nneed=${Math.min(7, Math.max(0, slots.length - waiting))}`);
   } else if (cmd === 'cards-due') {
     const timed = isCardsEnabled() ? scheduledDue() : null;
     const slot = isCardsEnabled() && !timed ? dueCardSlot() : null;

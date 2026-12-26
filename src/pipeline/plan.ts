@@ -8,7 +8,14 @@ import {specFromNews, specFromTopic} from './script.ts';
 import {validateSpec} from './spec.ts';
 
 type Slot = {id: string; utcHour: number; mode: 'news-first' | 'evergreen'; pillars: string[]};
-type Schedule = {graceHours: number; leadMinutes?: number; slots: Slot[]};
+type Schedule = {graceHours: number; leadMinutes?: number; slots: Slot[]; slotsFrom?: {from: string; slots: Slot[]}[]};
+
+/** The slots of a UTC day: the newest slotsFrom entry whose start date has come, else the base slots. */
+export const slotsOn = (sch: Pick<Schedule, 'slots' | 'slotsFrom'>, now = new Date()): Slot[] => {
+  const day = now.toISOString().slice(0, 10);
+  const started = (sch.slotsFrom ?? []).filter((x) => x.from <= day).sort((a, b) => a.from.localeCompare(b.from));
+  return started.at(-1)?.slots ?? sch.slots;
+};
 
 /** Which slot is due right now and has not run today? Reruns of the same hour return null. */
 export const dueSlot = (now = new Date()): Slot | null => {
@@ -23,7 +30,7 @@ export const dueSlot = (now = new Date()): Slot | null => {
   // rendering starts leadMinutes before the slot; the run holds the finished video until the slot time
   const hour = now.getUTCHours() + now.getUTCMinutes() / 60;
   const lead = (sch.leadMinutes ?? 0) / 60;
-  for (const s of sch.slots) {
+  for (const s of slotsOn(sch, now)) {
     if (hour >= s.utcHour - lead && hour < s.utcHour + sch.graceHours && done[s.id] !== day) return s;
   }
   return null;
@@ -33,11 +40,28 @@ export const slotPublishAt = (slotId: string, now = new Date()): Date | null => 
   const sch = config<Schedule & {oneOff?: {id: string; at: string}[]}>('schedule');
   const o = (sch.oneOff ?? []).find((x) => x.id === slotId);
   if (o) return new Date(o.at);
-  const s = sch.slots.find((x) => x.id === slotId);
+  const s = slotsOn(sch, now).find((x) => x.id === slotId);
   if (!s) return null;
   const d = new Date(now);
   d.setUTCHours(s.utcHour, 0, 0, 0);
   return d;
+};
+/** Video slots still to come in the next `hours` that have not been produced yet. */
+export const upcomingSlots = (hours: number, now = new Date()): Date[] => {
+  const sch = config<Schedule>('schedule');
+  const done = state.slots();
+  const out: Date[] = [];
+  for (const add of [0, 1]) {
+    const day = new Date(now.getTime() + add * 86_400_000);
+    const iso = day.toISOString().slice(0, 10);
+    for (const s of slotsOn(sch, day)) {
+      const at = new Date(`${iso}T${String(s.utcHour).padStart(2, '0')}:00:00Z`);
+      const graceEnd = at.getTime() + sch.graceHours * 3.6e6;
+      if (done[s.id] === iso || graceEnd <= now.getTime() + 2 * 3.6e6 || at.getTime() > now.getTime() + hours * 3.6e6) continue;
+      out.push(at);
+    }
+  }
+  return out;
 };
 export const markSlot = (slotId: string, now = new Date()) => {
   const d = state.slots();

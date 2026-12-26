@@ -1,5 +1,5 @@
 {
-  "_comment": "Times in UTC. 5 Shorts a day (owner, 15 Nov 2026). Rendering starts leadMinutes before the slot; the finished video is held and published at the slot time. 04 UTC = 10:00 Dhaka / 12:00 Manila; 07 UTC = 13:00 Dhaka / 07:00 London; 10 UTC = 16:00 Dhaka / 11:00 CET; 13 UTC = 19:00 Dhaka / 14:00 CET / 08:00 New York; 17 UTC = 23:00 Dhaka / 18:00 CET / 12:00 New York. Queue files -1- to -5- go to these slots in order. Photo-card times: config/cards.json.",
+  "_comment": "Times in UTC. 6 Shorts a day (owner, 27 Dec 2026). Rendering starts leadMinutes before the slot; the finished video is held and published at the slot time. 04 UTC = 10:00 Dhaka / 12:00 Manila; 07 UTC = 13:00 Dhaka / 07:00 London; 10 UTC = 16:00 Dhaka / 11:00 CET; 13 UTC = 19:00 Dhaka / 14:00 CET / 08:00 New York; 17 UTC = 23:00 Dhaka / 18:00 CET / 12:00 New York; 20 UTC = 02:00 Dhaka / 21:00 CET / 15:00 New York. Queue files -1- to -6- go to these slots in order. Photo-card times: config/cards.json.",
   "leadMinutes": 100,
   "graceHours": 3,
   "slots": [
@@ -53,6 +53,14 @@
       "stream": "any",
       "pillars": [],
       "label": "Video 5: next highest-priority topic (any stream)"
+    },
+    {
+      "id": "v6",
+      "utcHour": 20,
+      "mode": "evergreen",
+      "stream": "any",
+      "pillars": [],
+      "label": "Video 6: next highest-priority topic (any stream)"
     }
   ],
   "oneOff": [
@@ -83,6 +91,132 @@
         "equipment"
       ],
       "label": "launch video 3 (safety)"
+    }
+  ],
+  "slotsFrom": [
+    {
+      "_comment": "Doubled to 12 a day from this UTC date (owner, 27 Dec 2026): every 2 hours, so every seafarer region gets daytime Shorts.",
+      "from": "2027-01-03",
+      "slots": [
+        {
+          "id": "d1",
+          "utcHour": 1,
+          "mode": "evergreen",
+          "stream": "deck",
+          "pillars": [
+            "deck",
+            "colreg",
+            "terminology"
+          ],
+          "label": "Video 1 of 12"
+        },
+        {
+          "id": "d2",
+          "utcHour": 3,
+          "mode": "evergreen",
+          "stream": "engine",
+          "pillars": [
+            "engine"
+          ],
+          "label": "Video 2 of 12"
+        },
+        {
+          "id": "d3",
+          "utcHour": 5,
+          "mode": "evergreen",
+          "stream": "safety",
+          "pillars": [
+            "safety",
+            "regulation",
+            "equipment",
+            "professional"
+          ],
+          "label": "Video 3 of 12"
+        },
+        {
+          "id": "d4",
+          "utcHour": 7,
+          "mode": "evergreen",
+          "stream": "any",
+          "pillars": [],
+          "label": "Video 4 of 12"
+        },
+        {
+          "id": "d5",
+          "utcHour": 9,
+          "mode": "evergreen",
+          "stream": "any",
+          "pillars": [],
+          "label": "Video 5 of 12"
+        },
+        {
+          "id": "d6",
+          "utcHour": 11,
+          "mode": "evergreen",
+          "stream": "any",
+          "pillars": [],
+          "label": "Video 6 of 12"
+        },
+        {
+          "id": "d7",
+          "utcHour": 13,
+          "mode": "evergreen",
+          "stream": "deck",
+          "pillars": [
+            "deck",
+            "colreg",
+            "terminology"
+          ],
+          "label": "Video 7 of 12"
+        },
+        {
+          "id": "d8",
+          "utcHour": 15,
+          "mode": "evergreen",
+          "stream": "engine",
+          "pillars": [
+            "engine"
+          ],
+          "label": "Video 8 of 12"
+        },
+        {
+          "id": "d9",
+          "utcHour": 17,
+          "mode": "evergreen",
+          "stream": "safety",
+          "pillars": [
+            "safety",
+            "regulation",
+            "equipment",
+            "professional"
+          ],
+          "label": "Video 9 of 12"
+        },
+        {
+          "id": "d10",
+          "utcHour": 19,
+          "mode": "evergreen",
+          "stream": "any",
+          "pillars": [],
+          "label": "Video 10 of 12"
+        },
+        {
+          "id": "d11",
+          "utcHour": 21,
+          "mode": "evergreen",
+          "stream": "any",
+          "pillars": [],
+          "label": "Video 11 of 12"
+        },
+        {
+          "id": "d12",
+          "utcHour": 23,
+          "mode": "evergreen",
+          "stream": "any",
+          "pillars": [],
+          "label": "Video 12 of 12"
+        }
+      ]
     }
   ]
 }

@@ -4,7 +4,8 @@ import {estimateTimeline} from '../src/shared/estimate.ts';
 import {TEMPLATES} from '../src/shared/templates.ts';
 import type {ContentSpec} from '../src/shared/types.ts';
 import {buildMetadata} from '../src/pipeline/metadata.ts';
-import {dueSlot, loadBank} from '../src/pipeline/plan.ts';
+import {dueSlot, loadBank, slotsOn} from '../src/pipeline/plan.ts';
+import schedule from '../config/schedule.json' with {type: 'json'};
 import {PUBLISHERS, publishGate} from '../src/pipeline/publish/index.ts';
 import {parseFeed, scoreItem, storyKey} from '../src/pipeline/research.ts';
 import {validateSpec} from '../src/pipeline/spec.ts';
@@ -85,6 +86,8 @@ test('research: feed parsing, story key and scoring', () => {
 test('schedule: a slot is due only inside its window', () => {
   assert.equal(dueSlot(new Date('2026-01-05T03:20:00Z'))?.id, 'v1');
   assert.equal(dueSlot(new Date('2026-01-05T02:00:00Z')), null);
+  assert.equal(slotsOn(schedule, new Date('2027-01-02T23:00:00Z')).length, 6);
+  assert.equal(slotsOn(schedule, new Date('2027-01-03T00:00:00Z')).length, 12);
 });
 
 test('metadata differs per platform and respects limits', () => {
