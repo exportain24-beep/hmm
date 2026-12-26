@@ -1242,6 +1242,121 @@
     }
    ],
    "notes": "26 Dec 18:48 desk run: quota 1 (20:22 slot). Selected over Gulf/Oman tanker attacks (24 Dec, older, needs casualty confirmation) and Viking Queen rudder jam near-miss (single source). UPDATE card only if spill impact or investigation findings change materially."
+  },
+  "HM-2026-122602": {
+   "eventId": "HM-2026-122602",
+   "slug": "imo-clarifies-lsa-rules-existing-ships",
+   "type": "regulation",
+   "title": "IMO Clarifies LSA Rules for Existing Ships",
+   "location": "IMO, LONDON",
+   "eventDate": "18 DEC 2026",
+   "sources": [
+    {
+     "title": "MSC 112 Brief",
+     "publisher": "ABS",
+     "url": "https://ww2.eagle.org/content/dam/eagle/regulatory-news/2026/MSC%20112%20Brief.pdf",
+     "date": "2026-12"
+    },
+    {
+     "title": "New IMO guidance clarifies which life-saving appliance requirements apply to existing ships",
+     "publisher": "India Shipping News (BIMCO)",
+     "url": "https://indiashippingnews.com/international-shipping/new-imo-guidance-clarifies-which-life-saving-appliance-requirements-apply-to-existing-ships/",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "IMO clarifies life-saving appliance requirements for existing ships",
+     "publisher": "Container News",
+     "url": "https://container-news.com/imo-clarifies-life-saving-appliance-requirements-for-existing-ships/",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "New IMO Guidance Clarifies Which Life-Saving Appliance Requirements Apply To Existing Ships",
+     "publisher": "Hellenic Shipping News",
+     "url": "https://www.hellenicshippingnews.com/new-imo-guidance-clarifies-which-life-saving-appliance-requirements-apply-to-existing-ships/",
+     "date": "2026-12-23"
+    }
+   ],
+   "verifiedFacts": [
+    "MSC 112 held 14-18 Dec 2026 (ABS)",
+    "MSC 112 approved standalone MSC circular listing all LSA Code amendments up to MSC.589(111) with application info (ABS; BIMCO)",
+    "Default application date = entry into force of adopting resolution unless stated (ABS; BIMCO)",
+    "Circular informational, no new requirements, LSA Code not amended (ABS; BIMCO)",
+    "Standardised application table for future amendments from MSC 113, June 2027 (ABS; BIMCO)"
+   ],
+   "unverifiedClaims": [
+    "Lifeboat ventilation example details (BIMCO only, consistent with MSC.535(107))",
+    "Circular number not published"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 73,
+   "scoreBreakdown": {
+    "recency": 13,
+    "safety": 14,
+    "operational": 12,
+    "regulatory": 13,
+    "human": 5,
+    "industry": 7,
+    "source": 9
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-26T22:05Z",
+   "versions": [
+    {
+     "card": "imo-clarifies-lsa-rules-existing-ships",
+     "publishAtUtc": "2026-12-26T22:22:00Z",
+     "at": "2026-12-26T22:05Z"
+    }
+   ],
+   "notes": "26 Dec 21:48 desk run: quota 2 (22:22, 00:22). Regulation card for 22:22 to balance mix after Jindo incident card."
+  },
+  "HM-2026-122603": {
+   "eventId": "HM-2026-122603",
+   "slug": "turkiye-bans-veerseborg-12-months",
+   "type": "psc",
+   "title": "Türkiye Bans Veerseborg for 12 Months",
+   "location": "TÜRKIYE",
+   "eventDate": "19 DEC 2026",
+   "sources": [
+    {
+     "title": "Turkey bans foreign-flagged cargo ship from its ports for 12 months after three detentions",
+     "publisher": "Baird Maritime",
+     "url": "https://www.bairdmaritime.com/shipping/dry-cargo/veerseborg-turkey-port-ban",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Türkiye Bans Foreign Cargo Ship From Its Ports For 12 Months After 3 Detentions",
+     "publisher": "Marine Insight (citing DG Maritime Affairs, 7Deniz)",
+     "url": "https://www.marineinsight.com/turkiye-bans-cargo-ship-veerseborg-12-months/",
+     "date": "2026-12-24"
+    }
+   ],
+   "verifiedFacts": [
+    "Veerseborg, general cargo, St Kitts and Nevis flag, built 1998, 8,736 dwt, IMO 9184653",
+    "Banned from Turkish ports 12 months from 19 Dec 2026 by Directorate General of Maritime Affairs under Art. 17 of PSC Regulation (3 detentions in 36 months)",
+    "Third detention 17 Dec 2026 at Kocaeli; first 13 Oct 2025 (24 deficiencies, 20 detainable)"
+   ],
+   "unverifiedClaims": [
+    "Second detention dated 18 Oct 2026 by both sources but port not named"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 64,
+   "scoreBreakdown": {
+    "recency": 13,
+    "safety": 12,
+    "operational": 10,
+    "regulatory": 12,
+    "human": 4,
+    "industry": 6,
+    "source": 7
+   },
+   "status": "candidate",
+   "published": false,
+   "last_updated": "2026-12-26T22:05Z",
+   "versions": [],
+   "notes": "Held: no verifiable free-licence photo this run (Wikimedia Commons unreachable for licence check; Commons category IMO 9184653 exists). Write card in a later run if a free-licence Veerseborg or general cargo ship photo can be verified and it is still timely."
   }
  }
 }

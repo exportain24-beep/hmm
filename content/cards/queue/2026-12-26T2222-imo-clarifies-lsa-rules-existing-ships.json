@@ -1,0 +1,40 @@
+{
+  "id": "imo-clarifies-lsa-rules-existing-ships",
+  "type": "regulation",
+  "headline": "IMO Clarifies LSA Rules for Existing Ships",
+  "headlineAccent": "Existing Ships",
+  "subheadline": "Which LSA Code amendments apply on your ship?",
+  "location": "IMO, LONDON",
+  "dateLabel": "18 DEC 2026",
+  "insight": "MSC 112 approved a circular listing every LSA Code amendment up to MSC.589(111) with its application date. Where none is stated, it applies from entry into force.",
+  "publishAtUtc": "2026-12-26T22:22:00Z",
+  "eventId": "HM-2026-122602",
+  "priorityScore": 73,
+  "pillar": "regulation",
+  "audience": ["Master", "Chief Officer", "Chief Engineer", "DPA", "Ship Manager", "Marine Superintendent", "Newbuilding Superintendent"],
+  "sources": [
+    {"title": "MSC 112 Brief", "publisher": "ABS (American Bureau of Shipping)", "url": "https://ww2.eagle.org/content/dam/eagle/regulatory-news/2026/MSC%20112%20Brief.pdf", "date": "2026-12"},
+    {"title": "New IMO guidance clarifies which life-saving appliance requirements apply to existing ships", "publisher": "India Shipping News (BIMCO)", "url": "https://indiashippingnews.com/international-shipping/new-imo-guidance-clarifies-which-life-saving-appliance-requirements-apply-to-existing-ships/", "date": "2026-12-24"},
+    {"title": "IMO clarifies life-saving appliance requirements for existing ships", "publisher": "Container News", "url": "https://container-news.com/imo-clarifies-life-saving-appliance-requirements-for-existing-ships/", "date": "2026-12-24"},
+    {"title": "New IMO Guidance Clarifies Which Life-Saving Appliance Requirements Apply To Existing Ships", "publisher": "Hellenic Shipping News", "url": "https://www.hellenicshippingnews.com/new-imo-guidance-clarifies-which-life-saving-appliance-requirements-apply-to-existing-ships/", "date": "2026-12-23"}
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-26T22:05:00Z",
+    "notes": "CORROBORATED: ABS MSC 112 Brief (Tier 2 class) and BIMCO commentary (Tier 3, via India Shipping News / Container News / Hellenic Shipping News). MSC 112 held 14-18 Dec 2026 and approved a standalone MSC circular tabulating every LSA Code amendment up to resolution MSC.589(111) (adopted May 2026), with Code paragraphs, entry-into-force date and any specific application provisions; default application date is the entry-into-force date of the adopting resolution unless stated otherwise. Circular is informational: no new requirements, no Code amendment. Lifeboat ventilation example (MSC.535(107), in force 1 Jan 2026, applies to totally enclosed lifeboats installed on or after 1 Jan 2029; contractual delivery date decides; no retrofit of existing compliant boats) is from BIMCO only and is kept to meta. Standardised application table for future amendments to be considered from MSC 113 (June 2027). Circular number not published in sources: not stated. Event date 18 Dec (MSC 112 close); reported 23-24 Dec; not presented as new today."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coast_Guard_rescues_3_mariners_from_life_raft_near_Kodiak,_Alaska_150421-G-MF861-098.jpg?width=1600",
+    "credit": "U.S. Coast Guard / Wikimedia Commons",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "The IMO Maritime Safety Committee, at its 112th session (14-18 December 2026), approved an MSC circular that lists every amendment to the LSA Code up to resolution MSC.589(111), with the affected paragraphs, entry-into-force dates and any specific application provisions for ships and equipment already in service. Unless an amendment says otherwise, it applies from the entry-into-force date of its adopting resolution; the circular itself adds no new requirements. BIMCO, which sat on the drafting expert group, notes for example that the totally enclosed lifeboat ventilation amendments (MSC.535(107)) entered into force on 1 January 2026 but apply to lifeboats installed on or after 1 January 2029, decided by the contractual delivery date, without requiring existing compliant boats to be replaced. MSC 113 in June 2027 is due to consider a standard way of stating application dates in future amendments.",
+    "keywords": ["LSA Code", "MSC 112", "IMO circular", "lifeboat ventilation", "life-saving appliances", "SOLAS"],
+    "hashtags": ["#IMO", "#LSACode", "#MaritimeSafety", "#SOLAS", "#ShipManagement"],
+    "question": "Replacing a lifeboat in 2028 or 2029: has your fleet checked which delivery date triggers the new ventilation rules?",
+    "altText": "Representative public-domain U.S. Coast Guard photo of a helicopter rescuing mariners from a life raft at sea, with HeyMariner regulation card text on the IMO MSC 112 circular clarifying which LSA Code amendments apply to existing ships."
+  }
+}
