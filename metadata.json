@@ -1,0 +1,174 @@
+{
+  "id": "ad-2026-12-27-tides-window",
+  "title": "When is there enough water at the berth? Tide window in 3 steps",
+  "description": "Work out the height of tide you need, type it into HeyMariner's tide tables, and read the hours with enough water at the berth.",
+  "category": "heymariner",
+  "template": "site-problem",
+  "targetAudience": [
+    "OOW",
+    "Chief Officer",
+    "Master",
+    "Deck Cadet"
+  ],
+  "source": [
+    {
+      "title": "HeyMariner tide tables guide",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/tides"
+    }
+  ],
+  "sourceDate": null,
+  "script": "The berth is deep enough. But not all day. When the tide falls, the water under your keel goes with it. So first, the height of tide you need. Draught, plus the clearance you want, minus the charted depth. On HeyMariner, open Tide tables and find your station. Type that height under When is there enough water, press Show the times, and you get the hours. Need it on paper? Press Open PDF to print, and the next seven days fit on one A4 sheet. Free, no account needed, on heymariner.com.",
+  "voiceId": "s3TPKV1kjDlVtZbl4Ksh",
+  "duration": 36.6,
+  "publishSchedule": "2026-12-26T18:12:12.442Z",
+  "platforms": {
+    "youtube": {
+      "title": "When is there enough water at the berth? Tide window in 3 steps #Shorts",
+      "caption": "Work out the height of tide you need, type it into HeyMariner's tide tables, and read the hours with enough water at the berth.\n\nOpen it: https://heymariner.com/tides\nGuide: https://heymariner.com/guide/tides\n\nFree, no account needed. Works in the browser on phone, tablet and computer.\n\nFor planning, not for navigation. Use your official tide tables.\n\nFacts in this video:\n• Height of tide needed = draught + clearance - charted depth (guide tides, step 4)\n• Type it under \"When is there enough water?\" and press \"Show the times\" (guide tides, step 4)\n• The next 7 days are open to all, as a tide table book sets them, high waters in bold (guide tides, step 2; brief 6.6)\n• \"Open PDF to print\" gives one A4 sheet (guide tides, step 5)\n• More than 5,800 tide places (brief 6.6)\n\nMore: https://www.heymariner.com\n\n#HeyMariner #Seafarers #Tides #Navigation #DeckOfficer",
+      "hashtags": [
+        "#HeyMariner",
+        "#Seafarers",
+        "#Tides",
+        "#Navigation",
+        "#DeckOfficer"
+      ],
+      "keywords": [
+        "tidal window",
+        "tide tables",
+        "under keel clearance",
+        "height of tide",
+        "HeyMariner",
+        "tidal window explained",
+        "tidal window for seafarers",
+        "merchant navy",
+        "maritime education",
+        "oow",
+        "chief officer",
+        "master",
+        "deck cadet"
+      ]
+    },
+    "facebook": {
+      "title": "When is there enough water at the berth? Tide window in 3 steps",
+      "caption": "The berth is deep enough. But not all day.\n\nWork out the height of tide you need, type it into HeyMariner's tide tables, and read the hours with enough water at the berth.\n\nFree, no account needed. Link in the comments.\n\n#HeyMariner #Seafarers #Tides #Navigation #DeckOfficer",
+      "hashtags": [
+        "#HeyMariner",
+        "#Seafarers",
+        "#Tides",
+        "#Navigation",
+        "#DeckOfficer"
+      ],
+      "keywords": [
+        "tidal window",
+        "tide tables",
+        "under keel clearance",
+        "height of tide",
+        "HeyMariner"
+      ],
+      "firstComment": "https://heymariner.com/tides\nStep by step guide: https://heymariner.com/guide/tides"
+    },
+    "instagram": {
+      "title": "When is there enough water at the berth? Tide window in 3 steps",
+      "caption": "The berth is deep enough. But not all day.\n\nWork out the height of tide you need, type it into HeyMariner's tide tables, and read the hours with enough water at the berth.\n\nFree, no account needed. Link in the comments.\n\n#HeyMariner #Seafarers #Tides #Navigation #DeckOfficer",
+      "hashtags": [
+        "#HeyMariner",
+        "#Seafarers",
+        "#Tides",
+        "#Navigation",
+        "#DeckOfficer"
+      ],
+      "keywords": [
+        "tidal window",
+        "tide tables",
+        "under keel clearance",
+        "height of tide",
+        "HeyMariner"
+      ],
+      "firstComment": "https://heymariner.com/tides\nStep by step guide: https://heymariner.com/guide/tides"
+    },
+    "tiktok": {
+      "title": "ENOUGH WATER WHEN?",
+      "caption": "The berth is deep enough. But not all day. Free, no account needed. Link in bio. #HeyMariner #Seafarers #Tides #Navigation #DeckOfficer",
+      "hashtags": [
+        "#HeyMariner",
+        "#Seafarers",
+        "#Tides",
+        "#Navigation",
+        "#DeckOfficer"
+      ],
+      "keywords": [
+        "tidal window",
+        "tide tables",
+        "under keel clearance",
+        "height of tide",
+        "HeyMariner"
+      ]
+    },
+    "linkedin": {
+      "title": "When is there enough water at the berth? Tide window in 3 steps",
+      "caption": "When is there enough water at the berth? Tide window in 3 steps\n\nWork out the height of tide you need, type it into HeyMariner's tide tables, and read the hours with enough water at the berth.\n\nFree, no account needed. https://heymariner.com/tides\n\nFor planning, not for navigation. Use your official tide tables.\n\n#HeyMariner #Seafarers #Tides #Navigation",
+      "hashtags": [
+        "#HeyMariner",
+        "#Seafarers",
+        "#Tides",
+        "#Navigation",
+        "#DeckOfficer"
+      ],
+      "keywords": [
+        "tidal window",
+        "tide tables",
+        "under keel clearance",
+        "height of tide",
+        "HeyMariner"
+      ]
+    },
+    "x": {
+      "title": "When is there enough water at the berth? Tide window in 3 steps",
+      "caption": "The berth is deep enough. But not all day. Free, no account needed. https://heymariner.com/tides #HeyMariner #Seafarers",
+      "hashtags": [
+        "#HeyMariner",
+        "#Seafarers"
+      ],
+      "keywords": [
+        "tidal window",
+        "tide tables",
+        "under keel clearance",
+        "height of tide"
+      ]
+    }
+  },
+  "seo": {
+    "primary": "tidal window",
+    "secondary": [
+      "tide tables",
+      "under keel clearance",
+      "height of tide",
+      "HeyMariner"
+    ],
+    "semantic": [],
+    "intent": "Navigational",
+    "tags": [
+      "tidal window",
+      "tide tables",
+      "under keel clearance",
+      "height of tide",
+      "HeyMariner",
+      "tidal window explained",
+      "tidal window for seafarers",
+      "merchant navy",
+      "maritime education",
+      "oow",
+      "chief officer",
+      "master",
+      "deck cadet"
+    ],
+    "playlists": [
+      "HeyMariner Tools"
+    ],
+    "categoryId": "28",
+    "titleCandidates": [
+      "When is there enough water at the berth? Tide window in 3 steps"
+    ]
+  }
+}

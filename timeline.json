@@ -1,0 +1,504 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalSeconds": 36.6,
+  "voice": "elevenlabs",
+  "scenes": [
+    {
+      "id": "t-hook",
+      "start": 0,
+      "end": 7.13,
+      "cueTimes": [],
+      "words": [
+        {
+          "text": "The",
+          "start": 0.25,
+          "end": 0.383
+        },
+        {
+          "text": "berth",
+          "start": 0.41000000000000003,
+          "end": 0.65
+        },
+        {
+          "text": "is",
+          "start": 0.73,
+          "end": 0.85
+        },
+        {
+          "text": "deep",
+          "start": 0.89,
+          "end": 1.0899999999999999
+        },
+        {
+          "text": "enough.",
+          "start": 1.13,
+          "end": 1.53
+        },
+        {
+          "text": "But",
+          "start": 2.01,
+          "end": 2.17
+        },
+        {
+          "text": "not",
+          "start": 2.25,
+          "end": 2.41
+        },
+        {
+          "text": "all",
+          "start": 2.49,
+          "end": 2.65
+        },
+        {
+          "text": "day.",
+          "start": 2.73,
+          "end": 3.25
+        },
+        {
+          "text": "When",
+          "start": 3.45,
+          "end": 3.61
+        },
+        {
+          "text": "the",
+          "start": 3.65,
+          "end": 3.6999999999999997
+        },
+        {
+          "text": "tide",
+          "start": 3.77,
+          "end": 4.01
+        },
+        {
+          "text": "falls,",
+          "start": 4.09,
+          "end": 4.65
+        },
+        {
+          "text": "the",
+          "start": 4.69,
+          "end": 4.74
+        },
+        {
+          "text": "water",
+          "start": 4.81,
+          "end": 5.13
+        },
+        {
+          "text": "under",
+          "start": 5.21,
+          "end": 5.37
+        },
+        {
+          "text": "your",
+          "start": 5.45,
+          "end": 5.53
+        },
+        {
+          "text": "keel",
+          "start": 5.61,
+          "end": 5.93
+        },
+        {
+          "text": "goes",
+          "start": 6.01,
+          "end": 6.17
+        },
+        {
+          "text": "with",
+          "start": 6.25,
+          "end": 6.41
+        },
+        {
+          "text": "it.",
+          "start": 6.53,
+          "end": 6.81
+        }
+      ]
+    },
+    {
+      "id": "t-sum",
+      "start": 7.13,
+      "end": 14.45,
+      "cueTimes": [],
+      "words": [
+        {
+          "text": "So",
+          "start": 7.25,
+          "end": 7.37
+        },
+        {
+          "text": "first,",
+          "start": 7.41,
+          "end": 7.89
+        },
+        {
+          "text": "the",
+          "start": 8.21,
+          "end": 8.29
+        },
+        {
+          "text": "height",
+          "start": 8.370000000000001,
+          "end": 8.53
+        },
+        {
+          "text": "of",
+          "start": 8.61,
+          "end": 8.69
+        },
+        {
+          "text": "tide",
+          "start": 8.77,
+          "end": 9.09
+        },
+        {
+          "text": "you",
+          "start": 9.129999999999999,
+          "end": 9.18
+        },
+        {
+          "text": "need.",
+          "start": 9.25,
+          "end": 9.57
+        },
+        {
+          "text": "Draught,",
+          "start": 10.05,
+          "end": 10.85
+        },
+        {
+          "text": "plus",
+          "start": 10.93,
+          "end": 11.17
+        },
+        {
+          "text": "the",
+          "start": 11.25,
+          "end": 11.33
+        },
+        {
+          "text": "clearance",
+          "start": 11.45,
+          "end": 11.73
+        },
+        {
+          "text": "you",
+          "start": 11.809999999999999,
+          "end": 11.89
+        },
+        {
+          "text": "want,",
+          "start": 12.05,
+          "end": 12.530000000000001
+        },
+        {
+          "text": "minus",
+          "start": 12.690000000000001,
+          "end": 13.01
+        },
+        {
+          "text": "the",
+          "start": 13.09,
+          "end": 13.17
+        },
+        {
+          "text": "charted",
+          "start": 13.25,
+          "end": 13.57
+        },
+        {
+          "text": "depth.",
+          "start": 13.65,
+          "end": 14.129999999999999
+        }
+      ]
+    },
+    {
+      "id": "t-window",
+      "start": 14.45,
+      "end": 24.81,
+      "cueTimes": [],
+      "words": [
+        {
+          "text": "On",
+          "start": 14.569999999999999,
+          "end": 14.689999999999998
+        },
+        {
+          "text": "HeyMariner,",
+          "start": 14.729999999999999,
+          "end": 15.37
+        },
+        {
+          "text": "open",
+          "start": 15.689999999999998,
+          "end": 16.009999999999998
+        },
+        {
+          "text": "Tide",
+          "start": 16.09,
+          "end": 16.33
+        },
+        {
+          "text": "tables",
+          "start": 16.41,
+          "end": 16.81
+        },
+        {
+          "text": "and",
+          "start": 16.889999999999997,
+          "end": 16.97
+        },
+        {
+          "text": "find",
+          "start": 17.049999999999997,
+          "end": 17.29
+        },
+        {
+          "text": "your",
+          "start": 17.33,
+          "end": 17.38
+        },
+        {
+          "text": "station.",
+          "start": 17.45,
+          "end": 18.209999999999997
+        },
+        {
+          "text": "Type",
+          "start": 18.49,
+          "end": 18.65
+        },
+        {
+          "text": "that",
+          "start": 18.729999999999997,
+          "end": 18.81
+        },
+        {
+          "text": "height",
+          "start": 18.89,
+          "end": 19.209999999999997
+        },
+        {
+          "text": "under",
+          "start": 19.29,
+          "end": 19.61
+        },
+        {
+          "text": "When",
+          "start": 19.849999999999998,
+          "end": 20.009999999999998
+        },
+        {
+          "text": "is",
+          "start": 20.089999999999996,
+          "end": 20.169999999999998
+        },
+        {
+          "text": "there",
+          "start": 20.25,
+          "end": 20.33
+        },
+        {
+          "text": "enough",
+          "start": 20.369999999999997,
+          "end": 20.57
+        },
+        {
+          "text": "water,",
+          "start": 20.65,
+          "end": 21.369999999999997
+        },
+        {
+          "text": "press",
+          "start": 21.45,
+          "end": 21.689999999999998
+        },
+        {
+          "text": "Show",
+          "start": 21.93,
+          "end": 22.089999999999996
+        },
+        {
+          "text": "the",
+          "start": 22.169999999999998,
+          "end": 22.22
+        },
+        {
+          "text": "times,",
+          "start": 22.25,
+          "end": 22.97
+        },
+        {
+          "text": "and",
+          "start": 23.089999999999996,
+          "end": 23.21
+        },
+        {
+          "text": "you",
+          "start": 23.45,
+          "end": 23.53
+        },
+        {
+          "text": "get",
+          "start": 23.61,
+          "end": 23.689999999999998
+        },
+        {
+          "text": "the",
+          "start": 23.729999999999997,
+          "end": 23.78
+        },
+        {
+          "text": "hours.",
+          "start": 23.849999999999998,
+          "end": 24.57
+        }
+      ]
+    },
+    {
+      "id": "t-print",
+      "start": 24.81,
+      "end": 31.33,
+      "cueTimes": [],
+      "words": [
+        {
+          "text": "Need",
+          "start": 24.93,
+          "end": 25.14
+        },
+        {
+          "text": "it",
+          "start": 25.169999999999998,
+          "end": 25.23
+        },
+        {
+          "text": "on",
+          "start": 25.25,
+          "end": 25.35
+        },
+        {
+          "text": "paper?",
+          "start": 25.37,
+          "end": 25.81
+        },
+        {
+          "text": "Press",
+          "start": 26.29,
+          "end": 26.53
+        },
+        {
+          "text": "Open",
+          "start": 26.69,
+          "end": 26.93
+        },
+        {
+          "text": "PDF",
+          "start": 27.009999999999998,
+          "end": 27.49
+        },
+        {
+          "text": "to",
+          "start": 27.57,
+          "end": 27.65
+        },
+        {
+          "text": "print,",
+          "start": 27.73,
+          "end": 28.29
+        },
+        {
+          "text": "and",
+          "start": 28.33,
+          "end": 28.38
+        },
+        {
+          "text": "the",
+          "start": 28.41,
+          "end": 28.46
+        },
+        {
+          "text": "next",
+          "start": 28.61,
+          "end": 28.77
+        },
+        {
+          "text": "seven",
+          "start": 28.89,
+          "end": 29.009999999999998
+        },
+        {
+          "text": "days",
+          "start": 29.09,
+          "end": 29.33
+        },
+        {
+          "text": "fit",
+          "start": 29.41,
+          "end": 29.57
+        },
+        {
+          "text": "on",
+          "start": 29.65,
+          "end": 29.81
+        },
+        {
+          "text": "one",
+          "start": 29.97,
+          "end": 30.05
+        },
+        {
+          "text": "A4",
+          "start": 30.13,
+          "end": 30.45
+        },
+        {
+          "text": "sheet.",
+          "start": 30.53,
+          "end": 31.09
+        }
+      ]
+    },
+    {
+      "id": "t-end",
+      "start": 31.33,
+      "end": 36.6,
+      "cueTimes": [],
+      "words": [
+        {
+          "text": "Free,",
+          "start": 31.45,
+          "end": 32.17
+        },
+        {
+          "text": "no",
+          "start": 32.25,
+          "end": 32.33
+        },
+        {
+          "text": "account",
+          "start": 32.41,
+          "end": 32.73
+        },
+        {
+          "text": "needed,",
+          "start": 32.89,
+          "end": 33.29
+        },
+        {
+          "text": "on",
+          "start": 33.41,
+          "end": 33.53
+        },
+        {
+          "text": "heymariner.com.",
+          "start": 33.61,
+          "end": 35.13
+        }
+      ]
+    }
+  ]
+}
