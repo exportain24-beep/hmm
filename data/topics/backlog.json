@@ -411,9 +411,11 @@
     "https://www.nautinst.org/static/095339d6-8534-4630-a725c69f502dd9b5/HE01195-SOLAS-onboard-drill-requirements.pdf"
    ],
    "origin": "chained from 2026-11-17-steering-gear-test-before-departure",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-11-17",
-   "addedBy": "daily-video-desk"
+   "addedBy": "daily-video-desk",
+   "usedBy": "2026-12-27-emergency-steering-drill-every-three-months",
+   "usedAt": "2026-12-27"
   },
   {
    "id": "blackout-recovery-sequence",
@@ -936,6 +938,24 @@
    "addedBy": "weekly-scout"
   },
   {
+   "id": "steering-gear-change-over-block-diagram",
+   "title": "Steering gear change-over block diagram",
+   "stream": "engine",
+   "pillar": "engine",
+   "level": "L2",
+   "priority": 68,
+   "tags": [
+    "psc",
+    "exam",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.nautinst.org/static/095339d6-8534-4630-a725c69f502dd9b5/HE01195-SOLAS-onboard-drill-requirements.pdf"
+   ],
+   "origin": "chained from 2026-12-27-emergency-steering-drill-every-three-months",
+   "status": "open"
+  },
+  {
    "id": "colreg-annex-iv-distress-signals",
    "title": "COLREG Annex IV: Distress signals",
    "stream": "deck",
@@ -1352,7 +1372,9 @@
     "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
    ],
    "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-   "status": "open"
+   "status": "used",
+   "usedBy": "2026-12-27-williamson-turn-man-overboard",
+   "usedAt": "2026-12-27"
   },
   {
    "id": "parallel-indexing-on-coastal-passages",
@@ -1444,6 +1466,42 @@
     "https://ppa.gc.ca/standard/pilotage/2018-07/IMO%20A.893.pdf"
    ],
    "origin": "chained from 2026-12-27-passage-planning-appraisal-stage",
+   "status": "open"
+  },
+  {
+   "id": "hydraulic-lock-in-steering-gear",
+   "title": "Hydraulic lock in steering gear",
+   "stream": "engine",
+   "pillar": "engine",
+   "level": "L3",
+   "priority": 66,
+   "tags": [
+    "exam",
+    "critical",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.nautinst.org/static/095339d6-8534-4630-a725c69f502dd9b5/HE01195-SOLAS-onboard-drill-requirements.pdf"
+   ],
+   "origin": "chained from 2026-12-27-emergency-steering-drill-every-three-months",
+   "status": "open"
+  },
+  {
+   "id": "anderson-single-turn-for-immediate-action",
+   "title": "Anderson single turn for immediate action",
+   "stream": "safety",
+   "pillar": "safety",
+   "level": "L2",
+   "priority": 66,
+   "tags": [
+    "exam",
+    "critical",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/OurWork/Safety/Pages/IAMSARManual.aspx"
+   ],
+   "origin": "chained from 2026-12-27-williamson-turn-man-overboard",
    "status": "open"
   },
   {
@@ -2300,6 +2358,23 @@
    "status": "open"
   },
   {
+   "id": "bridge-to-steering-gear-room-communication",
+   "title": "Bridge to steering gear room communication",
+   "stream": "engine",
+   "pillar": "engine",
+   "level": "L2",
+   "priority": 62,
+   "tags": [
+    "psc",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.nautinst.org/static/095339d6-8534-4630-a725c69f502dd9b5/HE01195-SOLAS-onboard-drill-requirements.pdf"
+   ],
+   "origin": "chained from 2026-12-27-emergency-steering-drill-every-three-months",
+   "status": "open"
+  },
+  {
    "id": "ecdis-alarms-vs-indications",
    "title": "ECDIS alarms vs indications",
    "stream": "deck",
@@ -2833,6 +2908,23 @@
     "https://ppa.gc.ca/standard/pilotage/2018-07/IMO%20A.893.pdf"
    ],
    "origin": "chained from 2026-12-27-passage-planning-appraisal-stage",
+   "status": "open"
+  },
+  {
+   "id": "man-overboard-initial-actions-on-the-bridge",
+   "title": "Man overboard initial actions on the bridge",
+   "stream": "safety",
+   "pillar": "safety",
+   "level": "L1",
+   "priority": 58,
+   "tags": [
+    "exam",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/OurWork/Safety/Pages/IAMSARManual.aspx"
+   ],
+   "origin": "chained from 2026-12-27-williamson-turn-man-overboard",
    "status": "open"
   },
   {
@@ -4010,6 +4102,23 @@
    "addedBy": "daily-video-desk"
   },
   {
+   "id": "rescue-boat-recovery-of-a-person-in-the-water",
+   "title": "Rescue boat recovery of a person in the water",
+   "stream": "safety",
+   "pillar": "safety",
+   "level": "L2",
+   "priority": 48,
+   "tags": [
+    "critical",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/OurWork/Safety/Pages/IAMSARManual.aspx"
+   ],
+   "origin": "chained from 2026-12-27-williamson-turn-man-overboard",
+   "status": "open"
+  },
+  {
    "id": "admiralty-list-of-lights-reading-a-light-entry",
    "title": "Admiralty List of Lights: reading a light entry",
    "stream": "deck",
@@ -4618,6 +4727,23 @@
    "status": "open"
   },
   {
+   "id": "scharnow-turn-for-delayed-action",
+   "title": "Scharnow turn for delayed action",
+   "stream": "safety",
+   "pillar": "safety",
+   "level": "L2",
+   "priority": 46,
+   "tags": [
+    "exam",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/OurWork/Safety/Pages/IAMSARManual.aspx"
+   ],
+   "origin": "chained from 2026-12-27-williamson-turn-man-overboard",
+   "status": "open"
+  },
+  {
    "id": "bank-effect-and-ship-interaction-in-channels",
    "title": "Bank effect and ship interaction in channels",
    "stream": "deck",
@@ -4949,6 +5075,23 @@
    "status": "open",
    "addedAt": "2026-11-15",
    "addedBy": "weekly-scout"
+  },
+  {
+   "id": "mob-button-on-ecdis-and-gnss",
+   "title": "MOB button on ECDIS and GNSS",
+   "stream": "deck",
+   "pillar": "equipment",
+   "level": "L1",
+   "priority": 42,
+   "tags": [
+    "faq",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/OurWork/Safety/Pages/IAMSARManual.aspx"
+   ],
+   "origin": "chained from 2026-12-27-williamson-turn-man-overboard",
+   "status": "open"
   },
   {
    "id": "nautical-almanac-what-officers-still-use-it-for",
