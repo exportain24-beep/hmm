@@ -1009,5 +1009,37 @@
         "at": "2026-12-26T22:44:54.745Z"
       }
     }
+  },
+  "2026-12-27-preferential-tripping-generator-overload": {
+    "title": "Preferential tripping: how load shedding stops a blackout when a generator trips",
+    "producedAt": "2026-12-27T03:05:58.819Z",
+    "platforms": {
+      "youtube": {
+        "id": "tVZwxqtT9Sw",
+        "url": "https://www.youtube.com/watch?v=tVZwxqtT9Sw",
+        "at": "2026-12-27T04:00:23.842Z"
+      },
+      "facebook": {
+        "id": "1605882554899170",
+        "url": "https://www.facebook.com/reel/1605882554899170",
+        "at": "2026-12-27T04:00:39.157Z"
+      },
+      "instagram": {
+        "id": "18439765453144841",
+        "at": "2026-12-27T04:02:18.830Z"
+      },
+      "tiktok": {
+        "id": "6b308dcbb240e18b873d8a58",
+        "at": "2026-12-27T04:02:29.942Z"
+      },
+      "linkedin": {
+        "id": "6b308dd66a8dfd2bf785380e",
+        "at": "2026-12-27T04:02:41.193Z"
+      },
+      "x": {
+        "id": "6b308de17c55a0d3257466b8",
+        "at": "2026-12-27T04:02:48.900Z"
+      }
+    }
   }
 }
