@@ -1073,5 +1073,37 @@
         "at": "2026-12-27T07:02:28.038Z"
       }
     }
+  },
+  "2026-12-27-cargo-securing-manual-what-psc-checks": {
+    "title": "Cargo Securing Manual: what PSC checks on a container ship, and what detains it",
+    "producedAt": "2026-12-27T09:03:14.959Z",
+    "platforms": {
+      "youtube": {
+        "id": "jvCRc2tJdac",
+        "url": "https://www.youtube.com/watch?v=jvCRc2tJdac",
+        "at": "2026-12-27T10:00:24.120Z"
+      },
+      "facebook": {
+        "id": "2123381865732829",
+        "url": "https://www.facebook.com/reel/2123381865732829",
+        "at": "2026-12-27T10:00:34.364Z"
+      },
+      "instagram": {
+        "id": "18393273577228980",
+        "at": "2026-12-27T10:02:01.416Z"
+      },
+      "tiktok": {
+        "id": "6b30e21a3e18cd50049e3f04",
+        "at": "2026-12-27T10:02:12.483Z"
+      },
+      "linkedin": {
+        "id": "6b30e225e1a66c0620b18ebf",
+        "at": "2026-12-27T10:02:23.478Z"
+      },
+      "x": {
+        "id": "6b30e2307b4f623d925d4e7f",
+        "at": "2026-12-27T10:02:30.521Z"
+      }
+    }
   }
 }
