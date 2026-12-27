@@ -1,0 +1,39 @@
+{
+  "id": "msc-elsa-3-master-chief-engineer-cleared",
+  "type": "seafarer",
+  "headline": "MSC Elsa 3 Master and CE Cleared to Go Home",
+  "headlineAccent": "Cleared to Go Home",
+  "subheadline": "What does criminalisation cost officers?",
+  "location": "KOCHI, INDIA",
+  "dateLabel": "23 DEC 2026",
+  "insight": "Kerala High Court let the master and chief engineer leave India on bond, 19 months after the ship sank. They remain accused in a criminal case and must appear online.",
+  "publishAtUtc": "2026-12-27T12:22:00Z",
+  "eventId": "HM-2026-122704",
+  "priorityScore": 60,
+  "pillar": "career",
+  "audience": ["Master", "Chief Engineer", "Officers", "Ship Managers", "Crewing Manager", "P&I"],
+  "sources": [
+    {"title": "Kerala High Court Permits Last Two Remaining Foreign Crew Members Of MSC Elsa 3 To Return Home", "publisher": "LiveLaw", "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-foreign-crew-members-msc-elsa-3-return-home-563907", "date": "2026-12-24"},
+    {"title": "India Releases Captain and Chief Engineer of MSC Elsa 3", "publisher": "The Maritime Executive", "url": "https://maritime-executive.com/article/india-releases-captain-and-chief-engineer-of-msc-elsa-3", "date": "2026-12-24"},
+    {"title": "Captain And Chief Engineer Of Sunken MSC Elsa 3 Allowed To Leave India After 19 Months", "publisher": "Marine Insight", "url": "https://www.marineinsight.com/msc-elsa-3-captain-chief-engineer-leave-india/", "date": "2026-12-26"}
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-27T10:20:00Z",
+    "notes": "CORROBORATED: Kerala High Court (Justice P.V. Kunhikrishnan), order 23 Dec 2026 in WP(C) 17115 of 2026 (Ivanov Alexander and Ors. v. Union of India), reported by LiveLaw (court report), The Maritime Executive and Marine Insight: master Ivanov Alexander and chief engineer Oleksii Chornyi may return home; bond of Rs 10 lakh with two sureties or Rs 1 lakh cash before JFCM Court-I Kochi; undertakings to cooperate with the criminal trial and the Merchant Shipping Act investigation, appear online when directed and return if directed; passports to be returned. Both are accused in a criminal case registered by Coastal Police, Fort Kochi; the other five foreign crew left under earlier orders. MSC Elsa 3 (Liberia) capsized and sank off Kerala on 25 May 2025 (19 months). Nationalities not stated by the court: not used. Order 23 Dec; latest report 26 Dec; not old news."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa_Rita_%E2%80%93_Vancouver,_BC_%E2%80%93_(2018-10-06).jpg?width=1600",
+    "credit": "Ryan Sharpe / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "representative": true
+  },
+  "meta": {
+    "description": "On 23 December 2026 the Kerala High Court allowed the master, Ivanov Alexander, and chief engineer, Oleksii Chornyi, of the sunken container ship MSC Elsa 3 to return home, the last two of seven foreign crew held in India since the ship capsized off Kerala on 25 May 2025. They must post a bond of Rs 10 lakh with two sureties or a Rs 1 lakh cash deposit before the Kochi magistrate, get their passports back, and undertake to appear online and return to India if the court directs. Both remain accused in a criminal case registered by the Fort Kochi Coastal Police.",
+    "keywords": ["MSC Elsa 3", "Kerala High Court", "seafarer criminalisation", "master and chief engineer", "Kochi", "seafarer rights"],
+    "hashtags": ["#Seafarers", "#MSCElsa3", "#SeafarerRights", "#MaritimeLaw", "#Shipping"],
+    "question": "Should officers be held ashore for months while a casualty investigation and criminal case run?",
+    "altText": "Representative photo of a large container ship in port at Vancouver, with HeyMariner card text: Kerala High Court lets the master and chief engineer of sunken container ship MSC Elsa 3 leave India on bond, 19 months after the sinking."
+  }
+}

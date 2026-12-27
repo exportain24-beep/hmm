@@ -1342,9 +1342,9 @@
    ],
    "conflicts": [],
    "verificationStatus": "CORROBORATED",
-   "priorityScore": 61,
+   "priorityScore": 60,
    "scoreBreakdown": {
-    "recency": 10,
+    "recency": 9,
     "safety": 12,
     "operational": 10,
     "regulatory": 12,
@@ -1354,9 +1354,9 @@
    },
    "status": "candidate",
    "published": false,
-   "last_updated": "2026-12-27T07:40Z",
+   "last_updated": "2026-12-27T10:20Z",
    "versions": [],
-   "notes": "Held: no verifiable free-licence photo this run (Wikimedia Commons unreachable for licence check; Commons category IMO 9184653 exists). Write card in a later run if a free-licence Veerseborg or general cargo ship photo can be verified and it is still timely. 27 Dec 04:20Z: still held, Commons still unreachable for licence check; recency down to 11 (score 62). Drop if not carded by 28 Dec. 27 Dec 07:40Z: still held (no verified photo; slot went to Al Tarf); recency 10, score 61."
+   "notes": "Held: no verifiable free-licence photo this run (Wikimedia Commons unreachable for licence check; Commons category IMO 9184653 exists). Write card in a later run if a free-licence Veerseborg or general cargo ship photo can be verified and it is still timely. 27 Dec 04:20Z: still held, Commons still unreachable for licence check; recency down to 11 (score 62). Drop if not carded by 28 Dec. 27 Dec 07:40Z: still held (no verified photo; slot went to Al Tarf); recency 10, score 61. 27 Dec 10:20Z: still held (slot went to MSC Elsa 3; no verified Veerseborg photo; Commons still unreachable); recency 9, score 60. Drop if not carded by 28 Dec."
   },
   "HM-2026-122701": {
    "eventId": "HM-2026-122701",
@@ -1567,16 +1567,17 @@
     "Kerala High Court (Justice P.V. Kunhikrishnan), order 23 Dec 2026, WP(C) 17115 of 2026: master Ivanov Alexander and chief engineer Oleksii Chornyi may leave India",
     "Conditions: bond Rs 10 lakh with two sureties or Rs 1 lakh cash deposit before JFCM Court-I Kochi; undertake to cooperate, appear online, return if directed; passports returned",
     "Both accused in criminal case (Coastal Police, Fort Kochi); other five foreign crew left earlier under June and August 2026 orders",
-    "MSC Elsa 3 (Liberia) capsized and sank off Kerala 25 May 2025"
+    "MSC Elsa 3 (Liberia) capsized and sank off Kerala 25 May 2025",
+    "Master and chief engineer held in India more than 18 months (MarEx); remain accused in criminal case"
    ],
    "unverifiedClaims": [
     "Nationalities of the two officers not stated"
    ],
    "conflicts": [],
    "verificationStatus": "CORROBORATED",
-   "priorityScore": 62,
+   "priorityScore": 60,
    "scoreBreakdown": {
-    "recency": 14,
+    "recency": 12,
     "safety": 6,
     "operational": 6,
     "regulatory": 11,
@@ -1584,11 +1585,97 @@
     "industry": 8,
     "source": 9
    },
-   "status": "candidate",
+   "status": "queued",
    "published": false,
-   "last_updated": "2026-12-27T07:40Z",
+   "last_updated": "2026-12-27T10:20Z",
+   "versions": [
+    {
+     "at": "2026-12-27T10:20Z",
+     "card": "2026-12-27T1222-msc-elsa-3-master-chief-engineer-cleared",
+     "publishAtUtc": "2026-12-27T12:22:00Z",
+     "note": "Initial card; representative CC BY-SA 4.0 container ship photo (Santa Rita, Ryan Sharpe)"
+    }
+   ],
+   "notes": "Held: only one slot this run (went to higher-scoring Al Tarf); no verified free-licence photo of MSC Elsa 3 or suitable generic container ship found (Commons not reachable from shell). Card in a later run if a photo can be verified; drop after 29 Dec. 27 Dec 10:20Z: carded for 12:22 slot (mix: last three cards were incidents); recency 12, score 60."
+  },
+  "HM-2026-122705": {
+   "eventId": "HM-2026-122705",
+   "slug": "coronian-16-sinks-off-coron-palawan",
+   "type": "incident",
+   "title": "Tourist Boat Sinks Off Coron, 22 Rescued",
+   "location": "CORON, PALAWAN",
+   "eventDate": "22 DEC 2026",
+   "sources": [
+    {
+     "title": "22 rescued after tourist boat sinks off Philippines' Palawan",
+     "publisher": "The Star (citing Coast Guard District Palawan)",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/22-rescued-after-tourist-boat-sinks-off-philippines-palawan",
+     "date": "2026-12-27"
+    }
+   ],
+   "verifiedFacts": [
+    "Motorboat Coronian 16 (Sea Nomads Expeditions) sank ~5.26 nm SW of Coron Reef on 22 Dec 2026",
+    "All 22 aboard (18 tourists, 2 guides, 2 crew) rescued by crew of Mahalko; 4 to hospital"
+   ],
+   "unverifiedClaims": [
+    "Cause per master's initial account: strong winds and waves, wave damage, flooding"
+   ],
+   "conflicts": [],
+   "verificationStatus": "UNCONFIRMED",
+   "priorityScore": 48,
+   "scoreBreakdown": {
+    "recency": 10,
+    "safety": 12,
+    "operational": 5,
+    "regulatory": 3,
+    "human": 6,
+    "industry": 3,
+    "source": 6
+   },
+   "status": "rejected",
+   "published": false,
+   "last_updated": "2026-12-27T10:20Z",
    "versions": [],
-   "notes": "Held: only one slot this run (went to higher-scoring Al Tarf); no verified free-licence photo of MSC Elsa 3 or suitable generic container ship found (Commons not reachable from shell). Card in a later run if a photo can be verified; drop after 29 Dec."
+   "notes": "Below 55: small domestic tourist boat, no casualties, single secondary report of PCG statement, event 5 days old."
+  },
+  "HM-2026-122706": {
+   "eventId": "HM-2026-122706",
+   "slug": "raon-teresa-engine-room-fire-indian-ocean",
+   "type": "incident",
+   "title": "23 Crew Abandon Burning Tanker Raon Teresa",
+   "location": "INDIAN OCEAN",
+   "eventDate": "18 DEC 2026",
+   "sources": [
+    {
+     "title": "All 23 Crew Rescued From Burning Tanker in Indian Ocean",
+     "publisher": "gCaptain (citing Sri Lanka Navy / MRCC Colombo)",
+     "url": "https://gcaptain.com/all-23-crew-rescued-from-burning-tanker-in-indian-ocean",
+     "date": "2026-12-21"
+    }
+   ],
+   "verifiedFacts": [
+    "Raon Teresa (IMO 9244984, South Korea flag) engine room fire 18 Dec 2026 ~592 nm E of Hambantota; 23 crew abandoned to liferaft, rescued by Century Zhengzhou; MRCC Colombo coordinated"
+   ],
+   "unverifiedClaims": [
+    "Salvage arrangements unclear; no spill confirmed"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 52,
+   "scoreBreakdown": {
+    "recency": 5,
+    "safety": 15,
+    "operational": 10,
+    "regulatory": 3,
+    "human": 7,
+    "industry": 5,
+    "source": 7
+   },
+   "status": "rejected",
+   "published": false,
+   "last_updated": "2026-12-27T10:20Z",
+   "versions": [],
+   "notes": "Too old for a real-time card (event 18 Dec, reported 21 Dec): would present 9-day-old news; below 55. Re-open only on material update (salvage, spill, investigation)."
   }
  }
 }
