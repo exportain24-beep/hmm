@@ -1234,5 +1234,38 @@
         "at": "2026-12-27T20:02:15.561Z"
       }
     }
+  },
+  "ad-2026-12-27-keep-out-strait": {
+    "title": "What if you keep out of the Malacca Strait? One tick, new route",
+    "fingerprint": "ad-keep-out-strait",
+    "producedAt": "2026-12-27T20:33:32.914Z",
+    "platforms": {
+      "youtube": {
+        "id": "Yat4NOsk4hI",
+        "url": "https://www.youtube.com/watch?v=Yat4NOsk4hI",
+        "at": "2026-12-27T22:00:07.985Z"
+      },
+      "facebook": {
+        "id": "2696064490907392",
+        "url": "https://www.facebook.com/reel/2696064490907392",
+        "at": "2026-12-27T22:00:28.972Z"
+      },
+      "instagram": {
+        "id": "17873725206694317",
+        "at": "2026-12-27T22:01:09.814Z"
+      },
+      "tiktok": {
+        "id": "6b318aa7da623337d250cf3c",
+        "at": "2026-12-27T22:01:21.408Z"
+      },
+      "linkedin": {
+        "id": "6b318ab27b4f623d92a16776",
+        "at": "2026-12-27T22:01:33.168Z"
+      },
+      "x": {
+        "id": "6b318abe7b4f623d92a16f88",
+        "at": "2026-12-27T22:01:39.277Z"
+      }
+    }
   }
 }
