@@ -2,3 +2,8 @@ date,service,guide,hook,format,main picture,file
 2026-12-26,Tide tables,tides,The berth is deep enough. But not all day.,problem-solution,tides-4,2026-12-27-1-ad-tides-window.json
 2026-12-27,Lights and positions on the chart,chart-position,Two white flashes. Fifteen seconds. Which light is it?,new-feature,chart-position-6,2026-12-27-4-ad-lights-on-chart.json
 2026-12-27,Sea route planner,sea-route,What if you keep out of this strait?,teaser,sea-route-3,2026-12-27-5-ad-keep-out-strait.json
+2026-12-28,NAVTEX and coast radio,coast-radio,"F, E, zero one. Do you know what your NAVTEX just told you?",lesson-to-tool,coast-radio-1,2026-12-28-1-ad-navtex-fe01.json
+2026-12-28,Dictionary,dictionary,"Laycan. Abaft. A word you half know, at the worst moment.",new-feature,dictionary-1,2026-12-28-2-ad-sea-terms.json
+2026-12-28,Ports of the world,ports,"Arrival tomorrow. Your port facts are in an old email, a book and somebody's memory.",comparison,ports-4,2026-12-28-3-ad-port-one-page.json
+2026-12-28,Navigational warnings,warnings,"Your watch, your area. Which warnings are in force right now?",walkthrough,warnings-3,2026-12-28-4-ad-warnings-three-steps.json
+2026-12-28,Ship calculators,squat-ukc,Ten knots in shallow water. How far does your ship sink?,calculator,squat-ukc-2,2026-12-28-5-ad-squat-sum.json

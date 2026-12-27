@@ -1,0 +1,304 @@
+{
+  "id": "ad-2026-12-28-navtex-fe01",
+  "template": "site-lesson",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "OOW",
+    "Deck Cadet",
+    "GMDSS Operator",
+    "Master"
+  ],
+  "title": "F, E, 01: read a NAVTEX message header, then find the station",
+  "thumbnailText": "WHAT IS FE01?",
+  "aspect": "9:16",
+  "mood": "curious",
+  "promo": {
+    "service": "NAVTEX and coast radio",
+    "guide": "coast-radio",
+    "page": "https://heymariner.com/navigational-warnings/coast-radio",
+    "guideUrl": "https://heymariner.com/guide/coast-radio",
+    "style": "lesson-to-tool",
+    "hook": "F, E, zero one. Do you know what your NAVTEX just told you?",
+    "safety": "The corrected list of radio signals on board comes first.",
+    "facts": [
+      {
+        "fact": "NAVTEX sends text on 518 kHz",
+        "source": "brief 6.9b"
+      },
+      {
+        "fact": "In FE01, F is the station (Boston), E is a weather forecast, 01 is the number",
+        "source": "brief 6.9b; guide coast-radio, step 3"
+      },
+      {
+        "fact": "A station sends every four hours; Boston at 0050, 0450, 0850, 1250, 1650 and 2050 UTC",
+        "source": "brief 6.9b"
+      },
+      {
+        "fact": "The large letter is the one you choose on your receiver; name and call sign beside it",
+        "source": "guide coast-radio, step 1"
+      },
+      {
+        "fact": "The coloured line counts down to the next broadcast",
+        "source": "guide coast-radio, step 2"
+      },
+      {
+        "fact": "New: Taupo Maritime Radio (New Zealand) and the HF weather of Charleville and Wiluna (Australia)",
+        "source": "live feed news 2026-12-27 (read 27 Dec 2026, 18:24 UTC); brief 6.9b"
+      }
+    ],
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-27.9a7be559"
+  },
+  "scenes": [
+    {
+      "id": "n-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "NAVTEX",
+      "motif": "bridge",
+      "heading": "F, E, 01. What does it say?",
+      "narration": "F, E, zero one. Do you know what your NAVTEX just told you?",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 260,
+            "y": 580,
+            "bearing": 90,
+            "status": "power",
+            "s": 0.8,
+            "on": "F"
+          },
+          {
+            "type": "doc",
+            "x": 660,
+            "y": 360,
+            "text": "FE01",
+            "on": "NAVTEX"
+          },
+          {
+            "type": "arrow",
+            "x": 330,
+            "y": 500,
+            "to": [
+              560,
+              400
+            ],
+            "on": "just"
+          },
+          {
+            "type": "ring",
+            "x": 660,
+            "y": 360,
+            "r2": 140,
+            "color": "#C2410C",
+            "on": "told"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-code",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "THE HEADER",
+      "motif": "inspection",
+      "heading": "Station, subject, number",
+      "narration": "NAVTEX sends text on five one eight kilohertz. In F E zero one, F is the station, here Boston. E is the subject, a weather forecast. And zero one is the number of the message.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 110,
+            "text": "518 kHz",
+            "on": "kilohertz"
+          },
+          {
+            "type": "text",
+            "x": 500,
+            "y": 300,
+            "text": "F  E  01",
+            "size": 120,
+            "on": "F"
+          },
+          {
+            "type": "label",
+            "x": 200,
+            "y": 520,
+            "text": "F: STATION - BOSTON",
+            "to": [
+              400,
+              340
+            ],
+            "on": "station"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 620,
+            "text": "E: WEATHER FORECAST",
+            "to": [
+              500,
+              340
+            ],
+            "on": "subject"
+          },
+          {
+            "type": "label",
+            "x": 790,
+            "y": 520,
+            "text": "01: MESSAGE NUMBER",
+            "to": [
+              620,
+              340
+            ],
+            "color": "#C2410C",
+            "on": "number"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-times",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "EVERY 4 HOURS",
+      "motif": "clock",
+      "heading": "Boston: every four hours",
+      "narration": "Each station sends every four hours. Boston at zero zero fifty, zero four fifty, and so on round the clock, in U T C.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "clock",
+            "x": 500,
+            "y": 400,
+            "s": 1.6,
+            "value": 0.035,
+            "on": "station"
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 110,
+            "text": "EVERY 4 HOURS",
+            "on": "four"
+          },
+          {
+            "type": "label",
+            "x": 190,
+            "y": 650,
+            "text": "0050  0450  0850",
+            "on": "Boston"
+          },
+          {
+            "type": "tick",
+            "x": 500,
+            "y": 180,
+            "on": "fifty"
+          },
+          {
+            "type": "label",
+            "x": 810,
+            "y": 650,
+            "text": "1250  1650  2050",
+            "on": "round"
+          },
+          {
+            "type": "text",
+            "x": 500,
+            "y": 720,
+            "text": "UTC",
+            "size": 54,
+            "color": "#C2410C",
+            "on": "U"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-page",
+      "kind": "screen",
+      "beat": "example",
+      "label": "ON HEYMARINER",
+      "motif": "bridge",
+      "heading": "Your station and the next broadcast",
+      "narration": "On HeyMariner, find the letter of your station and its times. A coloured line counts down to the next broadcast. New: Taupo Maritime Radio in New Zealand, and the HF weather of Charleville and Wiluna in Australia.",
+      "screen": {
+        "src": "kit/screens/coast-radio-1.webp",
+        "style": "phone",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 390,
+          "zoom": 1.2,
+          "on": "letter"
+        },
+        "marks": [
+          {
+            "on": "letter",
+            "x": 18,
+            "y": 296,
+            "w": 549,
+            "h": 182,
+            "label": "Letter, station, times",
+            "step": 1
+          },
+          {
+            "on": "counts",
+            "x": 298,
+            "y": 422,
+            "w": 236,
+            "h": 36,
+            "label": "Next broadcast",
+            "step": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "NAVTEX and coast radio. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner coast radio guide",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/coast-radio"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-28",
+    "notes": "Brief 6.9b, guide coast-radio steps 1-3, live feed news of 27 Dec 2026. No live figure; the countdown on the screenshot is not read out."
+  },
+  "meta": {
+    "description": "F is the station, E is the subject, 01 is the number. Learn to read a NAVTEX header, then find your station, its times in UTC and the wait to the next broadcast. Now with coast radio of New Zealand and Australia.",
+    "keywords": [
+      "NAVTEX",
+      "GMDSS",
+      "coast radio",
+      "maritime safety information",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#NAVTEX",
+      "#GMDSS",
+      "#Watchkeeping"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-navtex-fe01"
+  }
+}

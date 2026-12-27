@@ -1,0 +1,218 @@
+{
+  "id": "ad-2026-12-28-sea-terms",
+  "template": "site-new",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "Deck Cadet",
+    "Engine Cadet",
+    "Rating",
+    "OOW"
+  ],
+  "title": "New on HeyMariner: nautical terms A to Z in plain English",
+  "thumbnailText": "SEA WORDS, PLAIN ENGLISH",
+  "aspect": "9:16",
+  "mood": "upbeat",
+  "promo": {
+    "service": "Dictionary",
+    "guide": "dictionary",
+    "page": "https://heymariner.com/dictionary",
+    "guideUrl": "https://heymariner.com/guide/dictionary",
+    "style": "new-feature",
+    "hook": "Laycan. Abaft. A word you half know, at the worst moment.",
+    "safety": "For learning. Your ship's own documents and procedures come first.",
+    "facts": [
+      {
+        "fact": "About 300 nautical terms A to Z with a short meaning in plain English",
+        "source": "live feed news 2026-12-27; brief 6.20"
+      },
+      {
+        "fact": "A search, ten subjects, twelve pairs that are often mixed up, and a quiz",
+        "source": "live feed news 2026-12-27; brief 6.20"
+      },
+      {
+        "fact": "Type a word or part of it, for example lay; all words that fit appear, each with a short meaning",
+        "source": "guide dictionary, step 1"
+      },
+      {
+        "fact": "Subject shows only the words of one field, such as ropes or cargo",
+        "source": "guide dictionary, step 1"
+      },
+      {
+        "fact": "Touch a letter to go to its words",
+        "source": "guide dictionary, step 2"
+      },
+      {
+        "fact": "Laycan and Abaft are words in the dictionary",
+        "source": "guide dictionary, pictures of steps 1 and 2"
+      }
+    ],
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-27.9a7be559"
+  },
+  "scenes": [
+    {
+      "id": "d-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "NEW ON HEYMARINER",
+      "motif": "cargo",
+      "heading": "A word you half know?",
+      "narration": "Laycan. Abaft. A word you half know, at the worst moment. New on HeyMariner: nautical terms from A to Z.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 280,
+            "y": 330,
+            "text": "LAYCAN",
+            "on": "Laycan"
+          },
+          {
+            "type": "doc",
+            "x": 720,
+            "y": 470,
+            "text": "ABAFT",
+            "on": "Abaft"
+          },
+          {
+            "type": "ring",
+            "x": 500,
+            "y": 400,
+            "r2": 330,
+            "color": "#C2410C",
+            "on": "half"
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 120,
+            "text": "NEW ON HEYMARINER",
+            "on": "New"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d-search",
+      "kind": "screen",
+      "beat": "explain",
+      "label": "FIND A WORD",
+      "motif": "inspection",
+      "heading": "Type part of a word",
+      "narration": "Type a word, or just part of it, for example lay. Every word that fits appears, each with a short meaning in plain English. Subject narrows it to one field, such as ropes or cargo.",
+      "screen": {
+        "src": "kit/screens/dictionary-1.webp",
+        "style": "float",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 380,
+          "zoom": 1.15,
+          "on": "Type"
+        },
+        "marks": [
+          {
+            "on": "Type",
+            "x": 44,
+            "y": 112,
+            "w": 498,
+            "h": 82,
+            "label": "Find a word",
+            "step": 1
+          },
+          {
+            "on": "meaning",
+            "x": 20,
+            "y": 500,
+            "w": 545,
+            "h": 200,
+            "label": "Short meaning",
+            "step": 2
+          },
+          {
+            "on": "Subject",
+            "x": 44,
+            "y": 250,
+            "w": 498,
+            "h": 84,
+            "label": "Subject",
+            "step": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "d-letters",
+      "kind": "screen",
+      "beat": "takeaway",
+      "label": "A TO Z",
+      "motif": "chart",
+      "heading": "About 300 words of the sea",
+      "narration": "Or touch a letter to go to its words. About three hundred terms, ten subjects, twelve pairs that are often mixed up, and a quiz to test yourself.",
+      "screen": {
+        "src": "kit/screens/dictionary-2.webp",
+        "style": "tilt",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 380,
+          "zoom": 1.2,
+          "on": "letter"
+        },
+        "marks": [
+          {
+            "on": "letter",
+            "x": 30,
+            "y": 240,
+            "w": 525,
+            "h": 280,
+            "label": "A to Z",
+            "step": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "d-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Nautical terms A to Z. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner dictionary guide",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/dictionary"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-28",
+    "notes": "Live feed news of 27 Dec 2026, brief 6.20, guide dictionary steps 1-2. The words Laycan and Abaft are only named, their meanings stay on the real screen."
+  },
+  "meta": {
+    "description": "About 300 words of the sea, each with a short meaning in plain English. Search part of a word, pick a subject, or test yourself with the quiz.",
+    "keywords": [
+      "nautical terms",
+      "maritime dictionary",
+      "seamanship",
+      "deck cadet",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#NauticalTerms",
+      "#DeckCadet",
+      "#Seamanship"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-sea-terms"
+  }
+}

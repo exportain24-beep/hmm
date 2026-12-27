@@ -1,0 +1,296 @@
+{
+  "id": "ad-2026-12-28-squat-sum",
+  "template": "site-calculator",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "OOW",
+    "Chief Officer",
+    "Master",
+    "Pilot"
+  ],
+  "title": "Squat at 10 knots: do the sum, then check it in the calculator",
+  "thumbnailText": "HOW FAR DOES SHE SINK?",
+  "aspect": "9:16",
+  "mood": "curious",
+  "promo": {
+    "service": "Ship calculators",
+    "guide": "squat-ukc",
+    "page": "https://heymariner.com/tools/ship-squat-ukc-calculator",
+    "guideUrl": "https://heymariner.com/guide/squat-ukc",
+    "style": "calculator",
+    "hook": "Ten knots in shallow water. How far does your ship sink?",
+    "safety": "To check your own sum and to study. The approved documents of your ship come first.",
+    "facts": [
+      {
+        "fact": "Squat = Cb x V squared / 100 in open water, / 50 in a narrow channel",
+        "source": "brief 6.16"
+      },
+      {
+        "fact": "Cb 0.82 at 10 knots gives 0.82 m; at 5 knots about 0.21 m: half the speed, a quarter of the squat",
+        "source": "brief 6.16 (worked example)"
+      },
+      {
+        "fact": "Type block coefficient, speed through the water, deepest draught, charted depth and height of tide",
+        "source": "guide squat-ukc, step 1"
+      },
+      {
+        "fact": "Choose open shallow water or a narrow channel; in a channel the squat is about double",
+        "source": "guide squat-ukc, step 2"
+      },
+      {
+        "fact": "The answer shows the clearance when stopped and under way",
+        "source": "guide squat-ukc, step 2"
+      }
+    ],
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-27.9a7be559"
+  },
+  "scenes": [
+    {
+      "id": "s-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "SHALLOW WATER",
+      "motif": "voyage",
+      "heading": "How far does she sink?",
+      "narration": "Ten knots in shallow water. How far does your ship sink?",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 480,
+            "y": 560,
+            "variant": "tanker",
+            "len": 520,
+            "view": "side",
+            "on": "knots"
+          },
+          {
+            "type": "seabed",
+            "x": 0,
+            "y": 720,
+            "h": 30,
+            "on": "shallow"
+          },
+          {
+            "type": "dim",
+            "x": 200,
+            "y": 600,
+            "to": [
+              200,
+              712
+            ],
+            "text": "UNDER KEEL",
+            "on": "far"
+          },
+          {
+            "type": "arrow",
+            "x": 860,
+            "y": 420,
+            "to": [
+              860,
+              540
+            ],
+            "color": "#C2410C",
+            "on": "sink"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-sum",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "THE SUM",
+      "motif": "engine",
+      "heading": "Squat = Cb x V² / 100",
+      "narration": "In open shallow water, squat is the block coefficient times the speed squared, divided by one hundred. Block coefficient zero point eight two, at ten knots: zero point eight two metres. In a narrow channel, divide by fifty. About double.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 160,
+            "text": "Squat = Cb x V² / 100",
+            "on": "squat"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 270,
+            "text": "0.82 x 10² / 100",
+            "on": "eight"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 380,
+            "text": "= 0.82 m",
+            "variant": "result",
+            "color": "#C2410C",
+            "on": "metres"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 490,
+            "text": "Narrow channel: / 50",
+            "on": "channel"
+          },
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 700,
+            "variant": "tanker",
+            "len": 380,
+            "view": "side",
+            "on": "double"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-calc",
+      "kind": "screen",
+      "beat": "example",
+      "label": "THE CALCULATOR",
+      "motif": "bridge",
+      "heading": "Your ship, your figures",
+      "narration": "On HeyMariner's squat calculator, type your ship and your speed, choose the kind of water, and read the squat with the clearance when stopped and under way.",
+      "screen": {
+        "src": "kit/screens/squat-ukc-2.webp",
+        "style": "float",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 330,
+          "zoom": 1.15,
+          "on": "choose"
+        },
+        "marks": [
+          {
+            "on": "choose",
+            "x": 50,
+            "y": 70,
+            "w": 484,
+            "h": 86,
+            "label": "Kind of water",
+            "step": 1
+          },
+          {
+            "on": "squat",
+            "x": 40,
+            "y": 208,
+            "w": 300,
+            "h": 104,
+            "label": "Squat",
+            "step": 2
+          },
+          {
+            "on": "clearance",
+            "x": 40,
+            "y": 348,
+            "w": 505,
+            "h": 126,
+            "label": "Clearance",
+            "step": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-take",
+      "kind": "diagram",
+      "beat": "takeaway",
+      "label": "REMEMBER",
+      "motif": "anchor",
+      "heading": "Half the speed, a quarter of the squat",
+      "narration": "Slow to five knots, and the squat is only about twenty one centimetres. Half the speed, a quarter of the squat.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 480,
+            "y": 540,
+            "variant": "tanker",
+            "len": 480,
+            "view": "side",
+            "on": "Slow"
+          },
+          {
+            "type": "seabed",
+            "x": 0,
+            "y": 720,
+            "h": 30
+          },
+          {
+            "type": "dim",
+            "x": 820,
+            "y": 545,
+            "to": [
+              820,
+              712
+            ],
+            "text": "UNDER KEEL",
+            "on": "squat"
+          },
+          {
+            "type": "value",
+            "x": 500,
+            "y": 200,
+            "from": 0.82,
+            "to2": 0.21,
+            "unit": "m",
+            "decimals": 2,
+            "color": "#C2410C",
+            "on": "twenty"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Squat and under keel clearance. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner squat and UKC guide",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/squat-ukc"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-28",
+    "notes": "Brief 6.16 worked example (Cb 0.82, 10 and 5 knots), guide squat-ukc steps 1-2. The figures on the screenshot are not read out."
+  },
+  "meta": {
+    "description": "Squat is block coefficient times speed squared, divided by 100 in open shallow water. Do the sum once, then let the calculator give squat and clearance for your own ship.",
+    "keywords": [
+      "ship squat",
+      "under keel clearance",
+      "block coefficient",
+      "shallow water",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#Squat",
+      "#UKC",
+      "#ShipHandling"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-squat-sum"
+  }
+}

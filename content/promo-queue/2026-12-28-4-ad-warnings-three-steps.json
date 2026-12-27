@@ -1,0 +1,296 @@
+{
+  "id": "ad-2026-12-28-warnings-three-steps",
+  "template": "site-walkthrough",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "OOW",
+    "Second Officer",
+    "Master",
+    "Deck Cadet"
+  ],
+  "title": "Navigational warnings for your area in three steps: open, copy, download",
+  "thumbnailText": "WARNINGS IN 3 STEPS",
+  "aspect": "9:16",
+  "mood": "hopeful",
+  "promo": {
+    "service": "Navigational warnings",
+    "guide": "warnings",
+    "page": "https://heymariner.com/navigational-warnings",
+    "guideUrl": "https://heymariner.com/guide/warnings",
+    "style": "walkthrough",
+    "hook": "Your watch, your area. Which warnings are in force right now?",
+    "safety": "Your NAVTEX and GMDSS receiver come first.",
+    "facts": [
+      {
+        "fact": "Warnings come as long texts with positions; it takes time to see which one matters",
+        "source": "brief 6.8 (the need)"
+      },
+      {
+        "fact": "Touch an area on the chart, or choose it from the list of all 21 NAVAREAs",
+        "source": "guide warnings, step 1"
+      },
+      {
+        "fact": "Touch the warning, press Copy; the text is as it was sent, ready for a log or an email",
+        "source": "guide warnings, step 3"
+      },
+      {
+        "fact": "\"Download all\" gives a ZIP with every warning of the area, no account",
+        "source": "guide warnings, step 4"
+      },
+      {
+        "fact": "Looked up every ten minutes",
+        "source": "brief 6.8"
+      }
+    ],
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-27.9a7be559"
+  },
+  "scenes": [
+    {
+      "id": "w-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "ON WATCH",
+      "motif": "lighthouse",
+      "heading": "Which warnings are in force?",
+      "narration": "Your watch, your area. Which warnings are in force right now?",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 300,
+            "y": 580,
+            "bearing": 270,
+            "status": "power",
+            "s": 0.8,
+            "on": "watch"
+          },
+          {
+            "type": "zone",
+            "x": 720,
+            "y": 330,
+            "r2": 120,
+            "color": "#C2410C",
+            "on": "area"
+          },
+          {
+            "type": "buoy",
+            "x": 560,
+            "y": 520,
+            "variant": "special",
+            "on": "warnings"
+          },
+          {
+            "type": "clock",
+            "x": 820,
+            "y": 620,
+            "value": 0.1,
+            "s": 0.7,
+            "on": "now"
+          }
+        ]
+      }
+    },
+    {
+      "id": "w-problem",
+      "kind": "diagram",
+      "beat": "context",
+      "label": "THE PROBLEM",
+      "motif": "chart",
+      "heading": "Long texts, many positions",
+      "narration": "Warnings come as long texts full of positions. It takes time to see which one matters to you.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 220,
+            "y": 250,
+            "text": "NAVAREA",
+            "on": "Warnings"
+          },
+          {
+            "type": "doc",
+            "x": 260,
+            "y": 470,
+            "text": "NAVAREA",
+            "on": "texts"
+          },
+          {
+            "type": "path",
+            "x": 500,
+            "y": 650,
+            "points": [
+              [
+                500,
+                650
+              ],
+              [
+                700,
+                450
+              ],
+              [
+                880,
+                250
+              ]
+            ],
+            "mover": "ship",
+            "on": "positions"
+          },
+          {
+            "type": "zone",
+            "x": 760,
+            "y": 360,
+            "r2": 70,
+            "color": "#B3126E",
+            "on": "matters"
+          }
+        ]
+      }
+    },
+    {
+      "id": "w-area",
+      "kind": "screen",
+      "beat": "explain",
+      "label": "STEP 1",
+      "motif": "globe",
+      "heading": "Open your NAVAREA",
+      "narration": "On HeyMariner, step one: open your NAVAREA. Touch it on the chart, or choose it from the list of all twenty one.",
+      "screen": {
+        "src": "kit/screens/warnings-1.webp",
+        "style": "float",
+        "tone": "dark",
+        "focus": {
+          "x": 430,
+          "y": 420,
+          "zoom": 1.3,
+          "on": "open"
+        },
+        "marks": [
+          {
+            "on": "open",
+            "x": 294,
+            "y": 348,
+            "w": 272,
+            "h": 148,
+            "label": "Your NAVAREA",
+            "step": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "w-copy",
+      "kind": "screen",
+      "beat": "explain",
+      "label": "STEP 2",
+      "motif": "inspection",
+      "heading": "Open a warning, press Copy",
+      "narration": "Step two: open a warning and press Copy. The text is as it was sent, ready for the log or an email.",
+      "screen": {
+        "src": "kit/screens/warnings-3.webp",
+        "style": "phone",
+        "tone": "light",
+        "focus": {
+          "x": 300,
+          "y": 560,
+          "zoom": 1.2,
+          "on": "Copy"
+        },
+        "marks": [
+          {
+            "on": "Copy",
+            "x": 405,
+            "y": 460,
+            "w": 160,
+            "h": 78,
+            "label": "Copy",
+            "step": 2
+          },
+          {
+            "on": "text",
+            "x": 24,
+            "y": 540,
+            "w": 537,
+            "h": 295,
+            "label": "Text as it was sent",
+            "step": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "w-zip",
+      "kind": "screen",
+      "beat": "takeaway",
+      "label": "STEP 3",
+      "motif": "voyage",
+      "heading": "The whole area in one ZIP",
+      "narration": "Step three: Download all gives one ZIP with every warning of your area. No account needed.",
+      "screen": {
+        "src": "kit/screens/warnings-4.webp",
+        "style": "tilt",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 420,
+          "zoom": 1.15,
+          "on": "Download"
+        },
+        "marks": [
+          {
+            "on": "Download",
+            "x": 18,
+            "y": 282,
+            "w": 549,
+            "h": 278,
+            "label": "Download all",
+            "step": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "w-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Navigational warnings. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner navigational warnings guide",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/warnings"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-28",
+    "notes": "Brief 6.8, guide warnings steps 1, 3 and 4 in their order. No live figures; the counts on the screenshots are not read out."
+  },
+  "meta": {
+    "description": "Open your NAVAREA, copy a warning as it was sent, or take every warning of the area in one ZIP. Three steps, no account.",
+    "keywords": [
+      "navigational warnings",
+      "NAVAREA",
+      "passage planning",
+      "watchkeeping",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#NavigationalWarnings",
+      "#NAVAREA",
+      "#Watchkeeping"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-warnings-three-steps"
+  }
+}
