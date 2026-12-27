@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:24:57.891Z",
+  "updatedAt": "2026-12-27T23:58:08.833Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -24,7 +24,7 @@
       "publishedAt": "2026-12-27T22:00:44.000Z",
       "score": 74,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -48,7 +48,7 @@
       "publishedAt": "2026-12-27T22:00:56.000Z",
       "score": 63,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 1,
@@ -72,7 +72,7 @@
       "publishedAt": "2026-12-27T22:00:48.000Z",
       "score": 59,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -96,7 +96,7 @@
       "publishedAt": "2026-12-27T22:00:36.000Z",
       "score": 59,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -120,7 +120,7 @@
       "publishedAt": "2026-12-26T08:19:24.000Z",
       "score": 57,
       "scores": {
-        "recency": 0.41,
+        "recency": 0.4,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -168,7 +168,7 @@
       "publishedAt": "2026-12-27T20:35:00.000Z",
       "score": 54,
       "scores": {
-        "recency": 0.94,
+        "recency": 0.92,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -192,7 +192,7 @@
       "publishedAt": "2026-12-27T18:17:16.000Z",
       "score": 53,
       "scores": {
-        "recency": 0.89,
+        "recency": 0.88,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -216,7 +216,7 @@
       "publishedAt": "2026-12-27T22:00:57.000Z",
       "score": 53,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -240,7 +240,7 @@
       "publishedAt": "2026-12-27T22:00:30.000Z",
       "score": 53,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -262,15 +262,39 @@
       "url": "https://www.hellenicshippingnews.com/hd-korea-shipbuilding-tops-2026-order-target/",
       "summary": "HD Korea Shipbuilding Offshore Engineering (009540) has exceeded its order target for this year, with gas carriers accounting for nearly half of the total workload. According to industry sources on Dec. 24, HD Korea Shipbuilding Offshore Engineering won orders for a total of 209 vessels worth $24.2 billion (about 32.3021 trillion won) this ...",
       "publishedAt": "2026-12-27T22:00:40.000Z",
-      "score": 52,
+      "score": 51,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0.5,
         "shareability": 0,
         "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "06356da8d437372b8971e37d0ce4ad28ff8eeb52",
+      "storyKey": "958fa2da33cc36a309a71df0c453f150f5c1fe83",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Rare Onboard Video Shows Attack on Bulker off Novorossiysk",
+      "url": "https://maritime-executive.com/article/rare-onboard-video-shows-attack-on-bulker-off-novorossiysk",
+      "summary": "Rare onboard crew video footage has emerged of the moment of a drone strike on the Turkish-operated bulker Barra, which was hit in an attack off Novor...",
+      "publishedAt": "2026-12-27T23:23:00.000Z",
+      "score": 49,
+      "scores": {
+        "recency": 0.99,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0.5,
+        "seafarerValue": 0.5,
+        "shareability": 0,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -288,7 +312,7 @@
       "publishedAt": "2026-12-27T19:05:00.000Z",
       "score": 48,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.89,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -312,34 +336,10 @@
       "publishedAt": "2026-12-27T18:21:24.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.89,
+        "recency": 0.88,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "dbce378360fc2f5a8b3461f6c6ae81239a403ead",
-      "storyKey": "d1b4d8ee35bc646a4bf13089bf291e8dcb431144",
-      "sourceId": "hellenic",
-      "sourceName": "Hellenic Shipping News",
-      "tier": "press",
-      "reliability": 0.75,
-      "title": "Global Ship Recycling Markets Remain Subdued Despite India's Resilient Performance",
-      "url": "https://www.hellenicshippingnews.com/global-ship-recycling-markets-remain-subdued-despite-indias-resilient-performance/",
-      "summary": "Ship recycling markets across the Indian subcontinent and Türkiye presented a mixed picture, with India retaining positive momentum, while weak steel demand, economic pressures and limited purchasing capacity constrained activity elsewhere. In its latest weekly report, Best Oasis (www.best-oasis.com), a leading cash buyer of ships said that “the Indian ship recycling market remains buoyant, with ...",
-      "publishedAt": "2026-12-27T22:00:59.000Z",
-      "score": 47,
-      "scores": {
-        "recency": 0.97,
-        "reliability": 0.75,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
@@ -360,7 +360,7 @@
       "publishedAt": "2026-12-27T22:00:32.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -384,12 +384,36 @@
       "publishedAt": "2026-12-27T22:00:26.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "dbce378360fc2f5a8b3461f6c6ae81239a403ead",
+      "storyKey": "d1b4d8ee35bc646a4bf13089bf291e8dcb431144",
+      "sourceId": "hellenic",
+      "sourceName": "Hellenic Shipping News",
+      "tier": "press",
+      "reliability": 0.75,
+      "title": "Global Ship Recycling Markets Remain Subdued Despite India's Resilient Performance",
+      "url": "https://www.hellenicshippingnews.com/global-ship-recycling-markets-remain-subdued-despite-indias-resilient-performance/",
+      "summary": "Ship recycling markets across the Indian subcontinent and Türkiye presented a mixed picture, with India retaining positive momentum, while weak steel demand, economic pressures and limited purchasing capacity constrained activity elsewhere. In its latest weekly report, Best Oasis (www.best-oasis.com), a leading cash buyer of ships said that “the Indian ship recycling market remains buoyant, with ...",
+      "publishedAt": "2026-12-27T22:00:59.000Z",
+      "score": 46,
+      "scores": {
+        "recency": 0.96,
+        "reliability": 0.75,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -406,9 +430,9 @@
       "url": "https://www.hellenicshippingnews.com/bulkers-vessel-values-climb-led-by-capesize-and-panamax-sectors/",
       "summary": "The Bulker market in 2026 has been shaped by heightened geopolitical disruption, with the crisis at the Strait of Hormuz the dominant theme of the year. Conflict in the Middle East left Bulkers trapped in the Gulf, pushed up bunker costs, and disrupted Gulf commodity flows, including fertiliser and grain liftings, with the smaller segments ...",
       "publishedAt": "2026-12-27T22:00:58.000Z",
-      "score": 46,
+      "score": 45,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -432,60 +456,12 @@
       "publishedAt": "2026-12-26T22:27:35.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.56,
+        "recency": 0.55,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "779f299bf7160815e87aab1e7d921a34e58e7381",
-      "storyKey": "f93ee690cb0f1bdc0bf283bb30bd67942587c9b5",
-      "sourceId": "hellenic",
-      "sourceName": "Hellenic Shipping News",
-      "tier": "press",
-      "reliability": 0.75,
-      "title": "US chem tanker freight rates to remain strong while Asia-US container rates should fall, but volatility remains",
-      "url": "https://www.hellenicshippingnews.com/us-chem-tanker-freight-rates-to-remain-strong-while-asia-us-container-rates-should-fall-but-volatility-remains/",
-      "summary": "Asia-US container rates are expected to be mostly lower in 2027 after a short rise ahead of Lunar New Year, while liquid tanker rates are poised to remain strong as the Middle East conflict and geopolitical issues continue to challenge global supply and demand. Liquid chem tanker rates ex-US Gulf to remain strong Asia-US container ...",
-      "publishedAt": "2026-12-27T22:00:58.000Z",
-      "score": 42,
-      "scores": {
-        "recency": 0.97,
-        "reliability": 0.75,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "540084d32050f30ce3d8b073fd0b5f7dfc4d3094",
-      "storyKey": "c699bec7aea4c759dde36feeec47bee787e20097",
-      "sourceId": "hellenic",
-      "sourceName": "Hellenic Shipping News",
-      "tier": "press",
-      "reliability": 0.75,
-      "title": "The human cost of global shipping",
-      "url": "https://www.hellenicshippingnews.com/the-human-cost-of-global-shipping/",
-      "summary": "Nearly 100 people die every day from exposure to fine particulate matter (PM2.5) emissions from ships. This is according to an ICCT study estimating that shipping-related PM2.5 exposure was responsible for nearly 36,000 premature deaths worldwide in 2023. This equates to more than $160 billion in economic costs, not including the non-fatal health effects of ...",
-      "publishedAt": "2026-12-27T22:00:54.000Z",
-      "score": 42,
-      "scores": {
-        "recency": 0.97,
-        "reliability": 0.75,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -504,7 +480,7 @@
       "publishedAt": "2026-12-27T22:00:42.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -528,7 +504,7 @@
       "publishedAt": "2026-12-27T22:00:34.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -552,12 +528,60 @@
       "publishedAt": "2026-12-26T17:01:00.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.5,
+        "recency": 0.49,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "779f299bf7160815e87aab1e7d921a34e58e7381",
+      "storyKey": "f93ee690cb0f1bdc0bf283bb30bd67942587c9b5",
+      "sourceId": "hellenic",
+      "sourceName": "Hellenic Shipping News",
+      "tier": "press",
+      "reliability": 0.75,
+      "title": "US chem tanker freight rates to remain strong while Asia-US container rates should fall, but volatility remains",
+      "url": "https://www.hellenicshippingnews.com/us-chem-tanker-freight-rates-to-remain-strong-while-asia-us-container-rates-should-fall-but-volatility-remains/",
+      "summary": "Asia-US container rates are expected to be mostly lower in 2027 after a short rise ahead of Lunar New Year, while liquid tanker rates are poised to remain strong as the Middle East conflict and geopolitical issues continue to challenge global supply and demand. Liquid chem tanker rates ex-US Gulf to remain strong Asia-US container ...",
+      "publishedAt": "2026-12-27T22:00:58.000Z",
+      "score": 41,
+      "scores": {
+        "recency": 0.96,
+        "reliability": 0.75,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "540084d32050f30ce3d8b073fd0b5f7dfc4d3094",
+      "storyKey": "c699bec7aea4c759dde36feeec47bee787e20097",
+      "sourceId": "hellenic",
+      "sourceName": "Hellenic Shipping News",
+      "tier": "press",
+      "reliability": 0.75,
+      "title": "The human cost of global shipping",
+      "url": "https://www.hellenicshippingnews.com/the-human-cost-of-global-shipping/",
+      "summary": "Nearly 100 people die every day from exposure to fine particulate matter (PM2.5) emissions from ships. This is according to an ICCT study estimating that shipping-related PM2.5 exposure was responsible for nearly 36,000 premature deaths worldwide in 2023. This equates to more than $160 billion in economic costs, not including the non-fatal health effects of ...",
+      "publishedAt": "2026-12-27T22:00:54.000Z",
+      "score": 41,
+      "scores": {
+        "recency": 0.96,
+        "reliability": 0.75,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -576,7 +600,7 @@
       "publishedAt": "2026-12-27T22:00:28.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -600,7 +624,7 @@
       "publishedAt": "2026-12-26T16:19:00.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.49,
+        "recency": 0.48,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -624,7 +648,7 @@
       "publishedAt": "2026-12-26T15:21:00.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.48,
+        "recency": 0.47,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -648,7 +672,7 @@
       "publishedAt": "2026-12-27T22:00:46.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -672,7 +696,7 @@
       "publishedAt": "2026-12-26T08:20:07.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.41,
+        "recency": 0.4,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -696,7 +720,7 @@
       "publishedAt": "2026-12-26T08:17:54.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.41,
+        "recency": 0.4,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -744,7 +768,7 @@
       "publishedAt": "2026-12-27T16:20:20.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.85,
+        "recency": 0.84,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -768,7 +792,7 @@
       "publishedAt": "2026-12-27T22:00:52.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -792,7 +816,7 @@
       "publishedAt": "2026-12-27T22:00:38.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0.5,
@@ -840,7 +864,7 @@
       "publishedAt": "2026-12-26T08:18:37.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.41,
+        "recency": 0.4,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -888,7 +912,7 @@
       "publishedAt": "2026-12-27T21:09:00.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.95,
+        "recency": 0.94,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -912,7 +936,7 @@
       "publishedAt": "2026-12-27T19:43:00.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.92,
+        "recency": 0.91,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -936,31 +960,7 @@
       "publishedAt": "2026-12-27T01:25:47.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.6,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "190b1ef8d6983c71cdb05c45c327573b8ca220d0",
-      "storyKey": "46cdfc288c8de129797b527fdd5c342682436a50",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "US Warship Spotted Off Cuba As Fears Of Military Strike Mount",
-      "url": "https://gcaptain.com/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/",
-      "summary": "By Alejandro Gael Montiel and Leila Miller BUENOS AIRES, Dec 25 (Reuters) - The US navy warship Hershel Woody Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a...",
-      "publishedAt": "2026-12-26T21:44:30.000Z",
-      "score": 31,
-      "scores": {
-        "recency": 0.55,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -984,7 +984,7 @@
       "publishedAt": "2026-12-27T18:47:00.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.89,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1008,7 +1008,7 @@
       "publishedAt": "2026-12-27T18:43:00.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.89,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1032,9 +1032,33 @@
       "publishedAt": "2026-12-27T22:00:50.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "190b1ef8d6983c71cdb05c45c327573b8ca220d0",
+      "storyKey": "46cdfc288c8de129797b527fdd5c342682436a50",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "US Warship Spotted Off Cuba As Fears Of Military Strike Mount",
+      "url": "https://gcaptain.com/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/",
+      "summary": "By Alejandro Gael Montiel and Leila Miller BUENOS AIRES, Dec 25 (Reuters) - The US navy warship Hershel Woody Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a...",
+      "publishedAt": "2026-12-26T21:44:30.000Z",
+      "score": 30,
+      "scores": {
+        "recency": 0.55,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -1056,7 +1080,7 @@
       "publishedAt": "2026-12-26T18:01:20.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1152,7 +1176,7 @@
       "publishedAt": "2026-12-26T08:19:00.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.41,
+        "recency": 0.4,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1176,7 +1200,7 @@
       "publishedAt": "2026-12-26T08:19:50.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.41,
+        "recency": 0.4,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1294,7 +1318,7 @@
       "url": "https://www.marineinsight.com/india-heauv-deep-dive-trials-arabian-sea/?utm_source=rss utm_medium=rss utm_campaign=india-heauv-deep-dive-trials-arabian-sea",
       "summary": "India's DRDO has completed three-day deep dive trials of its High Endurance Autonomous Underwater Vehicle in the Arabian Sea, testing autopilot and SONARs.",
       "publishedAt": "2026-12-26T08:16:17.000Z",
-      "score": 27,
+      "score": 26,
       "scores": {
         "recency": 0.4,
         "reliability": 0.85,
@@ -1320,7 +1344,7 @@
       "publishedAt": "2026-12-26T22:00:49.000Z",
       "score": 25,
       "scores": {
-        "recency": 0.56,
+        "recency": 0.55,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
