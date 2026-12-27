@@ -159,9 +159,11 @@
     "https://www.dnv.com/news/2026/imo-sub-committee-on-ship-systems-and-equipment-sse-12/"
    ],
    "origin": "SSE 12 draft changes to MSC.1/Circ.1318 go to MSC 112 (Dec 2026)",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-11-15",
-   "addedBy": "weekly-scout"
+   "addedBy": "weekly-scout",
+   "usedBy": "2026-12-27-co2-cylinder-weighing-90-percent-charge",
+   "usedAt": "2026-12-27"
   },
   {
    "id": "lifting-appliances-solas-ii-1-3-13",
@@ -620,6 +622,25 @@
     "https://www.ukchamberofshipping.com/sites/default/files/2023-11/UKCoS%20-%20Carriage%20of%20Electric%20Vehicles%20with%20LIBs%20-%20Information%20for%20Masters%20and%20crew%201.1.pdf"
    ],
    "origin": "chained from 2026-12-27-lithium-ion-battery-fire-in-a-cabin",
+   "status": "open"
+  },
+  {
+   "id": "co2-system-accidental-release-prevention",
+   "title": "CO2 system accidental release prevention",
+   "stream": "engine",
+   "pillar": "fire",
+   "level": "L3",
+   "priority": 78,
+   "tags": [
+    "critical",
+    "accident",
+    "psc"
+   ],
+   "startFrom": [
+    "https://www.mardep.gov.hk/en/msnote/pdf/msin2136anx1.pdf",
+    "https://gov.uk/government/publications/safety-bulletin-12-accidental-carbon-dioxide-releases-onboard-uk-merchant-vessels/safety-bulletin-12-accidental-co2-releases-onboard-2-uk-merchant-vessels"
+   ],
+   "origin": "chained from 2026-12-27-co2-cylinder-weighing-90-percent-charge",
    "status": "open"
   },
   {
@@ -1505,6 +1526,24 @@
    "status": "open"
   },
   {
+   "id": "co2-release-sequence-and-pre-discharge-alarm",
+   "title": "CO2 release sequence and pre-discharge alarm",
+   "stream": "safety",
+   "pillar": "fire",
+   "level": "L2",
+   "priority": 66,
+   "tags": [
+    "critical",
+    "exam",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.mardep.gov.hk/en/msnote/pdf/msin2136anx1.pdf"
+   ],
+   "origin": "chained from 2026-12-27-co2-cylinder-weighing-90-percent-charge",
+   "status": "open"
+  },
+  {
    "id": "dragging-anchor-early-signs-and-actions",
    "title": "Dragging anchor: early signs and actions",
    "stream": "deck",
@@ -2016,6 +2055,24 @@
     "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
    ],
    "origin": "chained from 2026-12-27-cargo-securing-manual-what-psc-checks",
+   "status": "open"
+  },
+  {
+   "id": "co2-cylinder-hydrostatic-test-every-10-years",
+   "title": "CO2 cylinder hydrostatic test every 10 years",
+   "stream": "engine",
+   "pillar": "fire",
+   "level": "L3",
+   "priority": 64,
+   "tags": [
+    "psc",
+    "new"
+   ],
+   "startFrom": [
+    "https://www.mardep.gov.hk/en/msnote/pdf/msin2136anx1.pdf",
+    "https://www.irclass.org/media/8452/sse-12-report.pdf"
+   ],
+   "origin": "chained from 2026-12-27-co2-cylinder-weighing-90-percent-charge",
    "status": "open"
   },
   {
@@ -4047,6 +4104,23 @@
    "status": "open",
    "addedAt": "2026-11-17",
    "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "liquid-level-indicator-for-co2-cylinders",
+   "title": "Liquid level indicator for CO2 cylinders",
+   "stream": "engine",
+   "pillar": "equipment",
+   "level": "L2",
+   "priority": 50,
+   "tags": [
+    "psc",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.mardep.gov.hk/en/msnote/pdf/msin2136anx1.pdf"
+   ],
+   "origin": "chained from 2026-12-27-co2-cylinder-weighing-90-percent-charge",
+   "status": "open"
   },
   {
    "id": "enc-isolated-danger-symbol-and-why-it-matters",

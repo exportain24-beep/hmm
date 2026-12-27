@@ -1,0 +1,478 @@
+{
+  "id": "2026-12-27-co2-cylinder-weighing-90-percent-charge",
+  "template": "educational-explainer",
+  "pillar": "engine",
+  "series": "Fixed Fire-Fighting Systems",
+  "level": "L3",
+  "audience": [
+    "Third Engineer",
+    "Second Engineer",
+    "Chief Engineer",
+    "Engine Cadet"
+  ],
+  "title": "CO2 cylinder weighing: how to check the fixed CO2 system holds over 90% of its charge",
+  "thumbnailText": "LOOKS FULL. 12% GONE.",
+  "aspect": "9:16",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "hook",
+      "label": "FIXED CO2 SYSTEM",
+      "heading": "It looks full. It has lost 12 % of its CO2.",
+      "motif": "inspection",
+      "beat": "hook",
+      "narration": "This CO2 cylinder looks perfect, yet twelve percent of its charge is gone. You cannot see it."
+    },
+    {
+      "id": "co2-ctx",
+      "kind": "diagram",
+      "label": "THE SITUATION",
+      "heading": "CO2 bank weighed before the survey",
+      "beat": "context",
+      "narration": "You are the Third Engineer. Before the intermediate survey, the CO2 bank is weighed. The Chief asks you to check the figures.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 110,
+            "y": 250,
+            "w": 110,
+            "h": 400,
+            "level": 1.0,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 250,
+            "y": 250,
+            "w": 110,
+            "h": 400,
+            "level": 1.0,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 390,
+            "y": 250,
+            "w": 110,
+            "h": 400,
+            "level": 0.88,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 530,
+            "y": 250,
+            "w": 110,
+            "h": 400,
+            "level": 1.0,
+            "color": "#DC2626"
+          },
+          {
+            "type": "doc",
+            "x": 820,
+            "y": 250,
+            "text": "SURVEY",
+            "on": "survey"
+          },
+          {
+            "type": "pipe",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                130,
+                195
+              ],
+              [
+                620,
+                195
+              ]
+            ],
+            "on": "bank"
+          },
+          {
+            "type": "label",
+            "x": 375,
+            "y": 110,
+            "text": "CO2 BANK",
+            "to": [
+              375,
+              195
+            ],
+            "on": "bank"
+          },
+          {
+            "type": "gauge",
+            "x": 820,
+            "y": 520,
+            "value": 0.85,
+            "text": "SCALE",
+            "on": "weighed"
+          },
+          {
+            "type": "label",
+            "x": 375,
+            "y": 720,
+            "text": "CHECK THE FIGURES",
+            "on": "figures"
+          }
+        ]
+      }
+    },
+    {
+      "id": "co2-rule",
+      "kind": "diagram",
+      "label": "THE RULE",
+      "heading": "Above 90 % of the nominal charge",
+      "beat": "explain",
+      "narration": "IMO guidelines require weighing each high-pressure cylinder, or a liquid level check, at intermediate and renewal surveys on cargo ships. Over 90 percent of the nominal charge must remain.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 160,
+            "y": 190,
+            "w": 200,
+            "h": 500,
+            "level": 0.95,
+            "color": "#DC2626"
+          },
+          {
+            "type": "label",
+            "x": 690,
+            "y": 140,
+            "text": "MSC.1/CIRC.1318",
+            "on": "guidelines"
+          },
+          {
+            "type": "gauge",
+            "x": 700,
+            "y": 330,
+            "value": 0.9,
+            "text": "WEIGH",
+            "on": "weighing"
+          },
+          {
+            "type": "label",
+            "x": 700,
+            "y": 520,
+            "text": "LEVEL INDICATOR",
+            "to": [
+              360,
+              300
+            ],
+            "on": "level"
+          },
+          {
+            "type": "label",
+            "x": 700,
+            "y": 640,
+            "text": "CARGO SHIPS: SURVEYS",
+            "on": "surveys"
+          },
+          {
+            "type": "dim",
+            "x": 430,
+            "y": 682,
+            "to": [
+              430,
+              246
+            ],
+            "text": "90 % MIN",
+            "on": "90"
+          }
+        ]
+      }
+    },
+    {
+      "id": "co2-formula",
+      "kind": "diagram",
+      "label": "THE CALCULATION",
+      "heading": "CO2 = gross weight minus tare",
+      "beat": "explain",
+      "narration": "The scale weighs gas plus steel. Subtract the tare stamped on the shoulder, valve included, then divide by the nominal charge.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 100,
+            "y": 230,
+            "w": 170,
+            "h": 430,
+            "level": 0.9,
+            "color": "#DC2626"
+          },
+          {
+            "type": "gauge",
+            "x": 620,
+            "y": 200,
+            "value": 0.8,
+            "text": "SCALE kg",
+            "on": "scale"
+          },
+          {
+            "type": "eq",
+            "x": 620,
+            "y": 420,
+            "text": "CO2 = GROSS - TARE",
+            "on": "Subtract"
+          },
+          {
+            "type": "label",
+            "x": 330,
+            "y": 120,
+            "text": "TARE STAMP",
+            "to": [
+              185,
+              215
+            ],
+            "on": "tare"
+          },
+          {
+            "type": "ring",
+            "x": 185,
+            "y": 205,
+            "r2": 45,
+            "on": "valve"
+          },
+          {
+            "type": "eq",
+            "x": 620,
+            "y": 560,
+            "text": "% = CO2 / NOMINAL x 100",
+            "on": "divide"
+          }
+        ]
+      }
+    },
+    {
+      "id": "co2-example",
+      "kind": "diagram",
+      "label": "WORKED EXAMPLE",
+      "heading": "39.5 kg left: 87.8 %, refill",
+      "beat": "example",
+      "narration": "Illustrative: tare 68 kilograms, nominal 45. The scale reads 107.5. That leaves 39.5 kilograms, 87.8 percent. Refill it.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 80,
+            "y": 230,
+            "w": 160,
+            "h": 430,
+            "level": 0.878,
+            "color": "#DC2626"
+          },
+          {
+            "type": "label",
+            "x": 600,
+            "y": 90,
+            "text": "ILLUSTRATIVE DATA",
+            "color": "#FDE047",
+            "on": "Illustrative"
+          },
+          {
+            "type": "eq",
+            "x": 600,
+            "y": 200,
+            "text": "TARE 68 kg, NOMINAL 45 kg",
+            "on": "tare"
+          },
+          {
+            "type": "value",
+            "x": 600,
+            "y": 320,
+            "from": 0,
+            "to2": 107.5,
+            "unit": " kg",
+            "decimals": 1,
+            "on": "reads"
+          },
+          {
+            "type": "eq",
+            "x": 600,
+            "y": 440,
+            "text": "107.5 - 68 = 39.5 kg",
+            "on": "leaves"
+          },
+          {
+            "type": "eq",
+            "x": 600,
+            "y": 560,
+            "text": "39.5 / 45 = 87.8 %",
+            "variant": "result",
+            "on": "87.8"
+          },
+          {
+            "type": "label",
+            "x": 600,
+            "y": 690,
+            "text": "BELOW 90 %: REFILL",
+            "color": "#EF4444",
+            "on": "Refill"
+          }
+        ]
+      }
+    },
+    {
+      "id": "co2-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "10 % off the gross weight is wrong",
+      "beat": "mistake",
+      "narration": "The common mistake: taking 10 percent off the gross weight. That limit, 101.7 kilograms, leaves only 33.7 of gas: a quarter missing.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 80,
+            "y": 230,
+            "w": 160,
+            "h": 430,
+            "level": 0.75,
+            "color": "#DC2626"
+          },
+          {
+            "type": "eq",
+            "x": 600,
+            "y": 220,
+            "text": "113 x 0.9 = 101.7 kg",
+            "on": "gross"
+          },
+          {
+            "type": "cross",
+            "x": 600,
+            "y": 330,
+            "on": "limit"
+          },
+          {
+            "type": "eq",
+            "x": 600,
+            "y": 450,
+            "text": "101.7 - 68 = 33.7 kg",
+            "on": "33.7"
+          },
+          {
+            "type": "eq",
+            "x": 600,
+            "y": 580,
+            "text": "33.7 / 45 = 75 %",
+            "variant": "result",
+            "color": "#EF4444",
+            "on": "quarter"
+          },
+          {
+            "type": "dim",
+            "x": 290,
+            "y": 330,
+            "to": [
+              290,
+              250
+            ],
+            "text": "25 %",
+            "color": "#EF4444",
+            "on": "missing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "Subtract the tare, then compare with 90 %",
+      "motif": "fire",
+      "beat": "takeaway",
+      "narration": "Subtract the tare first. Below 90 percent of nominal charge, refill."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MSC.1/Circ.1318/Rev.1: Revised guidelines for the maintenance and inspections of fixed carbon dioxide fire-extinguishing systems (annex to MSIN 21/2021)",
+      "publisher": "IMO / Marine Department Hong Kong",
+      "date": "2021-05-25",
+      "url": "https://www.mardep.gov.hk/en/msnote/pdf/msin2136anx1.pdf"
+    },
+    {
+      "title": "ISO 3500:2005 Gas cylinders: seamless steel CO2 cylinders for fixed fire-fighting installations on ships (preview)",
+      "publisher": "ISO",
+      "url": "https://cdn.standards.iteh.ai/samples/35829/b5e1d95acbf5457ead515d1544efe71c/ISO-3500-2005.pdf"
+    },
+    {
+      "title": "IMO SSE 12 report: draft revision of MSC.1/Circ.1318/Rev.1",
+      "publisher": "Indian Register of Shipping",
+      "url": "https://www.irclass.org/media/8452/sse-12-report.pdf"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-27",
+    "notes": "MSC.1/Circ.1318/Rev.1 para 6.1: at least biennially in passenger ships, or at each intermediate, periodical or renewal survey in cargo ships, all high-pressure cylinders and pilot cylinders should be weighed or have their contents verified by other reliable means to confirm the available charge in each is above 90% of the nominal charge; cylinders with less than 90% should be refilled. Appendix lists checking contents by liquid level indicator. The Short names intermediate and renewal surveys on cargo ships (periodical omitted for length, still accurate). ISO 3500:2005 5.2/3.1: tare stamped on the shoulder, tare includes valve, paint, neck collar and siphon tube; size B max 45 kg CO2. SSE 12 finalised draft Rev.2 for approval at MSC 112 (hoses, valve marking, hydrostatic test interval from previous test): no change to the 90% weighing criterion reported. Figures are illustrative: 68+45=113 kg full; 107.5-68=39.5; 39.5/45=87.78% (lost 12.2%, hook says twelve percent); 113x0.9=101.7; 101.7-68=33.7; 33.7/45=74.9% (about a quarter missing). Safety: Circ.1318 section 2 requires securing the system against accidental discharge before maintenance (not narrated)."
+  },
+  "meta": {
+    "description": "How to check a fixed CO2 fire-extinguishing cylinder by weighing: subtract the tare stamped on the shoulder from the gross weight and compare the CO2 left with 90 percent of the nominal charge, as IMO guidelines MSC.1/Circ.1318 require. A worked example with illustrative figures shows a cylinder at 87.8 percent that must be refilled, and why taking 10 percent off the gross weight accepts a cylinder missing a quarter of its gas.",
+    "keywords": [
+      "CO2 cylinder weighing",
+      "fixed CO2 system",
+      "MSC.1/Circ.1318",
+      "CO2 cylinder tare weight",
+      "fire extinguishing system maintenance",
+      "how to check CO2 cylinder content",
+      "90 percent nominal charge",
+      "marine engineering",
+      "PSC fire safety"
+    ],
+    "hashtags": [
+      "#MarineEngineering",
+      "#FireSafety",
+      "#EngineRoom",
+      "#CO2System",
+      "#MarineEngineer"
+    ],
+    "question": "On your ship, are the CO2 cylinders weighed or checked with a liquid level indicator?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Safety",
+    "category": "Fire fighting",
+    "subcategory": "Fixed CO2 fire-extinguishing system",
+    "concept": "CO2 cylinder content check by weighing",
+    "microConcept": "CO2 content = gross weight - stamped tare; must be above 90% of the nominal charge or the cylinder is refilled",
+    "contentType": "Practical Calculation",
+    "audience": "Third Engineer / Second Engineer / Chief Engineer",
+    "department": "engine",
+    "knowledgeLevel": "Intermediate",
+    "shipType": "All ships with high-pressure CO2 systems",
+    "regulation": "SOLAS II-2 / FSS Code ch. 5; MSC.1/Circ.1318/Rev.1 (maintenance guidelines; flag and class may add requirements)",
+    "equipment": "High-pressure CO2 cylinders, weighing scale, liquid level indicator",
+    "calculation": "Charge % = (gross - tare) / nominal charge x 100",
+    "operationalStage": "Maintenance / survey preparation",
+    "safetyCriticality": "high",
+    "series": "Fixed Fire-Fighting Systems",
+    "episode": 1,
+    "keyTakeaway": "Subtract the tare first; below 90 percent of the nominal charge the cylinder is refilled.",
+    "commonMistake": "Taking 10 percent off the gross weight instead of the CO2 charge, which accepts a cylinder missing about a quarter of its gas.",
+    "relatedTopics": [
+      "CO2 system accidental release prevention",
+      "CO2 cylinder hydrostatic test every 10 years",
+      "Liquid level indicator for CO2 cylinders",
+      "CO2 release sequence and pre-discharge alarm"
+    ]
+  }
+}
