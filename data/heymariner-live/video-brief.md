@@ -1,7 +1,7 @@
 # HeyMariner: complete brief for video making
 
 Newest version, with the live figures of this minute: https://heymariner.com/video-brief.md
-This copy was made on 27 Dec 2026, 06:23 UTC.
+This copy was made on 27 Dec 2026, 13:52 UTC.
 
 ## 0. How to use this file (read first)
 
@@ -37,12 +37,12 @@ You make explaining videos with graphics for HeyMariner, a free website for seaf
 
 ## 2. Live figures
 
-Read at 27 Dec 2026, 06:23 UTC. These figures change all day. Write the time on the picture when you use one.
+Read at 27 Dec 2026, 13:52 UTC. These figures change all day. Write the time on the picture when you use one.
 
-- Navigational warnings in force: 1,140, new in 24 hours: 53
+- Navigational warnings in force: 1,174, new in 24 hours: 79
 - Tropical storms now: none
-- Highest sea in our 14 seas (model): 5.9 m, Mid North Pacific
-- Bulletins: hurricane warnings in METAREA IV; storm warnings in METAREA I, X, XI, XII, XVII, XVIII; gale warnings in METAREA III, V, VI, VII, XIV, XIX, XX
+- Highest sea in our 14 seas (model): 4.9 m, Mid North Pacific
+- Bulletins: hurricane warnings in METAREA IV; storm warnings in METAREA I, XI, XII, XVII, XVIII; gale warnings in METAREA III, V, VI, VII, X, XIV, XIX, XX
 - **Service of the day for a video:** Navigational warnings (https://heymariner.com/navigational-warnings)
 
 **All services on the site at this moment.** If one is not in section 6 yet, it is new: read its page and make a video about it.
@@ -51,7 +51,7 @@ Read at 27 Dec 2026, 06:23 UTC. These figures change all day. Write the time on 
 - [Sea route planner](https://heymariner.com/sea-route): The distance between any two ports by sea lanes, with time at sea, ETA, fuel, the way round the Cape or through Suez, and a draft route for the ECDIS. (Forecast renewed four times a day.)
 - [Route Exchange](https://heymariner.com/route-exchange): Routes that ships have really sailed, port to port, with user maps. Choose your ECDIS type and get a file it can open. Share yours without an account.
 - [Ports of the world](https://heymariner.com/world-ports): More than 18,000 ports by country and UN/LOCODE. Each page has position, depths, largest ship, tugs, supplies, tides, weather and warnings, and an entry in the order of a radio signals book: pilots, traffic service, port, coastguard and locks. (Weather and warnings live, port facts monthly.)
-- [Tide tables](https://heymariner.com/tides): High and low water at more than 5,800 stations, set like a tide table book, with the curve, the height at any hour and the hours with enough water. The next 7 days are open to all; the free account opens any date and whole years. PDF to print. (Worked out for the minute you ask.)
+- [Tide tables](https://heymariner.com/tides): High and low water at more than 6,000 stations, set like a tide table book, with the curve, the height at any hour and the hours with enough water. The next 7 days are open to all; the free account opens any date and whole years. PDF to print. (Worked out for the minute you ask.)
 - [ECA map](https://heymariner.com/emission-control-areas): All emission control areas on a chart with their dates, and a sum that tells when to start the fuel change-over.
 - [Navigational warnings](https://heymariner.com/navigational-warnings): Every warning in force on a 3D chart, coloured by kind. Copy the text with one button, or download a whole area as a ZIP without an account. (Looked for every ten minutes.)
 - [Marine weather](https://heymariner.com/weather): Wind, gusts, waves, swell, pressure, rain, visibility and sea temperature on a turning globe, hour by hour for eight days, and as tables for 14 seas. (New model run four times a day.)
@@ -74,6 +74,7 @@ Read at 27 Dec 2026, 06:23 UTC. These figures change all day. Write the time on 
 
 **New on the site**, newest first:
 
+- 2026-12-27: [Tide tables of New Zealand from the official constants](https://heymariner.com/tides/auckland/tables). 245 places in New Zealand have tide tables above chart datum: the standard ports, more gauges, and secondary ports with their time differences and range ratios.
 - 2026-12-27: [Nautical terms A to Z](https://heymariner.com/dictionary). About 300 words of the sea with a short meaning in plain English, a search, ten subjects, twelve pairs that are often mixed up, and a quiz.
 - 2026-12-26: [NAVTEX stations and coast radio times](https://heymariner.com/navigational-warnings/coast-radio). The US NAVTEX stations with letter and call sign, the times in UTC of the six Atlantic, Gulf and Caribbean stations with the time to the next broadcast, the message letters A to Z, and the VHF safety broadcasts of the US Coast Guard. More countries follow.
 - 2026-12-26: [About 51,000 lights on the chart](https://heymariner.com/weather). Lights of the world stand on the chart in their own colour. Find one by its name or its international number. The card has the character, the phases, the height, the range, the structure and the sectors, and the chart draws where each colour is seen.
@@ -243,7 +244,7 @@ Each service has: what it is, the need, steps on the screen, facts, scenes, spok
 ### 6.6 Tide tables
 - **What it is:** High and low water in the layout of a tide table book, with the curve and the height at any hour. The next 7 days without an account; any date and whole years with the free account.
 - **On the screen:** 1. Choose a place. 2. Read the table of the next 7 days and the curve. 3. Press “Open PDF to print”. 4. Sign in to choose other dates or a whole year.
-- **Facts:** 5,842 places. The height at the minute you ask is worked out. Heights come from the station's harmonic constants. Tables of a whole year, three months on a sheet, can be printed with moon phases, spring and neap curves and tidal differences. A form gives the hours with enough water for a draught. Wind, pressure and river flow are not in them.
+- **Facts:** 6,066 places. The height at the minute you ask is worked out. Heights come from the station's harmonic constants. Tables of a whole year, three months on a sheet, can be printed with moon phases, spring and neap curves and tidal differences. A form gives the hours with enough water for a draught. Wind, pressure and river flow are not in them.
 - **Good subject for lessons:** the rule of twelfths: in the six hours from low to high water the level rises by 1, 2, 3, 3, 2 and 1 twelfths of the range. Spring tides are large and come about two days after new and full moon.
 - **Scenes:** A ship in cross-section over a sea bed. The water breathes up and down with the curve beside it. The gap under the keel is measured in orange.
 - **Spoken lines:** "Two metres of tide can be the difference between floating and waiting."
