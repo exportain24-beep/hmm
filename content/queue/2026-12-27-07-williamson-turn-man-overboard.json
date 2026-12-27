@@ -1,0 +1,506 @@
+{
+  "id": "2026-12-27-williamson-turn-man-overboard",
+  "template": "navigation-scenario",
+  "pillar": "safety",
+  "series": "Man Overboard",
+  "level": "L2",
+  "audience": [
+    "OOW",
+    "Deck Cadet",
+    "Second Officer",
+    "Chief Officer"
+  ],
+  "title": "Williamson turn: how to do the man overboard manoeuvre step by step",
+  "thumbnailText": "TURN TOWARD THE PERSON",
+  "aspect": "9:16",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "hook",
+      "label": "MAN OVERBOARD",
+      "heading": "Man overboard at night. Which way do you turn?",
+      "motif": "lighthouse",
+      "beat": "hook",
+      "narration": "Man overboard at night. Turn the wrong way, and the propeller swings toward the person."
+    },
+    {
+      "id": "wt-ctx",
+      "kind": "diagram",
+      "label": "THE SITUATION",
+      "heading": "Starboard side: mark, lifebuoy, blasts",
+      "beat": "context",
+      "narration": "You are the OOW. The lookout shouts: man overboard, starboard side! Mark the position, throw a lifebuoy, three prolonged blasts, then start the Williamson turn.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 480,
+            "y": 580,
+            "variant": "bulk",
+            "len": 760
+          },
+          {
+            "type": "ring",
+            "x": 760,
+            "y": 640,
+            "r2": 60,
+            "on": "starboard"
+          },
+          {
+            "type": "label",
+            "x": 300,
+            "y": 200,
+            "text": "MARK POSITION",
+            "on": "Mark"
+          },
+          {
+            "type": "lifebuoy",
+            "x": 760,
+            "y": 640,
+            "on": "lifebuoy"
+          },
+          {
+            "type": "label",
+            "x": 560,
+            "y": 290,
+            "text": "3 PROLONGED BLASTS",
+            "on": "blasts"
+          },
+          {
+            "type": "arrow",
+            "x": 820,
+            "y": 420,
+            "to": [
+              920,
+              360
+            ],
+            "on": "turn"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wt-first",
+      "kind": "diagram",
+      "label": "WILLIAMSON TURN",
+      "heading": "Hard over toward the person, then reverse at 60°",
+      "beat": "explain",
+      "narration": "Rudder hard over to the side of the casualty, here starboard. When the heading has changed 60 degrees, rudder hard over to port.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                500,
+                740
+              ],
+              [
+                500,
+                580
+              ],
+              [
+                515,
+                530
+              ],
+              [
+                545,
+                490
+              ],
+              [
+                585,
+                450
+              ],
+              [
+                615,
+                400
+              ]
+            ],
+            "mover": "ship",
+            "color": "#FF4FA3"
+          },
+          {
+            "type": "lifebuoy",
+            "x": 545,
+            "y": 590,
+            "on": "casualty"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 600,
+            "text": "HARD STARBOARD",
+            "to": [
+              540,
+              520
+            ],
+            "on": "starboard"
+          },
+          {
+            "type": "value",
+            "x": 800,
+            "y": 280,
+            "from": 0,
+            "to2": 60,
+            "unit": "°",
+            "decimals": 0,
+            "on": "60"
+          },
+          {
+            "type": "label",
+            "x": 800,
+            "y": 420,
+            "text": "HARD PORT",
+            "to": [
+              620,
+              410
+            ],
+            "on": "port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wt-second",
+      "kind": "diagram",
+      "label": "BACK DOWN THE TRACK",
+      "heading": "20° short of reciprocal: midships",
+      "beat": "explain",
+      "narration": "At 20 degrees short of the reciprocal course, rudder midships. She steadies on the opposite course, back down her own track. Slow, but simple, and good in poor visibility.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                500,
+                740
+              ],
+              [
+                500,
+                580
+              ],
+              [
+                515,
+                530
+              ],
+              [
+                545,
+                490
+              ],
+              [
+                585,
+                450
+              ],
+              [
+                615,
+                400
+              ],
+              [
+                620,
+                340
+              ],
+              [
+                600,
+                290
+              ],
+              [
+                560,
+                260
+              ],
+              [
+                515,
+                260
+              ],
+              [
+                480,
+                285
+              ],
+              [
+                470,
+                330
+              ],
+              [
+                485,
+                380
+              ],
+              [
+                500,
+                430
+              ],
+              [
+                500,
+                600
+              ]
+            ],
+            "mover": "ship",
+            "color": "#FF4FA3"
+          },
+          {
+            "type": "lifebuoy",
+            "x": 545,
+            "y": 590
+          },
+          {
+            "type": "label",
+            "x": 230,
+            "y": 300,
+            "text": "RUDDER MIDSHIPS",
+            "to": [
+              475,
+              320
+            ],
+            "on": "midships"
+          },
+          {
+            "type": "arrow",
+            "x": 380,
+            "y": 420,
+            "to": [
+              380,
+              640
+            ],
+            "on": "opposite"
+          },
+          {
+            "type": "label",
+            "x": 230,
+            "y": 700,
+            "text": "BACK ON THE TRACK",
+            "to": [
+              495,
+              680
+            ],
+            "on": "track"
+          },
+          {
+            "type": "label",
+            "x": 790,
+            "y": 180,
+            "text": "SLOW BUT SIMPLE",
+            "on": "Slow"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wt-example",
+      "kind": "diagram",
+      "label": "ON YOUR GYRO",
+      "heading": "Course 000: reverse at 060, midships at 200",
+      "beat": "example",
+      "narration": "Your course is 000. Hard starboard; at 060, hard port. The head swings back through north to west. At 200, midships, and she steadies on 180.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "compass",
+            "x": 230,
+            "y": 380,
+            "s": 1.4
+          },
+          {
+            "type": "ship",
+            "x": 230,
+            "y": 640,
+            "view": "top",
+            "len": 220,
+            "r": -90
+          },
+          {
+            "type": "eq",
+            "x": 650,
+            "y": 220,
+            "text": "COURSE 000",
+            "on": "000"
+          },
+          {
+            "type": "eq",
+            "x": 650,
+            "y": 330,
+            "text": "000 + 60 = 060: HARD PORT",
+            "on": "060"
+          },
+          {
+            "type": "eq",
+            "x": 650,
+            "y": 440,
+            "text": "180 + 20 = 200: MIDSHIPS",
+            "on": "200"
+          },
+          {
+            "type": "eq",
+            "x": 650,
+            "y": 560,
+            "text": "STEADY ON 180",
+            "variant": "result",
+            "on": "steadies"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wt-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "Rudder away from the person",
+      "beat": "mistake",
+      "narration": "The common mistake: rudder away from the person. That swings the stern and the propeller toward them.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 470,
+            "y": 430,
+            "view": "top",
+            "len": 520,
+            "r": -90
+          },
+          {
+            "type": "lifebuoy",
+            "x": 720,
+            "y": 560,
+            "on": "person"
+          },
+          {
+            "type": "arrow",
+            "x": 500,
+            "y": 670,
+            "to": [
+              650,
+              640
+            ],
+            "on": "stern"
+          },
+          {
+            "type": "label",
+            "x": 250,
+            "y": 720,
+            "text": "PROPELLER",
+            "to": [
+              470,
+              690
+            ],
+            "on": "propeller"
+          },
+          {
+            "type": "cross",
+            "x": 720,
+            "y": 420,
+            "on": "toward"
+          },
+          {
+            "type": "tick",
+            "x": 850,
+            "y": 260,
+            "on": "them"
+          }
+        ]
+      }
+    },
+    {
+      "id": "take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "Toward the person. 60. Reverse. 20 short. Midships.",
+      "motif": "anchor",
+      "beat": "takeaway",
+      "narration": "Toward the person, sixty, reverse, twenty short, midships."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IAMSAR Manual Volume III, Mobile Facilities (2013 edition), extract",
+      "publisher": "IMO / ICAO",
+      "url": "https://res.cloudinary.com/seably/raw/upload/0314e6869f01f6166746.pdf"
+    },
+    {
+      "title": "IAMSAR Manual",
+      "publisher": "IMO",
+      "url": "https://www.imo.org/en/OurWork/Safety/Pages/IAMSARManual.aspx"
+    },
+    {
+      "title": "MSC.1/Circ.1182/Rev.1: Guide to recovery techniques",
+      "publisher": "IMO",
+      "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/MSC.1-Circ.1182-Rev.1 - Guide To Recovery Techniques.pdf"
+    },
+    {
+      "title": "Man overboard rescue turn",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Man_overboard_rescue_turn"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-27",
+    "notes": "IAMSAR Vol III (man overboard): initial actions include marking/noting position, throwing a life-ring as close to the person as possible, sounding three prolonged blasts and hailing man overboard, starting the recovery manoeuvre, posting lookouts. Williamson turn: rudder hard over (in an immediate-action situation only to the side of the casualty); after deviation from original course by 60 degrees, rudder hard over to the opposite side; when heading 20 degrees short of the opposite course, rudder to midships so the ship turns to the opposite course. Advantages: makes good the original track line, good in reduced visibility, simple. Disadvantages: takes the ship further away from the scene, slow. Worked example 000 > 060 > 200 > 180 is arithmetic from these steps. Stern/propeller swing away from the side the rudder is put to is basic ship handling; this is why IAMSAR says toward the casualty side. Exact actual track depends on the ship's turning characteristics."
+  },
+  "meta": {
+    "description": "How to do the Williamson turn after a man overboard, as described in the IAMSAR Manual Volume III: rudder hard over toward the casualty, reverse after 60 degrees, and midships 20 degrees short of the reciprocal course. A worked gyro example and the common rudder mistake that brings the propeller toward the person.",
+    "keywords": [
+      "Williamson turn",
+      "man overboard manoeuvre",
+      "how to do a Williamson turn",
+      "IAMSAR Volume III",
+      "man overboard procedure",
+      "OOW emergency",
+      "ship handling",
+      "person overboard recovery"
+    ],
+    "hashtags": [
+      "#ManOverboard",
+      "#WilliamsonTurn",
+      "#IAMSAR",
+      "#OOW",
+      "#Seamanship"
+    ],
+    "question": "On course 000, at what heading do you put the rudder midships in a Williamson turn?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Safety and emergency",
+    "category": "Man overboard",
+    "subcategory": "Recovery manoeuvres",
+    "concept": "Williamson turn",
+    "microConcept": "The 60-degree / 20-degrees-short rule worked on the gyro, and why the rudder goes toward the casualty",
+    "contentType": "What Would You Do?",
+    "audience": "OOW / Cadet",
+    "department": "deck",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "IAMSAR Manual Vol III",
+    "equipment": "Steering, gyro compass, lifebuoy",
+    "calculation": "Heading arithmetic: original course + 60, reciprocal + 20",
+    "operationalStage": "At sea / emergency",
+    "safetyCriticality": "high",
+    "series": "Man Overboard",
+    "episode": 1,
+    "keyTakeaway": "Toward the person, sixty, reverse, twenty short, midships.",
+    "commonMistake": "Putting the rudder away from the person, which swings the stern and propeller toward them.",
+    "relatedTopics": [
+      "Anderson single turn for immediate action",
+      "Scharnow turn for delayed action",
+      "Man overboard initial actions on the bridge",
+      "Rescue boat recovery of a person in the water",
+      "MOB button on ECDIS and GNSS"
+    ]
+  }
+}
