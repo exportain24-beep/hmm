@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:24:46.170Z",
+  "updatedAt": "2026-12-27T19:50:20.646Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -72,7 +72,7 @@
       "publishedAt": "2026-12-27T18:17:16.000Z",
       "score": 55,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -96,7 +96,7 @@
       "publishedAt": "2026-12-27T18:00:56.000Z",
       "score": 55,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -120,7 +120,7 @@
       "publishedAt": "2026-12-27T18:00:52.000Z",
       "score": 53,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -144,13 +144,37 @@
       "publishedAt": "2026-12-27T18:00:58.000Z",
       "score": 51,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "3b28c44cc34406b5b7e8ec3c8100b65547e4232f",
+      "storyKey": "c00b7f17076eda6e3f97db14c822576853afdbb2",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "The Baltic Express Makes for Safety in Vladivostok",
+      "url": "https://maritime-executive.com/article/the-baltic-express-makes-for-safety-in-vladivostok",
+      "summary": "Three ships which used to form the core of the fleet of sanctioned Russian cargo ships which carried military material from the Baltic to the Mediterr...",
+      "publishedAt": "2026-12-27T19:05:00.000Z",
+      "score": 50,
+      "scores": {
+        "recency": 0.98,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0.5,
+        "shareability": 0,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -168,7 +192,7 @@
       "publishedAt": "2026-12-27T18:21:24.000Z",
       "score": 49,
       "scores": {
-        "recency": 0.98,
+        "recency": 0.97,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -192,7 +216,7 @@
       "publishedAt": "2026-12-27T18:00:50.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -240,7 +264,7 @@
       "publishedAt": "2026-12-26T22:27:35.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.62,
+        "recency": 0.61,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -288,7 +312,7 @@
       "publishedAt": "2026-12-27T18:00:48.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -360,7 +384,7 @@
       "publishedAt": "2026-12-27T18:00:42.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -384,7 +408,7 @@
       "publishedAt": "2026-12-24T20:45:51.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.2,
+        "recency": 0.19,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -432,7 +456,7 @@
       "publishedAt": "2026-12-26T03:18:00.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -480,33 +504,9 @@
       "publishedAt": "2026-12-27T16:20:20.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.93,
+        "recency": 0.92,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "dcc0fe0f1d5e6d8fb42efafb6b80adb46ef8089a",
-      "storyKey": "dbaecc168e6416ff32d34f4ee2b730cf42831f78",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Trump Signs Congressional Override of California's Vessel Emissions Rules",
-      "url": "https://maritime-executive.com/article/trump-signs-congressional-override-of-california-s-vessel-emissions-rules",
-      "summary": "President Donald Trump has signed a pair of congressional resolutions that roll back California's two best-known shipping emissions regulations - the...",
-      "publishedAt": "2026-12-25T04:43:19.000Z",
-      "score": 36,
-      "scores": {
-        "recency": 0.23,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -528,7 +528,7 @@
       "publishedAt": "2026-12-27T18:00:54.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -552,7 +552,7 @@
       "publishedAt": "2026-12-27T18:00:46.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -576,7 +576,7 @@
       "publishedAt": "2026-12-27T18:00:44.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -588,19 +588,19 @@
       }
     },
     {
-      "fingerprint": "a98344cac541ee29a4bbf9bc7ea2a83db06ae837",
-      "storyKey": "2fc9ff3a5b8b42372c50ba02c865ac6c792ed668",
+      "fingerprint": "dcc0fe0f1d5e6d8fb42efafb6b80adb46ef8089a",
+      "storyKey": "dbaecc168e6416ff32d34f4ee2b730cf42831f78",
       "sourceId": "marex",
       "sourceName": "The Maritime Executive",
       "tier": "press",
       "reliability": 0.85,
-      "title": "Ukraine Starts Auction for Seized Cargo Ship Damaged by Drone",
-      "url": "https://maritime-executive.com/article/ukraine-starts-auction-for-seized-cargo-ship-damaged-by-drone",
-      "summary": "Ukraine has listed a seized cargo ship for an auction next week, but the sale comes with a catch. The vessel is described as being in “technically uns...",
-      "publishedAt": "2026-12-24T19:44:06.000Z",
+      "title": "Trump Signs Congressional Override of California's Vessel Emissions Rules",
+      "url": "https://maritime-executive.com/article/trump-signs-congressional-override-of-california-s-vessel-emissions-rules",
+      "summary": "President Donald Trump has signed a pair of congressional resolutions that roll back California's two best-known shipping emissions regulations - the...",
+      "publishedAt": "2026-12-25T04:43:19.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.19,
+        "recency": 0.23,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -660,30 +660,6 @@
       }
     },
     {
-      "fingerprint": "f0820a2a6aab713a84710e1a7f7705b0d1f42c89",
-      "storyKey": "7b276490bc5979ef06cfd7429d07ae7feabad41f",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
-      "url": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/",
-      "summary": "By Manuela Tobias Dec 26, 2026 (Bloomberg) -The Dominican Republic said it seized a shipment of diesel fuel heading to Cuba Saturday as the US ramps up pressure on Havana. Read...",
-      "publishedAt": "2026-12-27T01:25:47.000Z",
-      "score": 33,
-      "scores": {
-        "recency": 0.66,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "ef24b3a6db1771a6c1a264031fa25546ddbb10e4",
       "storyKey": "56e36ce17b3096b9f1adf2a1a02abd3c4570dcca",
       "sourceId": "marex",
@@ -696,7 +672,7 @@
       "publishedAt": "2026-12-27T18:47:00.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.99,
+        "recency": 0.98,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -720,9 +696,33 @@
       "publishedAt": "2026-12-27T18:43:00.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.98,
+        "recency": 0.97,
         "reliability": 0.85,
         "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "f0820a2a6aab713a84710e1a7f7705b0d1f42c89",
+      "storyKey": "7b276490bc5979ef06cfd7429d07ae7feabad41f",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
+      "url": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/",
+      "summary": "By Manuela Tobias Dec 26, 2026 (Bloomberg) -The Dominican Republic said it seized a shipment of diesel fuel heading to Cuba Saturday as the US ramps up pressure on Havana. Read...",
+      "publishedAt": "2026-12-27T01:25:47.000Z",
+      "score": 32,
+      "scores": {
+        "recency": 0.65,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -742,9 +742,9 @@
       "url": "https://gcaptain.com/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/",
       "summary": "By Alejandro Gael Montiel and Leila Miller BUENOS AIRES, Dec 25 (Reuters) - The US navy warship Hershel Woody Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a...",
       "publishedAt": "2026-12-26T21:44:30.000Z",
-      "score": 32,
+      "score": 31,
       "scores": {
-        "recency": 0.61,
+        "recency": 0.6,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -768,7 +768,7 @@
       "publishedAt": "2026-12-26T18:01:20.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.56,
+        "recency": 0.55,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -960,7 +960,7 @@
       "publishedAt": "2026-12-26T03:20:00.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -984,7 +984,7 @@
       "publishedAt": "2026-12-26T03:19:00.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1032,7 +1032,7 @@
       "publishedAt": "2026-12-26T22:00:49.000Z",
       "score": 26,
       "scores": {
-        "recency": 0.61,
+        "recency": 0.6,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1056,7 +1056,7 @@
       "publishedAt": "2026-12-25T13:12:29.000Z",
       "score": 26,
       "scores": {
-        "recency": 0.29,
+        "recency": 0.28,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
