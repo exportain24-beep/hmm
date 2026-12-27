@@ -35,7 +35,7 @@ export const VISUAL_KINDS = ['colreg3d', 'contour3d', 'zoc3d', 'radar', 'ukc', '
 
 /** Visual element per scene (endcard excluded): the scene's own graphic kind, or its backdrop motif. */
 export const visualsOf = (spec: ContentSpec): string[] =>
-  spec.scenes.filter((s) => s.kind !== 'endcard').map((s) => (s.kind === 'screen' ? `screen:${s.screen?.src ?? ''}:${s.screen?.style ?? 'phone'}` : s.kind === 'diagram' ? `diagram:${s.id}:${[...new Set((s.diagram?.elements ?? []).map((e) => e.type))].sort().join('+')}` : s.kind === 'toon' ? `toon:${s.toon?.set ?? 'deck'}` : VISUAL_KINDS.includes(s.kind) ? `kind:${s.kind}` : `motif:${pickMotif(spec, s)}`));
+  spec.scenes.filter((s) => s.kind !== 'endcard').map((s) => (s.kind === 'screen' ? `screen:${s.screen?.src ?? ''}:${s.screen?.style ?? 'phone'}` : s.kind === 'diagram' || (s.kind === 'hook' && s.diagram) ? `diagram:${s.id}:${[...new Set((s.diagram?.elements ?? []).map((e) => e.type))].sort().join('+')}` : s.kind === 'toon' ? `toon:${s.toon?.set ?? 'deck'}` : VISUAL_KINDS.includes(s.kind) ? `kind:${s.kind}` : `motif:${pickMotif(spec, s)}`));
 
 /** Problems with how a video's visuals repeat inside itself and against recent videos. */
 export const varietyProblems = (spec: ContentSpec, recent: ContentSpec[]): string[] => {

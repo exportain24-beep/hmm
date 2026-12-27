@@ -46,7 +46,8 @@ export type SceneSpec = {
   motif?: Motif;
   /** kind "toon": flat inked seafarers acting in a toon 3D maritime set (switched off by the owner on 15 Nov 2026). */
   toon?: ToonSpec;
-  /** kind "diagram": a detailed ship-related 2D explainer that builds up word by word. */
+  /** kind "diagram": a detailed ship-related 2D explainer that builds up word by word. Also allowed on "hook" and "takeaway" (picture
+   *  behind the headline); left out there, the renderer takes the picture from the video's own diagrams. */
   diagram?: DiagramSpec;
   /** kind "screen": a real HeyMariner screenshot from the video kit in a phone, with word-timed marks. */
   screen?: ScreenSpec;

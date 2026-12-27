@@ -114,4 +114,6 @@ Add the concept metadata:
 ```
 contentType is one of the 30 formats in the spec (Concept Explainer, Real Ship Scenario, Calculation, Regulation Explained, Common Mistake, Officer Tip, PSC Question, Oral Exam Question, Cadet Question, Equipment Explained, Difference Between Two Things, Troubleshooting, Emergency Scenario, Night Navigation Challenge, Identify the Vessel, What Would You Do?, Myth vs Reality, Before Departure, Before Arrival, Pre-Cargo Checklist Concept, Engine Room Concept, Cargo Hazard, Safety Lesson, Case Study, Accident Lesson, Practical Calculation, Maritime Quiz, Officer Interview Question, Watchkeeping Scenario, Ship-Type Specific Lesson).
 
+Hook picture (28 Dec 2026): give the hook scene a `"diagram": {"bg": ..., "elements": [...]}` with 1-6 drawn objects (no labels, no text) that show exactly what the hook sentence is about; same elements and canvas as above. Keep `motif` as well.
+
 Visual quality rules (newest, owner 27 Dec 2026): `docs/VISUAL-QUALITY.md`.

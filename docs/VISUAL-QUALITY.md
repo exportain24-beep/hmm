@@ -17,3 +17,9 @@ The diagram renderer draws light, metal, water, glass, bloom and spring motion b
   as each new `on` word is spoken. So: give the main object **no `on`** (it stands there from the first frame, never an empty backdrop),
   then let details arrive word by word, near the main object first and far away last. Group related things close together; a lone label in
   a far corner forces the camera wide and makes everything small.
+- **Hook and takeaway show the topic (28 Dec 2026).** They no longer use stock backdrops. Give the hook its own `diagram` (1-6 elements,
+  no labels, no `eq`): the exact thing the hook sentence is about, big, main object without `on` (CO2 hook: one cylinder and its scale; steering
+  failure: the rudder gauge). It is drawn full width between y 565 and 1430, keep objects between y 180 and 620 of the canvas. Without it the
+  renderer shows the objects of the first diagram. The takeaway recaps the finished `example` diagram by itself (or the last explanation if the
+  example ends on a red `cross`): so the example's last state must be complete and clean. Still set `motif` on both (variety check).
+- A panel is never empty: if every object waits for a word, the renderer shows the first one at once. Better: plan it so yourself.

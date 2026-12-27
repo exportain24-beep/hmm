@@ -2,6 +2,7 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {Logo, Mark} from '../components/Logo';
+import {OpenPicture, ownPicture} from './illustration';
 import {FullBleed, Stage2D, Title, useScene, type SceneProps} from '../components/SceneShell';
 import {BRAND, C, clamp01, cueAt, enter, fit, FONT_BODY, FONT_HEAD, SOCIAL} from '../theme';
 
@@ -9,19 +10,22 @@ const Wrap: React.FC<{vis: number; children: React.ReactNode}> = ({vis, children
 const shadow = '0 4px 24px rgba(2,8,20,0.85), 0 1px 3px rgba(2,8,20,0.9)';
 
 export const HookScene: React.FC<SceneProps> = ({spec, scene, timing, accent}) => {
-  const {frame, fps, t, L, vis, seconds, width, height} = useScene(timing);
+  const {frame, fps, t, L, vis: fade, outA, seconds, width, height} = useScene(timing);
+  const vis = timing.start < 0.1 ? outA : fade; // the very first frame is the hook, never a dark screen
   const words = (scene.heading ?? '').split(/\s+/);
   const size = fit(scene.heading ?? '', L.vertical ? 116 : 100, 30, 0.6) * L.u;
   const spread = Math.min(0.16, Math.max(0.07, (seconds * 0.35) / words.length));
   const k = enter(frame, fps, 0, 0.4);
+  const pic = L.vertical ? ownPicture(spec, scene) : null;
   return (
     <Wrap vis={vis}>
-      <FullBleed spec={spec} scene={scene} t={t} seconds={seconds} accent={accent} width={width} height={height} dim={0.28} />
+      {pic ? <OpenPicture d={pic} t={t + 0.6} timing={scene.diagram ? timing : null} accent={accent} top={565 * L.u} width={width} push={0.05 * (1 - enter(frame, fps, 0, 1.2))} />
+        : <FullBleed spec={spec} scene={scene} t={t} seconds={seconds} accent={accent} width={width} height={height} dim={0.28} />}
       <div style={{position: 'absolute', left: L.margin, top: L.title.y + 10 * L.u, width: width - 2 * L.margin}}>
         {scene.label ? <div style={{fontFamily: FONT_HEAD, fontWeight: 600, fontSize: 34 * L.u, letterSpacing: 4, color: accent, marginBottom: 20 * L.u, opacity: k, transform: `translateX(${(1 - k) * -30}px)`, textShadow: shadow}}>{scene.label}</div> : null}
         <div style={{fontFamily: FONT_HEAD, fontWeight: 800, fontSize: size, lineHeight: 1.06, letterSpacing: -2, color: C.white, textShadow: shadow}}>
           {words.map((w, i) => {
-            const a = enter(frame, fps, 0.08 + i * spread, 0.34);
+            const a = enter(frame, fps, (timing.start < 0.1 ? -0.3 : 0.08) + i * spread, 0.34); // the first words stand in frame 0
             const emph = /\d/.test(w) || i === words.length - 1;
             return <span key={i} style={{display: 'inline-block', marginRight: size * 0.24, opacity: a, transform: `translateY(${(1 - a) * 46}px) scale(${0.9 + 0.1 * a})`, color: emph ? accent : C.white}}>{w}</span>;
           })}
@@ -201,12 +205,14 @@ export const TakeawayScene: React.FC<SceneProps> = ({spec, scene, timing, accent
   const {frame, fps, t, L, vis, width, height, seconds} = useScene(timing);
   const a = enter(frame, fps, 0.1, 0.5);
   const w = width - 2 * L.margin;
-  const h = (L.vertical ? 520 : 400) * L.u;
+  const pic = L.vertical ? ownPicture(spec, scene) : null;
+  const h = (pic ? 390 : L.vertical ? 520 : 400) * L.u;
   const top = L.title.y + 20 * L.u;
   const per = 2 * (w + h);
   return (
     <Wrap vis={vis}>
-      <FullBleed spec={spec} scene={scene} t={t} seconds={seconds} accent={accent} width={width} height={height} dim={0.22} />
+      {pic ? <OpenPicture d={pic} t={t + 3} timing={scene.diagram ? timing : null} accent={accent} top={636 * L.u} left={80 * L.u} width={width - 160 * L.u} />
+        : <FullBleed spec={spec} scene={scene} t={t} seconds={seconds} accent={accent} width={width} height={height} dim={0.22} />}
       <div style={{position: 'absolute', left: L.margin, top, width: w, height: h, transform: `scale(${0.92 + 0.08 * a})`, opacity: a}}>
         <svg width={w} height={h} style={{position: 'absolute'}}>
           <rect x={4} y={4} width={w - 8} height={h - 8} rx={36 * L.u} fill="rgba(4,14,30,0.80)" stroke={`${C.white}30`} strokeWidth={3} />

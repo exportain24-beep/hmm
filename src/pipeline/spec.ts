@@ -50,10 +50,12 @@ export const validateSpec = (s: ContentSpec): string[] => {
       if ((it.value ?? '').length > BUDGET.itemValue) e.push(`${at}: item value too long: "${it.title}"`);
     }
     if (x.motif && !MOTIFS.includes(x.motif)) e.push(`${at}: unknown motif "${x.motif}" (use one of: ${MOTIFS.join(', ')})`);
-    if (x.kind === 'diagram') {
+    if (x.diagram && !['diagram', 'hook', 'takeaway'].includes(x.kind)) e.push(`${at}: "diagram" belongs to a diagram, hook or takeaway scene`);
+    if (x.kind === 'diagram' || (x.diagram && ['hook', 'takeaway'].includes(x.kind))) {
+      const full = x.kind === 'diagram';
       const TYPES = ['ship', 'hull', 'quay', 'seabed', 'ladder', 'person', 'lifeboat', 'davit', 'liferaft', 'lifebuoy', 'anchor', 'bollard', 'winch', 'engine', 'pump', 'valve', 'pipe', 'tank', 'gauge', 'detector', 'extinguisher', 'fire', 'smoke', 'buoy', 'light', 'sector', 'compass', 'radar', 'clock', 'doc', 'container', 'hatch', 'ecdis', 'nightvessel', 'dayshape', 'eq', 'arrow', 'dim', 'label', 'text', 'zone', 'ring', 'tick', 'cross', 'badge', 'value', 'path'];
       const els = x.diagram?.elements ?? [];
-      if (els.length < 4) e.push(`${at}: diagram needs at least 4 elements (a real picture, not a title)`);
+      if (els.length < (full ? 4 : 1)) e.push(`${at}: diagram needs at least ${full ? 4 : 1} elements (a real picture, not a title)`);
       if (els.length > 30) e.push(`${at}: diagram has more than 30 elements`);
       if (x.diagram?.bg && !['sea', 'night', 'deck', 'engine', 'chart', 'blueprint'].includes(x.diagram.bg)) e.push(`${at}: diagram bg "${x.diagram.bg}"`);
       const words = n.toLowerCase().replace(/[^a-z0-9' ]/g, ' ').split(/\s+/);
@@ -75,7 +77,7 @@ export const validateSpec = (s: ContentSpec): string[] => {
         if (el.type === 'nightvessel' && (el.bearing == null || el.bearing < 0 || el.bearing > 360)) e.push(`${at}: nightvessel needs "bearing" 0-360 (observer's relative bearing from her head)`);
         if (el.type === 'dayshape' && !(el.shapes ?? []).every((x) => ['ball', 'cone-up', 'cone-down', 'cylinder', 'diamond'].includes(x))) e.push(`${at}: dayshape shapes must be ball, cone-up, cone-down, cylinder, diamond`);
       });
-      if (els.filter((el) => el.on).length < 3) e.push(`${at}: diagram needs at least 3 elements timed to spoken words ("on")`);
+      if (full && els.filter((el) => el.on).length < 3) e.push(`${at}: diagram needs at least 3 elements timed to spoken words ("on")`);
     }
     if (x.kind === 'toon') {
       const tn = x.toon;

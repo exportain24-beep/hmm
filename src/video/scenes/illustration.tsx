@@ -2,7 +2,7 @@
 // Each element appears on the spoken word in its "on" field, so the picture builds up exactly as the voice explains.
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
-import type {DiagramEl, SceneSpec, SceneTiming} from '../../shared/types';
+import type {ContentSpec, DiagramEl, DiagramSpec, SceneSpec, SceneTiming} from '../../shared/types';
 import {Title, useScene, type SceneProps} from '../components/SceneShell';
 import {C, clamp01, FONT_BODY, FONT_HEAD} from '../theme';
 import {viewAt, viewKeys} from './framing';
@@ -12,10 +12,30 @@ const VW = 1000;
 const VH = 800;
 const ink = '#0B1A2C';
 const ease = smoother;
+/** Text colour for a coloured plate: dark on light colours, white on red, blue and other deep ones. */
+const inkOn = (c: string): string => {
+  const h = /^#([0-9a-f]{3}|[0-9a-f]{6})$/i.test(c) ? c.slice(1).replace(/^(.)(.)(.)$/, '$1$1$2$2$3$3') : 'ffffff';
+  const [r, g, b] = [0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16) / 255);
+  return 0.3 * r + 0.59 * g + 0.11 * b < 0.52 ? '#FFFFFF' : ink;
+};
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9']/g, '');
 
-/** Time (scene-local seconds) of each element's "on" word, matched in narration order. */
+/** Things that explain a picture but are no picture themselves. */
+const NOTES = ['arrow', 'dim', 'label', 'text', 'zone', 'ring', 'tick', 'cross', 'badge', 'value', 'path', 'eq', 'doc'];
+export const isObject = (e: DiagramEl) => !NOTES.includes(e.type);
+
+/** Time (scene-local seconds) of each element's "on" word, matched in narration order. When every drawn object waits for a word
+ *  later than the first second, the first one stands there from the start: the voice never talks over an empty panel. */
 export const diagramTimes = (els: DiagramEl[], timing: SceneTiming): number[] => {
+  const times = spokenTimes(els, timing);
+  if (els.some((e, i) => times[i] < 1 && e.type !== 'badge' && e.type !== 'tick' && e.type !== 'cross')) return times;
+  const objects = els.map((e, i) => (isObject(e) ? i : -1)).filter((i) => i >= 0);
+  if (!objects.length) return times;
+  const first = objects.reduce((a, b) => (times[b] < times[a] ? b : a));
+  // things named on the same word belong together (a stack, a pair of pumps)
+  return times.map((x, i) => (isObject(els[i]) && Math.abs(x - times[first]) < 0.05 ? 0.15 : x));
+};
+const spokenTimes = (els: DiagramEl[], timing: SceneTiming): number[] => {
   let from = 0;
   return els.map((e, i) => {
     if (!e.on) return 0.15 + i * 0.04;
@@ -493,7 +513,7 @@ const SHAPES: Record<string, Draw> = {
     return (
       <g transform={`translate(${(1 - springy(k * 0.9)) * -46} 0)`}>
         <rect x={-w / 2 + 4} y={-26} width={w} height={64} rx={14} fill="#000" opacity={0.35} /><rect x={-w / 2} y={-34} width={w} height={64} rx={14} fill={result ? (e.color ?? accent) : '#0B1A2C'} stroke={e.color ?? accent} strokeWidth={3} />
-        <text y={10} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={32} fill={result ? ink : '#F8FAFC'}>{text}</text>
+        <text y={10} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={32} fill={result ? inkOn(e.color ?? accent) : '#F8FAFC'}>{text}</text>
       </g>
     );
   },
@@ -526,7 +546,7 @@ const SHAPES: Record<string, Draw> = {
         <line x1={-nx} y1={-ny} x2={nx} y2={ny} stroke={c} strokeWidth={4} />
         <line x1={dx - nx} y1={dy - ny} x2={dx + nx} y2={dy + ny} stroke={c} strokeWidth={4} opacity={p > 0.95 ? 1 : 0} />
         <line x1={0} y1={0} x2={dx * p} y2={dy * p} stroke={c} strokeWidth={4} strokeDasharray="12 7" />
-        {e.text ? <g transform={`translate(${dx / 2 + nx * 2.4} ${dy / 2 + ny * 2.4})`} opacity={clamp01(k * 2 - 0.6)}><rect x={-(e.text.length * 16.5 + 28) / 2} y={-24} width={e.text.length * 16.5 + 28} height={44} rx={10} fill={c} /><text y={9} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={26} fill={ink}>{e.text}</text></g> : null}
+        {e.text ? <g transform={`translate(${dx / 2 + nx * 2.4} ${dy / 2 + ny * 2.4})`} opacity={clamp01(k * 2 - 0.6)}><rect x={-(e.text.length * 16.5 + 28) / 2} y={-24} width={e.text.length * 16.5 + 28} height={44} rx={10} fill={c} /><text y={9} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={26} fill={inkOn(c)}>{e.text}</text></g> : null}
       </g>
     );
   },
@@ -534,7 +554,7 @@ const SHAPES: Record<string, Draw> = {
     const text = e.text ?? '';
     const w = Math.max(70, text.length * 18.5 + 40);
     const lead = e.to ? <line x1={0} y1={0} x2={(e.to[0] - e.x) * ease(clamp01(k * 1.6))} y2={(e.to[1] - e.y) * ease(clamp01(k * 1.6))} stroke={e.color ?? accent} strokeWidth={4} /> : null;
-    return <g>{lead}{e.to ? <circle cx={e.to[0] - e.x} cy={e.to[1] - e.y} r={8} fill={e.color ?? accent} opacity={clamp01(k * 2 - 0.8)} /> : null}<rect x={-w / 2 + 3} y={-21} width={w} height={52} rx={13} fill="#000" opacity={0.32} /><rect x={-w / 2} y={-28} width={w} height={52} rx={13} fill={e.color ?? accent} /><rect x={-w / 2} y={-28} width={w} height={52} rx={13} fill="url(#rx-shade)" opacity={0.38} /><rect x={-w / 2 + 1} y={-27} width={w - 2} height={50} rx={12} fill="none" stroke="#fff" strokeOpacity={0.5} strokeWidth={1.6} /><text y={10} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={28} fill={ink}>{text}</text></g>;
+    return <g>{lead}{e.to ? <circle cx={e.to[0] - e.x} cy={e.to[1] - e.y} r={8} fill={e.color ?? accent} opacity={clamp01(k * 2 - 0.8)} /> : null}<rect x={-w / 2 + 3} y={-21} width={w} height={52} rx={13} fill="#000" opacity={0.32} /><rect x={-w / 2} y={-28} width={w} height={52} rx={13} fill={e.color ?? accent} /><rect x={-w / 2} y={-28} width={w} height={52} rx={13} fill="url(#rx-shade)" opacity={0.38} /><rect x={-w / 2 + 1} y={-27} width={w - 2} height={50} rx={12} fill="none" stroke="#fff" strokeOpacity={0.5} strokeWidth={1.6} /><text y={10} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={28} fill={inkOn(e.color ?? accent)}>{text}</text></g>;
   },
   text: (e) => <text textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={900} fontSize={e.size ?? 56} fill={e.color ?? '#FFFFFF'} stroke={ink} strokeWidth={2} paintOrder="stroke">{e.text}</text>,
   zone: (e, _k, t) => {
@@ -546,7 +566,7 @@ const SHAPES: Record<string, Draw> = {
   ring: (e, k, t, accent) => <circle r={(e.r2 ?? 60) * (0.6 + 0.4 * ease(clamp01(k * 2))) + 4 * Math.sin(t * 5)} fill="none" stroke={e.color ?? accent} strokeWidth={7} />,
   tick: (_e, k) => <g transform={`scale(${0.4 + 0.6 * springy(k * 0.9, 1.9, 0.5)})`}><circle cx={3} cy={6} r={35} fill="#000" opacity={0.3} /><circle r={34} fill="#16A34A" /><circle r={34} fill="url(#rx-ball)" opacity={0.6} /><path d="M -15 2 L -4 14 L 17 -12" stroke="#fff" strokeWidth={8} fill="none" strokeLinecap="round" /></g>,
   cross: (_e, k) => <g transform={`scale(${0.4 + 0.6 * springy(k * 0.9, 1.9, 0.5)})`}><circle cx={3} cy={6} r={35} fill="#000" opacity={0.3} /><circle r={34} fill="#DC2626" /><circle r={34} fill="url(#rx-ball)" opacity={0.6} /><path d="M -13 -13 L 13 13 M 13 -13 L -13 13" stroke="#fff" strokeWidth={8} strokeLinecap="round" /></g>,
-  badge: (e, k, _t, accent) => <g transform={`scale(${0.4 + 0.6 * springy(k * 0.9, 1.9, 0.5)})`}><circle r={30} fill={e.color ?? accent} stroke={ink} strokeWidth={3} /><text y={11} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={900} fontSize={32} fill={ink}>{e.text ?? '1'}</text></g>,
+  badge: (e, k, _t, accent) => <g transform={`scale(${0.4 + 0.6 * springy(k * 0.9, 1.9, 0.5)})`}><circle r={30} fill={e.color ?? accent} stroke={ink} strokeWidth={3} /><text y={11} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={900} fontSize={32} fill={inkOn(e.color ?? accent)}>{e.text ?? '1'}</text></g>,
   value: (e, k) => {
     const v = (e.from ?? 0) + ((e.to2 ?? 100) - (e.from ?? 0)) * ease(k);
     const s = v.toFixed(e.decimals ?? 0);
@@ -601,9 +621,45 @@ const Element: React.FC<{e: DiagramEl; t: number; at: number; timing: SceneTimin
   );
 };
 
+const NO_WORDS: SceneTiming = {id: 'still', start: 0, end: 6, cueTimes: [], words: []};
+/** The finished picture of a diagram: everything drawn and moved to its last place, nothing that had left the frame. */
+const settle = (els: DiagramEl[]): DiagramEl[] => els.filter((e) => !e.off).map((e) => (e.move ? {...e, x: e.move.to[0], y: e.move.to[1], move: undefined} : e));
+
+/** The video's own drawing for a scene without a picture. Hook: what the first diagram shows, without its notes. Takeaway: the
+ *  finished picture of the worked example (or of the last explanation), as a recap of what the viewer has just learned. */
+export const ownPicture = (spec: ContentSpec, scene: SceneSpec): DiagramSpec | null => {
+  if (scene.diagram?.elements?.length) return scene.diagram;
+  if (spec.promo) return null;
+  const all = spec.scenes.filter((x) => x.kind === 'diagram' && x.diagram?.elements?.length);
+  if (scene.kind === 'hook') {
+    const d = all[0]?.diagram;
+    const els = d ? settle(d.elements).filter(isObject).map((e) => ({...e, on: undefined})) : [];
+    return d && els.length ? {bg: d.bg, elements: els} : null;
+  }
+  // the right way, not the fault: a picture that ends on a red cross is only used when there is no other
+  const order = [...all.filter((x) => x.beat === 'example').reverse(), ...all.filter((x) => x.beat !== 'mistake' && x.beat !== 'example').reverse(), ...all];
+  const d = (order.find((x) => !settle(x.diagram!.elements).some((e) => e.type === 'cross')) ?? order[0])?.diagram;
+  return d ? {bg: d.bg, elements: settle(d.elements)} : null;
+};
+
+/** The picture of a hook (melting into the background) or a takeaway (framed, below the card). */
+export const OpenPicture: React.FC<{d: DiagramSpec; t: number; timing: SceneTiming | null; accent: string; top: number; width: number; left?: number; push?: number}> = ({d, t, timing, accent, top, width, left = 0, push = 0}) => {
+  const h = Math.round((width * VH) / VW);
+  // full width: melts into the background; with a left margin: a framed panel like every other diagram
+  const mask = 'linear-gradient(180deg, transparent 0%, #000 20%, #000 82%, transparent 100%)';
+  const look: React.CSSProperties = left ? {borderRadius: 34, border: `3px solid ${C.white}2E`, boxShadow: '0 30px 80px rgba(0,0,0,0.5)', boxSizing: 'border-box'} : {maskImage: mask, WebkitMaskImage: mask};
+  return (
+    <div style={{position: 'absolute', left, top, width, height: h, overflow: 'hidden', ...look}}>
+      <div style={{transform: `scale(${1 + push})`, transformOrigin: '50% 60%'}}>
+        <DiagramSvg d={d} t={t} timing={timing ?? NO_WORDS} accent={accent} width={width} height={h} settled={!timing} />
+      </div>
+    </div>
+  );
+};
+
 /** The diagram picture itself (also used for previews). */
-export const DiagramSvg: React.FC<{d: {bg?: string; elements: DiagramEl[]}; t: number; timing: SceneTiming; accent: string; width: number; height: number}> = ({d, t, timing, accent, width, height}) => {
-  const times = diagramTimes(d.elements, timing);
+export const DiagramSvg: React.FC<{d: {bg?: string; elements: DiagramEl[]}; t: number; timing: SceneTiming; accent: string; width: number; height: number; settled?: boolean}> = ({d, t, timing, accent, width, height, settled}) => {
+  const times = settled ? d.elements.map(() => -9) : diagramTimes(d.elements, timing);
   const bg = d.bg ?? 'blueprint';
   const view = viewAt(viewKeys(d.elements, times), t);
   const cam = 1.004 + 0.026 * smoother(t / Math.max(1, timing.end - timing.start));
