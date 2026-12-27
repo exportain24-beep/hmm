@@ -13,6 +13,35 @@
  },
  "topics": [
   {
+   "id": "false-vhf-dsc-alert-how-to-cancel",
+   "title": "You pressed the red button by mistake: cancelling a false VHF DSC distress alert",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "False alerts",
+   "subcategory": "VHF DSC",
+   "concept": "Switch off, switch on, channel 16, all stations cancellation with name, call sign and MMSI",
+   "contentType": "What Would You Do?",
+   "level": "L1",
+   "priority": 94,
+   "tags": [
+    "critical",
+    "exam",
+    "psc",
+    "faq"
+   ],
+   "series": "GMDSS false alerts",
+   "episode": 1,
+   "startFrom": [
+    "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.814(19).pdf",
+    "https://www.navcen.uscg.gov/node/219"
+   ],
+   "origin": "False alerts tie up rescue centres; the cancellation drill is asked at orals and PSC",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
    "id": "ecdis-safety-contour-vs-safety-depth",
    "title": "ECDIS safety contour vs safety depth",
    "stream": "deck",
@@ -189,46 +218,6 @@
    "usedAt": "2026-11-16"
   },
   {
-   "id": "loose-gear-proof-test-and-certificates",
-   "title": "Loose gear proof test and certificates",
-   "stream": "safety",
-   "pillar": "equipment",
-   "level": "L2",
-   "priority": 84,
-   "tags": [
-    "psc",
-    "new",
-    "critical"
-   ],
-   "startFrom": [
-    "https://www.irclass.org/media/7976/technical-circular-no026.pdf"
-   ],
-   "origin": "chained from 2026-11-16-lifting-appliances-solas-ii-1-3-13",
-   "status": "open",
-   "addedAt": "2026-11-16",
-   "addedBy": "daily-video-desk"
-  },
-  {
-   "id": "anchor-handling-winch-annual-test",
-   "title": "Anchor handling winch annual test",
-   "stream": "safety",
-   "pillar": "equipment",
-   "level": "L3",
-   "priority": 84,
-   "tags": [
-    "psc",
-    "new",
-    "critical"
-   ],
-   "startFrom": [
-    "https://www.irclass.org/media/7976/technical-circular-no026.pdf"
-   ],
-   "origin": "chained from 2026-11-16-lifting-appliances-solas-ii-1-3-13",
-   "status": "open",
-   "addedAt": "2026-11-16",
-   "addedBy": "daily-video-desk"
-  },
-  {
    "id": "squat-calculation-at-planned-speed",
    "title": "Squat calculation at planned speed",
    "stream": "deck",
@@ -292,6 +281,35 @@
    "status": "used",
    "usedBy": "2026-11-16-scavenge-fire-actions",
    "usedAt": "2026-11-16"
+  },
+  {
+   "id": "imsbc-amendment-08-25-mandatory-1-january-2027",
+   "title": "IMSBC Amendment 08-25 becomes mandatory on 1 January 2027: what changes for bulk carriers",
+   "stream": "deck",
+   "pillar": "H Cargo",
+   "domain": "Cargo",
+   "category": "Solid bulk",
+   "subcategory": "IMSBC Code",
+   "concept": "12 new schedules, 11 amended, fumigation and segregation updates",
+   "contentType": "Regulation Explained",
+   "level": "L3",
+   "priority": 82,
+   "tags": [
+    "new",
+    "psc",
+    "exam"
+   ],
+   "series": "IMSBC Amendment 08-25",
+   "episode": 1,
+   "startFrom": [
+    "https://www.westpandi.com/News-and-Resources/News/October-2025/SOLAS-Amendments-to-the-IMSBC-Code-(Amendment-08-2/",
+    "https://www.gov.uk/government/publications/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026",
+    "https://www.ukpandi.com/news-and-resources/news/article/imo-regulatory-update-2026/"
+   ],
+   "origin": "Ships must carry and apply the 2025 edition from 1 January 2027",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
   },
   {
    "id": "ecdis-route-check-how-to-run-it-properly",
@@ -436,6 +454,88 @@
    ],
    "origin": "chained from 2026-12-27-preferential-tripping-generator-overload",
    "status": "open"
+  },
+  {
+   "id": "gmdss-reserve-source-of-energy",
+   "title": "GMDSS reserve source of energy: why the radio batteries must work after a blackout",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "Power supply",
+   "subcategory": "Reserve source of energy",
+   "concept": "Batteries sized to run the radios on distress load; checked and logged",
+   "contentType": "Equipment Explained",
+   "level": "L2",
+   "priority": 80,
+   "tags": [
+    "psc",
+    "exam",
+    "critical"
+   ],
+   "series": "GMDSS on the bridge",
+   "episode": 3,
+   "startFrom": [
+    "https://gov.uk/government/publications/mgn-641-amendment-1-m-guidance-on-radiocommunications-under-chapter-iv-of-solas/mgn-641-amendment-1"
+   ],
+   "origin": "A distress at blackout is exactly when the batteries are needed; PSC tests them",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "in-transit-fumigation-of-bulk-cargo",
+   "title": "Holds fumigated in transit: keeping the crew safe while the gas works",
+   "stream": "safety",
+   "pillar": "H Cargo",
+   "domain": "Cargo",
+   "category": "Solid bulk",
+   "subcategory": "Fumigation",
+   "concept": "Sealing, gas monitoring and no entry until cleared; updated IMSBC section 3",
+   "contentType": "Safety Lesson",
+   "level": "L3",
+   "priority": 80,
+   "tags": [
+    "critical",
+    "exam",
+    "new"
+   ],
+   "series": "IMSBC Amendment 08-25",
+   "episode": 5,
+   "startFrom": [
+    "https://www.westpandi.com/News-and-Resources/News/October-2025/SOLAS-Amendments-to-the-IMSBC-Code-(Amendment-08-2/"
+   ],
+   "origin": "Fumigant leaks into accommodation have caused crew deaths",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "shipper-cargo-declaration-what-master-checks",
+   "title": "Before loading bulk: the documents the master must have from the shipper",
+   "stream": "deck",
+   "pillar": "H Cargo",
+   "domain": "Cargo",
+   "category": "Solid bulk",
+   "subcategory": "Cargo information",
+   "concept": "BCSN, group, moisture content and TML certificates, signed declaration",
+   "contentType": "Pre-Cargo Checklist Concept",
+   "level": "L2",
+   "priority": 80,
+   "tags": [
+    "psc",
+    "exam",
+    "critical"
+   ],
+   "series": "IMSBC Amendment 08-25",
+   "episode": 8,
+   "startFrom": [
+    "https://www.westpandi.com/News-and-Resources/News/October-2025/SOLAS-Amendments-to-the-IMSBC-Code-(Amendment-08-2/",
+    "https://assets.publishing.service.gov.uk/media/69e78c96d36883a64473b7ce/MIN_653_Deck_Oral_Exam_Syllabus_-_Amendment_1__April_2026_.pdf"
+   ],
+   "origin": "Liquefaction casualties start with missing or doubtful shipper certificates",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
   },
   {
    "id": "solid-bulk-cargo-liquefaction-imsbc",
@@ -644,6 +744,34 @@
    "status": "open"
   },
   {
+   "id": "dri-apparent-density-and-self-heating",
+   "title": "Direct reduced iron: why apparent density now matters for fines, hydrogen and self-heating",
+   "stream": "deck",
+   "pillar": "H Cargo",
+   "domain": "Cargo",
+   "category": "Solid bulk",
+   "subcategory": "DRI",
+   "concept": "Poor briquettes break into fines that self-heat and evolve hydrogen",
+   "contentType": "Cargo Hazard",
+   "level": "L4",
+   "priority": 78,
+   "tags": [
+    "new",
+    "critical",
+    "accident"
+   ],
+   "series": "IMSBC Amendment 08-25",
+   "episode": 3,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026",
+    "https://www.westpandi.com/News-and-Resources/News/October-2025/SOLAS-Amendments-to-the-IMSBC-Code-(Amendment-08-2/"
+   ],
+   "origin": "DRI fires and explosions have destroyed bulk carriers",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
    "id": "not-all-encs-include-t-and-p-notices",
    "title": "Not every ENC carries T&P notices: how to check yours",
    "stream": "deck",
@@ -747,6 +875,187 @@
    "status": "open"
   },
   {
+   "id": "stab-calc-free-surface-virtual-loss-of-gm",
+   "title": "One slack tank: calculating the virtual loss of GM from its free surface moment",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Ship stability",
+   "category": "Free surface",
+   "subcategory": "Free surface correction",
+   "concept": "FSC = sum of free surface moments / displacement",
+   "contentType": "Practical Calculation",
+   "level": "L3",
+   "priority": 76,
+   "tags": [
+    "exam",
+    "calc",
+    "critical"
+   ],
+   "series": "Stability calculations",
+   "episode": 3,
+   "startFrom": [
+    "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.267(85).pdf",
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+   ],
+   "origin": "Slack tanks have capsized ships with apparently good solid GM",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "stab-calc-heavy-lift-suspended-weight",
+   "title": "Why the list starts the moment the derrick lifts: the weight acts at the derrick head",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Ship stability",
+   "category": "Heavy lifts",
+   "subcategory": "Suspended weight",
+   "concept": "A suspended load acts at the point of suspension, raising G and causing list",
+   "contentType": "Practical Calculation",
+   "level": "L3",
+   "priority": 76,
+   "tags": [
+    "exam",
+    "calc",
+    "critical"
+   ],
+   "series": "Stability calculations",
+   "episode": 5,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations",
+    "https://assets.publishing.service.gov.uk/media/6441189f22ef3b000f66f5dc/MSIS43_Intact_Stability_R05.23.pdf"
+   ],
+   "origin": "Heavy-lift lists catch crews out on multipurpose ships; the syllabus requires list from cargo gear",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "tidal-window-for-a-deep-draught-bar-crossing",
+   "title": "Tidal window: earliest and latest time to cross a bar with the required UKC",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Navigation",
+   "category": "Tides",
+   "subcategory": "Tidal window",
+   "concept": "Required height of tide = draught + squat + UKC - charted depth; read times off the curve",
+   "contentType": "Practical Calculation",
+   "level": "L3",
+   "priority": 76,
+   "tags": [
+    "exam",
+    "calc",
+    "critical"
+   ],
+   "series": "Navigation calculations",
+   "episode": 10,
+   "startFrom": [
+    "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-tide-tables",
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+   ],
+   "origin": "Deep-draught groundings happen when the window is assumed, not calculated",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "loose-gear-proof-test-and-certificates",
+   "title": "Loose gear proof test and certificates",
+   "stream": "safety",
+   "pillar": "equipment",
+   "level": "L2",
+   "priority": 74,
+   "tags": [
+    "psc",
+    "new",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.irclass.org/media/7976/technical-circular-no026.pdf"
+   ],
+   "origin": "chained from 2026-11-16-lifting-appliances-solas-ii-1-3-13",
+   "status": "open",
+   "addedAt": "2026-11-16",
+   "addedBy": "daily-video-desk",
+   "rescored": "2026-12-27: -10, rule in force since 1 Jan 2026 (news passed)"
+  },
+  {
+   "id": "anchor-handling-winch-annual-test",
+   "title": "Anchor handling winch annual test",
+   "stream": "safety",
+   "pillar": "equipment",
+   "level": "L3",
+   "priority": 74,
+   "tags": [
+    "psc",
+    "new",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.irclass.org/media/7976/technical-circular-no026.pdf"
+   ],
+   "origin": "chained from 2026-11-16-lifting-appliances-solas-ii-1-3-13",
+   "status": "open",
+   "addedAt": "2026-11-16",
+   "addedBy": "daily-video-desk",
+   "rescored": "2026-12-27: -10, rule in force since 1 Jan 2026 (news passed)"
+  },
+  {
+   "id": "correcting-an-angle-of-loll-safely",
+   "title": "Correcting an angle of loll: why you fill the low-side double bottom first",
+   "stream": "safety",
+   "pillar": "E Maritime Calculations",
+   "domain": "Ship stability",
+   "category": "Loll and list",
+   "subcategory": "Loll correction",
+   "concept": "Lower G by filling low, divided tanks one at a time starting on the low side",
+   "contentType": "What Would You Do?",
+   "level": "L4",
+   "priority": 74,
+   "tags": [
+    "exam",
+    "critical",
+    "accident"
+   ],
+   "series": "Stability calculations",
+   "episode": 8,
+   "startFrom": [
+    "https://assets.publishing.service.gov.uk/media/69e78c96d36883a64473b7ce/MIN_653_Deck_Oral_Exam_Syllabus_-_Amendment_1__April_2026_.pdf",
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+   ],
+   "origin": "Wrong sequence (high-side tanks, slack tanks) adds free surface and can tip the ship over",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "shear-force-bending-moment-percent-allowable",
+   "title": "Shear force and bending moment on the loading computer: what \"% of allowable\" means",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Hull strength",
+   "category": "Longitudinal strength",
+   "subcategory": "SF and BM",
+   "concept": "Seagoing and harbour limits, sequence of loading and why 100% is not a target",
+   "contentType": "Concept Explainer",
+   "level": "L4",
+   "priority": 74,
+   "tags": [
+    "exam",
+    "critical",
+    "accident"
+   ],
+   "series": "Draft, trim and load line calculations",
+   "episode": 9,
+   "startFrom": [
+    "https://assets.publishing.service.gov.uk/media/69e78c96d36883a64473b7ce/MIN_653_Deck_Oral_Exam_Syllabus_-_Amendment_1__April_2026_.pdf"
+   ],
+   "origin": "Bulk carriers have broken from out-of-sequence loading; chief mates must interpret SF/BM figures",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
    "id": "dead-ship-condition-what-it-means",
    "title": "Dead ship condition: what it means and how you start from it",
    "stream": "engine",
@@ -785,6 +1094,62 @@
    ],
    "origin": "chained from 2026-12-27-towing-lights-tow-over-200-metres",
    "status": "open"
+  },
+  {
+   "id": "angle-of-loll-vs-angle-of-list",
+   "title": "Angle of loll or angle of list? How to tell which one you have, and why the cures are opposite",
+   "stream": "safety",
+   "pillar": "E Maritime Calculations",
+   "domain": "Ship stability",
+   "category": "Loll and list",
+   "subcategory": "Angle of loll",
+   "concept": "Negative GM lolls to either side; list comes from off-centre weight",
+   "contentType": "Difference Between Two Things",
+   "level": "L3",
+   "priority": 72,
+   "tags": [
+    "exam",
+    "critical",
+    "faq"
+   ],
+   "series": "Stability calculations",
+   "episode": 7,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations",
+    "https://assets.publishing.service.gov.uk/media/69e78c96d36883a64473b7ce/MIN_653_Deck_Oral_Exam_Syllabus_-_Amendment_1__April_2026_.pdf"
+   ],
+   "origin": "Correcting loll as if it were list can capsize the ship; chief mate orals ask it every time",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "mayday-pan-pan-securite-choosing-the-priority",
+   "title": "MAYDAY, PAN PAN or SECURITE: choosing the right priority for the situation",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "Radiotelephony",
+   "subcategory": "Message priority",
+   "concept": "Distress = grave and imminent danger; urgency = safety of ship or person; safety = navigational or met",
+   "contentType": "Cadet Question",
+   "level": "L1",
+   "priority": 72,
+   "tags": [
+    "exam",
+    "critical",
+    "faq"
+   ],
+   "series": "GMDSS on the bridge",
+   "episode": 11,
+   "startFrom": [
+    "https://admiralty.co.uk/publications/paper-publications/admiralty-list-of-radio-signals",
+    "https://www.imo.org/en/OurWork/Safety/Pages/RadioCommunications-Default.aspx"
+   ],
+   "origin": "Using the wrong priority either delays help or wastes SAR resources",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
   },
   {
    "id": "no-go-areas-and-safety-margins-in-a-passage-plan",
@@ -901,6 +1266,171 @@
    "status": "open"
   },
   {
+   "id": "rolling-period-tells-gm",
+   "title": "Timing the roll: how the rolling period shows whether your ship is stiff or tender",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Ship stability",
+   "category": "Rolling",
+   "subcategory": "Rolling period",
+   "concept": "T = 2CB / sqrt(GM): short period = large GM, long period = small GM",
+   "contentType": "Practical Calculation",
+   "level": "L3",
+   "priority": 70,
+   "tags": [
+    "exam",
+    "calc",
+    "faq"
+   ],
+   "series": "Stability calculations",
+   "episode": 11,
+   "startFrom": [
+    "https://assets.publishing.service.gov.uk/media/6441189f22ef3b000f66f5dc/MSIS43_Intact_Stability_R05.23.pdf",
+    "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.267(85).pdf"
+   ],
+   "origin": "A stopwatch on the bridge is a real check of GM at sea",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "dwa-loading-in-dock-water-1015",
+   "title": "Loading in dock water of 1.015: how far can the summer mark be submerged (DWA)",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Hydrostatics",
+   "category": "Load line",
+   "subcategory": "Dock water allowance",
+   "concept": "DWA = FWA x (1025 - dock density) / 25",
+   "contentType": "Practical Calculation",
+   "level": "L2",
+   "priority": 70,
+   "tags": [
+    "exam",
+    "calc",
+    "faq"
+   ],
+   "series": "Draft, trim and load line calculations",
+   "episode": 3,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+   ],
+   "origin": "A classic overloading or under-loading error at brackish-water berths",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "eta-across-time-zones",
+   "title": "ETA across time zones: why the clock change catches officers out",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Navigation",
+   "category": "Passage calculations",
+   "subcategory": "ETA",
+   "concept": "Steaming time, zone time changes and UTC for the agent",
+   "contentType": "Practical Calculation",
+   "level": "L1",
+   "priority": 70,
+   "tags": [
+    "exam",
+    "calc",
+    "faq"
+   ],
+   "series": "Navigation calculations",
+   "episode": 1,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+   ],
+   "origin": "Every noon report and arrival notice needs a correct ETA in the right time zone",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "gyro-error-converting-true-and-gyro-bearings",
+   "title": "Gyro error 2 degrees high: converting true and gyro bearings without getting the sign wrong",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Navigation",
+   "category": "Compass error",
+   "subcategory": "Gyro error",
+   "concept": "High error: subtract to get true; low error: add",
+   "contentType": "Practical Calculation",
+   "level": "L1",
+   "priority": 70,
+   "tags": [
+    "exam",
+    "calc",
+    "faq"
+   ],
+   "series": "Navigation calculations",
+   "episode": 6,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+   ],
+   "origin": "A sign error puts every fix off by twice the error",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "rule-of-twelfths-when-it-is-good-enough",
+   "title": "Rule of twelfths: when it is good enough and when you need the tidal curve",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Navigation",
+   "category": "Tides",
+   "subcategory": "Rule of twelfths",
+   "concept": "1-2-3-3-2-1 assumes a symmetric six-hour tide",
+   "contentType": "Myth vs Reality",
+   "level": "L2",
+   "priority": 70,
+   "tags": [
+    "exam",
+    "calc",
+    "faq"
+   ],
+   "series": "Navigation calculations",
+   "episode": 9,
+   "startFrom": [
+    "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-tide-tables",
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+   ],
+   "origin": "Shallow-water ports with asymmetric tides make the rule dangerously wrong",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "epirb-accidentally-activated-what-to-do",
+   "title": "EPIRB went off in its bracket: who to call so the rescue is stood down",
+   "stream": "safety",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "False alerts",
+   "subcategory": "EPIRB",
+   "concept": "Contact the nearest coast station, CES or RCC and cancel",
+   "contentType": "What Would You Do?",
+   "level": "L1",
+   "priority": 70,
+   "tags": [
+    "critical",
+    "faq",
+    "accident"
+   ],
+   "series": "GMDSS false alerts",
+   "episode": 5,
+   "startFrom": [
+    "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.814(19).pdf",
+    "https://www.navcen.uscg.gov/node/219"
+   ],
+   "origin": "Silently switching off an EPIRB leaves rescuers searching",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
    "id": "fire-triangle-and-classes-of-fire-on-ships",
    "title": "Fire triangle and classes of fire on ships",
    "stream": "safety",
@@ -975,6 +1505,34 @@
    ],
    "origin": "chained from 2026-12-27-emergency-steering-drill-every-three-months",
    "status": "open"
+  },
+  {
+   "id": "is-code-six-gz-curve-criteria",
+   "title": "The six IS Code numbers on a GZ curve: 0.055, 0.09, 0.03 m-rad, 0.2 m, 25 degrees and GM 0.15 m",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Ship stability",
+   "category": "Intact stability criteria",
+   "subcategory": "IS Code Part A 2.2",
+   "concept": "Minimum areas, GZ at 30 degrees, angle of max GZ and initial GM",
+   "contentType": "Regulation Explained",
+   "level": "L3",
+   "priority": 68,
+   "tags": [
+    "exam",
+    "psc",
+    "visual"
+   ],
+   "series": "Stability calculations",
+   "episode": 9,
+   "startFrom": [
+    "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.267(85).pdf",
+    "https://assets.publishing.service.gov.uk/media/6441189f22ef3b000f66f5dc/MSIS43_Intact_Stability_R05.23.pdf"
+   ],
+   "origin": "Loading-computer outputs are judged against these six criteria; examiners ask for them",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
   },
   {
    "id": "colreg-annex-iv-distress-signals",
@@ -1797,26 +2355,6 @@
    "addedBy": "weekly-scout"
   },
   {
-   "id": "pfos-foam-ban-what-crews-must-do",
-   "title": "PFOS foam ban: what crews must do with old foam",
-   "stream": "safety",
-   "pillar": "fire",
-   "level": "L2",
-   "priority": 64,
-   "tags": [
-    "psc",
-    "new"
-   ],
-   "startFrom": [
-    "https://www.ukpandi.com/news-and-resources/news/article/imo-regulatory-update-2026/",
-    "https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-default.aspx"
-   ],
-   "origin": "PFOS foam prohibited from 1 Jan 2026 (existing ships at first survey)",
-   "status": "open",
-   "addedAt": "2026-11-15",
-   "addedBy": "weekly-scout"
-  },
-  {
    "id": "vehicle-deck-crush-zones-on-ferries",
    "title": "Vehicle deck crush zones: staying visible while loading",
    "stream": "safety",
@@ -1896,25 +2434,6 @@
     "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-mariners-handbook"
    ],
    "origin": "chained from 2026-11-16-gnss-spoofing-position-check",
-   "status": "open",
-   "addedAt": "2026-11-16",
-   "addedBy": "daily-video-desk"
-  },
-  {
-   "id": "register-of-lifting-appliances",
-   "title": "Register of lifting appliances",
-   "stream": "safety",
-   "pillar": "regulation",
-   "level": "L2",
-   "priority": 64,
-   "tags": [
-    "psc",
-    "new"
-   ],
-   "startFrom": [
-    "https://www.irclass.org/media/7976/technical-circular-no026.pdf"
-   ],
-   "origin": "chained from 2026-11-16-lifting-appliances-solas-ii-1-3-13",
    "status": "open",
    "addedAt": "2026-11-16",
    "addedBy": "daily-video-desk"
@@ -2074,6 +2593,139 @@
    ],
    "origin": "chained from 2026-12-27-co2-cylinder-weighing-90-percent-charge",
    "status": "open"
+  },
+  {
+   "id": "stab-calc-gm-from-km-minus-kg",
+   "title": "The Chief Officer asks for GM: how KM minus KG (minus free surface) gives it",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Ship stability",
+   "category": "Transverse stability",
+   "subcategory": "Metacentric height",
+   "concept": "GM = KM - KG, then the free surface correction",
+   "contentType": "Practical Calculation",
+   "level": "L2",
+   "priority": 64,
+   "tags": [
+    "exam",
+    "calc",
+    "visual"
+   ],
+   "series": "Stability calculations",
+   "episode": 1,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations",
+    "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.267(85).pdf"
+   ],
+   "origin": "Initial GM is the first number every loading condition is judged on; officers must know where KM and KG come from",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "stab-calc-angle-of-list-after-shifting-weight",
+   "title": "Shifting 50 t across the deck: tan list = GG1 / GM, worked example",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Ship stability",
+   "category": "List",
+   "subcategory": "Angle of list",
+   "concept": "tan theta = (w x d / displacement) / GM",
+   "contentType": "Practical Calculation",
+   "level": "L2",
+   "priority": 64,
+   "tags": [
+    "exam",
+    "calc",
+    "visual"
+   ],
+   "series": "Stability calculations",
+   "episode": 4,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+   ],
+   "origin": "Every cargo and ballast shift produces a list; officers must predict it before it happens",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "course-to-steer-against-tidal-stream",
+   "title": "Course to steer to counter a tidal stream: drawing the vector triangle",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Navigation",
+   "category": "Tidal stream",
+   "subcategory": "Course to steer",
+   "concept": "Set the stream from the start, swing speed through water onto the track",
+   "contentType": "Practical Calculation",
+   "level": "L2",
+   "priority": 64,
+   "tags": [
+    "exam",
+    "calc",
+    "visual"
+   ],
+   "series": "Navigation calculations",
+   "episode": 3,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations",
+    "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-tide-tables"
+   ],
+   "origin": "Without it the ship is set off track towards dangers in coastal passages",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "iron-ore-briquettes-new-schedule",
+   "title": "Iron ore briquettes get their own IMSBC schedule: what the master checks before loading",
+   "stream": "deck",
+   "pillar": "H Cargo",
+   "domain": "Cargo",
+   "category": "Solid bulk",
+   "subcategory": "Iron ore products",
+   "concept": "New schedule vs iron ore pellets; check the declared BCSN",
+   "contentType": "Pre-Cargo Checklist Concept",
+   "level": "L3",
+   "priority": 64,
+   "tags": [
+    "new",
+    "psc"
+   ],
+   "series": "IMSBC Amendment 08-25",
+   "episode": 7,
+   "startFrom": [
+    "https://www.westpandi.com/News-and-Resources/News/October-2025/SOLAS-Amendments-to-the-IMSBC-Code-(Amendment-08-2/"
+   ],
+   "origin": "A cargo loaded under the wrong schedule voids the hazard checks",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "canadian-arctic-norwegian-sea-eca-sox-from-1-march-2027",
+   "title": "Canadian Arctic and Norwegian Sea ECAs: SOx and PM limits apply from 1 March 2027",
+   "stream": "engine",
+   "pillar": "A Maritime Rules & Regulations",
+   "domain": "Regulation",
+   "category": "MARPOL Annex VI",
+   "subcategory": "Emission control areas",
+   "concept": "New ECAs: NOx from 2026, SOx/PM from 1 March 2027; fuel changeover planning",
+   "contentType": "Regulation Explained",
+   "level": "L3",
+   "priority": 64,
+   "tags": [
+    "new",
+    "psc"
+   ],
+   "startFrom": [
+    "https://www.ukpandi.com/news-and-resources/news/article/imo-regulatory-update-2026/"
+   ],
+   "origin": "Ships trading to Norway and Arctic Canada must change over fuel at new boundaries",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
   },
   {
    "id": "gnss-jamming-and-spoofing-what-to-watch-for",
@@ -2430,6 +3082,60 @@
    ],
    "origin": "chained from 2026-12-27-emergency-steering-drill-every-three-months",
    "status": "open"
+  },
+  {
+   "id": "epirb-lanyard-never-tied-to-the-ship",
+   "title": "Why an EPIRB lanyard must never be tied to the ship",
+   "stream": "safety",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "EPIRB",
+   "subcategory": "Float-free",
+   "concept": "The lanyard is for survivors; tied off, the EPIRB goes down with the ship",
+   "contentType": "Common Mistake",
+   "level": "L1",
+   "priority": 62,
+   "tags": [
+    "critical",
+    "faq",
+    "visual"
+   ],
+   "series": "GMDSS false alerts",
+   "episode": 6,
+   "startFrom": [
+    "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.814(19).pdf"
+   ],
+   "origin": "A tied-off float-free EPIRB defeats the whole design",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "ferrosilicon-two-extra-breathing-apparatus",
+   "title": "Carrying ferrosilicon: why two extra breathing apparatus sets are required",
+   "stream": "deck",
+   "pillar": "H Cargo",
+   "domain": "Cargo",
+   "category": "Solid bulk",
+   "subcategory": "Ferrosilicon",
+   "concept": "Toxic and flammable gases; extra SCBA under 08-25",
+   "contentType": "Cargo Hazard",
+   "level": "L3",
+   "priority": 62,
+   "tags": [
+    "new",
+    "critical"
+   ],
+   "series": "IMSBC Amendment 08-25",
+   "episode": 4,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026",
+    "https://www.westpandi.com/News-and-Resources/News/October-2025/SOLAS-Amendments-to-the-IMSBC-Code-(Amendment-08-2/"
+   ],
+   "origin": "Ferrosilicon gases have killed crew in adjacent spaces",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
   },
   {
    "id": "ecdis-alarms-vs-indications",
@@ -2789,6 +3495,220 @@
    "status": "open"
   },
   {
+   "id": "free-surface-98-percent-and-worst-tanks",
+   "title": "Why a \"full\" tank is counted at 98% and which slack tanks the stability calc must assume",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Ship stability",
+   "category": "Free surface",
+   "subcategory": "Free surface assumptions",
+   "concept": "IS Code Part B 3.1: 98% fill, worst consumable pair, most onerous ballast stage",
+   "contentType": "Regulation Explained",
+   "level": "L3",
+   "priority": 60,
+   "tags": [
+    "exam",
+    "psc"
+   ],
+   "series": "Stability calculations",
+   "episode": 12,
+   "startFrom": [
+    "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.267(85).pdf"
+   ],
+   "origin": "Officers often leave consumable tanks out of the calc; the IS Code tells you which to include",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "loading-instrument-test-against-booklet-conditions",
+   "title": "Loading computer vs stability booklet: proving the instrument still gives the approved answers",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Ship stability",
+   "category": "Loading instrument",
+   "subcategory": "Stability instrument approval",
+   "concept": "Periodic test conditions compared with the approved booklet",
+   "contentType": "PSC Question",
+   "level": "L3",
+   "priority": 60,
+   "tags": [
+    "psc",
+    "exam"
+   ],
+   "series": "Stability calculations",
+   "episode": 13,
+   "startFrom": [
+    "https://assets.publishing.service.gov.uk/media/6441189f22ef3b000f66f5dc/MSIS43_Intact_Stability_R05.23.pdf",
+    "https://assets.publishing.service.gov.uk/media/69e78c96d36883a64473b7ce/MIN_653_Deck_Oral_Exam_Syllabus_-_Amendment_1__April_2026_.pdf"
+   ],
+   "origin": "PSC and flag ask for the instrument test record; a wrong lightship in the computer corrupts every condition",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "hydrometer-reading-dock-water-density",
+   "title": "Taking the dock water sample: how a hydrometer reading decides your final draught",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Hydrostatics",
+   "category": "Load line",
+   "subcategory": "Water density",
+   "concept": "Sample at mid-length below the surface, read the hydrometer, feed the DWA",
+   "contentType": "Officer Tip",
+   "level": "L2",
+   "priority": 60,
+   "tags": [
+    "exam",
+    "faq",
+    "visual"
+   ],
+   "series": "Draft, trim and load line calculations",
+   "episode": 4,
+   "startFrom": [
+    "https://assets.publishing.service.gov.uk/media/69e78c96d36883a64473b7ce/MIN_653_Deck_Oral_Exam_Syllabus_-_Amendment_1__April_2026_.pdf",
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+   ],
+   "origin": "A bad sample (surface, near outfall) gives a wrong density and a wrong load line",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "gmdss-radio-log-what-to-record",
+   "title": "GMDSS radio log: what must be in it and how long it is kept",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "Records",
+   "subcategory": "Radio log",
+   "concept": "Equipment checks, distress/urgency/safety traffic, watch records, Master signature",
+   "contentType": "PSC Question",
+   "level": "L2",
+   "priority": 60,
+   "tags": [
+    "psc",
+    "exam"
+   ],
+   "series": "GMDSS on the bridge",
+   "episode": 1,
+   "startFrom": [
+    "https://gov.uk/government/publications/mgn-641-amendment-1-m-guidance-on-radiocommunications-under-chapter-iv-of-solas/mgn-641-amendment-1"
+   ],
+   "origin": "Inspectors read the radio log first; gaps suggest the tests were not done",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "gmdss-maintenance-duplication-shore-at-sea",
+   "title": "Duplication, shore-based or at-sea maintenance: how your ship guarantees GMDSS availability",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "Maintenance",
+   "subcategory": "Maintenance methods",
+   "concept": "SOLAS IV/15 options and what A3/A4 ships combine",
+   "contentType": "Regulation Explained",
+   "level": "L3",
+   "priority": 60,
+   "tags": [
+    "exam",
+    "psc"
+   ],
+   "series": "GMDSS on the bridge",
+   "episode": 2,
+   "startFrom": [
+    "https://gov.uk/government/publications/mgn-641-amendment-1-m-guidance-on-radiocommunications-under-chapter-iv-of-solas/mgn-641-amendment-1",
+    "https://www.imo.org/en/OurWork/Safety/Pages/RadioCommunications-Default.aspx"
+   ],
+   "origin": "Explains why there are two VHFs or a shore maintenance contract on the certificate",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "navtex-station-selection-on-passage",
+   "title": "Selecting NAVTEX stations on passage: the area you are in, entering and adjacent",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "MSI",
+   "subcategory": "NAVTEX setup",
+   "concept": "Station selection from ALRS Volume 3 as the ship moves along the coast",
+   "contentType": "Watchkeeping Scenario",
+   "level": "L2",
+   "priority": 60,
+   "tags": [
+    "exam",
+    "psc"
+   ],
+   "series": "GMDSS on the bridge",
+   "episode": 8,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mgn-375-mf-maritime-safety-information-amendment-1/mgn-375-mf-maritime-safety-information-amendment-1",
+    "https://admiralty.co.uk/publications/paper-publications/admiralty-list-of-radio-signals"
+   ],
+   "origin": "Wrong station selection means warnings for your area never print",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "dsc-test-without-sending-a-distress",
+   "title": "Testing DSC without sending a distress alert: why tests must never transmit an alert",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "Testing",
+   "subcategory": "DSC test",
+   "concept": "Use the equipment test function or a test call, never the distress button",
+   "contentType": "Common Mistake",
+   "level": "L2",
+   "priority": 60,
+   "tags": [
+    "psc",
+    "exam"
+   ],
+   "series": "GMDSS on the bridge",
+   "episode": 15,
+   "startFrom": [
+    "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.814(19).pdf",
+    "https://gov.uk/government/publications/mgn-641-amendment-1-m-guidance-on-radiocommunications-under-chapter-iv-of-solas/mgn-641-amendment-1"
+   ],
+   "origin": "Many false alerts come from crew testing the distress button",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "imsbc-segregation-table-9-3-3",
+   "title": "IMSBC segregation table 9.3.3: separating dangerous bulk cargoes in adjacent holds",
+   "stream": "deck",
+   "pillar": "H Cargo",
+   "domain": "Cargo",
+   "category": "Solid bulk",
+   "subcategory": "Segregation",
+   "concept": "Reading the table for bulk vs packaged dangerous goods",
+   "contentType": "Concept Explainer",
+   "level": "L4",
+   "priority": 60,
+   "tags": [
+    "exam",
+    "new"
+   ],
+   "series": "IMSBC Amendment 08-25",
+   "episode": 6,
+   "startFrom": [
+    "https://www.westpandi.com/News-and-Resources/News/October-2025/SOLAS-Amendments-to-the-IMSBC-Code-(Amendment-08-2/"
+   ],
+   "origin": "Mixed cargoes on one voyage need the table; 08-25 changed it",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
    "id": "mooring-winch-brakes-and-brake-rendering",
    "title": "Mooring winch brakes and brake rendering",
    "stream": "deck",
@@ -2983,6 +3903,86 @@
    ],
    "origin": "chained from 2026-12-27-williamson-turn-man-overboard",
    "status": "open"
+  },
+  {
+   "id": "false-mf-dsc-alert-cancel-on-2182",
+   "title": "False MF DSC alert: why the cancellation goes out by voice on 2182 kHz",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "False alerts",
+   "subcategory": "MF DSC",
+   "concept": "Cancel by radiotelephony on 2182 kHz to all stations",
+   "contentType": "What Would You Do?",
+   "level": "L2",
+   "priority": 58,
+   "tags": [
+    "critical",
+    "exam"
+   ],
+   "series": "GMDSS false alerts",
+   "episode": 2,
+   "startFrom": [
+    "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.814(19).pdf",
+    "https://www.navcen.uscg.gov/node/219"
+   ],
+   "origin": "MF alerts travel far; officers in A2/A3 must know the voice frequency",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "oow-duty-to-pass-msi-to-the-master",
+   "title": "The OOW reads a gale warning: the duty to tell the Master about MSI",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "MSI",
+   "subcategory": "Watchkeeping",
+   "concept": "Masters must ensure OOWs report navigational and met warnings",
+   "contentType": "Watchkeeping Scenario",
+   "level": "L1",
+   "priority": 58,
+   "tags": [
+    "exam",
+    "critical"
+   ],
+   "series": "GMDSS on the bridge",
+   "episode": 10,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mgn-375-mf-maritime-safety-information-amendment-1/mgn-375-mf-maritime-safety-information-amendment-1"
+   ],
+   "origin": "Warnings read but not passed on feature in heavy-weather and grounding accidents",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "mayday-relay-when-to-relay-a-distress",
+   "title": "When should you send a MAYDAY RELAY instead of just acknowledging a distress?",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "Distress procedures",
+   "subcategory": "Distress relay",
+   "concept": "Relay when the casualty cannot or the alert is unacknowledged and you cannot assist",
+   "contentType": "Oral Exam Question",
+   "level": "L3",
+   "priority": 58,
+   "tags": [
+    "exam",
+    "critical"
+   ],
+   "series": "GMDSS on the bridge",
+   "episode": 12,
+   "startFrom": [
+    "https://admiralty.co.uk/publications/paper-publications/admiralty-list-of-radio-signals",
+    "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.814(19).pdf"
+   ],
+   "origin": "Wrong DSC relays create false alerts; correct relays save lives",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
   },
   {
    "id": "enc-updating-base-update-and-re-issue",
@@ -3660,6 +4660,387 @@
    "addedBy": "daily-video-desk"
   },
   {
+   "id": "stab-calc-new-kg-after-loading-on-deck",
+   "title": "You load 500 t on deck: calculating the new KG with moments about the keel",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Ship stability",
+   "category": "Transverse stability",
+   "subcategory": "KG",
+   "concept": "New KG = total vertical moments / new displacement",
+   "contentType": "Practical Calculation",
+   "level": "L2",
+   "priority": 56,
+   "tags": [
+    "exam",
+    "calc"
+   ],
+   "series": "Stability calculations",
+   "episode": 2,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations",
+    "https://assets.publishing.service.gov.uk/media/6441189f22ef3b000f66f5dc/MSIS43_Intact_Stability_R05.23.pdf"
+   ],
+   "origin": "Deck cargo raises G; the moment table is how the CO proves GM still meets the criteria",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "stab-calc-righting-moment-from-gz",
+   "title": "Righting moment = displacement x GZ: what the number actually means at 20 degrees of heel",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Ship stability",
+   "category": "Transverse stability",
+   "subcategory": "Moment of statical stability",
+   "concept": "Righting moment as displacement times righting lever",
+   "contentType": "Concept Explainer",
+   "level": "L2",
+   "priority": 56,
+   "tags": [
+    "exam",
+    "calc"
+   ],
+   "series": "Stability calculations",
+   "episode": 6,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations",
+    "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.267(85).pdf"
+   ],
+   "origin": "Links GZ curves to the force that brings the ship upright; a recurring oral question",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "tpc-weight-to-sink-the-ship-10-cm",
+   "title": "TPC: how many tonnes to load to sink the ship 10 cm",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Hydrostatics",
+   "category": "Draught",
+   "subcategory": "TPC",
+   "concept": "Weight = sinkage (cm) x TPC from the hydrostatic table",
+   "contentType": "Practical Calculation",
+   "level": "L2",
+   "priority": 56,
+   "tags": [
+    "exam",
+    "calc"
+   ],
+   "series": "Draft, trim and load line calculations",
+   "episode": 1,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+   ],
+   "origin": "The final tonnes of every loading are trimmed using TPC",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "fwa-from-displacement-and-tpc",
+   "title": "Fresh water allowance: FWA = displacement / (4 x TPC), worked from the hydrostatics",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Hydrostatics",
+   "category": "Load line",
+   "subcategory": "Fresh water allowance",
+   "concept": "Sinkage between salt and fresh water from displacement and TPC",
+   "contentType": "Practical Calculation",
+   "level": "L2",
+   "priority": 56,
+   "tags": [
+    "exam",
+    "calc"
+   ],
+   "series": "Draft, trim and load line calculations",
+   "episode": 2,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+   ],
+   "origin": "Loading in a river port means going deeper than the summer mark legally; officers must calculate how much",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "trim-calculation-with-mctc",
+   "title": "Change of trim = trimming moment / MCTC: shifting ballast aft, worked example",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Hydrostatics",
+   "category": "Trim",
+   "subcategory": "MCTC",
+   "concept": "Trim change in cm from moment about LCF divided by MCTC",
+   "contentType": "Practical Calculation",
+   "level": "L3",
+   "priority": 56,
+   "tags": [
+    "exam",
+    "calc"
+   ],
+   "series": "Draft, trim and load line calculations",
+   "episode": 5,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+   ],
+   "origin": "Trim affects squat, propeller immersion and draft limits; CoC exams always test it",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "final-drafts-share-trim-about-lcf",
+   "title": "Final drafts fore and aft: why the LCF, not midships, decides how trim change is shared",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Hydrostatics",
+   "category": "Trim",
+   "subcategory": "LCF",
+   "concept": "Trim change apportioned forward and aft by distance of LCF from each perpendicular",
+   "contentType": "Practical Calculation",
+   "level": "L3",
+   "priority": 56,
+   "tags": [
+    "exam",
+    "calc"
+   ],
+   "series": "Draft, trim and load line calculations",
+   "episode": 6,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+   ],
+   "origin": "Assuming the ship trims about midships gives wrong forward and aft drafts",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "even-keel-for-drydock-ballast-shift",
+   "title": "Bringing the ship to even keel: how much ballast to transfer forward",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Hydrostatics",
+   "category": "Trim",
+   "subcategory": "Even keel",
+   "concept": "Required trimming moment = trim to remove x MCTC; divide by the tank lever",
+   "contentType": "Practical Calculation",
+   "level": "L3",
+   "priority": 56,
+   "tags": [
+    "exam",
+    "calc"
+   ],
+   "series": "Draft, trim and load line calculations",
+   "episode": 7,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+   ],
+   "origin": "Needed for drydocking, draft surveys and depth-limited ports",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "set-and-drift-from-dr-and-fix",
+   "title": "Set and drift: working them out from your DR and the fix",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Navigation",
+   "category": "Current",
+   "subcategory": "Set and drift",
+   "concept": "Direction and distance from DR to fix over the time interval",
+   "contentType": "Practical Calculation",
+   "level": "L2",
+   "priority": 56,
+   "tags": [
+    "exam",
+    "calc"
+   ],
+   "series": "Navigation calculations",
+   "episode": 4,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+   ],
+   "origin": "Knowing the actual current lets the OOW correct course before the ship goes off track",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "reduce-echo-sounder-depth-to-chart-datum",
+   "title": "Reducing an echo sounder reading to chart datum: transducer depth, draught and height of tide",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Navigation",
+   "category": "Tides",
+   "subcategory": "Correction of soundings",
+   "concept": "Charted depth = sounding + transducer depth - height of tide",
+   "contentType": "Practical Calculation",
+   "level": "L2",
+   "priority": 56,
+   "tags": [
+    "exam",
+    "calc"
+   ],
+   "series": "Navigation calculations",
+   "episode": 5,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations",
+    "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-tide-tables"
+   ],
+   "origin": "Comparing a sounding with the chart only works once both are on the same datum",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "mercator-sailing-dmp-not-dlat",
+   "title": "Mercator sailing: why meridional parts, not d.lat, give the course",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Navigation",
+   "category": "Sailings",
+   "subcategory": "Mercator sailing",
+   "concept": "tan course = d.long / DMP",
+   "contentType": "Practical Calculation",
+   "level": "L3",
+   "priority": 56,
+   "tags": [
+    "exam",
+    "calc"
+   ],
+   "series": "Navigation calculations",
+   "episode": 7,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+   ],
+   "origin": "Core CoC calculation for rhumb-line courses over long distances",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "parallel-sailing-departure-cos-lat",
+   "title": "Parallel sailing: departure = d.long x cos latitude",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Navigation",
+   "category": "Sailings",
+   "subcategory": "Parallel sailing",
+   "concept": "East-west distance shrinks with latitude",
+   "contentType": "Practical Calculation",
+   "level": "L3",
+   "priority": 56,
+   "tags": [
+    "exam",
+    "calc"
+   ],
+   "series": "Navigation calculations",
+   "episode": 8,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+   ],
+   "origin": "Explains why a degree of longitude is not 60 miles away from the equator",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "epirb-registration-after-flag-or-name-change",
+   "title": "Flag, name or owner change: why the EPIRB registration must be updated",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "EPIRB",
+   "subcategory": "Registration",
+   "concept": "RCCs use the registration database to identify and call the ship",
+   "contentType": "PSC Question",
+   "level": "L2",
+   "priority": 56,
+   "tags": [
+    "psc",
+    "faq"
+   ],
+   "series": "GMDSS false alerts",
+   "episode": 7,
+   "startFrom": [
+    "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.814(19).pdf",
+    "https://gov.uk/government/publications/mgn-641-amendment-1-m-guidance-on-radiocommunications-under-chapter-iv-of-solas/mgn-641-amendment-1"
+   ],
+   "origin": "Outdated EPIRB data delays SAR and is a common PSC finding after a sale",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "grain-heeling-moment-1-12-factor",
+   "title": "Grain shift: why the calculated heeling moment is multiplied by 1.12 in the new condition",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Ship stability",
+   "category": "Grain",
+   "subcategory": "Grain heeling moment",
+   "concept": "30 degree assumed shift surface and 1.12 x transverse moment for the new condition",
+   "contentType": "Practical Calculation",
+   "level": "L4",
+   "priority": 56,
+   "tags": [
+    "exam",
+    "calc"
+   ],
+   "startFrom": [
+    "https://www.gov.uk/government/publications/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026"
+   ],
+   "origin": "Grain stability calc is a chief mate exam staple and changed in 2026",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "pfos-foam-ban-what-crews-must-do",
+   "title": "PFOS foam ban: what crews must do with old foam",
+   "stream": "safety",
+   "pillar": "fire",
+   "level": "L2",
+   "priority": 54,
+   "tags": [
+    "psc",
+    "new"
+   ],
+   "startFrom": [
+    "https://www.ukpandi.com/news-and-resources/news/article/imo-regulatory-update-2026/",
+    "https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-default.aspx"
+   ],
+   "origin": "PFOS foam prohibited from 1 Jan 2026 (existing ships at first survey)",
+   "status": "open",
+   "addedAt": "2026-11-15",
+   "addedBy": "weekly-scout",
+   "rescored": "2026-12-27: -10, rule in force since 1 Jan 2026 (news passed)"
+  },
+  {
+   "id": "register-of-lifting-appliances",
+   "title": "Register of lifting appliances",
+   "stream": "safety",
+   "pillar": "regulation",
+   "level": "L2",
+   "priority": 54,
+   "tags": [
+    "psc",
+    "new"
+   ],
+   "startFrom": [
+    "https://www.irclass.org/media/7976/technical-circular-no026.pdf"
+   ],
+   "origin": "chained from 2026-11-16-lifting-appliances-solas-ii-1-3-13",
+   "status": "open",
+   "addedAt": "2026-11-16",
+   "addedBy": "daily-video-desk",
+   "rescored": "2026-12-27: -10, rule in force since 1 Jan 2026 (news passed)"
+  },
+  {
    "id": "ballast-water-exchange-vs-treatment-d-1-vs-d-2",
    "title": "Ballast water exchange vs treatment (D-1 vs D-2)",
    "stream": "deck",
@@ -3836,6 +5217,32 @@
    "addedBy": "daily-video-desk"
   },
   {
+   "id": "tmas-radio-medical-advice-alrs-volume-1",
+   "title": "Crew member seriously ill mid-ocean: finding radio medical advice (TMAS) in ALRS Volume 1",
+   "stream": "safety",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "Medical communications",
+   "subcategory": "TMAS",
+   "concept": "Telemedical Assistance Service contacts and what to prepare before the call",
+   "contentType": "What Would You Do?",
+   "level": "L2",
+   "priority": 54,
+   "tags": [
+    "critical",
+    "faq"
+   ],
+   "series": "GMDSS on the bridge",
+   "episode": 14,
+   "startFrom": [
+    "https://admiralty.co.uk/publications/paper-publications/admiralty-list-of-radio-signals"
+   ],
+   "origin": "Medical emergencies are the most common reason a Master calls shore for help",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
    "id": "admiralty-list-of-radio-signals-which-volume-for-what",
    "title": "Admiralty List of Radio Signals: which volume for what",
    "stream": "deck",
@@ -3957,6 +5364,181 @@
    "status": "open",
    "addedAt": "2026-11-15",
    "addedBy": "weekly-scout"
+  },
+  {
+   "id": "polar-code-certificates-and-manuals",
+   "title": "Polar Code: certificates and manuals",
+   "stream": "safety",
+   "pillar": "regulation",
+   "level": "L3",
+   "priority": 52,
+   "tags": [
+    "new"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+   ],
+   "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+   "status": "open",
+   "rescored": "2026-12-27: +10, existing non-SOLAS ships must comply by 1 Jan 2027"
+  },
+  {
+   "id": "draft-survey-mean-of-means-hog-sag",
+   "title": "Draft survey: why the \"mean of means\" corrects for hog and sag",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Hydrostatics",
+   "category": "Draft survey",
+   "subcategory": "Hog and sag correction",
+   "concept": "Mean of means = (F + 6M + A) / 8",
+   "contentType": "Practical Calculation",
+   "level": "L3",
+   "priority": 52,
+   "tags": [
+    "calc",
+    "faq"
+   ],
+   "series": "Draft, trim and load line calculations",
+   "episode": 8,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+   ],
+   "origin": "Cargo quantity disputes start with a wrong mean draft",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "six-minute-rule-distance-at-a-glance",
+   "title": "The 6-minute rule: distance run in tenths of a mile at a glance",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Navigation",
+   "category": "Passage calculations",
+   "subcategory": "Distance-speed-time",
+   "concept": "In 6 minutes a ship covers one tenth of its speed in miles",
+   "contentType": "Officer Tip",
+   "level": "L1",
+   "priority": 52,
+   "tags": [
+    "calc",
+    "faq"
+   ],
+   "series": "Navigation calculations",
+   "episode": 2,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+   ],
+   "origin": "Fast mental arithmetic for plotting and collision avoidance on watch",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "goc-vs-roc-radio-operator-certificates",
+   "title": "GOC vs ROC: which radio certificate the OOW needs and why",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "Personnel",
+   "subcategory": "Operator certificates",
+   "concept": "General vs Restricted Operator Certificate and sea areas",
+   "contentType": "Difference Between Two Things",
+   "level": "L2",
+   "priority": 52,
+   "tags": [
+    "exam",
+    "faq"
+   ],
+   "series": "GMDSS on the bridge",
+   "episode": 4,
+   "startFrom": [
+    "https://gov.uk/government/publications/mgn-641-amendment-1-m-guidance-on-radiocommunications-under-chapter-iv-of-solas/mgn-641-amendment-1"
+   ],
+   "origin": "Cadets regularly ask which GMDSS course to take",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "recognized-mobile-satellite-service-inmarsat-iridium",
+   "title": "\"Recognized mobile satellite service\": why SOLAS IV no longer names Inmarsat alone",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "Satellite services",
+   "subcategory": "RMSS",
+   "concept": "2024 modernization: IMO-recognized providers with IMSO oversight",
+   "contentType": "Concept Explainer",
+   "level": "L3",
+   "priority": 52,
+   "tags": [
+    "faq",
+    "exam"
+   ],
+   "series": "GMDSS on the bridge",
+   "episode": 5,
+   "startFrom": [
+    "https://www.imo.org/en/OurWork/Safety/Pages/RadioCommunications-Default.aspx",
+    "https://gov.uk/government/publications/mgn-641-amendment-1-m-guidance-on-radiocommunications-under-chapter-iv-of-solas/mgn-641-amendment-1"
+   ],
+   "origin": "Officers moving between ships see Iridium and Inmarsat terminals and ask which counts",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "gmdss-modernization-2024-what-changed",
+   "title": "GMDSS modernization in force since 2024: what actually changed for the bridge officer",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "Regulation",
+   "subcategory": "SOLAS IV amendments",
+   "concept": "Obsolete requirements removed, new systems allowed, chapters II-1, III, IV, V amended",
+   "contentType": "Regulation Explained",
+   "level": "L3",
+   "priority": 52,
+   "tags": [
+    "faq",
+    "exam"
+   ],
+   "series": "GMDSS on the bridge",
+   "episode": 6,
+   "startFrom": [
+    "https://www.imo.org/en/OurWork/Safety/Pages/RadioCommunications-Default.aspx"
+   ],
+   "origin": "Many study guides still teach the pre-2024 equipment list",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "navtex-518-vs-490-khz",
+   "title": "NAVTEX 518 kHz vs 490 kHz: international vs national broadcasts",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "MSI",
+   "subcategory": "NAVTEX",
+   "concept": "518 kHz in English for NAVAREA and coastal warnings; 490 kHz for national services",
+   "contentType": "Difference Between Two Things",
+   "level": "L2",
+   "priority": 52,
+   "tags": [
+    "exam",
+    "faq"
+   ],
+   "series": "GMDSS on the bridge",
+   "episode": 7,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mgn-375-mf-maritime-safety-information-amendment-1/mgn-375-mf-maritime-safety-information-amendment-1",
+    "https://admiralty.co.uk/publications/paper-publications/admiralty-list-of-radio-signals"
+   ],
+   "origin": "Officers set only 518 kHz and miss local strong wind warnings",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
   },
   {
    "id": "hatch-cover-weathertightness-checks",
@@ -5064,22 +6646,6 @@
    "status": "open"
   },
   {
-   "id": "polar-code-certificates-and-manuals",
-   "title": "Polar Code: certificates and manuals",
-   "stream": "safety",
-   "pillar": "regulation",
-   "level": "L3",
-   "priority": 42,
-   "tags": [
-    "new"
-   ],
-   "startFrom": [
-    "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
-   ],
-   "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-   "status": "open"
-  },
-  {
    "id": "port-starboard-fore-and-aft",
    "title": "Port, starboard, fore and aft",
    "stream": "safety",
@@ -5166,6 +6732,32 @@
    ],
    "origin": "chained from 2026-12-27-williamson-turn-man-overboard",
    "status": "open"
+  },
+  {
+   "id": "castor-beans-un-2969-only-beans-in-bulk",
+   "title": "Castor beans UN 2969: why meal, pomace and flakes may no longer be carried in bulk",
+   "stream": "deck",
+   "pillar": "H Cargo",
+   "domain": "Cargo",
+   "category": "Solid bulk",
+   "subcategory": "Castor beans",
+   "concept": "BCSN changed; only beans in bulk",
+   "contentType": "Cargo Hazard",
+   "level": "L3",
+   "priority": 42,
+   "tags": [
+    "new"
+   ],
+   "series": "IMSBC Amendment 08-25",
+   "episode": 2,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026",
+    "https://www.westpandi.com/News-and-Resources/News/October-2025/SOLAS-Amendments-to-the-IMSBC-Code-(Amendment-08-2/"
+   ],
+   "origin": "A shipper declaration using the old name must now be questioned",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
   },
   {
    "id": "nautical-almanac-what-officers-still-use-it-for",
@@ -5361,6 +6953,159 @@
    "status": "open"
   },
   {
+   "id": "is-code-weather-criterion-16-degrees",
+   "title": "IS Code weather criterion: why steady wind heel is capped at 16 degrees or 80% of deck-edge immersion",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "domain": "Ship stability",
+   "category": "Intact stability criteria",
+   "subcategory": "Severe wind and rolling",
+   "concept": "Wind lever lw1, gust lw2 = 1.5 lw1, roll back and area balance",
+   "contentType": "Regulation Explained",
+   "level": "L4",
+   "priority": 38,
+   "tags": [
+    "exam"
+   ],
+   "series": "Stability calculations",
+   "episode": 10,
+   "startFrom": [
+    "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.267(85).pdf",
+    "https://assets.publishing.service.gov.uk/media/6441189f22ef3b000f66f5dc/MSIS43_Intact_Stability_R05.23.pdf"
+   ],
+   "origin": "Explains the beam-wind and roll check behind every approved loading condition",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "false-hf-dsc-alert-cancel-on-every-band",
+   "title": "False HF DSC alert: why you cancel on every band the alert went out on",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "False alerts",
+   "subcategory": "HF DSC",
+   "concept": "Cancel on the 4, 6, 8, 12 and 16 MHz voice distress frequencies used",
+   "contentType": "Oral Exam Question",
+   "level": "L3",
+   "priority": 38,
+   "tags": [
+    "exam"
+   ],
+   "series": "GMDSS false alerts",
+   "episode": 3,
+   "startFrom": [
+    "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.814(19).pdf",
+    "https://www.navcen.uscg.gov/node/219"
+   ],
+   "origin": "HF alerts are often sent on several bands; one cancellation leaves the others live",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "false-inmarsat-c-distress-cancel-same-ces",
+   "title": "False Inmarsat-C distress alert: cancel through the same coast earth station",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "False alerts",
+   "subcategory": "Satellite distress",
+   "concept": "Distress-priority message to the RCC via the same CES",
+   "contentType": "Oral Exam Question",
+   "level": "L3",
+   "priority": 38,
+   "tags": [
+    "exam"
+   ],
+   "series": "GMDSS false alerts",
+   "episode": 4,
+   "startFrom": [
+    "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.814(19).pdf"
+   ],
+   "origin": "The RCC that received the alert is the one that must get the cancellation",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "egc-logged-on-to-the-right-satellite",
+   "title": "EGC SafetyNET and SafetyCast: why the receiver must be logged on to the satellite covering your area",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "MSI",
+   "subcategory": "EGC",
+   "concept": "Ocean-region log-on and monitoring more than one satellite near boundaries",
+   "contentType": "Officer Tip",
+   "level": "L3",
+   "priority": 38,
+   "tags": [
+    "exam"
+   ],
+   "series": "GMDSS on the bridge",
+   "episode": 9,
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mgn-375-mf-maritime-safety-information-amendment-1/mgn-375-mf-maritime-safety-information-amendment-1",
+    "https://www.imo.org/en/OurWork/Safety/Pages/RadioCommunications-Default.aspx"
+   ],
+   "origin": "Outside NAVTEX range EGC is the only MSI source; a wrong log-on means silence",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "np285-finding-the-right-mrcc",
+   "title": "ALRS Volume 5 (NP285): finding the right MRCC contact during a distress",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "domain": "GMDSS",
+   "category": "Publications",
+   "subcategory": "NP285",
+   "concept": "Distress and SAR contacts, MRCC/MRSC lists, NAVAREA coordinators",
+   "contentType": "Equipment Explained",
+   "level": "L2",
+   "priority": 38,
+   "tags": [
+    "exam"
+   ],
+   "series": "GMDSS on the bridge",
+   "episode": 13,
+   "startFrom": [
+    "https://admiralty.co.uk/publications/paper-publications/admiralty-list-of-radio-signals"
+   ],
+   "origin": "When the DSC route fails, the officer must find the RCC phone or email fast",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "grain-code-2026-partly-filled-ends-untrimmed",
+   "title": "Grain Code 2026: the new \"partly filled in way of the hatch, ends untrimmed\" loading condition",
+   "stream": "deck",
+   "pillar": "H Cargo",
+   "domain": "Cargo",
+   "category": "Grain",
+   "subcategory": "Grain loading conditions",
+   "concept": "Fourth condition for specially suitable compartments; level surface only in way of the hatch",
+   "contentType": "Regulation Explained",
+   "level": "L4",
+   "priority": 38,
+   "tags": [
+    "exam"
+   ],
+   "startFrom": [
+    "https://www.bimco.org/news-insights/bimco-news/2025/10/06-amendments-to-the-international-grain-code/",
+    "https://www.gov.uk/government/publications/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026",
+    "https://www.ukpandi.com/news-and-resources/news/article/imo-regulatory-update-2026/"
+   ],
+   "origin": "New option since 1 January 2026 that changes how grain holds may be filled",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
+  },
+  {
    "id": "working-aloft-and-over-the-side",
    "title": "Working aloft and over the side",
    "stream": "safety",
@@ -5521,6 +7266,30 @@
    "status": "open",
    "addedAt": "2026-11-15",
    "addedBy": "weekly-scout"
+  },
+  {
+   "id": "igc-cargo-as-fuel-ammonia",
+   "title": "Gas carriers using toxic cargo such as ammonia as fuel: what the July 2026 IGC change allows",
+   "stream": "engine",
+   "pillar": "H Cargo",
+   "domain": "Cargo",
+   "category": "Liquefied gas",
+   "subcategory": "IGC 16.9.2",
+   "concept": "Cargo as fuel beyond natural gas with Administration approval",
+   "contentType": "Ship-Type Specific Lesson",
+   "level": "L4",
+   "priority": 34,
+   "tags": [
+    "faq"
+   ],
+   "startFrom": [
+    "https://www.gov.uk/government/publications/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026",
+    "https://www.ukpandi.com/news-and-resources/news/article/imo-regulatory-update-2026/"
+   ],
+   "origin": "Ammonia carriers are the first to burn a toxic cargo; engineers ask what is allowed",
+   "status": "open",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly-discovery"
   }
  ]
 }
