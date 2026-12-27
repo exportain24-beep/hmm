@@ -1342,9 +1342,9 @@
    ],
    "conflicts": [],
    "verificationStatus": "CORROBORATED",
-   "priorityScore": 60,
+   "priorityScore": 59,
    "scoreBreakdown": {
-    "recency": 9,
+    "recency": 8,
     "safety": 12,
     "operational": 10,
     "regulatory": 12,
@@ -1352,11 +1352,18 @@
     "industry": 6,
     "source": 7
    },
-   "status": "candidate",
+   "status": "queued",
    "published": false,
-   "last_updated": "2026-12-27T10:20Z",
-   "versions": [],
-   "notes": "Held: no verifiable free-licence photo this run (Wikimedia Commons unreachable for licence check; Commons category IMO 9184653 exists). Write card in a later run if a free-licence Veerseborg or general cargo ship photo can be verified and it is still timely. 27 Dec 04:20Z: still held, Commons still unreachable for licence check; recency down to 11 (score 62). Drop if not carded by 28 Dec. 27 Dec 07:40Z: still held (no verified photo; slot went to Al Tarf); recency 10, score 61. 27 Dec 10:20Z: still held (slot went to MSC Elsa 3; no verified Veerseborg photo; Commons still unreachable); recency 9, score 60. Drop if not carded by 28 Dec."
+   "last_updated": "2026-12-27T12:50Z",
+   "versions": [
+    {
+     "version": 1,
+     "card": "turkiye-bans-veerseborg-12-months",
+     "publishAtUtc": "2026-12-27T15:22:00Z",
+     "at": "2026-12-27T12:50Z"
+    }
+   ],
+   "notes": "Held: no verifiable free-licence photo this run (Wikimedia Commons unreachable for licence check; Commons category IMO 9184653 exists). Write card in a later run if a free-licence Veerseborg or general cargo ship photo can be verified and it is still timely. 27 Dec 04:20Z: still held, Commons still unreachable for licence check; recency down to 11 (score 62). Drop if not carded by 28 Dec. 27 Dec 07:40Z: still held (no verified photo; slot went to Al Tarf); recency 10, score 61. 27 Dec 10:20Z: still held (slot went to MSC Elsa 3; no verified Veerseborg photo; Commons still unreachable); recency 9, score 60. Drop if not carded by 28 Dec. 27 Dec 12:50Z: card queued for 15:22 UTC (recency 8, score 59) with representative public-domain U.S. Coast Guard/DVIDS PSC inspection photo (PO2 Bill Colclough, 2013, Nikkei Verde) since no free-licence Veerseborg photo could be verified."
   },
   "HM-2026-122701": {
    "eventId": "HM-2026-122701",
@@ -1676,6 +1683,100 @@
    "last_updated": "2026-12-27T10:20Z",
    "versions": [],
    "notes": "Too old for a real-time card (event 18 Dec, reported 21 Dec): would present 9-day-old news; below 55. Re-open only on material update (salvage, spill, investigation)."
+  },
+  "HM-2026-122707": {
+   "eventId": "HM-2026-122707",
+   "slug": "jin-hai-star-abandoned-fraudulent-flag",
+   "type": "seafarer",
+   "title": "Abandoned Jin Hai Star Leaves Chinese Waters",
+   "location": "DALIAN / KOREA",
+   "eventDate": "22 DEC 2026",
+   "sources": [
+    {
+     "title": "China closes probe into abandoned containership",
+     "publisher": "Splash247 (citing ILO/IMO abandonment database)",
+     "url": "https://splash247.com/china-closes-probe-into-abandoned-containership/",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Fake-Flagged Container Ship Abandoned With $100,000 In Unpaid Crew Wages Leaves Chinese Waters",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/china-closes-probe-abandoned-ship-jin-hai-star/",
+     "date": "2026-12-26"
+    }
+   ],
+   "verifiedFacts": [
+    "Container ship Jin Hai Star, 18 seafarers, abandonment reported at Dalian in October; USD 100,000 wages owed",
+    "Comoros says registration documents fraudulent; requested detention",
+    "China closed probe after ship left Chinese waters; ILO/IMO database updated 22 Dec"
+   ],
+   "unverifiedClaims": [
+    "South Korea reported ship out of fuel with food shortages; detention by Korea not confirmed"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 53,
+   "scoreBreakdown": {
+    "recency": 10,
+    "safety": 6,
+    "operational": 5,
+    "regulatory": 10,
+    "human": 8,
+    "industry": 7,
+    "source": 7
+   },
+   "status": "rejected",
+   "published": false,
+   "last_updated": "2026-12-27T12:50Z",
+   "versions": [],
+   "notes": "Below 55; trade-media only. Re-open on material update (Korean detention, crew repatriation, ITF/flag action)."
+  },
+  "HM-2026-122708": {
+   "eventId": "HM-2026-122708",
+   "slug": "brake-pier-allision-sailing-ban",
+   "type": "incident",
+   "title": "Ship Damages 30 m of Pier at Brake",
+   "location": "BRAKE, GERMANY",
+   "eventDate": "24 DEC 2026",
+   "sources": [
+    {
+     "title": "Seeschiff kollidiert nach dem Ablegen mit Pier",
+     "publisher": "dpa / Volksstimme (citing Wasserschutzpolizei)",
+     "url": "https://www.volksstimme.de/panorama/seeschiff-kollidiert-nach-dem-ablegen-mit-pier-4379491",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Marshall Islands-Flagged Ship Barred From Sailing After Damaging 30 Metres Of German Pier",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/ship-sailing-ban-brake-pier-damage/",
+     "date": "2026-12-26"
+    }
+   ],
+   "verifiedFacts": [
+    "Marshall Islands-flagged seagoing ship struck pier at Brake (Unterweser) during turning manoeuvre after unberthing, midday 24 Dec 2026",
+    "About 30 m of pier and bow damaged ~1 m above waterline; no injuries, no pollution",
+    "BG Verkehr imposed sailing ban pending survey"
+   ],
+   "unverifiedClaims": [
+    "Ship name not given by police/dpa"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 49,
+   "scoreBreakdown": {
+    "recency": 12,
+    "safety": 8,
+    "operational": 10,
+    "regulatory": 5,
+    "human": 2,
+    "industry": 5,
+    "source": 7
+   },
+   "status": "rejected",
+   "published": false,
+   "last_updated": "2026-12-27T12:50Z",
+   "versions": [],
+   "notes": "Below 55: minor allision, no injuries/pollution, ship unnamed."
   }
  }
 }

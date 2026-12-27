@@ -1,0 +1,38 @@
+{
+  "id": "turkiye-bans-veerseborg-12-months",
+  "type": "psc",
+  "headline": "Türkiye Bans Cargo Ship After Three Detentions",
+  "headlineAccent": "After Three Detentions",
+  "subheadline": "Is your ship ready for its next PSC visit?",
+  "location": "KOCAELI, TÜRKIYE",
+  "dateLabel": "19 DEC 2026",
+  "insight": "General cargo ship Veerseborg is banned from Turkish ports for 12 months after a third detention in 36 months, the last at Kocaeli on 17 December.",
+  "publishAtUtc": "2026-12-27T15:22:00Z",
+  "eventId": "HM-2026-122603",
+  "priorityScore": 59,
+  "pillar": "psc",
+  "audience": ["Master", "Chief Engineer", "Chief Officer", "Ship Managers", "DPA", "Superintendents"],
+  "sources": [
+    {"title": "Turkey bans foreign-flagged cargo ship from its ports for 12 months after three detentions", "publisher": "Baird Maritime", "url": "https://www.bairdmaritime.com/shipping/dry-cargo/veerseborg-turkey-port-ban", "date": "2026-12-23"},
+    {"title": "Türkiye Bans Foreign Cargo Ship From Its Ports For 12 Months After 3 Detentions", "publisher": "Marine Insight (citing Directorate General of Maritime Affairs)", "url": "https://www.marineinsight.com/turkiye-bans-cargo-ship-veerseborg-12-months/", "date": "2026-12-24"}
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-27T12:48:00Z",
+    "notes": "CORROBORATED (Baird Maritime and Marine Insight, both citing Türkiye's Directorate General of Maritime Affairs): Veerseborg (IMO 9184653, general cargo, St Kitts and Nevis flag, built 1998, 8,736 dwt) banned from Turkish ports for 12 months from 19 Dec 2026 under Article 17 of the PSC Regulation after three detentions in 36 months; third detention 17 Dec 2026 at Kocaeli; first 13 Oct 2025 with 24 deficiencies, 20 detainable. Second detention (18 Oct 2026) port not named: left out. Ban effective 19 Dec, reports 23-24 Dec: presented as a recent PSC action, not new today. Photo is a representative U.S. Coast Guard PSC boarding, not the Veerseborg."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1306/962184/2000w_q95.jpg",
+    "credit": "PO2 Bill Colclough, U.S. Coast Guard / DVIDS",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "Türkiye's Directorate General of Maritime Affairs has banned the St Kitts and Nevis-flagged general cargo ship Veerseborg (IMO 9184653, built 1998, 8,736 dwt) from Turkish ports for 12 months from 19 December 2026. The refusal of access was issued under Article 17 of Türkiye's Port State Control Regulation after the ship was detained three times within 36 months. The third detention came at Kocaeli on 17 December 2026; at the first, on 13 October 2025, inspectors recorded 24 deficiencies, 20 of them grounds for detention.",
+    "keywords": ["port state control", "Veerseborg", "Türkiye port ban", "ship detention", "PSC deficiencies", "Kocaeli"],
+    "hashtags": ["#PortStateControl", "#PSC", "#ShipDetention", "#MaritimeSafety", "#Shipping"],
+    "question": "What does your crew check first before a PSC inspection?",
+    "altText": "Representative U.S. Coast Guard photo of port state control officers reviewing ship records with a master on board a bulk carrier, with HeyMariner card text: Türkiye bans general cargo ship Veerseborg from its ports for 12 months after three detentions in 36 months."
+  }
+}
