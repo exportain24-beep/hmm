@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:25:11.255Z",
+  "updatedAt": "2026-12-27T12:25:02.081Z",
   "feedStatus": {
     "safety4sea": "failed: HTTP 415",
     "gcaptain": "ok (12)",
@@ -24,7 +24,7 @@
       "publishedAt": "2026-12-26T16:52:00.000Z",
       "score": 59,
       "scores": {
-        "recency": 0.65,
+        "recency": 0.64,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -48,7 +48,7 @@
       "publishedAt": "2026-12-26T08:19:24.000Z",
       "score": 59,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -72,7 +72,7 @@
       "publishedAt": "2026-12-24T13:00:09.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.2,
+        "recency": 0.19,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -120,7 +120,7 @@
       "publishedAt": "2026-12-26T22:27:35.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.74,
+        "recency": 0.72,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -142,9 +142,9 @@
       "url": "https://maritime-executive.com/article/yilport-oslo-marks-a-year-of-cleaner-cargo-handling",
       "summary": "Electric equipment at Sjursøya and the first steps toward automation in 2027As Christmas approaches, YILPORT Oslo thanks its employees, customers, par...",
       "publishedAt": "2026-12-26T17:01:00.000Z",
-      "score": 44,
+      "score": 43,
       "scores": {
-        "recency": 0.65,
+        "recency": 0.64,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -168,7 +168,7 @@
       "publishedAt": "2026-12-26T16:19:00.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.63,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -190,84 +190,12 @@
       "url": "https://maritime-executive.com/article/smart-ship-hub-on-its-way-to-900-contracted-vessels-as-demand-grows",
       "summary": "Leading maritime intelligence platform Smart Ship Hub (SSH) technology is now on its way to being deployed to 900 vessels across shipowners, operators...",
       "publishedAt": "2026-12-26T15:21:00.000Z",
-      "score": 43,
-      "scores": {
-        "recency": 0.63,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "3af2b07589caa14194f9618e2f6087d68a182b8a",
-      "storyKey": "e7502f603923ed78253a37b530b25d40d0a59609",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "2 Tankers Collide Off South Korea On Christmas Day Triggering Oil Spill",
-      "url": "https://www.marineinsight.com/tankers-collide-south-korea-oil-spill/?utm_source=rss utm_medium=rss utm_campaign=tankers-collide-south-korea-oil-spill",
-      "summary": "Two tankers collided off South Korea's Jindo County on Christmas Day, rupturing a fuel tank and spilling oil. All 35 seafarers on board escaped injury.",
-      "publishedAt": "2026-12-26T08:17:54.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.53,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "2795e12444f921a0bd84c4a7163264c0a0c42c66",
-      "storyKey": "c9c212de69353438a9ff1ed4eb09d99749edf2a4",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Fairbanks Morse Defense's Truflo Marine Signs MOU With Babcock",
-      "url": "https://maritime-executive.com/article/fairbanks-morse-defenses-truflo-marine-signs-mou-with-babcock",
-      "summary": "The agreement marks the first phase of a broader strategic relationship, exploring opportunities across FMD’s wider naval technology portfolio and str...",
-      "publishedAt": "2026-12-26T03:18:00.000Z",
-      "score": 41,
-      "scores": {
-        "recency": 0.48,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "2800b34d43807587b71b4767b4868a858e39af79",
-      "storyKey": "2d3345638bd7c33b255750934973a5303b9949d4",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Hapag-Lloyd and FIMI Express “Frustration” Over Review of Zim Bid",
-      "url": "https://maritime-executive.com/article/hapag-lloyd-and-fimi-express-frustration-over-review-of-zim-bid",
-      "summary": "Hapag-Lloyd and the Israeli investment fund FIMI have reportedly struck back at Israel’s Administration of Shipping and Ports over what they assert wa...",
-      "publishedAt": "2026-12-24T20:45:51.000Z",
-      "score": 41,
-      "scores": {
-        "recency": 0.24,
+        "recency": 0.61,
         "reliability": 0.85,
         "maritimeRelevance": 1,
-        "educationalValue": 0.5,
+        "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
@@ -288,7 +216,7 @@
       "publishedAt": "2026-12-24T17:31:49.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.22,
+        "recency": 0.21,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -312,7 +240,7 @@
       "publishedAt": "2026-12-26T08:20:07.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -320,6 +248,78 @@
         "shareability": 0,
         "visualPotential": 0.5,
         "regulatoryImportance": 0.5,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "3af2b07589caa14194f9618e2f6087d68a182b8a",
+      "storyKey": "e7502f603923ed78253a37b530b25d40d0a59609",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "2 Tankers Collide Off South Korea On Christmas Day Triggering Oil Spill",
+      "url": "https://www.marineinsight.com/tankers-collide-south-korea-oil-spill/?utm_source=rss utm_medium=rss utm_campaign=tankers-collide-south-korea-oil-spill",
+      "summary": "Two tankers collided off South Korea's Jindo County on Christmas Day, rupturing a fuel tank and spilling oil. All 35 seafarers on board escaped injury.",
+      "publishedAt": "2026-12-26T08:17:54.000Z",
+      "score": 41,
+      "scores": {
+        "recency": 0.52,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0.5,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "2795e12444f921a0bd84c4a7163264c0a0c42c66",
+      "storyKey": "c9c212de69353438a9ff1ed4eb09d99749edf2a4",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Fairbanks Morse Defense's Truflo Marine Signs MOU With Babcock",
+      "url": "https://maritime-executive.com/article/fairbanks-morse-defenses-truflo-marine-signs-mou-with-babcock",
+      "summary": "The agreement marks the first phase of a broader strategic relationship, exploring opportunities across FMD’s wider naval technology portfolio and str...",
+      "publishedAt": "2026-12-26T03:18:00.000Z",
+      "score": 40,
+      "scores": {
+        "recency": 0.47,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "2800b34d43807587b71b4767b4868a858e39af79",
+      "storyKey": "2d3345638bd7c33b255750934973a5303b9949d4",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Hapag-Lloyd and FIMI Express “Frustration” Over Review of Zim Bid",
+      "url": "https://maritime-executive.com/article/hapag-lloyd-and-fimi-express-frustration-over-review-of-zim-bid",
+      "summary": "Hapag-Lloyd and the Israeli investment fund FIMI have reportedly struck back at Israel’s Administration of Shipping and Ports over what they assert wa...",
+      "publishedAt": "2026-12-24T20:45:51.000Z",
+      "score": 40,
+      "scores": {
+        "recency": 0.23,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
     },
@@ -348,54 +348,6 @@
       }
     },
     {
-      "fingerprint": "5d8570c2b08412ce542c1fce155f8db0cc518661",
-      "storyKey": "0bc68df75801e2c0c30a631f67a48bf6371b3dbf",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Ukraine Puts 34-Year-Old Seized Cargo Ship Up For Sale Despite Drone Damage",
-      "url": "https://www.marineinsight.com/ukraine-auction-seized-cargo-ship-gladius/?utm_source=rss utm_medium=rss utm_campaign=ukraine-auction-seized-cargo-ship-gladius",
-      "summary": "Ukraine has put the seized, drone-damaged cargo ship Gladius up for auction in Odesa with a 28.4 million hryvnia starting price. Bidding is on December 29.",
-      "publishedAt": "2026-12-26T08:16:38.000Z",
-      "score": 36,
-      "scores": {
-        "recency": 0.53,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "2df79802e7d160d53ec8539c98d8e5790e3a7f48",
-      "storyKey": "ae9be9bd137f36686f309316b3d0ca629aedec0d",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "China Launches Second Maritime Law Enforcement Operation East Of Taiwan With Sea Rescue Drill",
-      "url": "https://www.marineinsight.com/china-maritime-law-enforcement-east-taiwan-rescue-drill/?utm_source=rss utm_medium=rss utm_campaign=china-maritime-law-enforcement-east-taiwan-rescue-drill",
-      "summary": "China's Ministry of Transport ran a second maritime law enforcement operation and a sea rescue drill east of Taiwan, calling it a response to boundary talks between Japan and the Philippines.",
-      "publishedAt": "2026-12-24T13:10:04.000Z",
-      "score": 36,
-      "scores": {
-        "recency": 0.2,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "f0820a2a6aab713a84710e1a7f7705b0d1f42c89",
       "storyKey": "7b276490bc5979ef06cfd7429d07ae7feabad41f",
       "sourceId": "gcaptain",
@@ -408,7 +360,7 @@
       "publishedAt": "2026-12-27T01:25:47.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.79,
+        "recency": 0.78,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -432,7 +384,7 @@
       "publishedAt": "2026-12-24T13:14:33.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.2,
+        "recency": 0.19,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -456,7 +408,7 @@
       "publishedAt": "2026-12-24T13:12:07.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.2,
+        "recency": 0.19,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -480,7 +432,7 @@
       "publishedAt": "2026-12-24T19:44:06.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -504,12 +456,60 @@
       "publishedAt": "2026-12-26T08:18:37.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "5d8570c2b08412ce542c1fce155f8db0cc518661",
+      "storyKey": "0bc68df75801e2c0c30a631f67a48bf6371b3dbf",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Ukraine Puts 34-Year-Old Seized Cargo Ship Up For Sale Despite Drone Damage",
+      "url": "https://www.marineinsight.com/ukraine-auction-seized-cargo-ship-gladius/?utm_source=rss utm_medium=rss utm_campaign=ukraine-auction-seized-cargo-ship-gladius",
+      "summary": "Ukraine has put the seized, drone-damaged cargo ship Gladius up for auction in Odesa with a 28.4 million hryvnia starting price. Bidding is on December 29.",
+      "publishedAt": "2026-12-26T08:16:38.000Z",
+      "score": 35,
+      "scores": {
+        "recency": 0.52,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "2df79802e7d160d53ec8539c98d8e5790e3a7f48",
+      "storyKey": "ae9be9bd137f36686f309316b3d0ca629aedec0d",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "China Launches Second Maritime Law Enforcement Operation East Of Taiwan With Sea Rescue Drill",
+      "url": "https://www.marineinsight.com/china-maritime-law-enforcement-east-taiwan-rescue-drill/?utm_source=rss utm_medium=rss utm_campaign=china-maritime-law-enforcement-east-taiwan-rescue-drill",
+      "summary": "China's Ministry of Transport ran a second maritime law enforcement operation and a sea rescue drill east of Taiwan, calling it a response to boundary talks between Japan and the Philippines.",
+      "publishedAt": "2026-12-24T13:10:04.000Z",
+      "score": 35,
+      "scores": {
+        "recency": 0.19,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -526,9 +526,9 @@
       "url": "https://gcaptain.com/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/",
       "summary": "By Alejandro Gael Montiel and Leila Miller BUENOS AIRES, Dec 25 (Reuters) - The US navy warship Hershel Woody Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a...",
       "publishedAt": "2026-12-26T21:44:30.000Z",
-      "score": 34,
+      "score": 33,
       "scores": {
-        "recency": 0.73,
+        "recency": 0.71,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -550,9 +550,9 @@
       "url": "https://maritime-executive.com/article/korea-coast-guard-responds-after-tankers-collide-on-southern-coast",
       "summary": "Two small Korean-flagged product tankers maneuvering along South Korea’s southern coast collided early on Friday, December 25. The Korea Coast Guard w...",
       "publishedAt": "2026-12-26T18:01:20.000Z",
-      "score": 33,
+      "score": 32,
       "scores": {
-        "recency": 0.67,
+        "recency": 0.65,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -576,7 +576,7 @@
       "publishedAt": "2026-12-25T03:50:00.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.28,
+        "recency": 0.27,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -584,30 +584,6 @@
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0.5,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "1e8ee708248bae4aea4c7aa5cada75146b36dff8",
-      "storyKey": "324f42b2d5da8a51a9e83dbcf0b1fb2fbc73b718",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Deadline Extended for Tender for Southern Area of the Port of Klaipeda",
-      "url": "https://maritime-executive.com/article/deadline-extended-for-tender-for-southern-area-of-the-port-of-klaipeda",
-      "summary": "In response to requests from potential investors, the deadline for submitting applications and initial proposals for the tender to select tenants for...",
-      "publishedAt": "2026-12-25T03:47:00.000Z",
-      "score": 32,
-      "scores": {
-        "recency": 0.28,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
     },
@@ -624,12 +600,36 @@
       "publishedAt": "2026-12-25T03:49:00.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.28,
+        "recency": 0.27,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "1e8ee708248bae4aea4c7aa5cada75146b36dff8",
+      "storyKey": "324f42b2d5da8a51a9e83dbcf0b1fb2fbc73b718",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Deadline Extended for Tender for Southern Area of the Port of Klaipeda",
+      "url": "https://maritime-executive.com/article/deadline-extended-for-tender-for-southern-area-of-the-port-of-klaipeda",
+      "summary": "In response to requests from potential investors, the deadline for submitting applications and initial proposals for the tender to select tenants for...",
+      "publishedAt": "2026-12-25T03:47:00.000Z",
+      "score": 31,
+      "scores": {
+        "recency": 0.27,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -648,7 +648,7 @@
       "publishedAt": "2026-12-26T08:19:00.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -720,7 +720,7 @@
       "publishedAt": "2026-12-26T08:19:50.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -744,7 +744,7 @@
       "publishedAt": "2026-12-26T08:15:54.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -768,7 +768,7 @@
       "publishedAt": "2026-12-26T08:15:22.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -792,36 +792,12 @@
       "publishedAt": "2026-12-24T13:15:07.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.2,
+        "recency": 0.19,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "8805d6c689dbae426bbe5937930c9f7cb4dd05a1",
-      "storyKey": "32afa2114625b3725c4d0a43d4e773a9f6cb837d",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Iran Designates Australian Navy As Terrorist Organization'",
-      "url": "https://gcaptain.com/iran-designates-australian-navy-as-terrorist-organization/",
-      "summary": "Dec 25 (Reuters) - Iran has designated the Australian navy as a terrorist organization in response to Australia's listing of the Islamic Revolutionary Guard Corps (IRGC) as a state sponsor of terrorism, the Iranian...",
-      "publishedAt": "2026-12-26T22:00:49.000Z",
-      "score": 29,
-      "scores": {
-        "recency": 0.73,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -840,7 +816,7 @@
       "publishedAt": "2026-12-26T03:20:00.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.48,
+        "recency": 0.47,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -864,7 +840,7 @@
       "publishedAt": "2026-12-26T03:19:00.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.48,
+        "recency": 0.47,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -888,13 +864,37 @@
       "publishedAt": "2026-12-26T08:16:17.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "8805d6c689dbae426bbe5937930c9f7cb4dd05a1",
+      "storyKey": "32afa2114625b3725c4d0a43d4e773a9f6cb837d",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Iran Designates Australian Navy As Terrorist Organization'",
+      "url": "https://gcaptain.com/iran-designates-australian-navy-as-terrorist-organization/",
+      "summary": "Dec 25 (Reuters) - Iran has designated the Australian navy as a terrorist organization in response to Australia's listing of the Islamic Revolutionary Guard Corps (IRGC) as a state sponsor of terrorism, the Iranian...",
+      "publishedAt": "2026-12-26T22:00:49.000Z",
+      "score": 28,
+      "scores": {
+        "recency": 0.72,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -936,7 +936,7 @@
       "publishedAt": "2026-12-25T03:53:00.000Z",
       "score": 26,
       "scores": {
-        "recency": 0.28,
+        "recency": 0.27,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -984,7 +984,7 @@
       "publishedAt": "2026-12-24T13:05:05.000Z",
       "score": 24,
       "scores": {
-        "recency": 0.2,
+        "recency": 0.19,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1008,7 +1008,7 @@
       "publishedAt": "2026-12-24T12:55:23.000Z",
       "score": 24,
       "scores": {
-        "recency": 0.2,
+        "recency": 0.19,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1032,7 +1032,7 @@
       "publishedAt": "2026-12-25T03:51:00.000Z",
       "score": 20,
       "scores": {
-        "recency": 0.28,
+        "recency": 0.27,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1056,7 +1056,7 @@
       "publishedAt": "2026-12-25T03:48:00.000Z",
       "score": 20,
       "scores": {
-        "recency": 0.28,
+        "recency": 0.27,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
