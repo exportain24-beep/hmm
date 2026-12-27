@@ -1,0 +1,39 @@
+{
+  "id": "eu-ets-offshore-ships-from-1-january",
+  "type": "regulation",
+  "headline": "EU Carbon Market Takes In Offshore Ships",
+  "headlineAccent": "Offshore Ships",
+  "subheadline": "Is your offshore fleet ready for EU ETS?",
+  "location": "EU / EEA",
+  "dateLabel": "1 JAN 2027",
+  "insight": "From 1 January 2027, offshore ships of 5,000 GT and above come under the EU ETS: their emissions must be covered by allowances, the first due by 30 Sept 2028.",
+  "publishAtUtc": "2026-12-27T18:22:00Z",
+  "eventId": "HM-2026-122709",
+  "priorityScore": 63,
+  "pillar": "regulation",
+  "audience": ["Master", "Chief Engineer", "DPA", "Ship Managers", "Offshore Operators", "Superintendents"],
+  "sources": [
+    {"title": "FAQ - Maritime transport in EU Emissions Trading System (ETS)", "publisher": "European Commission, DG Climate Action", "url": "https://climate.ec.europa.eu/eu-action/transport-decarbonisation/reducing-emissions-shipping-sector/faq-maritime-transport-eu-emissions-trading-system-ets_en"},
+    {"title": "Offshoreskip omfattes av EUs klimakvotesystem fra 2027", "publisher": "Norwegian Environment Agency (Miljødirektoratet)", "url": "https://www.miljodirektoratet.no/aktuelt/fagmeldinger/2026/desember/offshoreskip-omfattes-av-eus-klimakvotesystem-fra-2027/", "date": "2026-12-10"},
+    {"title": "EU Emission Trading System applying to offshore vessels from 1 January 2027", "publisher": "Skuld", "url": "https://www.skuld.com/topics/environment/air-pollution/europe/eu-emission-trading-system-applying-to-offshore-vessels-from-1-january-2027/", "date": "2026-11-17"}
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-27T16:30:00Z",
+    "notes": "VERIFIED (Tier 1): European Commission ETS maritime FAQ lists 'From 2027: offshore ships of or above 5000 GT' in the ETS scope (Directive 2003/87/EC as amended); CH4 and N2O covered since 2026. Norwegian Environment Agency notice of 10 Dec 2026 confirms inclusion from 1 Jan 2027 and explains that some offshore units are instead treated as installations (stationary, >20 MW rated thermal input or linked to an ETS installation). Skuld (via Cyprus Shipping News, 17 Nov 2026): allowances for a year's emissions surrendered by 30 September of the following year, so 2027 emissions by 30 Sept 2028. Commission July 2026 revision proposal (small offshore ships 400-5,000 GT from 2031) is only a proposal and is not presented as law. Rule adopted in 2023 and known; card presents it as taking effect in five days, not as new. Photo is representative (an offshore-type support vessel), not a specific affected ship."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2110/6907753/2000w_q95.jpg",
+    "credit": "MC2 Austin G. Collins, U.S. Navy / DVIDS",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "From 1 January 2027 the EU Emissions Trading System extends to offshore ships of 5,000 GT and above, alongside the cargo and passenger ships covered since 2024, according to the European Commission. Their CO2, methane and nitrous oxide emissions must be monitored, verified and covered by allowances, with allowances for each year surrendered by 30 September of the following year, so 30 September 2028 for 2027. Norway's Environment Agency notes that some offshore units, such as stationary vessels above 20 MW rated thermal input, are regulated as installations instead, and each unit is classified as one or the other.",
+    "keywords": ["EU ETS", "offshore vessels", "emissions trading", "MRV", "shipping decarbonisation", "EU allowances"],
+    "hashtags": ["#EUETS", "#OffshoreVessels", "#Decarbonisation", "#ShippingRegulation", "#Maritime"],
+    "question": "Has your company set up EU ETS monitoring for its offshore fleet?",
+    "altText": "Representative U.S. Navy photo of an offshore-type support vessel underway in the Caribbean Sea, with HeyMariner card text: from 1 January 2027 offshore ships of 5,000 GT and above come under the EU Emissions Trading System."
+  }
+}

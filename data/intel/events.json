@@ -1777,6 +1777,67 @@
    "last_updated": "2026-12-27T12:50Z",
    "versions": [],
    "notes": "Below 55: minor allision, no injuries/pollution, ship unnamed."
+  },
+  "HM-2026-122709": {
+   "eventId": "HM-2026-122709",
+   "slug": "eu-ets-offshore-ships-from-1-january",
+   "type": "regulation",
+   "title": "EU ETS Extends to Offshore Ships From 1 Jan 2027",
+   "location": "EU / EEA",
+   "eventDate": "1 JAN 2027 (effective)",
+   "sources": [
+    {
+     "title": "FAQ - Maritime transport in EU Emissions Trading System (ETS)",
+     "publisher": "European Commission, DG Climate Action",
+     "url": "https://climate.ec.europa.eu/eu-action/transport-decarbonisation/reducing-emissions-shipping-sector/faq-maritime-transport-eu-emissions-trading-system-ets_en"
+    },
+    {
+     "title": "Offshoreskip omfattes av EUs klimakvotesystem fra 2027",
+     "publisher": "Norwegian Environment Agency (Miljødirektoratet)",
+     "url": "https://www.miljodirektoratet.no/aktuelt/fagmeldinger/2026/desember/offshoreskip-omfattes-av-eus-klimakvotesystem-fra-2027/",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "EU Emission Trading System applying to offshore vessels from 1 January 2027",
+     "publisher": "Skuld",
+     "url": "https://www.skuld.com/topics/environment/air-pollution/europe/eu-emission-trading-system-applying-to-offshore-vessels-from-1-january-2027/",
+     "date": "2026-11-17"
+    }
+   ],
+   "verifiedFacts": [
+    "European Commission: EU ETS scope includes offshore ships of or above 5,000 GT from 2027 (Directive 2003/87/EC as amended by Directive (EU) 2023/959)",
+    "Cargo and passenger ships of 5,000 GT and above covered since 1 Jan 2024; CH4 and N2O covered since 2026",
+    "Norwegian Environment Agency notice 10 Dec 2026: offshore ships >=5,000 GT covered as maritime transport from 1 Jan 2027; some units classified as installations instead (stationary, >20 MW total rated thermal input, or linked to an ETS installation); a unit cannot be under both regimes",
+    "Allowances for a year's emissions surrendered by 30 September of the following year (Skuld; ETS Directive Art. 12(3))"
+   ],
+   "unverifiedClaims": [
+    "Commission proposal of 17 Jul 2026 to bring offshore ships of 400-5,000 GT into the ETS from 2031 is a proposal, not adopted law",
+    "IMCA reports UK ETS also applies to offshore vessels over 5,000 GT from 2027 (single industry source, not checked against UK authority)"
+   ],
+   "conflicts": [],
+   "verificationStatus": "VERIFIED",
+   "priorityScore": 63,
+   "scoreBreakdown": {
+    "recency": 14,
+    "safety": 2,
+    "operational": 12,
+    "regulatory": 15,
+    "human": 2,
+    "industry": 8,
+    "source": 10
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-27T16:30Z",
+   "versions": [
+    {
+     "version": 1,
+     "card": "eu-ets-offshore-ships-from-1-january",
+     "publishAtUtc": "2026-12-27T18:22:00Z",
+     "at": "2026-12-27T16:30Z"
+    }
+   ],
+   "notes": "Regulation adopted 2023, effective 1 Jan 2027 (five days out): presented as an imminent effective date, not new news. Card queued for 18:22 UTC with representative public-domain U.S. Navy/DVIDS photo of MV Kellie Chouest (offshore-type support vessel); Wikimedia Commons file pages unreachable for licence check this run. Desk scan 27 Dec 16:30Z otherwise found no new qualifying events: GasLog Greece projectile strike off Khor Fakkan (22 Dec) too old and below 55; JMIC update 126 on Al Tarf adds no material change to HM-2026-122703; American Heritage removal plan (USCG, 11 Dec) 16 days old, no new card for HM-2026-111401."
   }
  }
 }
