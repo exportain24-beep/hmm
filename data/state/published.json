@@ -1137,5 +1137,38 @@
         "at": "2026-12-27T13:03:17.296Z"
       }
     }
+  },
+  "ad-2026-12-27-lights-on-chart": {
+    "title": "Two flashes every 15 seconds: which light is it? New light finder on HeyMariner",
+    "fingerprint": "ad-lights-on-chart",
+    "producedAt": "2026-12-27T15:49:36.480Z",
+    "platforms": {
+      "youtube": {
+        "id": "3vtWPUgQN1A",
+        "url": "https://www.youtube.com/watch?v=3vtWPUgQN1A",
+        "at": "2026-12-27T16:00:07.849Z"
+      },
+      "facebook": {
+        "id": "1702995501610624",
+        "url": "https://www.facebook.com/reel/1702995501610624",
+        "at": "2026-12-27T16:00:30.837Z"
+      },
+      "instagram": {
+        "id": "18160301110532065",
+        "at": "2026-12-27T16:02:54.126Z"
+      },
+      "tiktok": {
+        "id": "6b3136aecd21efd2629fd54b",
+        "at": "2026-12-27T16:03:05.268Z"
+      },
+      "linkedin": {
+        "id": "6b3136bacd21efd2629fd94d",
+        "at": "2026-12-27T16:03:16.485Z"
+      },
+      "x": {
+        "id": "6b3136c5099bea9d031588ad",
+        "at": "2026-12-27T16:03:23.610Z"
+      }
+    }
   }
 }
