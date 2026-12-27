@@ -1,6 +1,6 @@
 {
- "version": "2026-12-27.ab463698",
- "readAt": "27 Dec 2026, 13:52 UTC",
+ "version": "2026-12-27.9a7be559",
+ "readAt": "27 Dec 2026, 18:24 UTC",
  "screens": [
   {
    "src": "kit/screens/account-1.webp",
@@ -225,7 +225,7 @@
    "page": "https://heymariner.com/navigational-warnings/coast-radio",
    "step": 1,
    "title": "Find the station",
-   "text": "The large letter is the one you choose on your receiver. The name and the call sign stand beside it. The list covers the United States for now."
+   "text": "The large letter is the one you choose on your receiver. The name and the call sign stand beside it. NAVTEX covers the United States for now. New Zealand and Australia stand further down, with their voice broadcasts."
   },
   {
    "src": "kit/screens/coast-radio-2.webp",
@@ -234,7 +234,7 @@
    "page": "https://heymariner.com/navigational-warnings/coast-radio",
    "step": 2,
    "title": "See when it sends next",
-   "text": "All times are in UTC. The coloured line counts down to the next broadcast."
+   "text": "The times are in UTC unless the table says otherwise. The coloured line counts down to the next broadcast."
   },
   {
    "src": "kit/screens/coast-radio-3.webp",
