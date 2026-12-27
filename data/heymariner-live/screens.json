@@ -1,6 +1,6 @@
 {
- "version": "2026-12-26.365ec553",
- "readAt": "26 Dec 2026, 22:20 UTC",
+ "version": "2026-12-27.ecaf7d87",
+ "readAt": "27 Dec 2026, 06:23 UTC",
  "screens": [
   {
    "src": "kit/screens/account-1.webp",
@@ -219,6 +219,42 @@
    "text": "Give each fuel in tonnes and leave the others empty. The dark field shows the rating, and the fuel left before a D."
   },
   {
+   "src": "kit/screens/coast-radio-1.webp",
+   "guide": "coast-radio",
+   "service": null,
+   "page": "https://heymariner.com/navigational-warnings/coast-radio",
+   "step": 1,
+   "title": "Find the station",
+   "text": "The large letter is the one you choose on your receiver. The name and the call sign stand beside it. The list covers the United States for now."
+  },
+  {
+   "src": "kit/screens/coast-radio-2.webp",
+   "guide": "coast-radio",
+   "service": null,
+   "page": "https://heymariner.com/navigational-warnings/coast-radio",
+   "step": 2,
+   "title": "See when it sends next",
+   "text": "All times are in UTC. The coloured line counts down to the next broadcast."
+  },
+  {
+   "src": "kit/screens/coast-radio-3.webp",
+   "guide": "coast-radio",
+   "service": null,
+   "page": "https://heymariner.com/navigational-warnings/coast-radio",
+   "step": 3,
+   "title": "Read the letters of a message",
+   "text": "In FE01, F is the station and E is the subject. This list tells what each subject letter means."
+  },
+  {
+   "src": "kit/screens/coast-radio-4.webp",
+   "guide": "coast-radio",
+   "service": null,
+   "page": "https://heymariner.com/navigational-warnings/coast-radio",
+   "step": 4,
+   "title": "Find the VHF broadcasts",
+   "text": "Further down are the safety broadcasts of the US Coast Guard. Look at the end of the times: some are in UTC, others in EST."
+  },
+  {
    "src": "kit/screens/compass-error-1.webp",
    "guide": "compass-error",
    "service": null,
@@ -260,8 +296,8 @@
    "service": "Dictionary",
    "page": "https://heymariner.com/dictionary",
    "step": 1,
-   "title": "Go through the list",
-   "text": "The words stand in the order of the alphabet, each with a short meaning."
+   "title": "Type the word",
+   "text": "Write a word or a part of it, for example lay. You see all words that fit, each with a short meaning. Subject shows only the words of one field, such as ropes or cargo."
   },
   {
    "src": "kit/screens/dictionary-2.webp",
@@ -269,8 +305,8 @@
    "service": "Dictionary",
    "page": "https://heymariner.com/dictionary",
    "step": 2,
-   "title": "Or search for the word",
-   "text": "Type it in the search of the site, for example laycan. Dictionary words come under “Rules and terms”."
+   "title": "Or go to a letter",
+   "text": "Touch a letter to go to its words. “See more” opens the page that explains the subject."
   },
   {
    "src": "kit/screens/download-route-1.webp",

@@ -1,7 +1,7 @@
 # HeyMariner: complete brief for video making
 
 Newest version, with the live figures of this minute: https://heymariner.com/video-brief.md
-This copy was made on 26 Dec 2026, 22:20 UTC.
+This copy was made on 27 Dec 2026, 06:23 UTC.
 
 ## 0. How to use this file (read first)
 
@@ -37,13 +37,13 @@ You make explaining videos with graphics for HeyMariner, a free website for seaf
 
 ## 2. Live figures
 
-Read at 26 Dec 2026, 22:20 UTC. These figures change all day. Write the time on the picture when you use one.
+Read at 27 Dec 2026, 06:23 UTC. These figures change all day. Write the time on the picture when you use one.
 
-- Navigational warnings in force: 1,120, new in 24 hours: 54
+- Navigational warnings in force: 1,140, new in 24 hours: 53
 - Tropical storms now: none
-- Highest sea in our 14 seas (model): 8.0 m, Mid North Pacific
-- Bulletins: hurricane warnings in METAREA IV, XII; storm warnings in METAREA I, X, XI, XVII, XVIII; gale warnings in METAREA II, III, V, VI, VII, XIV, XIX, XX
-- **Service of the day for a video:** ECA map (https://heymariner.com/emission-control-areas)
+- Highest sea in our 14 seas (model): 5.9 m, Mid North Pacific
+- Bulletins: hurricane warnings in METAREA IV; storm warnings in METAREA I, X, XI, XII, XVII, XVIII; gale warnings in METAREA III, V, VI, VII, XIV, XIX, XX
+- **Service of the day for a video:** Navigational warnings (https://heymariner.com/navigational-warnings)
 
 **All services on the site at this moment.** If one is not in section 6 yet, it is new: read its page and make a video about it.
 
@@ -68,16 +68,17 @@ Read at 26 Dec 2026, 22:20 UTC. These figures change all day. Write the time on 
 - [Learning Path](https://heymariner.com/learn): Short lessons in the order you need them, for deck, engine and other ranks.
 - [Study guides](https://heymariner.com/education): Longer guides with examples for the certificate exams and for the job.
 - [Bridge Notes](https://heymariner.com/notes): One small thing to know, new every hour, for the quiet part of the watch. (New every hour.)
-- [Dictionary](https://heymariner.com/dictionary): Maritime words and short forms, explained for people whose first language is not English.
+- [Dictionary](https://heymariner.com/dictionary): Nautical terms A to Z with short meanings, a search, ten subjects and a quiz.
 - [Maritime news](https://heymariner.com/news): New rules, ports, ships and markets, with the weekly digest and the monthly brief. (New articles every day.)
 - [Careers](https://heymariner.com/careers): How to get the next licence, what each rank does, and where seafarers work ashore.
 
 **New on the site**, newest first:
 
+- 2026-12-27: [Nautical terms A to Z](https://heymariner.com/dictionary). About 300 words of the sea with a short meaning in plain English, a search, ten subjects, twelve pairs that are often mixed up, and a quiz.
 - 2026-12-26: [NAVTEX stations and coast radio times](https://heymariner.com/navigational-warnings/coast-radio). The US NAVTEX stations with letter and call sign, the times in UTC of the six Atlantic, Gulf and Caribbean stations with the time to the next broadcast, the message letters A to Z, and the VHF safety broadcasts of the US Coast Guard. More countries follow.
 - 2026-12-26: [About 51,000 lights on the chart](https://heymariner.com/weather). Lights of the world stand on the chart in their own colour. Find one by its name or its international number. The card has the character, the phases, the height, the range, the structure and the sectors, and the chart draws where each colour is seen.
 - 2026-12-26: [Go to a position](https://heymariner.com/weather). Type a latitude and longitude, and the chart goes there and shows the forecast for that place. Touch any other place to read its position.
-- 2026-12-26: [Port facts from the documents of 26 port authorities](https://heymariner.com/world-ports). For 26 ports the page now has pilotage, boarding places, notice times, VHF channels, reports and contacts from the port’s own documents, each with its source and its date.
+- 2026-12-26: [Port facts from the documents of 30 port authorities](https://heymariner.com/world-ports). For 30 ports the page now has pilotage, boarding places, notice times, VHF channels, reports and contacts from the port’s own documents, each with its source and its date.
 - 2026-12-26: [Tide tables for any dates, and a PDF to print](https://heymariner.com/tides). The next 7 days are open to all. With the free account you choose any dates or a whole year. The PDF is set like a page of a tide table book.
 - 2026-12-26: [A user guide for every service](https://heymariner.com/guide). 47 guides explain the site step by step, with pictures of the real screens and answers when something does not work.
 
@@ -232,7 +233,7 @@ Each service has: what it is, the need, steps on the screen, facts, scenes, spok
 - **What it is:** One page for every port.
 - **The need:** Port facts sit in old emails, books and other people's memory.
 - **On the screen:** 1. Write a port, country or UN/LOCODE. 2. Open the port. 3. Read depths, largest ship, tugs, supplies, tides, weather and warnings now. 4. Go to “Pilots, VHF and port contacts”: pilots, traffic service, port, coastguard and locks, in the order of a radio signals book. About 200 ports of the United States also have the official pilotage text, traffic centre and sailing directions of the Coast Pilot.
-- **From the ports' own documents:** For 26 ports, among them Singapore, Colombo, Fujairah, Hong Kong, Rotterdam, Antwerp, Hamburg and Sydney, the page also has what the documents of the port authority say: pilotage, boarding places, notice times, VHF channels, reports and contacts. Each has its source and the date it was read. Other ports do not have this part. Never read out a channel or a boarding position in a video: it can change.
+- **From the ports' own documents:** For 30 ports, among them Singapore, Auckland, Liverpool, Dublin, Colombo, Fujairah, Hong Kong, Rotterdam, Antwerp, Hamburg and Sydney, the page also has what the documents of the port authority say: pilotage, boarding places, notice times, VHF channels, reports and contacts. Each has its source and the date it was read. Other ports do not have this part. Never read out a channel or a boarding position in a video: it can change.
 - **Facts:** 18,593 ports in 239 countries. Weather and warnings are live, port facts are read again every month. Not every port has every fact, and the page says so when something is not known.
 - **Scenes:** A dark world map with thousands of small lights. One is chosen, the camera dives, and the harbour opens with cards for depth, pilot and VHF.
 - **Spoken lines:** "A new port tomorrow. What is the pilot channel?" / "Write the name. The port opens like a book."
@@ -414,7 +415,7 @@ Each service has: what it is, the need, steps on the screen, facts, scenes, spok
 ### 6.20 Bridge Notes, study guides, dictionary and regulations
 - **Bridge Notes** (/notes): one small fact, rule or quiz question every hour.
 - **Study guides** (/education): ECDIS, radar, GMDSS and exams.
-- **Dictionary** (/dictionary): sea terms in plain English.
+- **Dictionary** (/dictionary): about 300 nautical terms A to Z in plain English, with a search, ten subjects, pairs that are often mixed up, and a quiz. One word is one short video.
 - **IMO regulations** (/regulations): SOLAS, MARPOL, STCW and COLREGs explained. Quote a rule number only when it stands on our page.
 - **Careers** (/careers), **green shipping** (/green-shipping), **news** (/news).
 - **Scenes:** A quiet night watch, a cup of coffee, one question on the screen.
