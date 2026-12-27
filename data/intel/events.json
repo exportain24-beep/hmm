@@ -1342,9 +1342,9 @@
    ],
    "conflicts": [],
    "verificationStatus": "CORROBORATED",
-   "priorityScore": 62,
+   "priorityScore": 61,
    "scoreBreakdown": {
-    "recency": 11,
+    "recency": 10,
     "safety": 12,
     "operational": 10,
     "regulatory": 12,
@@ -1354,9 +1354,9 @@
    },
    "status": "candidate",
    "published": false,
-   "last_updated": "2026-12-27T04:20Z",
+   "last_updated": "2026-12-27T07:40Z",
    "versions": [],
-   "notes": "Held: no verifiable free-licence photo this run (Wikimedia Commons unreachable for licence check; Commons category IMO 9184653 exists). Write card in a later run if a free-licence Veerseborg or general cargo ship photo can be verified and it is still timely. 27 Dec 04:20Z: still held, Commons still unreachable for licence check; recency down to 11 (score 62). Drop if not carded by 28 Dec."
+   "notes": "Held: no verifiable free-licence photo this run (Wikimedia Commons unreachable for licence check; Commons category IMO 9184653 exists). Write card in a later run if a free-licence Veerseborg or general cargo ship photo can be verified and it is still timely. 27 Dec 04:20Z: still held, Commons still unreachable for licence check; recency down to 11 (score 62). Drop if not carded by 28 Dec. 27 Dec 07:40Z: still held (no verified photo; slot went to Al Tarf); recency 10, score 61."
   },
   "HM-2026-122701": {
    "eventId": "HM-2026-122701",
@@ -1466,6 +1466,129 @@
    "last_updated": "2026-12-27T04:20Z",
    "versions": [],
    "notes": "Below 55: near-miss with no damage, injuries or official statement; single agency (DHA) underlying both Turkish reports."
+  },
+  "HM-2026-122703": {
+   "eventId": "HM-2026-122703",
+   "slug": "al-tarf-two-indian-crew-missing-off-oman",
+   "type": "incident",
+   "title": "Two Indian Crew Missing After Strike Off Oman",
+   "location": "OFF SHINAS, OMAN",
+   "eventDate": "24 DEC 2026",
+   "sources": [
+    {
+     "title": "Two Indian crew missing, three injured after projectile strikes oil tanker off Oman",
+     "publisher": "Gulf News",
+     "url": "https://gulfnews.com/world/gulf/oman/two-indian-crew-missing-three-injured-after-projectile-strikes-oil-tanker-off-oman-1.500795222",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Two Indian crew missing after tankers struck off Oman coast",
+     "publisher": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Indian seafarers groups raise concerns after sailors go missing following vessel attack off Oman",
+     "publisher": "Arab News",
+     "url": "https://www.arabnews.com/world/indian-seafarers-groups-raise-concerns-after-sailors-go-missing-following-vessel-attack-off-oman-3017842",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "Family in the dark over missing Indian sailor after Oman attack",
+     "publisher": "Siasat",
+     "url": "https://www.siasat.com/family-in-the-dark-over-missing-indian-sailor-after-oman-attack-3608518/",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "Seafarers Missing and Injured as Iranian Attacks Continue Unabated",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/seafarers-missing-and-injured-as-iranian-attacks-continue-unabated",
+     "date": "2026-12-24"
+    }
+   ],
+   "verifiedFacts": [
+    "MT AL TARF, Nicaragua-flagged oil tanker (IMO 1066922), 13 Indian crew, at anchor off Shinas, Gulf of Oman, 24 Dec 2026",
+    "India's Shipping Minister: 8 Indian + 1 Bangladeshi crew evacuated ashore, 3 injured in hospital (Sohar, Shinas), 2 missing; Omani Coast Guard SAR",
+    "Two still missing as of 26 Dec 2026 (Arab News, Siasat)",
+    "UKMTO Warning 267-26 issued ~05:00 UTC 24 Dec on CSO report"
+   ],
+   "unverifiedClaims": [
+    "Attacker not identified",
+    "Iranian claim that tankers hit mines on unauthorised routes (party claim)"
+   ],
+   "conflicts": [
+    "UKMTO update says a tug attached to the tanker took the impact and the tanker and its crew were safe; India reports 2 missing and 3 injured; not publicly reconciled"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 68,
+   "scoreBreakdown": {
+    "recency": 13,
+    "safety": 17,
+    "operational": 11,
+    "regulatory": 3,
+    "human": 10,
+    "industry": 7,
+    "source": 7
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-27T07:40Z",
+   "versions": [],
+   "notes": "Card queued for 09:22 UTC 27 Dec with representative public-domain U.S. Navy photo of a tanker at anchor (Sirius Star 2008e.jpg, AWO2 William S. Stevens). Casualties attributed to India's minister; UKMTO tug account disclosed in description. Watch for UPDATE if missing crew are found or UKMTO/Oman reconcile accounts."
+  },
+  "HM-2026-122704": {
+   "eventId": "HM-2026-122704",
+   "slug": "msc-elsa-3-master-chief-engineer-released",
+   "type": "regulation",
+   "title": "Kerala HC Lets MSC Elsa 3 Master, CE Go Home",
+   "location": "KOCHI, INDIA",
+   "eventDate": "23 DEC 2026",
+   "sources": [
+    {
+     "title": "Kerala High Court Permits Last Two Remaining Foreign Crew Members Of MSC Elsa 3 To Return Home",
+     "publisher": "LiveLaw",
+     "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-foreign-crew-members-msc-elsa-3-return-home-563907",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "India Releases Captain and Chief Engineer of MSC Elsa 3",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/india-releases-captain-and-chief-engineer-of-msc-elsa-3",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Captain And Chief Engineer Of Sunken MSC Elsa 3 Allowed To Leave India After 19 Months",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/msc-elsa-3-captain-chief-engineer-leave-india/",
+     "date": "2026-12-26"
+    }
+   ],
+   "verifiedFacts": [
+    "Kerala High Court (Justice P.V. Kunhikrishnan), order 23 Dec 2026, WP(C) 17115 of 2026: master Ivanov Alexander and chief engineer Oleksii Chornyi may leave India",
+    "Conditions: bond Rs 10 lakh with two sureties or Rs 1 lakh cash deposit before JFCM Court-I Kochi; undertake to cooperate, appear online, return if directed; passports returned",
+    "Both accused in criminal case (Coastal Police, Fort Kochi); other five foreign crew left earlier under June and August 2026 orders",
+    "MSC Elsa 3 (Liberia) capsized and sank off Kerala 25 May 2025"
+   ],
+   "unverifiedClaims": [
+    "Nationalities of the two officers not stated"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 62,
+   "scoreBreakdown": {
+    "recency": 14,
+    "safety": 6,
+    "operational": 6,
+    "regulatory": 11,
+    "human": 8,
+    "industry": 8,
+    "source": 9
+   },
+   "status": "candidate",
+   "published": false,
+   "last_updated": "2026-12-27T07:40Z",
+   "versions": [],
+   "notes": "Held: only one slot this run (went to higher-scoring Al Tarf); no verified free-licence photo of MSC Elsa 3 or suitable generic container ship found (Commons not reachable from shell). Card in a later run if a photo can be verified; drop after 29 Dec."
   }
  }
 }

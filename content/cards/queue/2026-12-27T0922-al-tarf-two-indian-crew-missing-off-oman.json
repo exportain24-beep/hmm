@@ -1,0 +1,40 @@
+{
+  "id": "al-tarf-two-indian-crew-missing-off-oman",
+  "type": "incident",
+  "headline": "Two Indian Crew Missing After Strike Off Oman",
+  "headlineAccent": "Off Oman",
+  "subheadline": "Is your anchor watch ready for a strike?",
+  "location": "OFF SHINAS, OMAN",
+  "dateLabel": "24 DEC 2026",
+  "insight": "India says 2 of the 13 Indian crew of tanker MT Al Tarf are missing and 3 injured after a projectile strike at anchor off Shinas on 24 Dec. Search continues.",
+  "publishAtUtc": "2026-12-27T09:22:00Z",
+  "eventId": "HM-2026-122703",
+  "priorityScore": 68,
+  "pillar": "safety",
+  "audience": ["Master", "Chief Officer", "OOW", "Ship Security Officer", "CSO", "Crewing Manager"],
+  "sources": [
+    {"title": "Two Indian crew missing, three injured after projectile strikes oil tanker off Oman", "publisher": "Gulf News (citing UKMTO Warning 267-26 and India's Shipping Minister)", "url": "https://gulfnews.com/world/gulf/oman/two-indian-crew-missing-three-injured-after-projectile-strikes-oil-tanker-off-oman-1.500795222", "date": "2026-12-24"},
+    {"title": "Two Indian crew missing after tankers struck off Oman coast", "publisher": "Al Jazeera", "url": "https://aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast", "date": "2026-12-24"},
+    {"title": "Indian seafarers groups raise concerns after sailors go missing following vessel attack off Oman", "publisher": "Arab News", "url": "https://www.arabnews.com/world/indian-seafarers-groups-raise-concerns-after-sailors-go-missing-following-vessel-attack-off-oman-3017842", "date": "2026-12-26"},
+    {"title": "Family in the dark over missing Indian sailor after Oman attack", "publisher": "Siasat", "url": "https://www.siasat.com/family-in-the-dark-over-missing-indian-sailor-after-oman-attack-3608518/", "date": "2026-12-26"}
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-27T07:40:00Z",
+    "notes": "CORROBORATED: India's Ports, Shipping and Waterways Minister Sarbananda Sonowal (official statement on X), reported by Gulf News, Al Jazeera, Arab News and others: Nicaragua-flagged tanker MT AL TARF (IMO 1066922), 13 Indian crew, struck by a projectile while anchored off Shinas, Gulf of Oman, on 24 Dec 2026; 8 Indian and 1 Bangladeshi crew evacuated ashore at Shinas; 3 injured treated in Sohar and Shinas; 2 missing; Omani Coast Guard search and rescue. Still missing as of 26 Dec (Arab News, Siasat). CONFLICT disclosed: UKMTO Warning 267-26 first reported the tanker struck, then updated that a tug attached to the tanker took the impact and the tanker and crew were safe; not publicly reconciled with India's casualty figures, so the card says 'projectile strike at anchor' and attributes casualties to India. Attacker not identified: not stated. Event 24 Dec; latest reports 26 Dec."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sirius_Star_2008e.jpg?width=1600",
+    "credit": "AWO2 William S. Stevens, U.S. Navy / Wikimedia Commons",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "Two Indian seafarers are missing and three injured after a projectile strike on 24 December 2026 involving the Nicaragua-flagged tanker MT Al Tarf at anchor off Shinas, Oman, India's Shipping Minister Sarbananda Sonowal said. All 13 crew were Indian; eight Indian and one Bangladeshi crew member were evacuated ashore, the injured are in hospital in Sohar and Shinas, and the Omani Coast Guard is searching for the missing. UKMTO (Warning 267-26) later said a tug attached to the tanker took the impact; that account has not been reconciled with the casualty figures, and no one has claimed the attack.",
+    "keywords": ["MT Al Tarf", "Gulf of Oman", "seafarers missing", "UKMTO", "maritime security", "Shinas"],
+    "hashtags": ["#Seafarers", "#MaritimeSecurity", "#GulfOfOman", "#UKMTO", "#Tanker"],
+    "question": "At anchor in a threat area, what does your ship change: muster points, lookouts, or how fast you can heave up?",
+    "altText": "Representative public-domain U.S. Navy photo of a large oil tanker at anchor, with HeyMariner incident card text: two Indian crew missing and three injured after a projectile strike on tanker MT Al Tarf off Shinas, Oman, on 24 December 2026."
+  }
+}
