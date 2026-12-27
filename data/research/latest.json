@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:18:57.045Z",
+  "updatedAt": "2026-12-27T07:24:55.168Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -24,7 +24,7 @@
       "publishedAt": "2026-12-26T16:52:00.000Z",
       "score": 60,
       "scores": {
-        "recency": 0.72,
+        "recency": 0.71,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -96,7 +96,7 @@
       "publishedAt": "2026-12-24T21:51:50.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.27,
+        "recency": 0.26,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -576,7 +576,7 @@
       "publishedAt": "2026-12-26T18:01:20.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.74,
+        "recency": 0.73,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -792,7 +792,7 @@
       "publishedAt": "2026-12-26T22:00:49.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.81,
+        "recency": 0.8,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
