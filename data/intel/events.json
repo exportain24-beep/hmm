@@ -1902,6 +1902,133 @@
     }
    ],
    "notes": "Investigation finding 17 days after publication: dated 10 Dec on the card, not presented as new. Representative public-domain USCG/DVIDS photo (FV Reluctant aground, Alaska 2020). Desk scan 27 Dec 19:20Z otherwise: Iran 'four tankers hit mines' item in research feed is a re-run of a 14 Dec claim (no new card); Ken G / Desh Mahima rescue (22 Dec) and Basra drone strikes (23 Dec) too old and Gulf already heavily covered today; MSC Baltic III winter pause (CCG via Marine Insight, 23 Dec) scored ~40, below 55."
+  },
+  "HM-2026-122711": {
+   "eventId": "HM-2026-122711",
+   "slug": "coalition-targets-four-tankers-ras-isa",
+   "type": "security",
+   "title": "Coalition Targets Four More Tankers at Ras Isa",
+   "location": "RAS ISA, YEMEN",
+   "eventDate": "26 DEC 2026",
+   "sources": [
+    {
+     "title": "Saudi-led coalition says takes actions against 4 ships over alleged smuggling to Houthis",
+     "publisher": "Xinhua (citing coalition spokesperson Turki Al-Maliki)",
+     "url": "https://english.news.cn/20261226/5e14f6b45e124ebb920238e8b9a7d40d/c.html",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
+     "publisher": "gCaptain (citing JMIC advisory)",
+     "url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/",
+     "date": "2026-12-27"
+    },
+    {
+     "title": "Saudi Forces Hit Four More Tankers at Ras Isa",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/saudi-forces-hit-four-more-tankers-at-ras-isa",
+     "date": "2026-12-27"
+    },
+    {
+     "title": "Coalition targets vital Houthi resources at Ras Isa Port, takes action against three vessels",
+     "publisher": "Saudi Gazette",
+     "url": "https://saudigazette.com.sa/article/667092/saudi-arabia/coalition-targets-vital-houthi-resources-at-ras-isa-port-takes-action-against-three-vessels",
+     "date": "2026-12-19"
+    }
+   ],
+   "verifiedFacts": [
+    "Coalition spokesperson Turki Al-Maliki (X, 26 Dec 2026): action taken against four vessels accused of smuggling supplies to Houthis via Ras Isa, violating UNVIM and entering Yemeni waters without authorisation",
+    "JMIC advisory 27 Dec: the four vessels reportedly struck; southern Red Sea/BAM threat level 'substantial'",
+    "Earlier 19 Dec operation targeted three vessels at Ras Isa; seven in total"
+   ],
+   "unverifiedClaims": [
+    "Vessel names Atlantis MZ, Albarraq Z, Voyager Haven (MarEx/Windward only)",
+    "Houthi claim: two seafarers killed, others injured",
+    "Nature of action and damage not specified by coalition"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 71,
+   "scoreBreakdown": {
+    "recency": 18,
+    "safety": 15,
+    "operational": 12,
+    "regulatory": 6,
+    "human": 5,
+    "industry": 7,
+    "source": 8
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-27T22:00Z",
+   "versions": [
+    {
+     "card": "coalition-targets-four-tankers-ras-isa",
+     "publishAtUtc": "2026-12-27T22:22:00Z",
+     "at": "2026-12-27T22:00Z"
+    }
+   ],
+   "notes": "Card for 22:22 slot. UPDATE only if casualties confirmed, ships named by authority, or strikes extend to other ports/shipping lanes."
+  },
+  "HM-2026-122712": {
+   "eventId": "HM-2026-122712",
+   "slug": "med-emre-diesel-cargo-removed-cartagena",
+   "type": "environment",
+   "title": "All Diesel Cargo Pumped From Capsized Med Emre",
+   "location": "CARTAGENA, SPAIN",
+   "eventDate": "24 DEC 2026 (cargo removal); 25 NOV 2026 (capsize)",
+   "sources": [
+    {
+     "title": "Removal of Diesel Cargo From Capsized Tanker Med Emre Completed",
+     "publisher": "The Maritime Executive (citing Spain's Ministry of Transport)",
+     "url": "https://maritime-executive.com/article/removal-of-diesel-cargo-from-capsized-tanker-med-emre-completed",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Environmental Disaster Averted as 7,000 Tonnes of Diesel Removed from Capsized Tanker in Cartagena",
+     "publisher": "The Leader",
+     "url": "https://theleader.info/2026/12/24/environmental-disaster-averted-as-7000-tonnes-of-diesel-removed-from-capsized-tanker-in-cartagena/",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Spain Removes All 7,000 Tonnes Of Diesel From Capsized Tanker Med Emre",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/med-emre-diesel-removed-cartagena/",
+     "date": "2026-12-26"
+    }
+   ],
+   "verifiedFacts": [
+    "Malta-flagged, Turkish-owned tanker Med Emre (8,300 dwt) capsized ~25 nm off Ibiza night of 25 Nov 2026, Algeciras-Barcelona; 17 crew, one died",
+    "Towed to Cartagena, moored 4 Dec; pumping from 17 Dec; ~7,000 t diesel cargo from 16 tanks removed by 24 Dec, transferred to Lilium Theresa",
+    "~190 t remain (50 t fuel oil, 140 t diesel + lube oils); divers 10-12 days; uprighting final phase"
+   ],
+   "unverifiedClaims": [
+    "Cause of flooding not disclosed",
+    "Exact length (115 vs ~120 m)"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 59,
+   "scoreBreakdown": {
+    "recency": 12,
+    "safety": 12,
+    "operational": 10,
+    "regulatory": 5,
+    "human": 6,
+    "industry": 6,
+    "source": 8
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-27T22:00Z",
+   "versions": [
+    {
+     "card": "med-emre-diesel-cargo-removed-cartagena",
+     "publishAtUtc": "2026-12-28T00:22:00Z",
+     "at": "2026-12-27T22:00Z"
+    }
+   ],
+   "notes": "Card for 00:22 (28 Dec) slot; environment mix balance. UPDATE on uprighting, pollution or investigation findings."
   }
  }
 }

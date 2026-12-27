@@ -1,0 +1,80 @@
+{
+  "id": "coalition-targets-four-tankers-ras-isa",
+  "type": "security",
+  "headline": "Coalition Targets Four More Tankers at Ras Isa",
+  "headlineAccent": "Tankers at Ras Isa",
+  "subheadline": "Unauthorised calls at Yemen ports now draw strikes",
+  "location": "RAS ISA, YEMEN",
+  "dateLabel": "26 DEC 2026",
+  "insight": "Saudi-led coalition says 4 ships breached UN inspection rules to supply the Houthis; JMIC says they were reportedly struck. 7 ships targeted at Ras Isa since 19 Dec.",
+  "publishAtUtc": "2026-12-27T22:22:00Z",
+  "eventId": "HM-2026-122711",
+  "priorityScore": 71,
+  "pillar": "safety",
+  "audience": [
+    "Master",
+    "Ship Operator",
+    "CSO",
+    "Charterer",
+    "Tanker Operator",
+    "Marine Insurer"
+  ],
+  "sources": [
+    {
+      "title": "Saudi-led coalition says takes actions against 4 ships over alleged smuggling to Houthis",
+      "publisher": "Xinhua (citing coalition spokesperson Turki Al-Maliki)",
+      "url": "https://english.news.cn/20261226/5e14f6b45e124ebb920238e8b9a7d40d/c.html",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
+      "publisher": "gCaptain (citing JMIC advisory)",
+      "url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "Saudi Forces Hit Four More Tankers at Ras Isa",
+      "publisher": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/saudi-forces-hit-four-more-tankers-at-ras-isa",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "Coalition targets vital Houthi resources at Ras Isa Port, takes action against three vessels",
+      "publisher": "Saudi Gazette",
+      "url": "https://saudigazette.com.sa/article/667092/saudi-arabia/coalition-targets-vital-houthi-resources-at-ras-isa-port-takes-action-against-three-vessels",
+      "date": "2026-12-19"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-27T22:00:00Z",
+    "notes": "CORROBORATED: coalition spokesperson Maj. Gen. Turki Al-Maliki (statement on X, Saturday 26 Dec 2026, via Xinhua and gCaptain) said the coalition took action against four vessels it accuses of smuggling supplies to the Houthis through Ras Isa, of violating the UN Verification and Inspection Mechanism (UNVIM) and entering Yemeni waters without authorisation, and warned action will continue against vessels circumventing the mechanism. JMIC advisory (Sunday 27 Dec, via gCaptain) says the four vessels were reportedly struck and keeps the southern Red Sea/Bab el-Mandeb threat level at 'substantial'. MarEx reports four product tankers struck and damaged, citing Windward satellite imagery of 26 Dec. Earlier operation on 19 Dec targeted three vessels (Saudi Gazette, gCaptain): seven in total. NOT stated as fact: vessel names (MarEx/Windward only: Atlantis MZ, Albarraq Z, Voyager Haven), nature of the action and damage (coalition did not specify), Houthi claim of two seafarers killed and others injured (party claim, unconfirmed). Photo is a representative U.S. Navy image of a chemical tanker off Somalia in 2007, not one of the ships at Ras Isa."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/0712/68392/2000w_q95.jpg",
+    "credit": "Cmdr. Michael Junge, U.S. Navy / DVIDS",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "The Saudi-led coalition in Yemen said on 26 December 2026 that it took action against four vessels it accuses of smuggling supplies to the Houthis through the Red Sea fuel port of Ras Isa, saying they violated the UN Verification and Inspection Mechanism and entered Yemeni waters without authorisation. The Joint Maritime Information Center said on 27 December that the four vessels were reportedly struck and kept its threat level for the southern Red Sea and Bab el-Mandeb at substantial, warning that further attacks on Saudi-linked interests are a strong possibility. It follows a 19 December operation against three vessels at the same port, bringing the total to seven; the coalition has not named the ships or described the damage, and Houthi claims of seafarer casualties remain unconfirmed.",
+    "keywords": [
+      "Ras Isa",
+      "Red Sea",
+      "UNVIM",
+      "Houthis",
+      "JMIC",
+      "tanker security"
+    ],
+    "hashtags": [
+      "#RedSea",
+      "#MaritimeSecurity",
+      "#Tankers",
+      "#Yemen",
+      "#Shipping"
+    ],
+    "question": "Should crews be told before their ship heads for a port under strike warnings?",
+    "altText": "Representative U.S. Navy photo of a chemical tanker at sea with a navy boarding boat alongside, with HeyMariner card text: Saudi-led coalition targets four more tankers at Yemen's Ras Isa port."
+  }
+}

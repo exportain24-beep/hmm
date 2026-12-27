@@ -1,0 +1,74 @@
+{
+  "id": "med-emre-diesel-cargo-removed-cartagena",
+  "type": "environment",
+  "headline": "All Diesel Cargo Pumped From Capsized Med Emre",
+  "headlineAccent": "Capsized Med Emre",
+  "subheadline": "190 tonnes of fuel still aboard before uprighting",
+  "location": "CARTAGENA, SPAIN",
+  "dateLabel": "24 DEC 2026",
+  "insight": "Salvors removed about 7,000 t of diesel from the upside-down tanker's 16 cargo tanks. Some 190 t of bunkers and oils remain; divers go next, then the ship is righted.",
+  "publishAtUtc": "2026-12-28T00:22:00Z",
+  "eventId": "HM-2026-122712",
+  "priorityScore": 59,
+  "pillar": "environment",
+  "audience": [
+    "Salvage Masters",
+    "Tanker Operator",
+    "DPA",
+    "Marine Superintendent",
+    "Port Authorities",
+    "P&I"
+  ],
+  "sources": [
+    {
+      "title": "Removal of Diesel Cargo From Capsized Tanker Med Emre Completed",
+      "publisher": "The Maritime Executive (citing Spain's Ministry of Transport)",
+      "url": "https://maritime-executive.com/article/removal-of-diesel-cargo-from-capsized-tanker-med-emre-completed",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Environmental Disaster Averted as 7,000 Tonnes of Diesel Removed from Capsized Tanker in Cartagena",
+      "publisher": "The Leader",
+      "url": "https://theleader.info/2026/12/24/environmental-disaster-averted-as-7000-tonnes-of-diesel-removed-from-capsized-tanker-in-cartagena/",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Spain Removes All 7,000 Tonnes Of Diesel From Capsized Tanker Med Emre",
+      "publisher": "Marine Insight",
+      "url": "https://www.marineinsight.com/med-emre-diesel-removed-cartagena/",
+      "date": "2026-12-26"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-27T22:00:00Z",
+    "notes": "CORROBORATED (MarEx citing Spain's Ministry of Transport; The Leader citing the Directorate-General of the Merchant Marine and Cartagena Port Authority; Marine Insight): Malta-flagged, Turkish-owned tanker Med Emre (8,300 dwt) began taking water about 25 nm off Ibiza on the night of 25 Nov 2026 on passage Algeciras-Barcelona and capsized with 17 crew; one seafarer died. Towed upside down to Cartagena (Escombreras), moored 4 Dec. Pumping authorised from 17 Dec; cargo removal of about 7,000 t of diesel from 16 cargo tanks completed morning of 24 Dec, transferred to tanker Lilium Theresa inside a containment barrier. About 190 t remain (about 50 t fuel oil, 140 t diesel plus lube oils) in engine room and fuel tanks; divers expected to need 10-12 days; uprighting is the final phase, no date. Authorities say risk is not zero until the ship is upright; only minor leaks reported. Length differs by source (115 m MarEx, ~120 m The Leader): not used. Completion 24 Dec shown as the date; not presented as today's news. Photo is a representative U.S. Coast Guard image of a different capsized vessel (dredge W.B. Wood, Mississippi River, 2023) inside a containment boom."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7590371/2000w_q95.jpg",
+    "credit": "U.S. Coast Guard Sector New Orleans / DVIDS",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "Spanish authorities confirmed on 24 December 2026 that salvors had removed about 7,000 tonnes of diesel cargo from the 16 cargo tanks of the capsized Malta-flagged tanker Med Emre, moored upside down at Cartagena, transferring it to the tanker Lilium Theresa inside a containment barrier. The vessel capsized about 25 nm off Ibiza on 25 November on passage from Algeciras to Barcelona; one of its 17 crew died. About 190 tonnes of fuel oil, diesel and lubricating oils remain in the engine room and fuel tanks, which divers are expected to need 10 to 12 days to remove before the final and most difficult phase, righting the ship.",
+    "keywords": [
+      "Med Emre",
+      "capsized tanker",
+      "salvage",
+      "Cartagena",
+      "oil pollution",
+      "diesel removal"
+    ],
+    "hashtags": [
+      "#Salvage",
+      "#OilSpillPrevention",
+      "#Tankers",
+      "#MaritimeSafety",
+      "#Spain"
+    ],
+    "question": "What is the hardest part of making a capsized tanker safe?",
+    "altText": "Representative U.S. Coast Guard photo of a capsized vessel surrounded by an orange containment boom on a river, with HeyMariner card text: all diesel cargo pumped from the capsized tanker Med Emre at Cartagena."
+  }
+}
