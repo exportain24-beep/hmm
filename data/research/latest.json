@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-27T06:25:05.253Z",
+  "updatedAt": "2026-12-27T07:18:57.045Z",
   "feedStatus": {
-    "safety4sea": "failed: HTTP 415",
+    "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
-    "splash247": "failed: HTTP 415",
+    "splash247": "ok (10)",
     "marex": "ok (25)",
     "marineinsight": "ok (15)",
     "hellenic": "ok (20)",
@@ -24,7 +24,7 @@
       "publishedAt": "2026-12-26T16:52:00.000Z",
       "score": 60,
       "scores": {
-        "recency": 0.73,
+        "recency": 0.72,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -48,7 +48,7 @@
       "publishedAt": "2026-12-26T08:19:24.000Z",
       "score": 60,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -72,7 +72,7 @@
       "publishedAt": "2026-12-26T22:27:35.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.83,
+        "recency": 0.81,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -144,7 +144,7 @@
       "publishedAt": "2026-12-26T17:01:00.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.73,
+        "recency": 0.72,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -168,7 +168,7 @@
       "publishedAt": "2026-12-26T16:19:00.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.72,
+        "recency": 0.71,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -192,7 +192,7 @@
       "publishedAt": "2026-12-26T15:21:00.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.71,
+        "recency": 0.69,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -216,36 +216,12 @@
       "publishedAt": "2026-12-26T08:17:54.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0.5,
         "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "2795e12444f921a0bd84c4a7163264c0a0c42c66",
-      "storyKey": "c9c212de69353438a9ff1ed4eb09d99749edf2a4",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Fairbanks Morse Defense's Truflo Marine Signs MOU With Babcock",
-      "url": "https://maritime-executive.com/article/fairbanks-morse-defenses-truflo-marine-signs-mou-with-babcock",
-      "summary": "The agreement marks the first phase of a broader strategic relationship, exploring opportunities across FMD’s wider naval technology portfolio and str...",
-      "publishedAt": "2026-12-26T03:18:00.000Z",
-      "score": 42,
-      "scores": {
-        "recency": 0.53,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -264,7 +240,7 @@
       "publishedAt": "2026-12-26T08:20:07.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -272,6 +248,54 @@
         "shareability": 0,
         "visualPotential": 0.5,
         "regulatoryImportance": 0.5,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "8407a1538b4f0a23c755744cb3416e52cb15523e",
+      "storyKey": "d6677de525e4006a6c964bfe7b0a611b742a158a",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
+      "url": "https://splash247.com/finder-hands-slb-onesubsea-full-timor-leste-contract/",
+      "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on December 3, when Finder gave the go-ahead for engineering and orders for long-lead equipment. SLB OneSubsea will",
+      "publishedAt": "2026-12-24T15:25:33.000Z",
+      "score": 41,
+      "scores": {
+        "recency": 0.23,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0.5,
+        "shareability": 0,
+        "visualPotential": 0.5,
+        "regulatoryImportance": 0.5,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "2795e12444f921a0bd84c4a7163264c0a0c42c66",
+      "storyKey": "c9c212de69353438a9ff1ed4eb09d99749edf2a4",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Fairbanks Morse Defense's Truflo Marine Signs MOU With Babcock",
+      "url": "https://maritime-executive.com/article/fairbanks-morse-defenses-truflo-marine-signs-mou-with-babcock",
+      "summary": "The agreement marks the first phase of a broader strategic relationship, exploring opportunities across FMD’s wider naval technology portfolio and str...",
+      "publishedAt": "2026-12-26T03:18:00.000Z",
+      "score": 41,
+      "scores": {
+        "recency": 0.52,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
     },
@@ -324,30 +348,6 @@
       }
     },
     {
-      "fingerprint": "f0820a2a6aab713a84710e1a7f7705b0d1f42c89",
-      "storyKey": "7b276490bc5979ef06cfd7429d07ae7feabad41f",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
-      "url": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/",
-      "summary": "By Manuela Tobias Dec 26, 2026 (Bloomberg) -The Dominican Republic said it seized a shipment of diesel fuel heading to Cuba Saturday as the US ramps up pressure on Havana. Read...",
-      "publishedAt": "2026-12-27T01:25:47.000Z",
-      "score": 37,
-      "scores": {
-        "recency": 0.89,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "dcc0fe0f1d5e6d8fb42efafb6b80adb46ef8089a",
       "storyKey": "dbaecc168e6416ff32d34f4ee2b730cf42831f78",
       "sourceId": "marex",
@@ -360,7 +360,7 @@
       "publishedAt": "2026-12-25T04:43:19.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.32,
+        "recency": 0.31,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -384,9 +384,33 @@
       "publishedAt": "2026-12-26T08:16:38.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "f0820a2a6aab713a84710e1a7f7705b0d1f42c89",
+      "storyKey": "7b276490bc5979ef06cfd7429d07ae7feabad41f",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
+      "url": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/",
+      "summary": "By Manuela Tobias Dec 26, 2026 (Bloomberg) -The Dominican Republic said it seized a shipment of diesel fuel heading to Cuba Saturday as the US ramps up pressure on Havana. Read...",
+      "publishedAt": "2026-12-27T01:25:47.000Z",
+      "score": 36,
+      "scores": {
+        "recency": 0.87,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -432,7 +456,7 @@
       "publishedAt": "2026-12-24T19:44:06.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.26,
+        "recency": 0.25,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -456,7 +480,7 @@
       "publishedAt": "2026-12-26T08:18:37.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -504,7 +528,7 @@
       "publishedAt": "2026-12-26T21:44:30.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.8,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -552,7 +576,7 @@
       "publishedAt": "2026-12-26T18:01:20.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.75,
+        "recency": 0.74,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -576,7 +600,7 @@
       "publishedAt": "2026-12-25T03:50:00.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.31,
+        "recency": 0.3,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -584,30 +608,6 @@
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0.5,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "b5f89e8bb72877a016d55e9c47f68a8844ea75ec",
-      "storyKey": "e4e585e418fd40367eab2fff6b099f096fd6cd2f",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Virginia Maritime Association Awarded $100,000 GO Virginia Grant",
-      "url": "https://maritime-executive.com/article/virginia-maritime-association-awarded-100-000-go-virginia-grant",
-      "summary": "The Virginia Maritime Association (VMA) has received a $100,000 Growth and Opportunity (GO) Virginia grant to expand the VMA Maritime Talent Pipeline...",
-      "publishedAt": "2026-12-25T03:49:00.000Z",
-      "score": 32,
-      "scores": {
-        "recency": 0.31,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
     },
@@ -624,7 +624,7 @@
       "publishedAt": "2026-12-25T03:47:00.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.31,
+        "recency": 0.3,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -648,12 +648,36 @@
       "publishedAt": "2026-12-26T08:19:00.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "b5f89e8bb72877a016d55e9c47f68a8844ea75ec",
+      "storyKey": "e4e585e418fd40367eab2fff6b099f096fd6cd2f",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Virginia Maritime Association Awarded $100,000 GO Virginia Grant",
+      "url": "https://maritime-executive.com/article/virginia-maritime-association-awarded-100-000-go-virginia-grant",
+      "summary": "The Virginia Maritime Association (VMA) has received a $100,000 Growth and Opportunity (GO) Virginia grant to expand the VMA Maritime Talent Pipeline...",
+      "publishedAt": "2026-12-25T03:49:00.000Z",
+      "score": 31,
+      "scores": {
+        "recency": 0.3,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -672,7 +696,7 @@
       "publishedAt": "2026-12-26T08:19:50.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -696,7 +720,7 @@
       "publishedAt": "2026-12-26T08:15:54.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -720,7 +744,7 @@
       "publishedAt": "2026-12-26T08:15:22.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -768,9 +792,33 @@
       "publishedAt": "2026-12-26T22:00:49.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.81,
         "reliability": 0.85,
         "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "b315785049888a7159467c86e3a308a688f6cc3d",
+      "storyKey": "bade45717e9c75b4f2d51ad0796e0210f7420ae7",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Shearwater finds buyer for two idle seismic vessels",
+      "url": "https://splash247.com/shearwater-finds-buyer-for-two-idle-seismic-vessels/",
+      "summary": "Norwegian seismic player Shearwater GeoServices has struck a deal to sell two cold-stacked vessels for conversion out of the seismic market. The Bergen-based company said the pair would undergo extensive modifications before taking up work in another sector. It did not name the ships, the buyer or their next assignment. The sale, for an undisclosed",
+      "publishedAt": "2026-12-24T15:30:36.000Z",
+      "score": 30,
+      "scores": {
+        "recency": 0.23,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -792,7 +840,7 @@
       "publishedAt": "2026-12-26T03:20:00.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -816,7 +864,7 @@
       "publishedAt": "2026-12-26T03:19:00.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -840,7 +888,7 @@
       "publishedAt": "2026-12-24T18:25:44.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.25,
+        "recency": 0.24,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -864,7 +912,7 @@
       "publishedAt": "2026-12-24T18:00:00.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.25,
+        "recency": 0.24,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -888,7 +936,7 @@
       "publishedAt": "2026-12-26T08:16:17.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -910,9 +958,9 @@
       "url": "https://maritime-executive.com/article/happy-holidays-from-the-maritime-executive-3",
       "summary": "Season's greetings from The Maritime Executive! Thank you for visiting our website, subscribing to our newsletter and reading our magazine. Whether yo...",
       "publishedAt": "2026-12-25T13:12:29.000Z",
-      "score": 28,
+      "score": 27,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -936,7 +984,7 @@
       "publishedAt": "2026-12-25T03:53:00.000Z",
       "score": 26,
       "scores": {
-        "recency": 0.31,
+        "recency": 0.3,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -944,6 +992,54 @@
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "b8769bc8301d656966ef9dfe14252c7311f0cead",
+      "storyKey": "1f71d9b8eab1362cd2c07783098b65f5d115b476",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
+      "url": "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/",
+      "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora field in the Campos basin, some 110 km off Rio de Janeiro, with first",
+      "publishedAt": "2026-12-24T15:44:18.000Z",
+      "score": 25,
+      "scores": {
+        "recency": 0.23,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "5722429440d04b8c3d1b92c68516ab69504735f2",
+      "storyKey": "c3c516c4bda60148ff50d4fb340081f333ad1ace",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
+      "url": "https://splash247.com/saipem-and-subsea-7-backers-extend-merger-pact-into-2027/",
+      "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s Siem Industries signed the amendment to extend the memorandum of understanding, originally signed",
+      "publishedAt": "2026-12-24T15:34:37.000Z",
+      "score": 25,
+      "scores": {
+        "recency": 0.23,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0.5,
         "corroboratingOutlets": 1
       }
     },
@@ -960,7 +1056,7 @@
       "publishedAt": "2026-12-24T18:09:00.000Z",
       "score": 25,
       "scores": {
-        "recency": 0.25,
+        "recency": 0.24,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1032,7 +1128,7 @@
       "publishedAt": "2026-12-25T03:51:00.000Z",
       "score": 21,
       "scores": {
-        "recency": 0.31,
+        "recency": 0.3,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1056,7 +1152,7 @@
       "publishedAt": "2026-12-25T03:48:00.000Z",
       "score": 21,
       "scores": {
-        "recency": 0.31,
+        "recency": 0.3,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1080,7 +1176,7 @@
       "publishedAt": "2026-12-24T18:16:00.000Z",
       "score": 20,
       "scores": {
-        "recency": 0.25,
+        "recency": 0.24,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1104,7 +1200,31 @@
       "publishedAt": "2026-12-24T18:12:00.000Z",
       "score": 20,
       "scores": {
-        "recency": 0.25,
+        "recency": 0.24,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "eee75f9095ee3dbbf20569227beedd6e4537ee7f",
+      "storyKey": "64ce0d936259f7521d17e15b28042b2e0a64026e",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Eldorado Drilling strikes deal for SFL semisub",
+      "url": "https://splash247.com/eldorado-drilling-strikes-deal-for-sfl-semisub/",
+      "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price. The deal is subject to customary closing conditions, with SFL expecting to wrap up the sale by the end",
+      "publishedAt": "2026-12-24T15:40:11.000Z",
+      "score": 19,
+      "scores": {
+        "recency": 0.23,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
