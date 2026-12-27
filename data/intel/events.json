@@ -1342,9 +1342,9 @@
    ],
    "conflicts": [],
    "verificationStatus": "CORROBORATED",
-   "priorityScore": 64,
+   "priorityScore": 62,
    "scoreBreakdown": {
-    "recency": 13,
+    "recency": 11,
     "safety": 12,
     "operational": 10,
     "regulatory": 12,
@@ -1354,9 +1354,118 @@
    },
    "status": "candidate",
    "published": false,
-   "last_updated": "2026-12-26T22:05Z",
+   "last_updated": "2026-12-27T04:20Z",
    "versions": [],
-   "notes": "Held: no verifiable free-licence photo this run (Wikimedia Commons unreachable for licence check; Commons category IMO 9184653 exists). Write card in a later run if a free-licence Veerseborg or general cargo ship photo can be verified and it is still timely."
+   "notes": "Held: no verifiable free-licence photo this run (Wikimedia Commons unreachable for licence check; Commons category IMO 9184653 exists). Write card in a later run if a free-licence Veerseborg or general cargo ship photo can be verified and it is still timely. 27 Dec 04:20Z: still held, Commons still unreachable for licence check; recency down to 11 (score 62). Drop if not carded by 28 Dec."
+  },
+  "HM-2026-122701": {
+   "eventId": "HM-2026-122701",
+   "slug": "tanker-struck-projectile-off-jubail",
+   "type": "security",
+   "title": "Tanker Hit by Projectile Off Jubail",
+   "location": "OFF JUBAIL, SAUDI ARABIA",
+   "eventDate": "25 DEC 2026",
+   "sources": [
+    {
+     "title": "Tanker struck by unknown projectile off Saudi Arabia, UKMTO says",
+     "publisher": "Middle East Eye (UKMTO Warning 270/26)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "Tanker hit by unknown projectile off Saudi Arabia's Al Jubail, crew safe: UKMTO",
+     "publisher": "The Hans India",
+     "url": "https://www.thehansindia.com/news/international/tanker-hit-by-unknown-projectile-off-saudi-arabias-al-jubail-crew-safe-ukmto-1155932",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "Tanker struck off Saudi Arabia's Jubail as commercial ship attacks near Strait of Hormuz hit 200",
+     "publisher": "The Bay Area Brief",
+     "url": "https://thebayareabrief.com/articles/tanker-struck-off-saudi-arabia-jubail-ukmto-hormuz-commercial-ship-attacks-200-dec-2026",
+     "date": "2026-12-26"
+    }
+   ],
+   "verifiedFacts": [
+    "UKMTO Warning 270/26 (ATTACK) issued 25 Dec 2026",
+    "Tanker struck by unknown projectile ~66 nm NE of Jubail, Saudi Arabia",
+    "Fire on board, extinguished; all crew safe; no environmental impact reported",
+    "Report received by UKMTO from a third party"
+   ],
+   "unverifiedClaims": [
+    "Vessel name, flag and attacker not published",
+    "AFP tally of at least 200 attacks on merchant ships since 28 Feb 2026 (single secondary citation)",
+    "IRGC claim of two tankers hitting mines near Ghanam Island (party claim, unverified)"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 71,
+   "scoreBreakdown": {
+    "recency": 17,
+    "safety": 17,
+    "operational": 12,
+    "regulatory": 3,
+    "human": 5,
+    "industry": 8,
+    "source": 9
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-27T04:20Z",
+   "versions": [],
+   "notes": "Card queued for 06:22 UTC slot with representative public-domain U.S. Navy Gulf tanker photo. Related: MT AL TARF hit off Shinas 24 Dec (3 injured, 2 missing) - not yet verified to desk standard; candidate for a separate card."
+  },
+  "HM-2026-122702": {
+   "eventId": "HM-2026-122702",
+   "slug": "viking-queen-rudder-jam-yalova",
+   "type": "incident",
+   "title": "Car Carrier Drifts to Shore After Rudder Jam",
+   "location": "YALOVA, TÜRKIYE",
+   "eventDate": "24 DEC 2026",
+   "sources": [
+    {
+     "title": "Yalova'da dümeni kilitlenen dev gemi kıyıya metreler kala durdu",
+     "publisher": "Habertürk (DHA)",
+     "url": "https://www.haberturk.com/gundem/yalova-da-dumeni-kilitlenen-dev-gemi-kiyiya-metreler-kala-durdu-3937595",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Yalova'da 199 metrelik gemi kıyıya sürüklendi",
+     "publisher": "Milliyet (DHA)",
+     "url": "https://www.milliyet.com.tr/gundem/yalovada-199-metrelik-gemi-kiyiya-suruklendi-metreler-kala-durabildi-7729818",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "199-Metre Car Carrier Stops Just Metres From Türkiye's Coast After Reported Rudder Jam",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/",
+     "date": "2026-12-26"
+    }
+   ],
+   "verifiedFacts": [
+    "Viking Queen, Marshall Islands-flagged car carrier, 199 m x 32 m",
+    "~15:30 local 24 Dec 2026 off Koru, Çınarcık, Yalova, on passage Haydarpaşa to Derince",
+    "Steering reportedly jammed; drifted toward shore, stopped metres short; crew fixed fault and continued"
+   ],
+   "unverifiedClaims": [
+    "No injuries, damage or authority statement reported"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 50,
+   "scoreBreakdown": {
+    "recency": 12,
+    "safety": 12,
+    "operational": 10,
+    "regulatory": 3,
+    "human": 2,
+    "industry": 5,
+    "source": 6
+   },
+   "status": "rejected",
+   "published": false,
+   "last_updated": "2026-12-27T04:20Z",
+   "versions": [],
+   "notes": "Below 55: near-miss with no damage, injuries or official statement; single agency (DHA) underlying both Turkish reports."
   }
  }
 }

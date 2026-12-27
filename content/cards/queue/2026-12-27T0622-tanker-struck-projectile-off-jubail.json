@@ -1,0 +1,39 @@
+{
+  "id": "tanker-struck-projectile-off-jubail",
+  "type": "security",
+  "headline": "Tanker Hit by Projectile Off Jubail",
+  "headlineAccent": "Off Jubail",
+  "subheadline": "What should crews in the Gulf know?",
+  "location": "OFF JUBAIL, SAUDI ARABIA",
+  "dateLabel": "25 DEC 2026",
+  "insight": "UKMTO: a tanker was struck by an unknown projectile 66 nm NE of Jubail on 25 Dec. A fire broke out and was put out; all crew safe, no pollution reported.",
+  "publishAtUtc": "2026-12-27T06:22:00Z",
+  "eventId": "HM-2026-122701",
+  "priorityScore": 71,
+  "pillar": "safety",
+  "audience": ["Master", "Chief Officer", "OOW", "Ship Security Officer", "CSO", "Ship Manager"],
+  "sources": [
+    {"title": "Tanker struck by unknown projectile off Saudi Arabia, UKMTO says (UKMTO Warning 270/26)", "publisher": "Middle East Eye (citing UKMTO)", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says", "date": "2026-12-25"},
+    {"title": "Tanker hit by unknown projectile off Saudi Arabia's Al Jubail, crew safe: UKMTO", "publisher": "The Hans India", "url": "https://www.thehansindia.com/news/international/tanker-hit-by-unknown-projectile-off-saudi-arabias-al-jubail-crew-safe-ukmto-1155932", "date": "2026-12-26"},
+    {"title": "Tanker struck off Saudi Arabia's Jubail as commercial ship attacks near Strait of Hormuz hit 200", "publisher": "The Bay Area Brief", "url": "https://thebayareabrief.com/articles/tanker-struck-off-saudi-arabia-jubail-ukmto-hormuz-commercial-ship-attacks-200-dec-2026", "date": "2026-12-26"}
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-27T04:20:00Z",
+    "notes": "CORROBORATED: UKMTO Warning 270/26 (ATTACK), 25 Dec 2026 (Tier 1 authority), reported by three independent outlets. Tanker struck by an unknown projectile about 66 nm NE of Jubail; fire on board extinguished; all crew safe; no environmental impact reported; report received from a third party. Vessel name, flag and attacker not published: not stated. Not confused with the October 2026 Safeen Principal attack 68 nm NE of Jubail (different event). Event date 25 Dec; reported 25-26 Dec."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/USS_Hawes_(FFG-53),_USS_William_H._Standley_(CG-32)_and_USS_Guadalcanal_(LPH-7)_escort_tanker_Gas_King_in_the_Persian_Gullf_on_21_October_1987_(6432283).jpg?width=1600",
+    "credit": "PH2 Elliot, U.S. Navy / Wikimedia Commons",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "UKMTO issued Warning 270/26 on 25 December 2026 after receiving a third-party report that a tanker had been struck by an unknown projectile about 66 nautical miles northeast of Jubail, Saudi Arabia, in the Persian Gulf. The strike caused a fire on board, which was extinguished; UKMTO said all crew members were safe and no environmental impact had been reported. The vessel has not been named and no one has claimed responsibility. UKMTO advises vessels in the area to proceed with caution and report any suspicious activity.",
+    "keywords": ["UKMTO", "tanker attack", "Jubail", "Persian Gulf", "maritime security", "ship fire"],
+    "hashtags": ["#UKMTO", "#MaritimeSecurity", "#Tanker", "#PersianGulf", "#Seafarers"],
+    "question": "Transiting the Gulf this week: how is your ship briefing lookouts and the fire party for a sudden strike?",
+    "altText": "Representative public-domain U.S. Navy photo of warships escorting a tanker in the Persian Gulf, with HeyMariner security card text on a tanker struck by an unknown projectile 66 nautical miles northeast of Jubail on 25 December 2026."
+  }
+}
