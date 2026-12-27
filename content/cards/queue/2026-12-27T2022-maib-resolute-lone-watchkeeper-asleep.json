@@ -1,0 +1,75 @@
+{
+  "id": "maib-resolute-lone-watchkeeper-asleep",
+  "type": "investigation",
+  "headline": "Guard Vessel Lost After Lone Watchkeeper Slept",
+  "headlineAccent": "Lone Watchkeeper Slept",
+  "subheadline": "Would your watch alarm wake anyone else?",
+  "location": "FISHGUARD BAY, WALES",
+  "dateLabel": "10 DEC 2026",
+  "insight": "MAIB: the chief officer fell asleep alone on watch with autopilot on. The wheelhouse-only alarm probably sounded for 15+ minutes. All 4 crew rescued; ship a total loss.",
+  "publishAtUtc": "2026-12-27T20:22:00Z",
+  "eventId": "HM-2026-122710",
+  "priorityScore": 63,
+  "pillar": "safety",
+  "audience": [
+    "Master",
+    "Chief Officer",
+    "Deck Officers",
+    "Workboat Crews",
+    "Fishing Skippers",
+    "DPA",
+    "Superintendents"
+  ],
+  "sources": [
+    {
+      "title": "Grounding and subsequent loss of the guard vessel Resolute (MAIB Report 24/2026)",
+      "publisher": "UK Marine Accident Investigation Branch",
+      "url": "https://www.gov.uk/maib-reports/grounding-and-subsequent-loss-of-the-guard-vessel-resolute",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Resolute report published",
+      "publisher": "UK Marine Accident Investigation Branch",
+      "url": "https://www.gov.uk/government/news/resolute-report-published",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "UK MAIB urges workboat watch alarm changes after grounding in Fishguard Bay",
+      "publisher": "Baird Maritime",
+      "url": "https://www.bairdmaritime.com/security/incidents/accidents/resolute-grounding-workboat-alarm-changes",
+      "date": "2026-12-11"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-27T19:20:00Z",
+    "notes": "VERIFIED from the MAIB report itself (Tier 1), corroborated by Baird Maritime: UK-flagged guard vessel Resolute (converted 1970 steel trawler, 25.15 m, 98.82 GT, managed by DR Maritime Assets Ltd, 4 crew) grounded on rocks in Fishguard Bay at 0326 UTC on 11 Dec 2025 while sheltering; chief officer alone in wheelhouse fell asleep, autopilot engaged; single-stage watch alarm (reset every 4 min, 90 dB wheelhouse alarm) 'probably sounded for at least 15 minutes before impact' and could not alert anyone outside the wheelhouse; cumulative fatigue (6-on/6-off, fragmented rest) cited; all 4 rescued by RNLI and helicopter, no injuries; constructive total loss, wreck removed July 2026. Recommendation 2026/170 to MCA: amend Workboat Code Ed. 3 so autopilot-fitted vessels alert crew outside the wheelhouse if the watchkeeper is incapacitated. Accident Dec 2025, report 10 Dec 2026 (17 days ago): presented as an investigation finding dated 10 Dec, not as new casualty news. Photo is a representative U.S. Coast Guard image of a different grounded fishing vessel (Reluctant, Alaska, 2020), not Resolute."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2009/6358661/2000w_q95.jpg",
+    "credit": "U.S. Coast Guard Cutter John McCormick / DVIDS",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "The UK Marine Accident Investigation Branch (Report 24/2026, published 10 December 2026) found that the guard vessel Resolute, a 25 m converted steel trawler with four crew, grounded on rocks in Fishguard Bay, Wales, at 0326 UTC on 11 December 2025 after the chief officer, alone in the wheelhouse with the autopilot engaged, fell asleep. The single-stage watch alarm probably sounded for at least 15 minutes before impact but could not alert anyone outside the wheelhouse, and investigators cited cumulative fatigue from a six-on, six-off routine. All four crew were rescued by the RNLI and a helicopter without injury; the vessel was a constructive total loss, and the MAIB recommended the MCA amend the Workboat Code so autopilot-fitted vessels alert other crew if the watchkeeper is incapacitated.",
+    "keywords": [
+      "MAIB",
+      "Resolute",
+      "watch alarm",
+      "fatigue",
+      "lone watchkeeping",
+      "Workboat Code"
+    ],
+    "hashtags": [
+      "#MAIB",
+      "#BridgeWatchkeeping",
+      "#Fatigue",
+      "#MaritimeSafety",
+      "#LessonsLearned"
+    ],
+    "question": "Does your watch alarm escalate beyond the bridge if nobody resets it?",
+    "altText": "Representative U.S. Coast Guard photo of a fishing vessel aground and heeled over on a rocky shoreline with a rescue boat nearby, with HeyMariner card text: MAIB finds guard vessel Resolute was lost in Fishguard Bay after the lone watchkeeper fell asleep."
+  }
+}

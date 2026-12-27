@@ -1838,6 +1838,70 @@
     }
    ],
    "notes": "Regulation adopted 2023, effective 1 Jan 2027 (five days out): presented as an imminent effective date, not new news. Card queued for 18:22 UTC with representative public-domain U.S. Navy/DVIDS photo of MV Kellie Chouest (offshore-type support vessel); Wikimedia Commons file pages unreachable for licence check this run. Desk scan 27 Dec 16:30Z otherwise found no new qualifying events: GasLog Greece projectile strike off Khor Fakkan (22 Dec) too old and below 55; JMIC update 126 on Al Tarf adds no material change to HM-2026-122703; American Heritage removal plan (USCG, 11 Dec) 16 days old, no new card for HM-2026-111401."
+  },
+  "HM-2026-122710": {
+   "eventId": "HM-2026-122710",
+   "slug": "maib-resolute-lone-watchkeeper-asleep",
+   "type": "investigation",
+   "title": "Guard Vessel Lost After Lone Watchkeeper Slept",
+   "location": "FISHGUARD BAY, WALES",
+   "eventDate": "11 DEC 2025 (grounding); 10 DEC 2026 (MAIB report)",
+   "sources": [
+    {
+     "title": "Grounding and subsequent loss of the guard vessel Resolute (MAIB Report 24/2026)",
+     "publisher": "UK Marine Accident Investigation Branch",
+     "url": "https://www.gov.uk/maib-reports/grounding-and-subsequent-loss-of-the-guard-vessel-resolute",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Resolute report published",
+     "publisher": "UK Marine Accident Investigation Branch",
+     "url": "https://www.gov.uk/government/news/resolute-report-published",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "UK MAIB urges workboat watch alarm changes after grounding in Fishguard Bay",
+     "publisher": "Baird Maritime",
+     "url": "https://www.bairdmaritime.com/security/incidents/accidents/resolute-grounding-workboat-alarm-changes",
+     "date": "2026-12-11"
+    }
+   ],
+   "verifiedFacts": [
+    "MAIB Report 24/2026 (published 10 Dec 2026): UK-flagged guard vessel Resolute, converted 1970 steel trawler, 25.15 m, 98.82 GT, managed by DR Maritime Assets Ltd, 4 crew",
+    "Grounded on rocks in Fishguard Bay at 0326 UTC on 11 Dec 2025 while sheltering from westerly force 6; chief officer alone in wheelhouse fell asleep with autopilot engaged",
+    "Single-stage watch alarm (4-minute reset, 90 dB wheelhouse alarm) probably sounded at least 15 minutes before impact; no escalation outside the wheelhouse",
+    "Cumulative fatigue from 6-on/6-off routine and fragmented rest; required extra night lookout not routinely kept; risk assessments did not address lone watchkeeping",
+    "All 4 crew rescued by RNLI and helicopter without injury; constructive total loss; wreck removed July 2026",
+    "Recommendation 2026/170 to MCA: amend Workboat Code Ed. 3 to require autopilot-fitted vessels to alert crew outside the wheelhouse if the watchkeeper is incapacitated",
+    "DR Maritime modified alarms on four vessels to sound general alarm after one minute and added an overnight lookout"
+   ],
+   "unverifiedClaims": [],
+   "conflicts": [
+    "Baird Maritime page shows 11 Dec 2026 timestamp; its text and gov.uk say report published 10 Dec 2026 (gov.uk used)"
+   ],
+   "verificationStatus": "VERIFIED",
+   "priorityScore": 63,
+   "scoreBreakdown": {
+    "recency": 6,
+    "safety": 17,
+    "operational": 11,
+    "regulatory": 9,
+    "human": 5,
+    "industry": 5,
+    "source": 10
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-27T19:20Z",
+   "versions": [
+    {
+     "version": 1,
+     "card": "maib-resolute-lone-watchkeeper-asleep",
+     "publishAtUtc": "2026-12-27T20:22:00Z",
+     "at": "2026-12-27T19:20Z"
+    }
+   ],
+   "notes": "Investigation finding 17 days after publication: dated 10 Dec on the card, not presented as new. Representative public-domain USCG/DVIDS photo (FV Reluctant aground, Alaska 2020). Desk scan 27 Dec 19:20Z otherwise: Iran 'four tankers hit mines' item in research feed is a re-run of a 14 Dec claim (no new card); Ken G / Desh Mahima rescue (22 Dec) and Basra drone strikes (23 Dec) too old and Gulf already heavily covered today; MSC Baltic III winter pause (CCG via Marine Insight, 23 Dec) scored ~40, below 55."
   }
  }
 }
