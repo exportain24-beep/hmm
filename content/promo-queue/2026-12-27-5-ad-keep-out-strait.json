@@ -1,0 +1,126 @@
+{
+  "id": "ad-2026-12-27-keep-out-strait",
+  "template": "site-teaser",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "Master",
+    "Chief Officer",
+    "OOW",
+    "Shore staff"
+  ],
+  "title": "What if you keep out of the Malacca Strait? One tick, new route",
+  "thumbnailText": "ONE TICK. NEW ROUTE.",
+  "aspect": "9:16",
+  "mood": "upbeat",
+  "promo": {
+    "service": "Sea route planner",
+    "guide": "sea-route",
+    "page": "https://heymariner.com/sea-route",
+    "guideUrl": "https://heymariner.com/guide/sea-route",
+    "style": "teaser",
+    "hook": "What if you keep out of this strait?",
+    "safety": "For planning, not for navigation. The track is not checked for depth or traffic schemes.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-26.298b9d87",
+    "facts": [
+      {
+        "fact": "Tick what you do not want to use, for example the Malacca Strait, and the way changes",
+        "source": "guide sea-route, step 3"
+      },
+      {
+        "fact": "You get distance, days and ETA",
+        "source": "brief 6.2"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "s-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "label": "SEA ROUTE PLANNER",
+      "heading": "Keep out of this strait?",
+      "narration": "What if you keep out of this strait? One tick, and the route changes.",
+      "motif": "globe"
+    },
+    {
+      "id": "s-tick",
+      "kind": "screen",
+      "beat": "example",
+      "label": "ONE TICK",
+      "heading": "Close a canal or strait",
+      "narration": "On HeyMariner's sea route planner, tick Malacca Strait under Keep out of, press Find the route, and read the new distance, days and ETA.",
+      "screen": {
+        "src": "kit/screens/sea-route-3.webp",
+        "style": "float",
+        "tone": "light",
+        "focus": {
+          "x": 380,
+          "y": 470,
+          "zoom": 1.2,
+          "on": "tick"
+        },
+        "marks": [
+          {
+            "on": "tick",
+            "x": 282,
+            "y": 500,
+            "w": 210,
+            "h": 74,
+            "label": "Keep out of",
+            "step": 1
+          },
+          {
+            "on": "find",
+            "x": 54,
+            "y": 336,
+            "w": 477,
+            "h": 72,
+            "label": "Find the route",
+            "step": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free on heymariner.com.",
+      "body": "Sea route planner. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner sea route guide",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/sea-route"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-27",
+    "notes": "Guide sea-route step 3, brief 6.2. No route offered by name; the strait is the guide's own example."
+  },
+  "meta": {
+    "description": "Tick a canal or strait you want to avoid, press Find the route, and the sea route planner shows the new way with distance, days and ETA.",
+    "keywords": [
+      "sea route planner",
+      "voyage distance",
+      "Malacca Strait",
+      "passage planning",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#PassagePlanning",
+      "#Shipping"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-keep-out-strait"
+  }
+}

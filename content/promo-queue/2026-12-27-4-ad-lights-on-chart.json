@@ -1,0 +1,230 @@
+{
+  "id": "ad-2026-12-27-lights-on-chart",
+  "template": "site-new",
+  "pillar": "heymariner",
+  "series": "New on HeyMariner",
+  "audience": [
+    "OOW",
+    "Deck Cadet",
+    "Chief Officer",
+    "Master"
+  ],
+  "title": "Two flashes every 15 seconds: which light is it? New light finder on HeyMariner",
+  "thumbnailText": "WHICH LIGHT IS IT?",
+  "aspect": "9:16",
+  "mood": "curious",
+  "promo": {
+    "service": "Lights and positions on the chart",
+    "guide": "chart-position",
+    "page": "https://heymariner.com/weather",
+    "guideUrl": "https://heymariner.com/guide/chart-position",
+    "style": "new-feature",
+    "hook": "Two white flashes. Fifteen seconds. Which light is it?",
+    "safety": "Not for navigation. Use the corrected chart and the List of Lights on board.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-26.298b9d87",
+    "facts": [
+      {
+        "fact": "About 51,000 lights of the world are on the chart",
+        "source": "feed news 2026-12-26; brief 6.10b"
+      },
+      {
+        "fact": "Type the name or number, for example Bishop Rock or A0002, and press Find the light",
+        "source": "guide chart-position, step 4"
+      },
+      {
+        "fact": "The card shows character, phases, height, range and structure",
+        "source": "guide chart-position, step 6"
+      },
+      {
+        "fact": "Bishop Rock, A0002, Fl(2) W 15s 44m 20M",
+        "source": "brief 6.10b worked example"
+      },
+      {
+        "fact": "For a light with sectors the chart draws where each colour is seen",
+        "source": "guide chart-position, step 7"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "l-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "NIGHT WATCH",
+      "heading": "Two flashes. Which light?",
+      "narration": "Two white flashes. Fifteen seconds. Which light is it? Now you can find out in seconds.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 250,
+            "y": 560,
+            "bearing": 90,
+            "status": "power",
+            "s": 0.8
+          },
+          {
+            "type": "light",
+            "x": 720,
+            "y": 330,
+            "color": "#FFFFFF",
+            "on": "flashes"
+          },
+          {
+            "type": "sector",
+            "x": 720,
+            "y": 330,
+            "from": 180,
+            "to": 300,
+            "r2": 260,
+            "color": "#FFFFFF",
+            "on": "fifteen"
+          },
+          {
+            "type": "label",
+            "x": 720,
+            "y": 200,
+            "text": "Fl(2) W 15s ?",
+            "on": "which"
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 110,
+            "text": "NEW ON HEYMARINER",
+            "on": "now"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-find",
+      "kind": "screen",
+      "beat": "explain",
+      "label": "NEW: 51,000 LIGHTS",
+      "heading": "Find any light by name",
+      "narration": "New on HeyMariner: about fifty one thousand lights of the world on the chart. Press the crosshair button, type the name or the number, for example Bishop Rock, and press Find the light.",
+      "screen": {
+        "src": "kit/screens/chart-position-4.webp",
+        "style": "phone",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 600,
+          "zoom": 1.15,
+          "on": "type"
+        },
+        "marks": [
+          {
+            "on": "type",
+            "x": 38,
+            "y": 530,
+            "w": 510,
+            "h": 66,
+            "label": "Name or number",
+            "step": 1
+          },
+          {
+            "on": "find",
+            "x": 38,
+            "y": 612,
+            "w": 510,
+            "h": 76,
+            "label": "Find the light",
+            "step": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-card",
+      "kind": "screen",
+      "beat": "example",
+      "label": "THE CARD",
+      "heading": "Read it like a pro",
+      "narration": "The card opens. Flashing, group of two, white, every fifteen seconds, forty four metres high, seen for twenty miles. Phases, range and structure are there too, and the chart draws every coloured sector.",
+      "screen": {
+        "src": "kit/screens/chart-position-6.webp",
+        "style": "tilt",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 420,
+          "zoom": 1.1,
+          "on": "flashing"
+        },
+        "marks": [
+          {
+            "on": "flashing",
+            "x": 38,
+            "y": 236,
+            "w": 300,
+            "h": 44,
+            "label": "Fl(2) W 15s 44m 20M",
+            "step": 3
+          },
+          {
+            "on": "phases",
+            "x": 38,
+            "y": 470,
+            "w": 510,
+            "h": 52,
+            "label": "Phases",
+            "step": 4
+          },
+          {
+            "on": "structure",
+            "x": 38,
+            "y": 700,
+            "w": 510,
+            "h": 100,
+            "label": "Structure",
+            "step": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Lights of the world. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner guide: go to a position or a light",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/chart-position"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-27",
+    "notes": "Facts from feed news 2026-12-26, brief 6.10b and guide chart-position steps 4, 6, 7. Bishop Rock values are the brief's worked example."
+  },
+  "meta": {
+    "description": "New on HeyMariner: about 51,000 lights of the world on the chart. Type a light's name or number and read its character, phases, height, range and sectors.",
+    "keywords": [
+      "light characteristics",
+      "list of lights",
+      "Fl(2) W 15s",
+      "navigation lights",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#Navigation",
+      "#Lighthouse",
+      "#DeckOfficer"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-lights-on-chart"
+  }
+}

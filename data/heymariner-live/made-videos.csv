@@ -1,1 +1,4 @@
 date,service,guide,hook,format,main picture,file
+2026-12-26,Tide tables,tides,The berth is deep enough. But not all day.,problem-solution,tides-4,2026-12-27-1-ad-tides-window.json
+2026-12-27,Lights and positions on the chart,chart-position,Two white flashes. Fifteen seconds. Which light is it?,new-feature,chart-position-6,2026-12-27-4-ad-lights-on-chart.json
+2026-12-27,Sea route planner,sea-route,What if you keep out of this strait?,teaser,sea-route-3,2026-12-27-5-ad-keep-out-strait.json
