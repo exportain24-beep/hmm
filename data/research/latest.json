@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-27T13:25:01.968Z",
+  "updatedAt": "2026-12-27T14:25:03.106Z",
   "feedStatus": {
-    "safety4sea": "ok (0)",
+    "safety4sea": "failed: HTTP 415",
     "gcaptain": "ok (12)",
-    "splash247": "ok (10)",
+    "splash247": "failed: HTTP 415",
     "marex": "ok (25)",
     "marineinsight": "ok (15)",
     "hellenic": "ok (20)",
@@ -24,7 +24,7 @@
       "publishedAt": "2026-12-26T16:52:00.000Z",
       "score": 58,
       "scores": {
-        "recency": 0.62,
+        "recency": 0.61,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -48,7 +48,7 @@
       "publishedAt": "2026-12-26T08:19:24.000Z",
       "score": 58,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -94,9 +94,9 @@
       "url": "https://gcaptain.com/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban/",
       "summary": "By Elena Mazneva Dec 26, 2026 (Bloomberg) -Tankers carrying Russian liquefied natural gas are rushing to make it to the European Union by New Year’s Eve, as the region’s ban on...",
       "publishedAt": "2026-12-26T22:27:35.000Z",
-      "score": 45,
+      "score": 44,
       "scores": {
-        "recency": 0.71,
+        "recency": 0.69,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -120,7 +120,7 @@
       "publishedAt": "2026-12-26T17:01:00.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.62,
+        "recency": 0.61,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -144,7 +144,7 @@
       "publishedAt": "2026-12-26T16:19:00.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.61,
+        "recency": 0.6,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -168,7 +168,7 @@
       "publishedAt": "2026-12-26T15:21:00.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -192,7 +192,7 @@
       "publishedAt": "2026-12-24T17:31:49.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.21,
+        "recency": 0.2,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -216,7 +216,7 @@
       "publishedAt": "2026-12-26T08:17:54.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -224,30 +224,6 @@
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "8407a1538b4f0a23c755744cb3416e52cb15523e",
-      "storyKey": "d6677de525e4006a6c964bfe7b0a611b742a158a",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
-      "url": "https://splash247.com/finder-hands-slb-onesubsea-full-timor-leste-contract/",
-      "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on December 3, when Finder gave the go-ahead for engineering and orders for long-lead equipment. SLB OneSubsea will",
-      "publishedAt": "2026-12-24T15:25:33.000Z",
-      "score": 40,
-      "scores": {
-        "recency": 0.2,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 0,
-        "visualPotential": 0.5,
-        "regulatoryImportance": 0.5,
         "corroboratingOutlets": 1
       }
     },
@@ -264,7 +240,7 @@
       "publishedAt": "2026-12-26T03:18:00.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.45,
+        "recency": 0.44,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -312,7 +288,7 @@
       "publishedAt": "2026-12-26T08:20:07.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -336,7 +312,7 @@
       "publishedAt": "2026-12-25T04:43:19.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.27,
+        "recency": 0.26,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -360,7 +336,7 @@
       "publishedAt": "2026-12-24T19:44:06.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.22,
+        "recency": 0.21,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -384,7 +360,7 @@
       "publishedAt": "2026-12-26T08:18:37.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -408,7 +384,7 @@
       "publishedAt": "2026-12-26T08:16:38.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -432,7 +408,7 @@
       "publishedAt": "2026-12-27T01:25:47.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.76,
+        "recency": 0.74,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -456,7 +432,7 @@
       "publishedAt": "2026-12-26T21:44:30.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.7,
+        "recency": 0.68,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -480,7 +456,7 @@
       "publishedAt": "2026-12-26T18:01:20.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -564,30 +540,6 @@
       }
     },
     {
-      "fingerprint": "b315785049888a7159467c86e3a308a688f6cc3d",
-      "storyKey": "bade45717e9c75b4f2d51ad0796e0210f7420ae7",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Shearwater finds buyer for two idle seismic vessels",
-      "url": "https://splash247.com/shearwater-finds-buyer-for-two-idle-seismic-vessels/",
-      "summary": "Norwegian seismic player Shearwater GeoServices has struck a deal to sell two cold-stacked vessels for conversion out of the seismic market. The Bergen-based company said the pair would undergo extensive modifications before taking up work in another sector. It did not name the ships, the buyer or their next assignment. The sale, for an undisclosed",
-      "publishedAt": "2026-12-24T15:30:36.000Z",
-      "score": 30,
-      "scores": {
-        "recency": 0.2,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "2a80ff891c6c1e6467988f0553955b1c1e7b182c",
       "storyKey": "1256aeb843c54d55fd5ea6d67771800fb79e35f1",
       "sourceId": "marex",
@@ -624,7 +576,7 @@
       "publishedAt": "2026-12-26T08:19:50.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -648,7 +600,7 @@
       "publishedAt": "2026-12-26T08:19:00.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -672,7 +624,7 @@
       "publishedAt": "2026-12-26T08:15:54.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -696,7 +648,7 @@
       "publishedAt": "2026-12-26T08:15:22.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -720,7 +672,7 @@
       "publishedAt": "2026-12-26T03:20:00.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.45,
+        "recency": 0.44,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -744,7 +696,7 @@
       "publishedAt": "2026-12-26T03:19:00.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.45,
+        "recency": 0.44,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -792,7 +744,7 @@
       "publishedAt": "2026-12-26T22:00:49.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.7,
+        "recency": 0.68,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -816,7 +768,7 @@
       "publishedAt": "2026-12-26T08:16:17.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -838,9 +790,9 @@
       "url": "https://maritime-executive.com/article/happy-holidays-from-the-maritime-executive-3",
       "summary": "Season's greetings from The Maritime Executive! Thank you for visiting our website, subscribing to our newsletter and reading our magazine. Whether yo...",
       "publishedAt": "2026-12-25T13:12:29.000Z",
-      "score": 27,
+      "score": 26,
       "scores": {
-        "recency": 0.33,
+        "recency": 0.32,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -848,54 +800,6 @@
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "b8769bc8301d656966ef9dfe14252c7311f0cead",
-      "storyKey": "1f71d9b8eab1362cd2c07783098b65f5d115b476",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
-      "url": "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/",
-      "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora field in the Campos basin, some 110 km off Rio de Janeiro, with first",
-      "publishedAt": "2026-12-24T15:44:18.000Z",
-      "score": 25,
-      "scores": {
-        "recency": 0.2,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "5722429440d04b8c3d1b92c68516ab69504735f2",
-      "storyKey": "c3c516c4bda60148ff50d4fb340081f333ad1ace",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
-      "url": "https://splash247.com/saipem-and-subsea-7-backers-extend-merger-pact-into-2027/",
-      "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s Siem Industries signed the amendment to extend the memorandum of understanding, originally signed",
-      "publishedAt": "2026-12-24T15:34:37.000Z",
-      "score": 25,
-      "scores": {
-        "recency": 0.2,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0.5,
         "corroboratingOutlets": 1
       }
     },
@@ -985,30 +889,6 @@
       "score": 20,
       "scores": {
         "recency": 0.26,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "eee75f9095ee3dbbf20569227beedd6e4537ee7f",
-      "storyKey": "64ce0d936259f7521d17e15b28042b2e0a64026e",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Eldorado Drilling strikes deal for SFL semisub",
-      "url": "https://splash247.com/eldorado-drilling-strikes-deal-for-sfl-semisub/",
-      "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price. The deal is subject to customary closing conditions, with SFL expecting to wrap up the sale by the end",
-      "publishedAt": "2026-12-24T15:40:11.000Z",
-      "score": 19,
-      "scores": {
-        "recency": 0.2,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
