@@ -1203,6 +1203,12 @@
      "publisher": "Marine Insight",
      "url": "https://www.marineinsight.com/tankers-collide-south-korea-oil-spill/",
      "date": "2026-12-26"
+    },
+    {
+     "title": "Fuel spill estimated at over 422,000 litres following collision between two tankers off South Korea",
+     "publisher": "Baird Maritime (citing Korea Coast Guard)",
+     "url": "https://www.bairdmaritime.com/security/incidents/accidents/south-korea-tanker-fuel-spill",
+     "date": "2026-12-28"
     }
    ],
    "verifiedFacts": [
@@ -1214,10 +1220,10 @@
     "Chemical tanker master and product tanker third mate under investigation (Marine Environment Management Act)"
    ],
    "unverifiedClaims": [
-    "Vessel names not published",
     "Level 3 response (single source)",
     "22 vessels and 3 aircraft deployed (Yonhap via JoongAng only)",
-    "Both vessels at fault (preliminary Coast Guard view)"
+    "Both vessels at fault (preliminary Coast Guard view)",
+    "Vessel names DL Amber / New Challenge; tar balls ashore Donggeochado (Baird single source, citing KCG)"
    ],
    "conflicts": [],
    "verificationStatus": "CORROBORATED",
@@ -1233,7 +1239,7 @@
    },
    "status": "queued",
    "published": false,
-   "last_updated": "2026-12-26T19:05Z",
+   "last_updated": "2026-12-28T07:20Z",
    "versions": [
     {
      "card": "tankers-collide-off-jindo-oil-spill",
@@ -1241,7 +1247,7 @@
      "at": "2026-12-26T19:05Z"
     }
    ],
-   "notes": "26 Dec 18:48 desk run: quota 1 (20:22 slot). Selected over Gulf/Oman tanker attacks (24 Dec, older, needs casualty confirmation) and Viking Queen rudder jam near-miss (single source). UPDATE card only if spill impact or investigation findings change materially."
+   "notes": "26 Dec 18:48 desk run: quota 1 (20:22 slot). Selected over Gulf/Oman tanker attacks (24 Dec, older, needs casualty confirmation) and Viking Queen rudder jam near-miss (single source). UPDATE card only if spill impact or investigation findings change materially. 28 Dec: Baird (28 Dec, citing KCG) names DL Amber (product) and New Challenge (chemical); tar balls recovered on Donggeochado and thin sheen off Chuja Island 27 Dec; NW 452/26 caution 2 nm around 34-11N 125-56E to 8 Jan 2027. Single new source; held as candidate UPDATE, not carded this run (back-to-back Korea cards)."
   },
   "HM-2026-122602": {
    "eventId": "HM-2026-122602",
@@ -2091,6 +2097,69 @@
     }
    ],
    "notes": "Card for 06:22 (28 Dec) slot; shipyard safety mix. UPDATE on investigation findings or enforcement."
+  },
+  "HM-2026-122802": {
+   "eventId": "HM-2026-122802",
+   "slug": "sanctioned-tankers-loiter-near-faroe-cable",
+   "type": "security",
+   "title": "Sanctioned Tankers Loiter Near Faroe Cable",
+   "location": "OFF THE FAROE ISLANDS",
+   "eventDate": "25-27 DEC 2026",
+   "sources": [
+    {
+     "title": "Two Russia-Linked Shadow Fleet Tankers Spotted Loitering Near Subsea Cable",
+     "publisher": "The Maritime Executive (citing The Telegraph and Center for Information Resilience)",
+     "url": "https://maritime-executive.com/article/two-russia-linked-shadow-fleet-tankers-spotted-loitering-near-subsea-cable",
+     "date": "2026-12-27"
+    },
+    {
+     "title": "Russian shadow-fleet tankers loiter near undersea cable off Faroe Islands: Report",
+     "publisher": "Anews (Anadolu Agency, citing The Telegraph)",
+     "url": "https://www.anews.com.tr/world/2026/12/28/russian-shadow-fleet-tankers-loiter-near-undersea-cable-off-faroe-islands-report",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "(original report, not accessed directly)",
+     "publisher": "The Telegraph",
+     "url": "",
+     "date": "2026-12-27"
+    }
+   ],
+   "verifiedFacts": [
+    "Tankers Listiga (ex-Bahri Jasmine) and Prisma, both UK-sanctioned, suspected false Sierra Leone flags (MarEx; Anadolu)",
+    "Approached Faroes from 25 Dec, loitered east of islands near Shefa-2 cable, still there night of 27 Dec (MarEx; Anadolu)",
+    "Both laden from Russian ports, declared destination Suez (MarEx)",
+    "No damage to Shefa-2 reported; neither reported passing directly over the cable (MarEx)"
+   ],
+   "unverifiedClaims": [
+    "Coordinated 'in sync' movement (CIR researcher analysis only)",
+    "Not sheltering from weather (tracking analysis via Telegraph)"
+   ],
+   "conflicts": [
+    "Distance: ~6 nm apart (MarEx) vs ~50 miles from the Faroes (Anadolu) - different measures, not contradictory"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 60,
+   "scoreBreakdown": {
+    "recency": 18,
+    "safety": 7,
+    "operational": 10,
+    "regulatory": 8,
+    "human": 2,
+    "industry": 9,
+    "source": 6
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-28T07:20Z",
+   "versions": [
+    {
+     "card": "sanctioned-tankers-loiter-near-faroe-cable",
+     "publishAtUtc": "2026-12-28T09:22:00Z",
+     "at": "2026-12-28T07:20Z"
+    }
+   ],
+   "notes": "28 Dec 06:48 desk run: quota 1 (09:22 slot). Chosen for mix (new security theme after Gulf/pollution/casualty cards). UPDATE only on official response, boarding or cable damage."
   }
  }
 }

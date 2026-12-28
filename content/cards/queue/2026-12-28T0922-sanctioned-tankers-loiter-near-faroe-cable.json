@@ -1,0 +1,68 @@
+{
+  "id": "sanctioned-tankers-loiter-near-faroe-cable",
+  "type": "security",
+  "headline": "Sanctioned Tankers Loiter Near Faroe Cable",
+  "headlineAccent": "Near Faroe Cable",
+  "subheadline": "Listiga and Prisma tracked near the Shefa-2 link",
+  "location": "OFF THE FAROE ISLANDS",
+  "dateLabel": "SINCE 25 DEC 2026",
+  "insight": "UK-sanctioned tankers Listiga and Prisma, both suspected of false Sierra Leone flags, have loitered near the Shefa-2 subsea cable since Christmas. No damage reported.",
+  "publishAtUtc": "2026-12-28T09:22:00Z",
+  "eventId": "HM-2026-122802",
+  "priorityScore": 60,
+  "pillar": "security",
+  "audience": [
+    "Master",
+    "Ship Security Officer",
+    "Company Security Officer",
+    "Ship Owner",
+    "Marine Insurer",
+    "Subsea Cable Operator"
+  ],
+  "sources": [
+    {
+      "title": "Two Russia-Linked Shadow Fleet Tankers Spotted Loitering Near Subsea Cable",
+      "publisher": "The Maritime Executive (citing The Telegraph and Center for Information Resilience)",
+      "url": "https://maritime-executive.com/article/two-russia-linked-shadow-fleet-tankers-spotted-loitering-near-subsea-cable",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "Russian shadow-fleet tankers loiter near undersea cable off Faroe Islands: Report",
+      "publisher": "Anews (Anadolu Agency, citing The Telegraph)",
+      "url": "https://www.anews.com.tr/world/2026/12/28/russian-shadow-fleet-tankers-loiter-near-undersea-cable-off-faroe-islands-report",
+      "date": "2026-12-28"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-28T07:20:00Z",
+    "notes": "CORROBORATED (MarEx and Anadolu/Anews, both reporting The Telegraph's tracking-based report; MarEx also cites CIR researcher Kyle Glen): tankers Listiga and Prisma, both UK-sanctioned and suspected of false Sierra Leone flags, laden from Russian ports and declaring Suez, approached the Faroes from 25 Dec and loitered east of the islands near the Shefa-2 fibre-optic cable (Faroes-Shetland-Orkney-GB), about 6 nm apart, still there Sunday night 27 Dec; not sheltering from weather per tracking data. Neither reported passing directly over a cable; no damage reported. No official government statement found: card says 'tracked'/'loitered', no sabotage claim. Shefa-2 damaged twice in 2025, both attributed to accidents. Photo is a representative public-domain U.S. Navy image of a crude tanker at sea (Sirius Star, 2008), not either vessel."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sirius_Star_2008e.jpg?width=1600",
+    "credit": "AWO2 William S. Stevens, U.S. Navy / Wikimedia Commons",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "Two UK-sanctioned tankers, Listiga and Prisma, both suspected of sailing under false Sierra Leone flags, have loitered east of the Faroe Islands near the Shefa-2 subsea fibre-optic cable since Christmas Day, according to ship-tracking analysis first reported by The Telegraph. Both were laden after leaving Russian ports and declared the Suez Canal as destination, yet stayed in the area about six nautical miles apart through 27 December. Neither has been reported passing directly over the cable and no damage has been reported; Shefa-2, which links the Faroes to Shetland, Orkney and mainland Britain, was damaged twice in 2025 in incidents attributed to accidents.",
+    "keywords": [
+      "shadow fleet",
+      "subsea cable",
+      "Shefa-2",
+      "Faroe Islands",
+      "sanctioned tankers",
+      "false flag"
+    ],
+    "hashtags": [
+      "#MaritimeSecurity",
+      "#ShadowFleet",
+      "#SubseaCables",
+      "#Tankers",
+      "#FaroeIslands"
+    ],
+    "question": "Should coastal states have powers to move on loitering ships near subsea cables?",
+    "altText": "Representative U.S. Navy photo of a large crude oil tanker at sea, with HeyMariner card text: sanctioned tankers loiter near Faroe cable."
+  }
+}
