@@ -1429,5 +1429,38 @@
         "at": "2026-12-28T10:02:53.122Z"
       }
     }
+  },
+  "ad-2026-12-28-port-one-page": {
+    "title": "Old email, pilot book, five tabs, or one port page?",
+    "fingerprint": "ad-port-one-page",
+    "producedAt": "2026-12-28T10:40:50.798Z",
+    "platforms": {
+      "youtube": {
+        "id": "f7y-mU3QK3g",
+        "url": "https://www.youtube.com/watch?v=f7y-mU3QK3g",
+        "at": "2026-12-28T12:00:08.332Z"
+      },
+      "facebook": {
+        "id": "1160121400200596",
+        "url": "https://www.facebook.com/reel/1160121400200596",
+        "at": "2026-12-28T12:00:26.457Z"
+      },
+      "instagram": {
+        "id": "18085995314446381",
+        "at": "2026-12-28T12:01:49.458Z"
+      },
+      "tiktok": {
+        "id": "6b324fbb20fdbc2800033433",
+        "at": "2026-12-28T12:02:13.797Z"
+      },
+      "linkedin": {
+        "id": "6b324fd668f15583ca287d72",
+        "at": "2026-12-28T12:02:41.258Z"
+      },
+      "x": {
+        "id": "6b324fecf6a868c2c930212e",
+        "at": "2026-12-28T12:02:59.674Z"
+      }
+    }
   }
 }
