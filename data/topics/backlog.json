@@ -37,9 +37,11 @@
     "https://www.navcen.uscg.gov/node/219"
    ],
    "origin": "False alerts tie up rescue centres; the cancellation drill is asked at orals and PSC",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-12-27",
-   "addedBy": "weekly-discovery"
+   "addedBy": "weekly-discovery",
+   "usedBy": "2026-12-28-false-vhf-dsc-distress-alert-cancel",
+   "usedAt": "2026-12-28"
   },
   {
    "id": "ecdis-safety-contour-vs-safety-depth",
@@ -453,7 +455,9 @@
     "https://legislation.gov.uk/uksi/1998/2514/regulation/54/data.html"
    ],
    "origin": "chained from 2026-12-27-preferential-tripping-generator-overload",
-   "status": "open"
+   "status": "used",
+   "usedBy": "2026-12-28-blackout-recovery-sequence",
+   "usedAt": "2026-12-28"
   },
   {
    "id": "gmdss-reserve-source-of-energy",
@@ -505,9 +509,11 @@
     "https://www.westpandi.com/News-and-Resources/News/October-2025/SOLAS-Amendments-to-the-IMSBC-Code-(Amendment-08-2/"
    ],
    "origin": "Fumigant leaks into accommodation have caused crew deaths",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-12-27",
-   "addedBy": "weekly-discovery"
+   "addedBy": "weekly-discovery",
+   "usedBy": "2026-12-28-in-transit-fumigation-crew-safety",
+   "usedAt": "2026-12-28"
   },
   {
    "id": "shipper-cargo-declaration-what-master-checks",
@@ -898,9 +904,11 @@
     "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
    ],
    "origin": "Slack tanks have capsized ships with apparently good solid GM",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-12-27",
-   "addedBy": "weekly-discovery"
+   "addedBy": "weekly-discovery",
+   "usedBy": "2026-12-28-free-surface-correction-virtual-loss-of-gm",
+   "usedAt": "2026-12-28"
   },
   {
    "id": "stab-calc-heavy-lift-suspended-weight",
@@ -1056,6 +1064,26 @@
    "addedBy": "weekly-discovery"
   },
   {
+   "id": "entering-a-fumigated-hold-who-declares-it-gas-free",
+   "title": "Entering a fumigated hold: who declares it gas-free",
+   "stream": "safety",
+   "pillar": "H Cargo",
+   "level": "L2",
+   "priority": 74,
+   "tags": [
+    "critical",
+    "accident",
+    "exam"
+   ],
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mgn-700-m-carriage-of-cargoes-guidance-on-the-safe-use-of-pesticides-in-ships/mgn-700-m-carriage-of-cargoes-guidance-on-the-safe-use-of-pesticides-in-ships"
+   ],
+   "origin": "chained from 2026-12-28-in-transit-fumigation-crew-safety",
+   "status": "open",
+   "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
    "id": "dead-ship-condition-what-it-means",
    "title": "Dead ship condition: what it means and how you start from it",
    "stream": "engine",
@@ -1150,6 +1178,26 @@
    "status": "open",
    "addedAt": "2026-12-27",
    "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "receiving-a-dsc-distress-alert-when-to-acknowledge",
+   "title": "Receiving a DSC distress alert: when to acknowledge",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "level": "L2",
+   "priority": 72,
+   "tags": [
+    "exam",
+    "critical",
+    "faq"
+   ],
+   "startFrom": [
+    "https://navcen.uscg.gov/dsc-distress"
+   ],
+   "origin": "chained from 2026-12-28-false-vhf-dsc-distress-alert-cancel",
+   "status": "open",
+   "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
   },
   {
    "id": "no-go-areas-and-safety-margins-in-a-passage-plan",
@@ -2102,6 +2150,26 @@
    "status": "open"
   },
   {
+   "id": "pilot-boarding-speed-and-making-a-lee",
+   "title": "Pilot boarding speed and making a lee",
+   "stream": "deck",
+   "pillar": "deck",
+   "level": "L2",
+   "priority": 66,
+   "tags": [
+    "exam",
+    "critical",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/OurWork/Safety/Pages/PilotTransfer.aspx"
+   ],
+   "origin": "chained from 2026-12-28-pilot-vessel-lights-white-over-red",
+   "status": "open",
+   "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
    "id": "dragging-anchor-early-signs-and-actions",
    "title": "Dragging anchor: early signs and actions",
    "stream": "deck",
@@ -2494,9 +2562,11 @@
     "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
    ],
    "origin": "chained from 2026-11-16-trawler-vs-fishing-vessel-lights",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-11-16",
-   "addedBy": "daily-video-desk"
+   "addedBy": "daily-video-desk",
+   "usedBy": "2026-12-28-pilot-vessel-lights-white-over-red",
+   "usedAt": "2026-12-28"
   },
   {
    "id": "purse-seiner-yellow-lights-annex-ii",
@@ -3136,6 +3206,25 @@
    "status": "open",
    "addedAt": "2026-12-27",
    "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "blackout-test-what-to-check-on-board",
+   "title": "Blackout test: what to check on board",
+   "stream": "engine",
+   "pillar": "engine",
+   "level": "L3",
+   "priority": 62,
+   "tags": [
+    "psc",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.dnv.com/news/2024/11-statutory-blackouts-causes-prevention-effective-recovery/"
+   ],
+   "origin": "chained from 2026-12-28-blackout-recovery-sequence",
+   "status": "open",
+   "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
   },
   {
    "id": "ecdis-alarms-vs-indications",
@@ -3983,6 +4072,44 @@
    "status": "open",
    "addedAt": "2026-12-27",
    "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "starting-air-reserve-after-repeated-starts",
+   "title": "Starting air reserve after repeated starts",
+   "stream": "engine",
+   "pillar": "engine",
+   "level": "L2",
+   "priority": 58,
+   "tags": [
+    "exam",
+    "critical"
+   ],
+   "startFrom": [
+    "https://ww2.eagle.org/content/dam/eagle/advisories-and-debriefs/blackout-awareness-advisory.pdf"
+   ],
+   "origin": "chained from 2026-12-28-blackout-recovery-sequence",
+   "status": "open",
+   "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "angle-of-loll-from-negative-gm",
+   "title": "Angle of loll from negative GM",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L3",
+   "priority": 58,
+   "tags": [
+    "exam",
+    "critical"
+   ],
+   "startFrom": [
+    "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.267(85).pdf"
+   ],
+   "origin": "chained from 2026-12-28-free-surface-correction-virtual-loss-of-gm",
+   "status": "open",
+   "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
   },
   {
    "id": "enc-updating-base-update-and-re-issue",
@@ -5000,6 +5127,25 @@
    "addedBy": "weekly-discovery"
   },
   {
+   "id": "ventilating-fumigated-holds-at-the-discharge-port",
+   "title": "Ventilating fumigated holds at the discharge port",
+   "stream": "safety",
+   "pillar": "H Cargo",
+   "level": "L3",
+   "priority": 56,
+   "tags": [
+    "critical",
+    "accident"
+   ],
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mgn-700-m-carriage-of-cargoes-guidance-on-the-safe-use-of-pesticides-in-ships/mgn-700-m-carriage-of-cargoes-guidance-on-the-safe-use-of-pesticides-in-ships"
+   ],
+   "origin": "chained from 2026-12-28-in-transit-fumigation-crew-safety",
+   "status": "open",
+   "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
    "id": "pfos-foam-ban-what-crews-must-do",
    "title": "PFOS foam ban: what crews must do with old foam",
    "stream": "safety",
@@ -5541,6 +5687,25 @@
    "addedBy": "weekly-discovery"
   },
   {
+   "id": "mmsi-what-the-nine-digits-mean",
+   "title": "MMSI: what the nine digits mean",
+   "stream": "deck",
+   "pillar": "J GMDSS & Communication",
+   "level": "L1",
+   "priority": 52,
+   "tags": [
+    "exam",
+    "faq"
+   ],
+   "startFrom": [
+    "https://www.navcen.uscg.gov/dsc-distress"
+   ],
+   "origin": "chained from 2026-12-28-false-vhf-dsc-distress-alert-cancel",
+   "status": "open",
+   "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
    "id": "hatch-cover-weathertightness-checks",
    "title": "Hatch cover weathertightness checks",
    "stream": "deck",
@@ -5773,6 +5938,25 @@
    ],
    "origin": "chained from 2026-12-27-williamson-turn-man-overboard",
    "status": "open"
+  },
+  {
+   "id": "phosphine-detector-tubes-how-to-take-a-reading",
+   "title": "Phosphine detector tubes: how to take a reading",
+   "stream": "safety",
+   "pillar": "H Cargo",
+   "level": "L2",
+   "priority": 48,
+   "tags": [
+    "critical",
+    "visual"
+   ],
+   "startFrom": [
+    "https://gard.no/insights/beware-of-the-danger-of-in-transit-fumigation"
+   ],
+   "origin": "chained from 2026-12-28-in-transit-fumigation-crew-safety",
+   "status": "open",
+   "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
   },
   {
    "id": "admiralty-list-of-lights-reading-a-light-entry",
@@ -6400,6 +6584,63 @@
    "status": "open"
   },
   {
+   "id": "rule-30-anchor-lights-by-length",
+   "title": "Rule 30 anchor lights by length",
+   "stream": "deck",
+   "pillar": "colreg",
+   "level": "L1",
+   "priority": 46,
+   "tags": [
+    "exam",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+   ],
+   "origin": "chained from 2026-12-28-pilot-vessel-lights-white-over-red",
+   "status": "open",
+   "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "pilot-vessel-at-anchor-lights-from-every-bearing",
+   "title": "Pilot vessel at anchor: lights from every bearing",
+   "stream": "deck",
+   "pillar": "colreg",
+   "level": "L1",
+   "priority": 46,
+   "tags": [
+    "exam",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+   ],
+   "origin": "chained from 2026-12-28-pilot-vessel-lights-white-over-red",
+   "status": "open",
+   "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "gz-curve-reading-the-righting-lever",
+   "title": "GZ curve: reading the righting lever",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L2",
+   "priority": 46,
+   "tags": [
+    "exam",
+    "visual"
+   ],
+   "startFrom": [
+    "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.267(85).pdf"
+   ],
+   "origin": "chained from 2026-12-28-free-surface-correction-virtual-loss-of-gm",
+   "status": "open",
+   "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
    "id": "bank-effect-and-ship-interaction-in-channels",
    "title": "Bank effect and ship interaction in channels",
    "stream": "deck",
@@ -6760,6 +7001,24 @@
    "addedBy": "weekly-discovery"
   },
   {
+   "id": "advance-notice-to-the-discharge-port-for-fumigated-cargo",
+   "title": "Advance notice to the discharge port for fumigated cargo",
+   "stream": "safety",
+   "pillar": "H Cargo",
+   "level": "L3",
+   "priority": 42,
+   "tags": [
+    "psc"
+   ],
+   "startFrom": [
+    "https://gard.no/insights/beware-of-the-danger-of-in-transit-fumigation"
+   ],
+   "origin": "chained from 2026-12-28-in-transit-fumigation-crew-safety",
+   "status": "open",
+   "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
    "id": "nautical-almanac-what-officers-still-use-it-for",
    "title": "Nautical Almanac: what officers still use it for",
    "stream": "deck",
@@ -7104,6 +7363,24 @@
    "status": "open",
    "addedAt": "2026-12-27",
    "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "effect-of-a-longitudinal-bulkhead-on-free-surface",
+   "title": "Effect of a longitudinal bulkhead on free surface",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L3",
+   "priority": 38,
+   "tags": [
+    "exam"
+   ],
+   "startFrom": [
+    "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.267(85).pdf"
+   ],
+   "origin": "chained from 2026-12-28-free-surface-correction-virtual-loss-of-gm",
+   "status": "open",
+   "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
   },
   {
    "id": "working-aloft-and-over-the-side",

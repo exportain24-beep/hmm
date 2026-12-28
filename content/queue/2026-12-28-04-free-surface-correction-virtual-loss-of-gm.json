@@ -1,0 +1,432 @@
+{
+  "id": "2026-12-28-free-surface-correction-virtual-loss-of-gm",
+  "template": "educational-explainer",
+  "pillar": "deck",
+  "series": "Stability Calculations",
+  "level": "L3",
+  "audience": [
+    "Chief Officer",
+    "Second Officer",
+    "OOW",
+    "Deck Cadet"
+  ],
+  "title": "Free surface correction: how one slack tank cuts your GM (worked calculation)",
+  "thumbnailText": "ONE SLACK TANK, LESS GM",
+  "aspect": "9:16",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "fs-hook",
+      "kind": "hook",
+      "label": "SHIP STABILITY",
+      "heading": "GM 0.80 m. One slack tank takes a fifth of it.",
+      "motif": "tank",
+      "beat": "hook",
+      "narration": "GM 0.80 metres. One ballast tank left slack, and she behaves as if a fifth of it is gone.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 500,
+            "y": 400,
+            "w": 760,
+            "h": 260,
+            "level": 0.5,
+            "color": "#2563EB"
+          },
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 640,
+            "variant": "bulk",
+            "len": 560
+          }
+        ]
+      }
+    },
+    {
+      "id": "fs-ctx",
+      "kind": "diagram",
+      "label": "THE SITUATION",
+      "heading": "Number 3 double bottom is half full",
+      "beat": "context",
+      "narration": "You are the Second Officer. Number three double bottom tank is half full. The Chief Officer asks: what is our fluid GM?",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 600,
+            "variant": "bulk",
+            "len": 860
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                430,
+                560
+              ],
+              [
+                590,
+                560
+              ],
+              [
+                590,
+                600
+              ],
+              [
+                430,
+                600
+              ]
+            ],
+            "color": "#2563EB",
+            "on": "three"
+          },
+          {
+            "type": "label",
+            "x": 510,
+            "y": 700,
+            "text": "NO.3 DB TANK",
+            "to": [
+              510,
+              590
+            ],
+            "on": "tank"
+          },
+          {
+            "type": "label",
+            "x": 260,
+            "y": 220,
+            "text": "HALF FULL",
+            "on": "half"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 220,
+            "text": "FLUID GM?",
+            "on": "fluid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fs-why",
+      "kind": "diagram",
+      "label": "WHY",
+      "heading": "Liquid shifts, G rises virtually",
+      "beat": "explain",
+      "narration": "As she heels, the liquid runs to the low side. Its weight moves off centre, as if G rose. That virtual rise is the free surface correction.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 500,
+            "y": 420,
+            "r": -8,
+            "w": 700,
+            "h": 260,
+            "level": 0.5,
+            "color": "#2563EB"
+          },
+          {
+            "type": "arrow",
+            "x": 380,
+            "y": 300,
+            "to": [
+              720,
+              380
+            ],
+            "color": "#FDE047",
+            "on": "liquid"
+          },
+          {
+            "type": "ring",
+            "x": 760,
+            "y": 470,
+            "r2": 70,
+            "on": "low"
+          },
+          {
+            "type": "arrow",
+            "x": 500,
+            "y": 640,
+            "to": [
+              500,
+              520
+            ],
+            "color": "#EF4444",
+            "on": "rose"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 720,
+            "text": "VIRTUAL RISE OF G",
+            "on": "correction"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fs-formula",
+      "kind": "diagram",
+      "label": "THE FORMULA",
+      "heading": "FSM = l x b cubed / 12 x density",
+      "beat": "explain",
+      "narration": "For a rectangular tank, the free surface moment is length times breadth cubed, over twelve, times density. Divide by displacement. The stability booklet tank tables list it.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 260,
+            "y": 300,
+            "w": 360,
+            "h": 180,
+            "level": 0.5,
+            "color": "#2563EB"
+          },
+          {
+            "type": "dim",
+            "x": 80,
+            "y": 430,
+            "to": [
+              440,
+              430
+            ],
+            "text": "l",
+            "on": "length"
+          },
+          {
+            "type": "eq",
+            "x": 640,
+            "y": 220,
+            "text": "FSM = l x b³ / 12 x ρ",
+            "on": "cubed"
+          },
+          {
+            "type": "eq",
+            "x": 640,
+            "y": 360,
+            "text": "FSC = FSM / DISPLACEMENT",
+            "on": "Divide"
+          },
+          {
+            "type": "doc",
+            "x": 260,
+            "y": 620,
+            "text": "STABILITY BOOKLET",
+            "on": "booklet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fs-example",
+      "kind": "diagram",
+      "label": "WORKED EXAMPLE",
+      "heading": "FSC 0.17 m, fluid GM 0.63 m",
+      "beat": "example",
+      "narration": "Illustrative: tank 20 by 10 metres, sea water, displacement 10,000 tonnes. The moment is 1,708 tonne metres. The correction: 0.17. Fluid GM: 0.63 metres.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "label",
+            "x": 500,
+            "y": 90,
+            "text": "ILLUSTRATIVE DATA",
+            "on": "Illustrative",
+            "color": "#FDE047"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 210,
+            "text": "l 20 m, b 10 m, ρ 1.025, Δ 10,000 t",
+            "on": "20"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 330,
+            "text": "20 x 10³ / 12 x 1.025 = 1,708 t m",
+            "on": "moment"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 450,
+            "text": "FSC = 1,708 / 10,000 = 0.17 m",
+            "on": "correction"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 570,
+            "text": "GM 0.80 - 0.17 = 0.63 m",
+            "variant": "result",
+            "on": "Fluid"
+          },
+          {
+            "type": "tank",
+            "x": 500,
+            "y": 700,
+            "w": 420,
+            "h": 90,
+            "level": 0.5,
+            "color": "#2563EB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fs-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "Breadth matters, cubed, not the amount",
+      "beat": "mistake",
+      "narration": "The common mistake: thinking more liquid means more loss. Breadth matters, cubed. A centreline bulkhead cuts the correction to a quarter.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 280,
+            "y": 330,
+            "w": 380,
+            "h": 180,
+            "level": 0.3,
+            "color": "#2563EB"
+          },
+          {
+            "type": "tank",
+            "x": 720,
+            "y": 330,
+            "w": 380,
+            "h": 180,
+            "level": 0.8,
+            "color": "#2563EB"
+          },
+          {
+            "type": "cross",
+            "x": 500,
+            "y": 200,
+            "on": "more"
+          },
+          {
+            "type": "dim",
+            "x": 90,
+            "y": 470,
+            "to": [
+              470,
+              470
+            ],
+            "text": "b³",
+            "on": "breadth"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 620,
+            "text": "2 x (b/2)³ = b³ / 4",
+            "variant": "result",
+            "on": "quarter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fs-take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "Press up or empty: slack tanks cost GM",
+      "motif": "chart",
+      "beat": "takeaway",
+      "narration": "Press tanks up or empty them. Every slack tank costs GM."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Resolution MSC.267(85): International Code on Intact Stability, 2008 (2008 IS Code)",
+      "publisher": "IMO",
+      "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.267(85).pdf"
+    },
+    {
+      "title": "Officer of the watch (unlimited) MCA digital assessment syllabus: stability and operations",
+      "publisher": "Maritime and Coastguard Agency",
+      "url": "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-28",
+    "notes": "Standard ship stability theory (2008 IS Code part B free surface effects; MCA OOW stability syllabus): free surface of liquid in slack tanks causes a virtual rise of G; for a rectangular tank the transverse second moment of the free surface i = l x b^3 / 12, free surface moment FSM = i x density of the tank liquid, free surface correction FSC = sum FSM / displacement, fluid GM = solid GM - FSC. Arithmetic: 20 x 1000 / 12 = 1,666.7 m^4; x 1.025 = 1,708.3 t m; / 10,000 t = 0.171 m (rounded 0.17); 0.80 - 0.17 = 0.63 m; 0.17 / 0.80 = 21 percent, 'a fifth'. A longitudinal centreline division into two tanks of breadth b/2: 2 x (b/2)^3 = b^3/4, a quarter. For a rectangular slack tank the FSM does not depend on the quantity of liquid (only on surface dimensions); for shaped tanks and near empty/full it varies, hence 'barely matters'. Ship data illustrative; real values come from the tank tables / loading computer."
+  },
+  "meta": {
+    "description": "How to calculate the free surface correction for a slack tank: free surface moment = length x breadth cubed / 12 x density, divided by displacement, gives the virtual loss of GM. A worked example with illustrative data turns a solid GM of 0.80 m into a fluid GM of 0.63 m, and shows why a centreline bulkhead cuts the loss to a quarter.",
+    "keywords": [
+      "free surface correction",
+      "free surface effect",
+      "virtual loss of GM",
+      "fluid GM",
+      "ship stability calculation",
+      "free surface moment",
+      "slack tank",
+      "chief officer stability",
+      "stability booklet tank tables"
+    ],
+    "hashtags": [
+      "#ShipStability",
+      "#ChiefOfficer",
+      "#Seafarers",
+      "#MaritimeEducation",
+      "#DeckOfficer"
+    ],
+    "question": "Does your loading computer show the free surface moments of every slack tank, or only the total?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Ship stability",
+    "category": "Free surface",
+    "subcategory": "Free surface correction",
+    "concept": "Virtual loss of GM from one slack tank",
+    "microConcept": "FSC = (l x b^3 / 12 x density) / displacement; breadth dominates, quantity does not; a centreline division cuts it to a quarter",
+    "contentType": "Practical Calculation",
+    "audience": "Cadet / OOW / Chief Officer",
+    "department": "deck",
+    "knowledgeLevel": "Intermediate",
+    "shipType": "All",
+    "regulation": "2008 IS Code (MSC.267(85)); ship's approved stability booklet",
+    "equipment": "Stability booklet tank tables, loading computer",
+    "calculation": "FSC = sum of FSM / displacement; fluid GM = solid GM - FSC",
+    "operationalStage": "Cargo and ballast operations",
+    "safetyCriticality": "high",
+    "series": "Stability Calculations",
+    "episode": 3,
+    "keyTakeaway": "Press tanks up or empty them: every slack tank costs GM.",
+    "commonMistake": "Believing the loss depends on how much liquid is in the tank, when it depends on the breadth of the free surface, cubed.",
+    "relatedTopics": [
+      "Free surface: 98 percent full tanks and the worst tanks rule",
+      "Angle of loll from negative GM",
+      "GZ curve: reading the righting lever",
+      "Effect of a longitudinal bulkhead on free surface"
+    ]
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "id": "2026-12-28-in-transit-fumigation-crew-safety",
+  "template": "safety-alert",
+  "pillar": "safety",
+  "series": "Cargo Hazards",
+  "level": "L3",
+  "audience": [
+    "Chief Officer",
+    "Master",
+    "OOW",
+    "Deck Cadet",
+    "Crew"
+  ],
+  "title": "In-transit fumigation: how to keep the crew safe while phosphine works in the holds",
+  "thumbnailText": "GAS IN THE HOLDS. AND YOU?",
+  "aspect": "9:16",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "fu-hook",
+      "kind": "hook",
+      "label": "CARGO HAZARD",
+      "heading": "Holds fumigated. A crew member feels sick.",
+      "motif": "cargo",
+      "beat": "hook",
+      "narration": "Holds fumigated at the load port. Three days out, a crew member has headache and nausea. Seasick, or poisoned?",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 590,
+            "variant": "bulk",
+            "len": 820
+          },
+          {
+            "type": "smoke",
+            "x": 470,
+            "y": 470
+          }
+        ]
+      }
+    },
+    {
+      "id": "fu-ctx",
+      "kind": "diagram",
+      "label": "THE SITUATION",
+      "heading": "Phosphine at work in sealed holds",
+      "beat": "context",
+      "narration": "You are the Chief Officer. The grain was treated with phosphine; the holds stay sealed all voyage.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 600,
+            "variant": "bulk",
+            "len": 880
+          },
+          {
+            "type": "smoke",
+            "x": 560,
+            "y": 520,
+            "on": "phosphine"
+          },
+          {
+            "type": "label",
+            "x": 560,
+            "y": 250,
+            "text": "PHOSPHINE",
+            "to": [
+              560,
+              500
+            ],
+            "on": "phosphine",
+            "color": "#EF4444"
+          },
+          {
+            "type": "label",
+            "x": 200,
+            "y": 250,
+            "text": "HATCHES SEALED",
+            "on": "holds"
+          },
+          {
+            "type": "ring",
+            "x": 560,
+            "y": 545,
+            "r2": 120,
+            "on": "sealed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fu-before",
+      "kind": "diagram",
+      "label": "BEFORE SAILING",
+      "heading": "Approval, trained crew, everything sealed",
+      "beat": "explain",
+      "narration": "Before sailing: flag state acceptance, at least two trained crew including an officer, gas detectors, openings sealed, warning signs posted.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 640,
+            "variant": "bulk",
+            "len": 700
+          },
+          {
+            "type": "doc",
+            "x": 180,
+            "y": 220,
+            "text": "FLAG STATE",
+            "on": "flag"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 160,
+            "text": "2 TRAINED, 1 OFFICER",
+            "on": "two"
+          },
+          {
+            "type": "detector",
+            "x": 820,
+            "y": 220,
+            "text": "PH3",
+            "on": "detectors"
+          },
+          {
+            "type": "cross",
+            "x": 330,
+            "y": 540,
+            "on": "sealed"
+          },
+          {
+            "type": "badge",
+            "x": 700,
+            "y": 420,
+            "text": "POISONOUS GAS",
+            "on": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fu-monitor",
+      "kind": "diagram",
+      "label": "AT SEA",
+      "heading": "Gas checks at least every 8 hours",
+      "beat": "explain",
+      "narration": "At sea, test phosphine in the accommodation and working spaces at least every eight hours, or sooner if the fumigator advises. Log each reading.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "clock",
+            "x": 300,
+            "y": 330,
+            "value": 0.33
+          },
+          {
+            "type": "detector",
+            "x": 700,
+            "y": 300,
+            "text": "0.0 ppm",
+            "on": "phosphine"
+          },
+          {
+            "type": "label",
+            "x": 700,
+            "y": 450,
+            "text": "ACCOMMODATION",
+            "on": "accommodation"
+          },
+          {
+            "type": "value",
+            "x": 300,
+            "y": 600,
+            "from": 0,
+            "to2": 8,
+            "unit": " h",
+            "decimals": 0,
+            "on": "eight"
+          },
+          {
+            "type": "doc",
+            "x": 700,
+            "y": 620,
+            "text": "LOGBOOK",
+            "on": "Log"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fu-example",
+      "kind": "diagram",
+      "label": "BACK TO THE CADET",
+      "heading": "Check the gas before the diagnosis",
+      "beat": "example",
+      "narration": "Back to the sick crew member. Test the air in his cabin and along any duct from the holds. Gas found? Fresh air, clear the space, medical advice: there is no antidote.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "detector",
+            "x": 300,
+            "y": 300,
+            "text": "PH3 DETECTED",
+            "color": "#EF4444",
+            "on": "Test"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                120,
+                560
+              ],
+              [
+                880,
+                560
+              ]
+            ],
+            "color": "#94A3B8",
+            "flow": true,
+            "on": "duct"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 640,
+            "text": "DUCT FROM THE HOLD",
+            "on": "holds"
+          },
+          {
+            "type": "arrow",
+            "x": 600,
+            "y": 300,
+            "to": [
+              880,
+              160
+            ],
+            "color": "#22E06B",
+            "on": "fresh"
+          },
+          {
+            "type": "doc",
+            "x": 760,
+            "y": 420,
+            "text": "MFAG",
+            "on": "medical"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fu-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "Blaming seasickness or bad food",
+      "beat": "mistake",
+      "narration": "The common mistake: blaming seasickness. Leaking fumigant has killed seafarers, and the cabin may be the worst place to rest.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 620,
+            "variant": "bulk",
+            "len": 760
+          },
+          {
+            "type": "cross",
+            "x": 250,
+            "y": 230,
+            "on": "seasickness"
+          },
+          {
+            "type": "smoke",
+            "x": 300,
+            "y": 470,
+            "on": "Leaking"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                150,
+                430
+              ],
+              [
+                330,
+                430
+              ],
+              [
+                330,
+                560
+              ],
+              [
+                150,
+                560
+              ]
+            ],
+            "color": "#EF4444",
+            "on": "killed"
+          },
+          {
+            "type": "label",
+            "x": 700,
+            "y": 220,
+            "text": "CABIN: WORST PLACE",
+            "to": [
+              250,
+              480
+            ],
+            "on": "cabin",
+            "color": "#EF4444"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fu-take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "Sealed holds, trained crew, 8-hour gas checks",
+      "motif": "tank",
+      "beat": "takeaway",
+      "narration": "Sealed holds, trained crew, gas checks. Sick crew? Test the air first."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MGN 700 (M) Carriage of cargoes: guidance on the safe use of pesticides in ships",
+      "publisher": "Maritime and Coastguard Agency",
+      "url": "https://www.gov.uk/government/publications/mgn-700-m-carriage-of-cargoes-guidance-on-the-safe-use-of-pesticides-in-ships/mgn-700-m-carriage-of-cargoes-guidance-on-the-safe-use-of-pesticides-in-ships"
+    },
+    {
+      "title": "Beware of the danger of in-transit fumigation",
+      "publisher": "Gard",
+      "url": "https://gard.no/insights/beware-of-the-danger-of-in-transit-fumigation"
+    },
+    {
+      "title": "MSC.1/Circ.1264: Recommendations on the safe use of pesticides in ships applicable to the fumigation of cargo holds",
+      "publisher": "IMO (via West P&I)",
+      "url": "https://westpandi.com/getmedia/a26037b8-9484-48c7-ba79-527118694422/MSC-1Circ-1264.pdf"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-28",
+    "notes": "MGN 700 s.3.2: master may allow in-transit fumigation only after referring to the ship's administration, process acceptable to the next port state; s.3.1: at least two crew members, including one officer, appropriately trained and familiar with detection methods; s.3.3: gas concentration checks throughout the voyage, readings recorded in the ship's logbook, openings from engine room to pipe tunnels and duct keels closed and sealed, ventilation flaps set, warning signs posted. Gard: phosphine toxic, can be fatal, leaks into accommodation have killed seafarers, victims thought to have seasickness or food poisoning, 'the worst place to stay could be the cabins'; monitor living and working spaces at intervals not exceeding 8 hours (IMO guidance) or more often if advised by the fumigator, record readings; no antidote, move to fresh air, carry MFAG. 'Gas detectors on board' reflects the training/detection requirement; exact detector type and flag acceptance depend on the administration. The 'flag state must accept it' line simplifies 'refer to the administration'. Scenario is illustrative; not narrated: IMSBC Amendment 08-25 changes."
+  },
+  "meta": {
+    "description": "How to keep the crew safe during in-transit fumigation of a bulk cargo: flag state approval, at least two trained crew including an officer, sealed openings, warning signs and phosphine checks in living and working spaces at least every eight hours. Why a crew member with headache and nausea must be treated as a possible gas exposure, not seasickness.",
+    "keywords": [
+      "in-transit fumigation",
+      "phosphine",
+      "fumigation of cargo holds",
+      "MSC.1/Circ.1264",
+      "grain cargo fumigation",
+      "gas monitoring on ships",
+      "bulk carrier safety",
+      "chief officer cargo",
+      "MGN 700"
+    ],
+    "hashtags": [
+      "#BulkCarrier",
+      "#CargoSafety",
+      "#MaritimeSafety",
+      "#ChiefOfficer",
+      "#Seafarers"
+    ],
+    "question": "Who on your ship is trained to use the phosphine detector during in-transit fumigation?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Cargo",
+    "category": "Solid bulk",
+    "subcategory": "Fumigation",
+    "concept": "Crew safety during in-transit fumigation",
+    "microConcept": "Administration approval, two trained crew incl. one officer, sealing and warning signs, phosphine checks in manned spaces at least every 8 hours and logged; symptoms are gas until proven otherwise",
+    "contentType": "Safety Lesson",
+    "audience": "Chief Officer / Master / OOW",
+    "department": "deck",
+    "knowledgeLevel": "Intermediate",
+    "shipType": "Bulk carrier",
+    "regulation": "MSC.1/Circ.1264 (IMSBC Code); flag state rules (e.g. UK MGN 700)",
+    "equipment": "Phosphine gas detectors, warning signs, sealing materials",
+    "calculation": "None",
+    "operationalStage": "Loaded passage",
+    "safetyCriticality": "high",
+    "series": "Cargo Hazards",
+    "episode": 2,
+    "keyTakeaway": "Sealed holds, trained crew, gas checks every eight hours; sick crew means test the air first.",
+    "commonMistake": "Treating headache and nausea as seasickness or food poisoning instead of possible phosphine exposure.",
+    "relatedTopics": [
+      "Ventilating fumigated holds at the discharge port",
+      "Phosphine detector tubes: how to take a reading",
+      "Advance notice to the discharge port for fumigated cargo",
+      "Entering a fumigated hold: who declares it gas-free"
+    ]
+  }
+}
