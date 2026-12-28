@@ -1,5 +1,21 @@
 # Graphics log (daily graphics engineer, newest first)
 
+## 2026-12-29 Scenes push on without an empty frame, machines stand on frames
+- Safety check: all videos and adverts since the hook/takeaway pictures rendered, passed QC and posted.
+- Research: connect scenes by one clear move and inspect the frames around every join for blanks, open-design.ai/blog/motion-graphics-transitions/
+- Weakness (seen in the published 28 Dec videos): at every scene change the picture faded to the empty dark background for about a third of a
+  second while the voice went on; engines and pumps hung in mid-air; one panel showed only a dashed line for seconds; in the free-surface video the
+  tanks were cut off at the right edge.
+- Change: scenes overlap 0.5 s and push each other out (takeaway rises, end card dissolves, 3D scenes keep the dip); a scene arrives with its heading and
+  first objects in place; bed frames / platforms under machines; a line or label no longer counts as "picture is there"; tanks placed by their centre
+  when the spec clearly meant that. No spec change.
+- Files: src/video/scenes/handover.tsx (new), src/video/HeyMarinerVideo.tsx, components/SceneShell.tsx, scenes/illustration.tsx, tests/picture.test.ts,
+  docs/VISUAL-QUALITY.md, prompts/script.md
+- Test: typecheck, tests, validate; before/after stills around the cuts of 6 specs (engine, cargo, stability, old non-diagram, 3D, advert); 20 s of
+  video rendered in 97 s (before 110 s).
+- Result: kept. Revert commit: none.
+- Next idea: the cover (Thumbnail.tsx) still uses the flat backdrop; text elements without a plate are hard to read on bright sky.
+
 ## 2026-12-28 Hook and takeaway show the video's own drawing
 - Safety check: all videos since the voice-led camera rendered and posted fine.
 - Research: single light source and depth in vector art (kenney.nl/knowledge-base/learning/improving-2d-vector-art); signaling principle. Decision:

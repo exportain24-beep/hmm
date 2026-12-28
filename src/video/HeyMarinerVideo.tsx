@@ -13,6 +13,7 @@ import {accentOf} from './theme';
 import {Colreg3DScene} from './three/Colreg3D';
 import {Contour3DScene, Zoc3DScene} from './three/Seabed3D';
 import {ToonScene} from './scenes/toon';
+import {Handover, HANDOVER, handover} from './scenes/handover';
 import {DiagramScene} from './scenes/illustration';
 import {ScreenScene} from './scenes/screen';
 
@@ -54,9 +55,14 @@ export const HeyMarinerVideo: React.FC<VideoProps> = ({spec, timeline, logo}) =>
         const from = Math.round(timing.start * fps);
         const to = Math.round(timing.end * fps);
         const Scene = SCENES[scene.kind] ?? StatementScene;
+        const enter = handover(spec.scenes[i - 1]?.kind, scene.kind);
+        const leave = timeline.scenes[i + 1] ? handover(scene.kind, spec.scenes[i + 1]?.kind) : 'dip';
+        const over = leave === 'dip' ? 0 : Math.round(HANDOVER * fps); // stays on while the next scene takes over
         return (
-          <Sequence key={scene.id} from={from} durationInFrames={Math.max(1, to - from)} name={`${i + 1} ${scene.kind}`}>
-            <Scene spec={spec} scene={scene} timing={timing} accent={accent} logo={logo} />
+          <Sequence key={scene.id} from={from} durationInFrames={Math.max(1, to - from + over)} name={`${i + 1} ${scene.kind}`}>
+            <Handover enter={enter} leave={leave} seconds={(to - from) / fps}>
+              <Scene spec={spec} scene={scene} timing={timing} accent={accent} logo={logo} />
+            </Handover>
           </Sequence>
         );
       })}

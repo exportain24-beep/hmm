@@ -1,4 +1,4 @@
-import React from 'react';
+import React, {createContext, useContext} from 'react';
 import {useCurrentFrame, useVideoConfig} from 'remotion';
 import {layoutFor, type Layout} from '../../shared/layout';
 import type {ContentSpec, SceneSpec, SceneTiming} from '../../shared/types';
@@ -7,22 +7,27 @@ import {C, enter, fit, FONT_BODY, FONT_HEAD} from '../theme';
 
 export type SceneProps = {spec: ContentSpec; scene: SceneSpec; timing: SceneTiming; accent: string; logo: string | null};
 
+/** Set by the video when it carries a scene in or out itself (see scenes/handover.tsx): the scene then never dims on its own. */
+export const Carried = createContext<{in: boolean; out: boolean}>({in: false, out: false});
+
 export const useScene = (timing: SceneTiming) => {
   const frame = useCurrentFrame();
   const {width, height, fps} = useVideoConfig();
   const L = layoutFor(width, height);
   const seconds = timing.end - timing.start;
   const t = frame / fps;
-  // every scene fades/slides in and eases out, so cuts are never hard
-  const inA = enter(frame, fps, 0, 0.35);
-  const outA = 1 - enter(frame, fps, seconds - 0.22, 0.2);
+  // without a hand-over a scene fades in and out by itself, so cuts are never hard
+  const carried = useContext(Carried);
+  const inA = carried.in ? 1 : enter(frame, fps, 0, 0.35);
+  const outA = carried.out ? 1 : 1 - enter(frame, fps, seconds - 0.22, 0.2);
   return {frame, fps, t, seconds, L, width, height, inA, outA, vis: inA * outA};
 };
 
 /** Kicker label + heading block used by most scenes. */
 export const Title: React.FC<{scene: SceneSpec; accent: string; L: Layout; frame: number; fps: number; size?: number; align?: 'left' | 'center'}> = ({scene, accent, L, frame, fps, size = 78, align = 'left'}) => {
-  const a = enter(frame, fps, 0.05, 0.45);
-  const b = enter(frame, fps, 0.16, 0.5);
+  const carried = useContext(Carried).in; // a scene that is pushed in brings its heading along
+  const a = carried ? 1 : enter(frame, fps, 0.05, 0.45);
+  const b = carried ? 1 : enter(frame, fps, 0.16, 0.5);
   const heading = scene.heading ?? '';
   return (
     <div style={{position: 'absolute', left: L.title.x, top: L.title.y, width: L.title.w, height: L.title.h, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: align === 'center' ? 'center' : 'flex-start', textAlign: align}}>

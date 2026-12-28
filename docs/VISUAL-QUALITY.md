@@ -23,3 +23,8 @@ The diagram renderer draws light, metal, water, glass, bloom and spring motion b
   renderer shows the objects of the first diagram. The takeaway recaps the finished `example` diagram by itself (or the last explanation if the
   example ends on a red `cross`): so the example's last state must be complete and clean. Still set `motif` on both (variety check).
 - A panel is never empty: if every object waits for a word, the renderer shows the first one at once. Better: plan it so yourself.
+- **Scenes push each other on (29 Dec 2026).** The next picture pushes the last one out, there is no empty frame between scenes any more. Everything
+  without `on` arrives together with its scene: give each scene a complete first picture, and end each scene on a clean last picture (it is
+  seen until it has left the frame). Neighbouring scenes should not show the same picture twice.
+- **Machines stand on the floor.** In `engine` scenes the floor is y 700-740. The renderer puts engines, pumps and extinguishers that are drawn higher on a
+  frame or platform; keep labels out of the strip below them. A `tank` is placed by its top-left corner: x + w at most 960.

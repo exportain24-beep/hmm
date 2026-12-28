@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import type {ContentSpec, DiagramEl, SceneTiming} from '../src/shared/types';
-import {diagramTimes, ownPicture} from '../src/video/scenes/illustration';
+import {handover} from '../src/video/scenes/handover';
+import {diagramTimes, ownPicture, placeTanks, standsFor} from '../src/video/scenes/illustration';
 
 const words = 'you are the officer the detector shows smoke and the tank vents'.split(' ').map((text, i) => ({text, start: i * 0.5, end: i * 0.5 + 0.4}));
 const timing = {id: 's', start: 0, end: 7, cueTimes: [], words} as SceneTiming;
@@ -22,4 +23,21 @@ test('hook and takeaway show the video\'s own drawings', () => {
   assert.deepEqual(ownPicture(spec, spec.scenes[0])?.elements.map((e) => e.type), ['ship']);
   assert.deepEqual(ownPicture(spec, spec.scenes[4])?.elements.map((e) => e.type), ['pump']);
   assert.equal(ownPicture({...spec, promo: {}} as unknown as ContentSpec, spec.scenes[0]), null);
+});
+test('machines above the floor stand on a frame, pumps side by side share one', () => {
+  const els = [{type: 'engine', x: 300, y: 600, s: 0.6}, {type: 'pump', x: 700, y: 480}, {type: 'pump', x: 860, y: 480}, {type: 'pump', x: 500, y: 690}, {type: 'gauge', x: 100, y: 200}] as DiagramEl[];
+  const stands = standsFor(els, els.map(() => 0));
+  assert.equal(stands.length, 2); // the pump at y 690 already stands on the floor plates
+  assert.ok(stands[1].x0 < 700 && stands[1].x1 > 860);
+});
+test('a scene hands over to the next without an empty frame, 3D scenes keep the short dip', () => {
+  assert.equal(handover('hook', 'diagram'), 'push');
+  assert.equal(handover('diagram', 'endcard'), 'dissolve');
+  assert.equal(handover('diagram', 'colreg3d'), 'dip');
+  assert.equal(handover(undefined, 'hook'), 'dip');
+});
+test('a tank that would leave the picture is placed by its centre, a normal one is not touched', () => {
+  const ok = [{type: 'tank', x: 500, y: 200, w: 400}] as DiagramEl[];
+  assert.equal(placeTanks(ok), ok);
+  assert.deepEqual(placeTanks([{type: 'tank', x: 280, y: 330, w: 380, h: 180}, {type: 'tank', x: 720, y: 330, w: 380, h: 180}] as DiagramEl[]).map((e) => e.x), [90, 530]);
 });

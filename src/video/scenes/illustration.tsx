@@ -1,9 +1,9 @@
 // "diagram" scene: a detailed, ship-related 2D explainer drawn from a list of elements on a 1000x800 canvas.
 // Each element appears on the spoken word in its "on" field, so the picture builds up exactly as the voice explains.
-import React from 'react';
+import React, {useContext} from 'react';
 import {AbsoluteFill} from 'remotion';
 import type {ContentSpec, DiagramEl, DiagramSpec, SceneSpec, SceneTiming} from '../../shared/types';
-import {Title, useScene, type SceneProps} from '../components/SceneShell';
+import {Carried, Title, useScene, type SceneProps} from '../components/SceneShell';
 import {C, clamp01, FONT_BODY, FONT_HEAD} from '../theme';
 import {viewAt, viewKeys} from './framing';
 import {glowId, Lamp, RealismDefs, SeaScape, Shadow, smoother, springy, sway, Waterline} from './realism';
@@ -28,7 +28,7 @@ export const isObject = (e: DiagramEl) => !NOTES.includes(e.type);
  *  later than the first second, the first one stands there from the start: the voice never talks over an empty panel. */
 export const diagramTimes = (els: DiagramEl[], timing: SceneTiming): number[] => {
   const times = spokenTimes(els, timing);
-  if (els.some((e, i) => times[i] < 1 && e.type !== 'badge' && e.type !== 'tick' && e.type !== 'cross')) return times;
+  if (els.some((e, i) => times[i] < 1 && isObject(e))) return times;
   const objects = els.map((e, i) => (isObject(e) ? i : -1)).filter((i) => i >= 0);
   if (!objects.length) return times;
   const first = objects.reduce((a, b) => (times[b] < times[a] ? b : a));
@@ -621,6 +621,53 @@ const Element: React.FC<{e: DiagramEl; t: number; at: number; timing: SceneTimin
   );
 };
 
+// ---------- foundations: machinery in an engine room stands on something ----------
+const FEET: Record<string, [left: number, right: number, foot: number]> = {engine: [-212, 212, 10], pump: [-62, 62, 64], extinguisher: [-26, 26, 28]};
+const FLOOR = 738;
+type Stand = {x0: number; x1: number; y: number; at: number; feet: number[]; heavy: boolean};
+/** Machines drawn above the floor plates get a bed frame (low) or a grating platform on legs (high); machines side by side share one. */
+export const standsFor = (els: DiagramEl[], times: number[]): Stand[] => {
+  const out: Stand[] = [];
+  els.forEach((e, i) => {
+    const f = FEET[e.type];
+    if (!f || e.move || e.off || e.r) return;
+    const s = e.s ?? 1;
+    const y = e.y + f[2] * s;
+    if (y > FLOOR - 14 || y < 330) return;
+    const [l, r] = e.flip ? [-f[1], -f[0]] : [f[0], f[1]];
+    const one: Stand = {x0: e.x + l * s - 16, x1: e.x + r * s + 16, y, at: times[i], feet: [e.x], heavy: e.type === 'engine'};
+    const same = out.find((o) => Math.abs(o.y - y) < 14 && one.x0 - o.x1 < 150 && o.x0 - one.x1 < 150);
+    if (same) { same.x0 = Math.min(same.x0, one.x0); same.x1 = Math.max(same.x1, one.x1); same.at = Math.min(same.at, one.at); same.feet.push(e.x); same.heavy ||= one.heavy; }
+    else out.push(one);
+  });
+  return out;
+};
+const StandArt: React.FC<{s: Stand}> = ({s}) => {
+  const {x0, x1, y} = s;
+  const w = x1 - x0;
+  const h = FLOOR - y;
+  const low = s.heavy || h < 92; // an engine sits on a solid bed frame, never on table legs
+  const n = Math.max(2, Math.round(w / 210) + 1);
+  const legs = Array.from({length: n}, (_, i) => x0 + 12 + ((w - 24) * i) / (n - 1));
+  return (
+    <g>
+      <ellipse cx={(x0 + x1) / 2} cy={FLOOR} rx={w * 0.6} ry={18} fill="url(#rx-shadow)" />
+      {low ? <g>
+        <Shaded d={`M ${x0 + 8} ${y} H ${x1 - 8} L ${x1 + 6} ${FLOOR} H ${x0 - 6} Z`} fill="#46545F" />
+        {legs.slice(1).map((x, i) => { const a = legs[i] + 16; const b = x - 16; const q = Math.min(18, h * 0.22); return h > 46 ? <g key={i}><path d={`M ${a} ${y + 14 + q} H ${b} V ${FLOOR - q} H ${a} Z`} fill="#26323C" stroke={ink} strokeOpacity={0.6} strokeWidth={1.5} /><path d={`M ${a} ${FLOOR - q} H ${b}`} stroke="#fff" strokeOpacity={0.16} strokeWidth={2} /></g> : null; })}
+        {legs.map((x, i) => <circle key={i} cx={x} cy={FLOOR - 8} r={3.4} fill="#AEB9C1" />)}
+      </g> : <g>
+        {legs.slice(1).map((x, i) => <path key={i} d={`M ${legs[i]} ${y + 14} L ${x} ${FLOOR - 26} M ${x} ${y + 14} L ${legs[i]} ${FLOOR - 26}`} stroke="#2E3C48" strokeWidth={5} />)}
+        {legs.map((x, i) => <g key={i}><Shaded d={box(x - 8, y + 8, 16, h - 12)} fill="#54636F" shade="rx-cyl" sw={1.5} /><Shaded d={box(x - 17, FLOOR - 8, 34, 8)} fill="#3C4A55" sw={1.5} /></g>)}
+      </g>}
+      {/* grating edge with the yellow kick strip */}
+      <Shaded d={box(x0, y, w, 14)} fill="#66757F" sw={1.5} />
+      <rect x={x0} y={y + 3} width={w} height={4} fill="#E3B23A" opacity={0.85} />
+      {s.feet.map((x, i) => <ellipse key={i} cx={x} cy={y + 1} rx={46} ry={5} fill="#000" opacity={0.28} />)}
+    </g>
+  );
+};
+
 const NO_WORDS: SceneTiming = {id: 'still', start: 0, end: 6, cueTimes: [], words: []};
 /** The finished picture of a diagram: everything drawn and moved to its last place, nothing that had left the frame. */
 const settle = (els: DiagramEl[]): DiagramEl[] => els.filter((e) => !e.off).map((e) => (e.move ? {...e, x: e.move.to[0], y: e.move.to[1], move: undefined} : e));
@@ -657,9 +704,19 @@ export const OpenPicture: React.FC<{d: DiagramSpec; t: number; timing: SceneTimi
   );
 };
 
+/** A tank's x,y is its top-left corner. Specs that meant its centre pushed the tank out of the picture: then all tanks of that picture
+ *  are placed by their centre. */
+export const placeTanks = (els: DiagramEl[]): DiagramEl[] =>
+  els.some((e) => e.type === 'tank' && e.x + (e.w ?? 260) * (e.s ?? 1) > VW + 20)
+    ? els.map((e) => (e.type === 'tank' ? {...e, x: e.x - ((e.w ?? 260) * (e.s ?? 1)) / 2, y: e.y - ((e.h ?? 320) * (e.s ?? 1)) / 2} : e))
+    : els;
+
 /** The diagram picture itself (also used for previews). */
-export const DiagramSvg: React.FC<{d: {bg?: string; elements: DiagramEl[]}; t: number; timing: SceneTiming; accent: string; width: number; height: number; settled?: boolean}> = ({d, t, timing, accent, width, height, settled}) => {
-  const times = settled ? d.elements.map(() => -9) : diagramTimes(d.elements, timing);
+export const DiagramSvg: React.FC<{d: {bg?: string; elements: DiagramEl[]}; t: number; timing: SceneTiming; accent: string; width: number; height: number; settled?: boolean}> = ({d: raw, t, timing, accent, width, height, settled}) => {
+  const d = {...raw, elements: placeTanks(raw.elements)};
+  // a scene that is pushed in brings its picture along: what waits for no word stands there already, it does not pop up on the way
+  const carried = useContext(Carried).in;
+  const times = settled ? d.elements.map(() => -9) : diagramTimes(d.elements, timing).map((at, i) => (carried && (at <= 0.2 || (at < 1 && !d.elements[i].on)) ? -0.4 : at));
   const bg = d.bg ?? 'blueprint';
   const view = viewAt(viewKeys(d.elements, times), t);
   const cam = 1.004 + 0.026 * smoother(t / Math.max(1, timing.end - timing.start));
@@ -669,6 +726,7 @@ export const DiagramSvg: React.FC<{d: {bg?: string; elements: DiagramEl[]}; t: n
       {/* the voice leads the camera (framing.ts); on top of it a slow push-in with a breath of hand-held drift: the frame is never dead, and never shakes */}
       <g transform={`translate(${VW / 2 + 2.2 * sway(t * 0.6, 1)} ${VH / 2 + 1.6 * sway(t * 0.5, 4)}) scale(${cam * view.zoom}) translate(${-view.cx} ${-view.cy})`}>
         <Backdrop bg={bg} t={t} />
+        {bg === 'engine' ? standsFor(d.elements, times).map((s, i) => <g key={`s${i}`} opacity={smoother((t - s.at) / 0.36)}><StandArt s={s} /></g>) : null}
         {d.elements.map((e, i) => <Element key={i} e={e} t={t} at={times[i]} timing={timing} accent={accent} bg={bg} />)}
       </g>
       <rect width={VW} height={VH} fill="url(#rx-vignette)" />
