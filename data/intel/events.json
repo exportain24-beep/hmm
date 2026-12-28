@@ -1515,10 +1515,22 @@
    "eventId": "HM-2026-122703",
    "slug": "al-tarf-two-indian-crew-missing-off-oman",
    "type": "incident",
-   "title": "Two Indian Crew Missing After Strike Off Oman",
+   "title": "IMO: Two Al Tarf Seafarers Killed Off Oman",
    "location": "OFF SHINAS, OMAN",
    "eventDate": "24 DEC 2026",
    "sources": [
+    {
+     "title": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
+     "publisher": "gCaptain (citing IMO)",
+     "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
+     "date": "2026-12-27"
+    },
+    {
+     "title": "IMO Confirms Death Of 2 Seafarers Aboard Oil Tanker Al Tarf Struck Off Oman",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/al-tarf-tanker-two-seafarers-dead-oman/",
+     "date": "2026-12-28"
+    },
     {
      "title": "Two Indian crew missing, three injured after projectile strikes oil tanker off Oman",
      "publisher": "Gulf News",
@@ -1554,31 +1566,46 @@
     "MT AL TARF, Nicaragua-flagged oil tanker (IMO 1066922), 13 Indian crew, at anchor off Shinas, Gulf of Oman, 24 Dec 2026",
     "India's Shipping Minister: 8 Indian + 1 Bangladeshi crew evacuated ashore, 3 injured in hospital (Sohar, Shinas), 2 missing; Omani Coast Guard SAR",
     "Two still missing as of 26 Dec 2026 (Arab News, Siasat)",
-    "UKMTO Warning 267-26 issued ~05:00 UTC 24 Dec on CSO report"
+    "UKMTO Warning 267-26 issued ~05:00 UTC 24 Dec on CSO report",
+    "IMO Middle East confirmed-incidents list records two seafarers killed and three injured aboard Al Tarf (gCaptain 27 Dec quoting IMO; Marine Insight 28 Dec)",
+    "IMO tally as of 26 Dec 2026: 184 confirmed incidents, 32 seafarer deaths in the region (gCaptain; Marine Insight)"
    ],
    "unverifiedClaims": [
     "Attacker not identified",
-    "Iranian claim that tankers hit mines on unauthorised routes (party claim)"
+    "Iranian claim that tankers hit mines on unauthorised routes (party claim)",
+    "Names/nationality of the two dead not officially released; India MEA statements still say missing"
    ],
    "conflicts": [
     "UKMTO update says a tug attached to the tanker took the impact and the tanker and its crew were safe; India reports 2 missing and 3 injured; not publicly reconciled"
    ],
    "verificationStatus": "CORROBORATED",
-   "priorityScore": 68,
+   "priorityScore": 75,
    "scoreBreakdown": {
-    "recency": 13,
-    "safety": 17,
+    "recency": 17,
+    "safety": 18,
     "operational": 11,
-    "regulatory": 3,
+    "regulatory": 4,
     "human": 10,
     "industry": 7,
-    "source": 7
+    "source": 8
    },
    "status": "queued",
    "published": false,
-   "last_updated": "2026-12-27T07:40Z",
-   "versions": [],
-   "notes": "Card queued for 09:22 UTC 27 Dec with representative public-domain U.S. Navy photo of a tanker at anchor (Sirius Star 2008e.jpg, AWO2 William S. Stevens). Casualties attributed to India's minister; UKMTO tug account disclosed in description. Watch for UPDATE if missing crew are found or UKMTO/Oman reconcile accounts."
+   "last_updated": "2026-12-28T16:10Z",
+   "versions": [
+    {
+     "card": "al-tarf-two-indian-crew-missing-off-oman",
+     "publishAtUtc": "2026-12-27T09:22:00Z",
+     "at": "2026-12-27T07:40Z"
+    },
+    {
+     "card": "al-tarf-two-seafarers-killed-off-oman",
+     "publishAtUtc": "2026-12-28T18:22:00Z",
+     "at": "2026-12-28T16:10Z",
+     "update": true
+    }
+   ],
+   "notes": "Card queued for 09:22 UTC 27 Dec with representative public-domain U.S. Navy photo of a tanker at anchor (Sirius Star 2008e.jpg, AWO2 William S. Stevens). Casualties attributed to India's minister; UKMTO tug account disclosed in description. Watch for UPDATE if missing crew are found or UKMTO/Oman reconcile accounts. 28 Dec 15:48 desk run: quota 1 (18:22). UPDATE card: missing crew now recorded killed by IMO (materially significant). IMO page unreachable; corroborated via gCaptain and Marine Insight. Next update only on official identification/repatriation, attribution or UKMTO reconciliation."
   },
   "HM-2026-122704": {
    "eventId": "HM-2026-122704",
@@ -2259,6 +2286,43 @@
     }
    ],
    "notes": "28 Dec 09:48 desk run: quota 1 (12:22 slot). Regulation for mix after security/incident cards. Countdown framing; law adopted Jan 2026. UPDATE only if suspension/emergency derogation or first post-ban enforcement action."
+  },
+  "HM-2026-122804": {
+   "eventId": "HM-2026-122804",
+   "slug": "kmp-tribuana-1-aground-bakauheni",
+   "type": "incident",
+   "title": "Ferry KMP Tribuana 1 Aground Near Bakauheni, 718 Safe",
+   "location": "BAKAUHENI, INDONESIA",
+   "eventDate": "DEC 2026",
+   "sources": [
+    {
+     "title": "Indonesian Ferry Carrying 718 People Runs Aground Amid Strong Winds And High Waves",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/indonesian-ferry-718-people-runs-aground/",
+     "date": "2026-12-28"
+    }
+   ],
+   "verifiedFacts": [],
+   "unverifiedClaims": [
+    "KMP Tribuana 1 with 718 people aground near Bakauheni Port in strong winds; all safe (single press source, not opened)"
+   ],
+   "conflicts": [],
+   "verificationStatus": "UNCONFIRMED",
+   "priorityScore": 50,
+   "scoreBreakdown": {
+    "recency": 18,
+    "safety": 10,
+    "operational": 8,
+    "regulatory": 0,
+    "human": 5,
+    "industry": 3,
+    "source": 6
+   },
+   "status": "rejected",
+   "published": false,
+   "last_updated": "2026-12-28T16:10Z",
+   "versions": [],
+   "notes": "28 Dec 15:48 desk run: below 55 (no casualties, single source). Revisit only if casualties, pollution or KNKT investigation."
   }
  }
 }

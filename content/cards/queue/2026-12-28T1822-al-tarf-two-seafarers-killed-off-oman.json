@@ -1,0 +1,41 @@
+{
+  "id": "al-tarf-two-seafarers-killed-off-oman",
+  "type": "incident",
+  "headline": "IMO: Two Al Tarf Seafarers Killed Off Oman",
+  "headlineAccent": "Killed Off Oman",
+  "subheadline": "Update: crew reported missing after 24 Dec strike",
+  "location": "OFF SHINAS, OMAN",
+  "dateLabel": "24 DEC 2026",
+  "insight": "IMO now records two seafarers killed and three injured aboard tanker Al Tarf, struck by a projectile at anchor off Shinas on 24 Dec. Both had been reported missing.",
+  "publishAtUtc": "2026-12-28T18:22:00Z",
+  "eventId": "HM-2026-122703",
+  "update": true,
+  "priorityScore": 75,
+  "pillar": "safety",
+  "audience": ["Master", "Chief Officer", "OOW", "Ship Security Officer", "CSO", "Crewing Manager"],
+  "sources": [
+    {"title": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents", "publisher": "gCaptain (citing IMO Middle East highlighted incidents)", "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/", "date": "2026-12-27"},
+    {"title": "IMO Confirms Death Of 2 Seafarers Aboard Oil Tanker Al Tarf Struck Off Oman", "publisher": "Marine Insight", "url": "https://www.marineinsight.com/al-tarf-tanker-two-seafarers-dead-oman/", "date": "2026-12-28"},
+    {"title": "Middle East - Highlighted (Confirmed) incidents", "publisher": "International Maritime Organization", "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx", "date": "2026-12-26"},
+    {"title": "Two Indian crew missing, three injured after projectile strikes oil tanker off Oman", "publisher": "Gulf News", "url": "https://gulfnews.com/world/gulf/oman/two-indian-crew-missing-three-injured-after-projectile-strikes-oil-tanker-off-oman-1.500795222", "date": "2026-12-24"}
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-28T16:10:00Z",
+    "notes": "CORROBORATED: gCaptain (27 Dec) quotes the IMO Middle East highlighted (flag-State confirmed) incidents list: 'two seafarers were killed and three injured aboard the Nicaragua-flagged tanker Al Tarf (IMO 1066922)', struck in the Gulf of Oman on 24 Dec; Marine Insight (28 Dec) independently reports the IMO confirmation; both cite IMO tally of 184 confirmed incidents and 32 seafarer deaths as of 26 Dec. The IMO page itself could not be opened this run (robots.txt unreachable), so IMO wording is taken from the two outlets. Earlier facts (13 Indian crew, 8 Indian + 1 Bangladeshi evacuated, 3 injured, Omani Coast Guard SAR) from India's Shipping Minister via Gulf News, already verified for card v1. Card does not name the dead or their nationality: India's MEA public statements still say 'missing' and no government release naming victims was found. Attacker not identified. UKMTO tug-impact account (Warning 267-26) remains unreconciled and is disclosed in the description."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sirius_Star_2008e.jpg?width=1600",
+    "credit": "AWO2 William S. Stevens, U.S. Navy / Wikimedia Commons",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "The International Maritime Organization's list of confirmed Middle East incidents now records two seafarers killed and three injured aboard the Nicaragua-flagged tanker Al Tarf (IMO 1066922), struck by a projectile while at anchor off Shinas in the Gulf of Oman on 24 December 2026. The two had been reported missing by India's Shipping Minister, who said all 13 crew were Indian; eight Indian and one Bangladeshi crew member were evacuated ashore and the injured treated in Sohar and Shinas. UKMTO had said a tug attached to the tanker took the impact, no one has claimed the attack, and the IMO counts 32 seafarer deaths in 184 confirmed regional incidents as of 26 December.",
+    "keywords": ["MT Al Tarf", "Gulf of Oman", "seafarer deaths", "IMO", "maritime security", "Shinas"],
+    "hashtags": ["#Seafarers", "#MaritimeSecurity", "#GulfOfOman", "#IMO", "#Tanker"],
+    "question": "32 seafarers killed in the region since March: what should change before crews are sent to anchor in threat areas?",
+    "altText": "Representative public-domain U.S. Navy photo of a large oil tanker at anchor, with HeyMariner update card text: IMO records two seafarers killed and three injured aboard tanker Al Tarf, struck off Shinas, Oman, on 24 December 2026."
+  }
+}
