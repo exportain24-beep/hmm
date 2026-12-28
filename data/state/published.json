@@ -1523,5 +1523,37 @@
         "at": "2026-12-28T16:03:36.228Z"
       }
     }
+  },
+  "2026-12-28-free-surface-correction-virtual-loss-of-gm": {
+    "title": "Free surface correction: how one slack tank cuts your GM (worked calculation)",
+    "producedAt": "2026-12-28T15:45:07.253Z",
+    "platforms": {
+      "youtube": {
+        "id": "ajN7zGaI_Mo",
+        "url": "https://www.youtube.com/watch?v=ajN7zGaI_Mo",
+        "at": "2026-12-28T17:00:37.007Z"
+      },
+      "facebook": {
+        "id": "4846798985604104",
+        "url": "https://www.facebook.com/reel/4846798985604104",
+        "at": "2026-12-28T17:00:47.719Z"
+      },
+      "instagram": {
+        "id": "18042462125905436",
+        "at": "2026-12-28T17:02:28.210Z"
+      },
+      "tiktok": {
+        "id": "6b32962561da62bb5d1a751d",
+        "at": "2026-12-28T17:02:39.465Z"
+      },
+      "linkedin": {
+        "id": "6b32963026472f34b86b8222",
+        "at": "2026-12-28T17:02:51.068Z"
+      },
+      "x": {
+        "id": "6b32963cb3ada33986700fca",
+        "at": "2026-12-28T17:03:01.270Z"
+      }
+    }
   }
 }
