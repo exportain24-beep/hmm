@@ -1,0 +1,39 @@
+{
+  "id": "three-dead-migrant-boat-south-of-crete",
+  "type": "incident",
+  "headline": "Three Dead on Migrant Boat Found South of Crete",
+  "headlineAccent": "South of Crete",
+  "subheadline": "Passing cargo ship raised the alarm",
+  "location": "OFF IERAPETRA, CRETE",
+  "dateLabel": "27 DEC 2026",
+  "insight": "A Panama-flagged cargo ship spotted the boat 25 nm south of Ierapetra; a Frontex vessel rescued about 45 people. A woman, her newborn and a young girl died.",
+  "publishAtUtc": "2026-12-28T20:22:00Z",
+  "eventId": "HM-2026-122805",
+  "priorityScore": 60,
+  "pillar": "safety",
+  "audience": ["Master", "OOW", "Chief Officer", "DPA", "Ship Manager"],
+  "sources": [
+    {"title": "Mother, Newborn and Young Girl Reported Dead on Migrant Boat Off Crete", "publisher": "GreekReporter (citing Hellenic Coast Guard via CNN Greece)", "url": "https://greekreporter.com/2026/12/28/crete-ierapetra-migrant-boat-deaths-rescue/", "date": "2026-12-28"},
+    {"title": "Three Die on Migrant Boat off Crete, Including Newborn", "publisher": "Greek City Times", "url": "https://greekcitytimes.com/2026/12/28/woman-newborn-child-die-migrant-boat-crete/", "date": "2026-12-28"},
+    {"title": "Three Dead as Migrant Boat Sinks off Crete, Greek Coast Guard Says", "publisher": "GSM Global News (AFP)", "url": "https://gsmglobalnews.com/article/d20261227-sub15664-creteboat1.html", "date": "2026-12-27"}
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-28T19:30:00Z",
+    "notes": "CORROBORATED: AFP (via GSM Global News, citing Greek coast guard and Greek radio), GreekReporter (Hellenic Coast Guard info via CNN Greece) and Greek City Times agree: 27 Dec, about 25 nm south of Ierapetra, passing Panama-flagged cargo ship spotted the boat, JRCC Piraeus coordinated, Frontex vessel rescued about 45 people to Ierapetra, three dead (a woman, her newborn, a young girl). CONFLICT: AFP headline says the boat sank; the two Greek outlets do not say it sank, so the card does not claim a sinking. UNCONFIRMED: cause of death, seven days at sea, fuel-fume exposure, departure from Libya (survivor accounts / local press) - kept out of card text or attributed in description. Cargo ship not named. No Hellenic Coast Guard press release opened directly this run."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Refugees_on_a_boat_crossing_the_Mediterranean_sea,_heading_from_Turkish_coast_to_the_northeastern_Greek_island_of_Lesbos,_29_January_2016.jpg?width=1600",
+    "credit": "Mstyslav Chernov / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "representative": true
+  },
+  "meta": {
+    "description": "Three people, a woman, her newborn baby and a young girl, died aboard a migrant boat found about 25 nautical miles south of Ierapetra, Crete, on 27 December 2026. A passing Panama-flagged cargo ship spotted the boat and Greece's Joint Rescue Coordination Centre directed the response; a Frontex vessel rescued about 45 people and landed them at Ierapetra. Greek media report that several survivors suffered from exposure to fuel fumes and that the passengers said they had spent days at sea after leaving Libya; the cause of the deaths has not been officially stated.",
+    "keywords": ["Crete", "search and rescue", "migrant boat", "Frontex", "JRCC Piraeus", "SOLAS rescue duty"],
+    "hashtags": ["#SearchAndRescue", "#Seafarers", "#Crete", "#MaritimeSafety", "#Mediterranean"],
+    "question": "Merchant ships on the Libya-Crete route keep finding boats in distress: is your crew drilled for a mass rescue?",
+    "altText": "Representative photo of people crowded on a small boat crossing the Mediterranean, with HeyMariner incident card text: three dead on a migrant boat found south of Ierapetra, Crete, on 27 December 2026; about 45 rescued by a Frontex vessel after a cargo ship raised the alarm."
+  }
+}

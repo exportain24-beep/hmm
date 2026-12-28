@@ -2323,6 +2323,127 @@
    "last_updated": "2026-12-28T16:10Z",
    "versions": [],
    "notes": "28 Dec 15:48 desk run: below 55 (no casualties, single source). Revisit only if casualties, pollution or KNKT investigation."
+  },
+  "HM-2026-122805": {
+   "eventId": "HM-2026-122805",
+   "slug": "three-dead-migrant-boat-south-of-crete",
+   "type": "incident",
+   "title": "Three Dead on Migrant Boat Found South of Crete",
+   "location": "OFF IERAPETRA, CRETE",
+   "eventDate": "2026-12-27",
+   "sources": [
+    {
+     "title": "Mother, Newborn and Young Girl Reported Dead on Migrant Boat Off Crete",
+     "publisher": "GreekReporter",
+     "url": "https://greekreporter.com/2026/12/28/crete-ierapetra-migrant-boat-deaths-rescue/",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Three Die on Migrant Boat off Crete, Including Newborn",
+     "publisher": "Greek City Times",
+     "url": "https://greekcitytimes.com/2026/12/28/woman-newborn-child-die-migrant-boat-crete/",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Three Dead as Migrant Boat Sinks off Crete, Greek Coast Guard Says",
+     "publisher": "GSM Global News (AFP)",
+     "url": "https://gsmglobalnews.com/article/d20261227-sub15664-creteboat1.html",
+     "date": "2026-12-27"
+    }
+   ],
+   "verifiedFacts": [
+    "27 Dec 2026, about 25 nm south of Ierapetra, Crete",
+    "Passing Panama-flagged cargo ship spotted the boat",
+    "Greek JRCC coordinated; Frontex vessel rescued about 45 people, landed at Ierapetra",
+    "Three dead: a woman, her newborn and a young girl"
+   ],
+   "unverifiedClaims": [
+    "Boat sank (AFP headline only)",
+    "Seven days at sea; departed Libya (survivors/local press)",
+    "Fuel-fume exposure among survivors",
+    "Possible link to 24 Dec rescue (Neakriti)"
+   ],
+   "conflicts": [
+    "AFP headline says sinking; Greek outlets do not report a sinking"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 60,
+   "scoreBreakdown": {
+    "recency": 18,
+    "safety": 13,
+    "operational": 6,
+    "regulatory": 2,
+    "human": 10,
+    "industry": 4,
+    "source": 7
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-28T19:30Z",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-28T2022-three-dead-migrant-boat-south-of-crete.json",
+     "at": "2026-12-28T19:30Z"
+    }
+   ],
+   "notes": "28 Dec 18:48 desk run: card for 20:22 slot."
+  },
+  "HM-2026-122806": {
+   "eventId": "HM-2026-122806",
+   "title": "Drone Strike Disables Bulker Barra Off Novorossiysk",
+   "status": "rejected",
+   "published": false,
+   "last_updated": "2026-12-28T19:30Z",
+   "verificationStatus": "UNCONFIRMED",
+   "sources": [],
+   "verifiedFacts": [],
+   "unverifiedClaims": [],
+   "conflicts": [],
+   "versions": [],
+   "notes": "Rejected (score 48): attack 14 Dec, two weeks old, no injuries, video unverified (MarEx 27 Dec)."
+  },
+  "HM-2026-122807": {
+   "eventId": "HM-2026-122807",
+   "title": "255 Cars Burn at Gijon Port After Storm Diane",
+   "status": "rejected",
+   "published": false,
+   "last_updated": "2026-12-28T19:30Z",
+   "verificationStatus": "UNCONFIRMED",
+   "sources": [],
+   "verifiedFacts": [],
+   "unverifiedClaims": [],
+   "conflicts": [],
+   "versions": [],
+   "notes": "Rejected (score 46): event ~20 Dec, a week old; port/cargo loss, no casualties reported."
+  },
+  "HM-2026-122808": {
+   "eventId": "HM-2026-122808",
+   "title": "US Strikes Naval Shipyard in Port of Havana",
+   "status": "rejected",
+   "published": false,
+   "last_updated": "2026-12-28T19:30Z",
+   "verificationStatus": "UNCONFIRMED",
+   "sources": [],
+   "verifiedFacts": [],
+   "unverifiedClaims": [],
+   "conflicts": [],
+   "versions": [],
+   "notes": "Rejected (score 52): military/political story; no navigational warning, port closure or shipping advisory found; revisit if MARAD/NAVAREA warning or merchant shipping impact."
+  },
+  "HM-2026-122809": {
+   "eventId": "HM-2026-122809",
+   "title": "Singapore Updates Maritime Declaration of Health List",
+   "status": "rejected",
+   "published": false,
+   "last_updated": "2026-12-28T19:30Z",
+   "verificationStatus": "UNCONFIRMED",
+   "sources": [],
+   "verifiedFacts": [],
+   "unverifiedClaims": [],
+   "conflicts": [],
+   "versions": [],
+   "notes": "Rejected (score 50): routine list revision (PMC 13 of 2026, effective 24 Dec), single secondary source."
   }
  }
 }
