@@ -1397,5 +1397,37 @@
         "at": "2026-12-28T07:02:33.621Z"
       }
     }
+  },
+  "2026-12-28-blackout-recovery-sequence": {
+    "title": "Blackout recovery at sea: the safe order to restore power, steering and propulsion",
+    "producedAt": "2026-12-28T08:57:51.751Z",
+    "platforms": {
+      "youtube": {
+        "id": "71GAIuwx6VA",
+        "url": "https://www.youtube.com/watch?v=71GAIuwx6VA",
+        "at": "2026-12-28T10:00:25.131Z"
+      },
+      "facebook": {
+        "id": "1600246928599181",
+        "url": "https://www.facebook.com/reel/1600246928599181",
+        "at": "2026-12-28T10:00:41.741Z"
+      },
+      "instagram": {
+        "id": "18181203118446056",
+        "at": "2026-12-28T10:02:20.200Z"
+      },
+      "tiktok": {
+        "id": "6b3233afdb0813d082c1fc21",
+        "at": "2026-12-28T10:02:34.462Z"
+      },
+      "linkedin": {
+        "id": "6b3233bbf9cc51f51ecbd8aa",
+        "at": "2026-12-28T10:02:46.149Z"
+      },
+      "x": {
+        "id": "6b3233c6db0813d082c213ef",
+        "at": "2026-12-28T10:02:53.122Z"
+      }
+    }
   }
 }
