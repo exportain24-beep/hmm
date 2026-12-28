@@ -1,6 +1,6 @@
 {
- "version": "2026-12-27.9a7be559",
- "readAt": "27 Dec 2026, 22:37 UTC",
+ "version": "2026-12-27.9c99e723",
+ "readAt": "28 Dec 2026, 00:25 UTC",
  "screens": [
   {
    "src": "kit/screens/account-1.webp",
@@ -253,6 +253,15 @@
    "step": 4,
    "title": "Find the VHF broadcasts",
    "text": "Further down are the safety broadcasts of the US Coast Guard. Look at the end of the times: some are in UTC, others in EST."
+  },
+  {
+   "src": "kit/screens/coast-radio-5.webp",
+   "guide": "coast-radio",
+   "service": null,
+   "page": "https://heymariner.com/navigational-warnings/coast-radio",
+   "step": 5,
+   "title": "Look up New Zealand and Australia",
+   "text": "Taupo Maritime Radio stands with its own local times, and Charleville and Wiluna with the area they read at each hour. The frequencies are in the tables below the times."
   },
   {
    "src": "kit/screens/compass-error-1.webp",
