@@ -1,0 +1,437 @@
+{
+  "id": "2026-12-28-pilot-vessel-lights-white-over-red",
+  "template": "colreg-scenario",
+  "pillar": "colreg",
+  "series": "COLREG Night Navigation",
+  "level": "L1",
+  "audience": [
+    "OOW",
+    "Deck Cadet",
+    "Second Officer",
+    "Master"
+  ],
+  "title": "Pilot vessel lights at night: white over red, COLREG Rule 29 explained",
+  "thumbnailText": "WHITE OVER RED: WHO?",
+  "aspect": "9:16",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "pv-hook",
+      "kind": "hook",
+      "label": "NIGHT NAVIGATION",
+      "heading": "White over red at the pilot station. Who is she?",
+      "motif": "lighthouse",
+      "beat": "hook",
+      "narration": "Near the pilot station at night: a white light above a red one. A fishing boat, or your pilot?",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 500,
+            "y": 600,
+            "bearing": 60,
+            "len": 520,
+            "status": "pilot",
+            "makingWay": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "pv-ctx",
+      "kind": "diagram",
+      "label": "THE SITUATION",
+      "heading": "White over red, and a green",
+      "beat": "context",
+      "narration": "You are the OOW, inbound to the boarding area. On your starboard bow: two all-round lights, white above red, and a green sidelight.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 500,
+            "y": 600,
+            "bearing": 60,
+            "len": 460,
+            "status": "pilot",
+            "makingWay": true
+          },
+          {
+            "type": "ring",
+            "x": 515,
+            "y": 400,
+            "r2": 80,
+            "on": "all-round"
+          },
+          {
+            "type": "label",
+            "x": 230,
+            "y": 220,
+            "text": "WHITE OVER RED",
+            "to": [
+              505,
+              390
+            ],
+            "on": "white"
+          },
+          {
+            "type": "ring",
+            "x": 555,
+            "y": 535,
+            "r2": 34,
+            "color": "#22E06B",
+            "on": "green"
+          },
+          {
+            "type": "label",
+            "x": 790,
+            "y": 680,
+            "text": "GREEN SIDELIGHT",
+            "to": [
+              560,
+              540
+            ],
+            "on": "sidelight"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pv-rule",
+      "kind": "diagram",
+      "label": "RULE 29(a)",
+      "heading": "On duty: white over red, no masthead light",
+      "beat": "explain",
+      "narration": "Rule 29: on pilotage duty, white over red at or near the masthead. Underway, add sidelights and a sternlight. At anchor, add anchor lights.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 290,
+            "y": 600,
+            "bearing": 90,
+            "len": 330,
+            "status": "pilot",
+            "makingWay": true
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 120,
+            "text": "RULE 29(a)",
+            "on": "rule"
+          },
+          {
+            "type": "ring",
+            "x": 300,
+            "y": 420,
+            "r2": 70,
+            "on": "masthead"
+          },
+          {
+            "type": "label",
+            "x": 290,
+            "y": 250,
+            "text": "UNDERWAY",
+            "on": "underway"
+          },
+          {
+            "type": "ring",
+            "x": 330,
+            "y": 545,
+            "r2": 40,
+            "color": "#22E06B",
+            "on": "sidelights"
+          },
+          {
+            "type": "nightvessel",
+            "x": 740,
+            "y": 600,
+            "bearing": 90,
+            "len": 300,
+            "masthead": 0,
+            "sidelights": false,
+            "stern": false,
+            "allround": [
+              "white",
+              "red"
+            ],
+            "anchor": 1,
+            "on": "anchor"
+          },
+          {
+            "type": "label",
+            "x": 740,
+            "y": 250,
+            "text": "AT ANCHOR",
+            "on": "anchor"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pv-off",
+      "kind": "diagram",
+      "label": "RULE 29(b)",
+      "heading": "Off duty: lights of any power vessel",
+      "beat": "explain",
+      "narration": "Off duty, the red and white go out. She shows the lights of a power-driven vessel of her length: masthead light, sidelights and sternlight.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 500,
+            "y": 600,
+            "bearing": 40,
+            "len": 480,
+            "status": "power",
+            "makingWay": true
+          },
+          {
+            "type": "cross",
+            "x": 230,
+            "y": 260,
+            "on": "off"
+          },
+          {
+            "type": "label",
+            "x": 230,
+            "y": 370,
+            "text": "NO WHITE OVER RED",
+            "on": "out"
+          },
+          {
+            "type": "ring",
+            "x": 500,
+            "y": 400,
+            "r2": 60,
+            "on": "masthead"
+          },
+          {
+            "type": "label",
+            "x": 800,
+            "y": 260,
+            "text": "MASTHEAD LIGHT",
+            "to": [
+              520,
+              390
+            ],
+            "on": "masthead"
+          },
+          {
+            "type": "ring",
+            "x": 540,
+            "y": 540,
+            "r2": 36,
+            "color": "#22E06B",
+            "on": "sidelights"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pv-example",
+      "kind": "diagram",
+      "label": "AT THE BOARDING AREA",
+      "heading": "Her sidelights show her heading",
+      "beat": "example",
+      "narration": "Now she turns in to make the lee. Her green closes, her red opens: you see her port side. Hold the course and speed agreed with the pilot station.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 500,
+            "y": 600,
+            "bearing": 320,
+            "len": 460,
+            "status": "pilot",
+            "makingWay": true
+          },
+          {
+            "type": "arrow",
+            "x": 640,
+            "y": 330,
+            "to": [
+              420,
+              260
+            ],
+            "color": "#FDE047",
+            "on": "turns"
+          },
+          {
+            "type": "ring",
+            "x": 450,
+            "y": 540,
+            "r2": 36,
+            "color": "#EF4444",
+            "on": "red"
+          },
+          {
+            "type": "label",
+            "x": 200,
+            "y": 680,
+            "text": "RED: PORT SIDE",
+            "to": [
+              440,
+              545
+            ],
+            "on": "port"
+          },
+          {
+            "type": "label",
+            "x": 790,
+            "y": 680,
+            "text": "SPEED AS AGREED",
+            "on": "speed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pv-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "Red over white is fishing, not a pilot",
+      "beat": "mistake",
+      "narration": "The common mistake: reversing the colours. Red over white is a vessel fishing. White over red is a pilot. Same two lights, a different job.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 270,
+            "y": 600,
+            "bearing": 90,
+            "len": 300,
+            "status": "pilot",
+            "makingWay": true
+          },
+          {
+            "type": "nightvessel",
+            "x": 730,
+            "y": 600,
+            "bearing": 90,
+            "len": 300,
+            "status": "fishing",
+            "makingWay": true,
+            "on": "fishing"
+          },
+          {
+            "type": "label",
+            "x": 730,
+            "y": 230,
+            "text": "RED OVER WHITE: FISHING",
+            "on": "fishing"
+          },
+          {
+            "type": "label",
+            "x": 270,
+            "y": 230,
+            "text": "WHITE OVER RED: PILOT",
+            "on": "pilot"
+          },
+          {
+            "type": "cross",
+            "x": 500,
+            "y": 420,
+            "on": "different"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pv-take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "White over red, pilot ahead",
+      "motif": "bridge",
+      "beat": "takeaway",
+      "narration": "White over red, pilot ahead. Red over white, fishing at night."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "COLREG Rule 29, Pilot vessels (33 CFR 83.29, identical text to the International Rules)",
+      "publisher": "Legal Information Institute, Cornell Law School",
+      "url": "https://www.law.cornell.edu/cfr/text/33/83.29"
+    },
+    {
+      "title": "Convention on the International Regulations for Preventing Collisions at Sea, 1972 (COLREGs)",
+      "publisher": "IMO",
+      "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+    },
+    {
+      "title": "Navigation Rules, Rules 20-31 (lights and shapes)",
+      "publisher": "US Coast Guard Navigation Center",
+      "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/Rules20-31.pdf"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-28",
+    "notes": "Rule 29(a): vessel engaged on pilotage duty shows at or near the masthead two all-round lights in a vertical line, upper white, lower red; when underway, in addition, sidelights and a sternlight; when at anchor, in addition, the anchor light(s) or shape of Rule 30. No masthead light is prescribed while on duty. Rule 29(b): when not engaged on pilotage duty she shows the lights or shapes of a similar vessel of her length. Rule 26(c): vessel engaged in fishing other than trawling shows two all-round lights in a vertical line, upper red, lower white (plus sidelights and sternlight when making way). Sidelight visibility from the 112.5 degree arcs (Rule 21): an observer on her port bow sees the red. 'Hold course and speed agreed with the pilot station' is general practice; boarding speed and lee are set by the pilot station / local instructions."
+  },
+  "meta": {
+    "description": "How to identify a pilot vessel at night under COLREG Rule 29: two all-round lights, white over red, with sidelights and sternlight when underway and anchor lights at anchor. Off duty she shows the lights of a power-driven vessel of her length, and red over white means a vessel fishing, not a pilot.",
+    "keywords": [
+      "pilot vessel lights",
+      "COLREG Rule 29",
+      "white over red lights",
+      "navigation lights at night",
+      "pilot boat lights",
+      "red over white fishing vessel",
+      "COLREG lights and shapes",
+      "OOW night watch",
+      "deck cadet COLREG"
+    ],
+    "hashtags": [
+      "#COLREG",
+      "#NavigationLights",
+      "#PilotBoat",
+      "#DeckOfficer",
+      "#Seamanship"
+    ],
+    "question": "Which mnemonic do you use to keep white over red and red over white apart?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Navigation",
+    "category": "COLREG",
+    "subcategory": "Lights and shapes",
+    "concept": "Identifying a pilot vessel at night",
+    "microConcept": "White over red all-round at the masthead, plus sidelights and sternlight underway, plus anchor lights at anchor; off duty, normal power-driven lights",
+    "contentType": "Night Navigation Challenge",
+    "audience": "Cadet / OOW",
+    "department": "deck",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "COLREG Rule 29 (with Rules 21, 26 and 30)",
+    "equipment": "Navigation lights",
+    "calculation": "None",
+    "operationalStage": "Port approach / pilot boarding",
+    "safetyCriticality": "high",
+    "series": "COLREG Night Navigation",
+    "episode": 5,
+    "keyTakeaway": "White over red, pilot ahead. Red over white, fishing at night.",
+    "commonMistake": "Reversing the colours and taking a vessel fishing (red over white) for a pilot vessel (white over red).",
+    "relatedTopics": [
+      "Pilot boarding speed and making a lee",
+      "Rule 30 anchor lights by length",
+      "Master-pilot exchange: what must be discussed",
+      "Pilot vessel at anchor: lights from every bearing"
+    ]
+  }
+}

@@ -1,0 +1,469 @@
+{
+  "id": "2026-12-28-blackout-recovery-sequence",
+  "template": "educational-explainer",
+  "pillar": "engine",
+  "series": "Engine Room Emergencies",
+  "level": "L3",
+  "audience": [
+    "Duty Engineer",
+    "Second Engineer",
+    "Electro-Technical Officer",
+    "Chief Engineer",
+    "Engine Cadet"
+  ],
+  "title": "Blackout recovery at sea: the safe order to restore power, steering and propulsion",
+  "thumbnailText": "BLACKOUT: WHAT FIRST?",
+  "aspect": "9:16",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "bo-hook",
+      "kind": "hook",
+      "label": "ENGINE ROOM",
+      "heading": "Blackout at sea. What do you restore first?",
+      "motif": "generator",
+      "beat": "hook",
+      "narration": "Blackout at sea. The main engine stops, the steering goes dead. What do you restore first?",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 500,
+            "y": 560,
+            "s": 0.95
+          },
+          {
+            "type": "gauge",
+            "x": 800,
+            "y": 300,
+            "value": 0.0,
+            "danger": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo-ctx",
+      "kind": "diagram",
+      "label": "THE SITUATION",
+      "heading": "Lights out: emergency power within 45 s",
+      "beat": "context",
+      "narration": "You are the duty engineer. Lights out. Within 45 seconds, the emergency generator should start and feed its switchboard.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 330,
+            "y": 620,
+            "s": 0.7
+          },
+          {
+            "type": "cross",
+            "x": 330,
+            "y": 330,
+            "on": "out"
+          },
+          {
+            "type": "label",
+            "x": 330,
+            "y": 210,
+            "text": "MAIN BUSBAR DEAD",
+            "on": "out",
+            "color": "#EF4444"
+          },
+          {
+            "type": "value",
+            "x": 760,
+            "y": 260,
+            "from": 0,
+            "to2": 45,
+            "unit": " s",
+            "decimals": 0,
+            "on": "45"
+          },
+          {
+            "type": "engine",
+            "x": 760,
+            "y": 640,
+            "s": 0.45,
+            "on": "emergency"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 420,
+            "text": "EMERGENCY GENERATOR",
+            "on": "generator"
+          },
+          {
+            "type": "tick",
+            "x": 900,
+            "y": 520,
+            "on": "switchboard"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo-standby",
+      "kind": "diagram",
+      "label": "STANDBY GENERATOR",
+      "heading": "Standby set closes onto the dead busbar",
+      "beat": "explain",
+      "narration": "With one generator running, the standby set should connect to the main switchboard automatically: preferably within 30 seconds, never over 45.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 270,
+            "y": 640,
+            "s": 0.6
+          },
+          {
+            "type": "cross",
+            "x": 270,
+            "y": 380,
+            "on": "one"
+          },
+          {
+            "type": "engine",
+            "x": 730,
+            "y": 640,
+            "s": 0.6,
+            "on": "standby"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                100,
+                230
+              ],
+              [
+                900,
+                230
+              ]
+            ],
+            "color": "#FDE047",
+            "flow": true,
+            "on": "connect"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 140,
+            "text": "MAIN SWITCHBOARD",
+            "on": "switchboard"
+          },
+          {
+            "type": "value",
+            "x": 730,
+            "y": 380,
+            "from": 0,
+            "to2": 30,
+            "unit": " s",
+            "decimals": 0,
+            "on": "30"
+          },
+          {
+            "type": "label",
+            "x": 730,
+            "y": 470,
+            "text": "45 s MAXIMUM",
+            "on": "45"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo-sequence",
+      "kind": "diagram",
+      "label": "SEQUENTIAL RESTART",
+      "heading": "Essential auxiliaries, one after another",
+      "beat": "explain",
+      "narration": "Essential auxiliaries then restart in turn: steering gear, lube oil, cooling water, fuel pumps. Staggered starts keep inrush current from tripping the set.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                100,
+                200
+              ],
+              [
+                900,
+                200
+              ]
+            ],
+            "color": "#FDE047",
+            "flow": true
+          },
+          {
+            "type": "pump",
+            "x": 200,
+            "y": 470,
+            "s": 0.8,
+            "on": "steering"
+          },
+          {
+            "type": "label",
+            "x": 200,
+            "y": 640,
+            "text": "STEERING",
+            "on": "steering"
+          },
+          {
+            "type": "pump",
+            "x": 400,
+            "y": 470,
+            "s": 0.8,
+            "on": "lube"
+          },
+          {
+            "type": "pump",
+            "x": 600,
+            "y": 470,
+            "s": 0.8,
+            "on": "cooling"
+          },
+          {
+            "type": "pump",
+            "x": 800,
+            "y": 470,
+            "s": 0.8,
+            "on": "fuel"
+          },
+          {
+            "type": "label",
+            "x": 800,
+            "y": 640,
+            "text": "ONE AT A TIME",
+            "on": "Staggered"
+          },
+          {
+            "type": "gauge",
+            "x": 500,
+            "y": 330,
+            "value": 0.6,
+            "danger": 0.85,
+            "on": "inrush"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo-example",
+      "kind": "diagram",
+      "label": "WHAT YOU DO",
+      "heading": "Find the cause before you restart",
+      "beat": "example",
+      "narration": "Example: the alarm list shows generator one tripped on low lube oil pressure. Isolate it, run a healthy set, tell the bridge, prepare the main engine.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 260,
+            "y": 620,
+            "s": 0.6
+          },
+          {
+            "type": "doc",
+            "x": 760,
+            "y": 230,
+            "text": "ALARM LIST",
+            "on": "alarm"
+          },
+          {
+            "type": "gauge",
+            "x": 260,
+            "y": 320,
+            "value": 0.1,
+            "danger": 0.8,
+            "on": "lube"
+          },
+          {
+            "type": "cross",
+            "x": 400,
+            "y": 440,
+            "on": "Isolate"
+          },
+          {
+            "type": "engine",
+            "x": 740,
+            "y": 640,
+            "s": 0.6,
+            "on": "healthy"
+          },
+          {
+            "type": "tick",
+            "x": 880,
+            "y": 470,
+            "on": "healthy"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 100,
+            "text": "BRIDGE INFORMED",
+            "on": "bridge"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "Reset and restart everything at once",
+      "beat": "mistake",
+      "narration": "The common mistake: hitting reset and starting everything at once. Cause not found, or every big motor starting together, and she goes dark again.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 500,
+            "y": 640,
+            "s": 0.8
+          },
+          {
+            "type": "gauge",
+            "x": 500,
+            "y": 260,
+            "value": 0.98,
+            "danger": 0.8,
+            "on": "everything"
+          },
+          {
+            "type": "cross",
+            "x": 800,
+            "y": 260,
+            "on": "cause"
+          },
+          {
+            "type": "label",
+            "x": 800,
+            "y": 380,
+            "text": "CAUSE NOT FOUND",
+            "on": "found",
+            "color": "#EF4444"
+          },
+          {
+            "type": "label",
+            "x": 200,
+            "y": 380,
+            "text": "ALL MOTORS AT ONCE",
+            "on": "together",
+            "color": "#EF4444"
+          },
+          {
+            "type": "cross",
+            "x": 500,
+            "y": 440,
+            "on": "dark"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo-take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "Emergency power, cause, then step by step",
+      "motif": "clock",
+      "beat": "takeaway",
+      "narration": "Emergency power, find the cause, then restore step by step."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blackout awareness advisory",
+      "publisher": "ABS",
+      "url": "https://ww2.eagle.org/content/dam/eagle/advisories-and-debriefs/blackout-awareness-advisory.pdf"
+    },
+    {
+      "title": "Casualty information: stand-by generator and dead ship requirements (IACS UR M31, SOLAS II-1/41)",
+      "publisher": "Norwegian Hull Club",
+      "url": "https://www.norclub.com/web-api/files/1krj06gt/production/e909e34159a508ab1704e94a81b0222676fc5b20.pdf"
+    },
+    {
+      "title": "Blackouts: causes, prevention, effective recovery",
+      "publisher": "DNV",
+      "url": "https://www.dnv.com/news/2024/11-statutory-blackouts-causes-prevention-effective-recovery/"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-28",
+    "notes": "ABS blackout advisory: emergency loads supplied automatically within 45 s (SOLAS II-1/43 emergency source); for single-generator operation the standby generator should start and connect automatically 'preferably within 30 seconds after loss of the electrical power supply but in no case more than 45 seconds'; ensure sufficient generation online before starting large motors, motor starting currents can be multiple times rated full load current, mitigations include sequential motor starting; recovery: confirm emergency power, troubleshoot via alarm panel, restart only when alarms cleared and conditions safe, isolate faulty generator and bring healthy units online; crews may inadvertently override automatic response. Norwegian Hull Club / IACS UR M31.2: standby set automatic start and connection within 45 s with automatic restarting of essential auxiliaries including, where necessary, sequential operations. DNV: recovery runs as two parallel processes (main power and emergency generator). The list of essential auxiliaries (steering gear, lube oil, cooling water, fuel pumps) is typical; the actual restart sequence, PMS logic and timings depend on the maker, class notation and company SMS. Low lube oil pressure trip example is illustrative."
+  },
+  "meta": {
+    "description": "What to do after a blackout at sea: the emergency generator powers the emergency switchboard within 45 seconds, the standby generator connects to the dead busbar and essential auxiliaries restart in sequence. Why you find the cause before restarting, and why starting every big motor at once can trip the ship into a second blackout.",
+    "keywords": [
+      "blackout recovery",
+      "ship blackout procedure",
+      "standby generator 45 seconds",
+      "emergency generator",
+      "sequential restart essential auxiliaries",
+      "dead busbar",
+      "marine engineering",
+      "engine room emergency",
+      "power management system"
+    ],
+    "hashtags": [
+      "#MarineEngineering",
+      "#EngineRoom",
+      "#Blackout",
+      "#MarineEngineer",
+      "#ShipSafety"
+    ],
+    "question": "How often does your ship run a real blackout test, and what surprised you the first time?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Engineering",
+    "category": "Electrical power",
+    "subcategory": "Blackout and recovery",
+    "concept": "Blackout recovery sequence",
+    "microConcept": "Emergency power within 45 s, standby set onto the dead busbar, sequential restart of essential auxiliaries, find the cause before restarting",
+    "contentType": "Emergency Scenario",
+    "audience": "Duty Engineer / ETO / Second Engineer",
+    "department": "engine",
+    "knowledgeLevel": "Intermediate",
+    "shipType": "All",
+    "regulation": "SOLAS II-1/41 and II-1/43; IACS UR M31 (class rules and maker's PMS logic decide the details)",
+    "equipment": "Main and emergency switchboards, standby and emergency generators, power management system",
+    "calculation": "None",
+    "operationalStage": "At sea / emergency",
+    "safetyCriticality": "high",
+    "series": "Engine Room Emergencies",
+    "episode": 4,
+    "keyTakeaway": "Emergency power first, find the cause, then restore power step by step.",
+    "commonMistake": "Resetting and restarting every consumer at once before the cause of the trip is found.",
+    "relatedTopics": [
+      "Dead ship condition: what it means and how you start from it",
+      "Blackout test: what to check on board",
+      "Starting air reserve after repeated starts",
+      "Synchronising a generator to the busbar"
+    ]
+  }
+}
