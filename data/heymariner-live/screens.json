@@ -1,6 +1,6 @@
 {
- "version": "2026-12-28.5f797323",
- "readAt": "28 Dec 2026, 07:18 UTC",
+ "version": "2026-12-28.923c6730",
+ "readAt": "28 Dec 2026, 12:24 UTC",
  "screens": [
   {
    "src": "kit/screens/account-1.webp",
@@ -1477,6 +1477,42 @@
    "step": 2,
    "title": "Type the relative wind speed",
    "text": "Take it from the anemometer in knots. The dark field shows where the true wind comes from, its speed and force."
+  },
+  {
+   "src": "kit/screens/tss-1.webp",
+   "guide": "tss",
+   "service": "Separation schemes",
+   "page": "https://heymariner.com/traffic-separation-schemes",
+   "step": 1,
+   "title": "Open the chart",
+   "text": "It starts in the Dover Strait. Move it, or come closer with the plus button. Arrows show the direction of traffic."
+  },
+  {
+   "src": "kit/screens/tss-2.webp",
+   "guide": "tss",
+   "service": "Separation schemes",
+   "page": "https://heymariner.com/traffic-separation-schemes",
+   "step": 2,
+   "title": "Touch a lane or a name",
+   "text": "A card tells the name, who adopted the scheme, and what its positions were compared with."
+  },
+  {
+   "src": "kit/screens/tss-3.webp",
+   "guide": "tss",
+   "service": "Separation schemes",
+   "page": "https://heymariner.com/traffic-separation-schemes",
+   "step": 3,
+   "title": "Or choose it from the list",
+   "text": "The list under the chart goes by sea area. “See it on the chart” takes you there."
+  },
+  {
+   "src": null,
+   "guide": "tss",
+   "service": "Separation schemes",
+   "page": "https://heymariner.com/traffic-separation-schemes",
+   "step": 4,
+   "title": "Check the chart on board",
+   "text": "Schemes change with notices to mariners. The corrected ENC or paper chart always comes first."
   },
   {
    "src": "kit/screens/units-1.webp",
