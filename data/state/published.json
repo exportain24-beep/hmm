@@ -1332,5 +1332,38 @@
         "at": "2026-12-28T04:02:35.482Z"
       }
     }
+  },
+  "ad-2026-12-28-sea-terms": {
+    "title": "New on HeyMariner: nautical terms A to Z in plain English",
+    "fingerprint": "ad-sea-terms",
+    "producedAt": "2026-12-28T04:40:06.879Z",
+    "platforms": {
+      "youtube": {
+        "id": "3O9Jox5496o",
+        "url": "https://www.youtube.com/watch?v=3O9Jox5496o",
+        "at": "2026-12-28T06:00:07.209Z"
+      },
+      "facebook": {
+        "id": "1822481493214062",
+        "url": "https://www.facebook.com/reel/1822481493214062",
+        "at": "2026-12-28T06:00:24.662Z"
+      },
+      "instagram": {
+        "id": "18458142934192677",
+        "at": "2026-12-28T06:01:37.771Z"
+      },
+      "tiktok": {
+        "id": "6b31fb4265381f754b8d69a0",
+        "at": "2026-12-28T06:01:49.187Z"
+      },
+      "linkedin": {
+        "id": "6b31fb4eda623337d279af2f",
+        "at": "2026-12-28T06:02:00.415Z"
+      },
+      "x": {
+        "id": "6b31fb597b4f623d92ca3b22",
+        "at": "2026-12-28T06:02:07.459Z"
+      }
+    }
   }
 }
