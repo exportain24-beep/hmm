@@ -1555,5 +1555,38 @@
         "at": "2026-12-28T17:03:01.270Z"
       }
     }
+  },
+  "ad-2026-12-28-squat-sum": {
+    "title": "Squat at 10 knots: do the sum, then check it in the calculator",
+    "fingerprint": "ad-squat-sum",
+    "producedAt": "2026-12-28T17:50:09.043Z",
+    "platforms": {
+      "youtube": {
+        "id": "RPw_NALSl3Y",
+        "url": "https://www.youtube.com/watch?v=RPw_NALSl3Y",
+        "at": "2026-12-28T17:50:31.891Z"
+      },
+      "facebook": {
+        "id": "1323176220008430",
+        "url": "https://www.facebook.com/reel/1323176220008430",
+        "at": "2026-12-28T17:50:49.260Z"
+      },
+      "instagram": {
+        "id": "18109861370363223",
+        "at": "2026-12-28T17:51:33.526Z"
+      },
+      "tiktok": {
+        "id": "6b32a1a661da62bb5d1f9801",
+        "at": "2026-12-28T17:51:44.653Z"
+      },
+      "linkedin": {
+        "id": "6b32a1b1308dc3a0c634ae38",
+        "at": "2026-12-28T17:51:55.572Z"
+      },
+      "x": {
+        "id": "6b32a1bc61da62bb5d1f9ec3",
+        "at": "2026-12-28T17:52:05.458Z"
+      }
+    }
   }
 }
