@@ -1,7 +1,7 @@
 # HeyMariner: complete brief for video making
 
 Newest version, with the live figures of this minute: https://heymariner.com/video-brief.md
-This copy was made on 28 Dec 2026, 00:25 UTC.
+This copy was made on 28 Dec 2026, 06:24 UTC.
 
 ## 0. How to use this file (read first)
 
@@ -37,12 +37,12 @@ You make explaining videos with graphics for HeyMariner, a free website for seaf
 
 ## 2. Live figures
 
-Read at 28 Dec 2026, 00:25 UTC. These figures change all day. Write the time on the picture when you use one.
+Read at 28 Dec 2026, 06:24 UTC. These figures change all day. Write the time on the picture when you use one.
 
-- Navigational warnings in force: 1,180, new in 24 hours: 77
+- Navigational warnings in force: 1,207, new in 24 hours: 84
 - Tropical storms now: none
-- Highest sea in our 14 seas (model): 4.6 m, Off Cape Horn
-- Bulletins: hurricane warnings in METAREA IV; storm warnings in METAREA I, XI, XII, XVII, XVIII, XX; gale warnings in METAREA III, V, VI, VII, X, XIV, XIX
+- Highest sea in our 14 seas (model): 5.0 m, Mid North Pacific
+- Bulletins: hurricane warnings in METAREA IV; storm warnings in METAREA I, X, XI, XII, XVII, XVIII, XX; gale warnings in METAREA III, V, VI, VII, XIV, XIX
 - **Service of the day for a video:** Marine weather (https://heymariner.com/weather)
 
 **All services on the site at this moment.** If one is not in section 6 yet, it is new: read its page and make a video about it.
@@ -74,13 +74,14 @@ Read at 28 Dec 2026, 00:25 UTC. These figures change all day. Write the time on 
 
 **New on the site**, newest first:
 
+- 2026-12-28: [GMDSS: EPIRB, SART and NAVTEX](https://heymariner.com/gmdss). Four pages on the distress radios of a ship: what she must carry in each sea area, which test is due on which day, a calculator for the yearly EPIRB test, a radar screen where the twelve dots of a SART turn into arcs and circles, and a reader for NAVTEX codes with the station letter that is on the air now.
 - 2026-12-27: [Coast radio of New Zealand and Australia](https://heymariner.com/navigational-warnings/coast-radio). The broadcasts of Taupo Maritime Radio with the time left to the next one, its distress and working frequencies, and the HF weather of Charleville VMC and Wiluna VMW: which area is read at which hour, by day and by night, voice and fax.
 - 2026-12-27: [Tide tables of New Zealand from the official constants](https://heymariner.com/tides/auckland/tables). 245 places in New Zealand have tide tables above chart datum: the standard ports, more gauges, and secondary ports with their time differences and range ratios.
 - 2026-12-27: [Nautical terms A to Z](https://heymariner.com/dictionary). About 300 words of the sea with a short meaning in plain English, a search, ten subjects, twelve pairs that are often mixed up, and a quiz.
 - 2026-12-26: [NAVTEX stations and coast radio times](https://heymariner.com/navigational-warnings/coast-radio). The US NAVTEX stations with letter and call sign, the times in UTC of the six Atlantic, Gulf and Caribbean stations with the time to the next broadcast, the message letters A to Z, and the VHF safety broadcasts of the US Coast Guard. More countries follow.
 - 2026-12-26: [About 51,000 lights on the chart](https://heymariner.com/weather). Lights of the world stand on the chart in their own colour. Find one by its name or its international number. The card has the character, the phases, the height, the range, the structure and the sectors, and the chart draws where each colour is seen.
 - 2026-12-26: [Go to a position](https://heymariner.com/weather). Type a latitude and longitude, and the chart goes there and shows the forecast for that place. Touch any other place to read its position.
-- 2026-12-26: [Port facts from official port documents](https://heymariner.com/world-ports). For 48 ports the page now has pilotage, boarding places, notice times, VHF channels, reports and contacts from the port’s own documents, each with its source and its date.
+- 2026-12-26: [Port facts from official port documents](https://heymariner.com/world-ports). For 52 ports the page now has pilotage, boarding places, notice times, VHF channels, reports and contacts from the port’s own documents, each with its source and its date.
 - 2026-12-26: [Tide tables for any dates, and a PDF to print](https://heymariner.com/tides). The next 7 days are open to all. With the free account you choose any dates or a whole year. The PDF is set like a page of a tide table book.
 - 2026-12-26: [A user guide for every service](https://heymariner.com/guide). 47 guides explain the site step by step, with pictures of the real screens and answers when something does not work.
 
@@ -235,7 +236,7 @@ Each service has: what it is, the need, steps on the screen, facts, scenes, spok
 - **What it is:** One page for every port.
 - **The need:** Port facts sit in old emails, books and other people's memory.
 - **On the screen:** 1. Write a port, country or UN/LOCODE. 2. Open the port. 3. Read depths, largest ship, tugs, supplies, tides, weather and warnings now. 4. Go to “Pilots, VHF and port contacts”: pilots, traffic service, port, coastguard and locks, in the order of a radio signals book. About 200 ports of the United States also have the official pilotage text, traffic centre and sailing directions of the Coast Pilot.
-- **From the ports' own documents:** For 48 ports, among them Singapore, Auckland, Liverpool, Dublin, Colombo, Fujairah, Hong Kong, Rotterdam, Antwerp, Hamburg and Sydney, the page also has what the documents of the port authority say: pilotage, boarding places, notice times, VHF channels, reports and contacts. Each has its source and the date it was read. Other ports do not have this part. Never read out a channel or a boarding position in a video: it can change.
+- **From the ports' own documents:** For 52 ports, among them Singapore, Auckland, Liverpool, Dublin, Colombo, Fujairah, Hong Kong, Rotterdam, Antwerp, Hamburg and Sydney, the page also has what the documents of the port authority say: pilotage, boarding places, notice times, VHF channels, reports and contacts. Each has its source and the date it was read. Other ports do not have this part. Never read out a channel or a boarding position in a video: it can change.
 - **Facts:** 18,593 ports in 239 countries. Weather and warnings are live, port facts are read again every month. Not every port has every fact, and the page says so when something is not known.
 - **Scenes:** A dark world map with thousands of small lights. One is chosen, the camera dives, and the harbour opens with cards for depth, pilot and VHF.
 - **Spoken lines:** "A new port tomorrow. What is the pilot channel?" / "Write the name. The port opens like a book."
@@ -409,8 +410,15 @@ Each service has: what it is, the need, steps on the screen, facts, scenes, spok
 - **Spoken lines:** "You see the ship. Do you know what is inside?" / "Which part of a ship carries the cargo?"
 - **Page:** heymariner.com/ships/parts-of-a-ship
 
+### 6.19d GMDSS: EPIRB, SART and NAVTEX
+- **What it is:** Four pages on the distress radios of a ship: equipment by sea area, tests by day, week, month and year, the radio log, a calculator for the yearly EPIRB test, a radar screen with a SART that comes closer, and a reader for NAVTEX codes with the letter on the air now.
+- **Facts:** An EPIRB sends on 406 MHz to satellites for at least 48 hours. A radar SART shows as 12 dots, then arcs, then circles, on X-band radar only. NAVTEX is on 518 kHz in English, and every station letter has ten minutes in every four hours. Never test an EPIRB by switching it on for real.
+- **Scenes:** A raft at night. On the bridge of a ship twelve dots appear on the radar, turn into arcs, then into circles, and the raft comes into view.
+- **Spoken lines:** "Twelve dots on the radar. Do you know what they mean?" / "Your EPIRB test is due. Do you know the date?"
+- **Page:** heymariner.com/gmdss, and /gmdss/epirb, /gmdss/sart, /gmdss/navtex
+
 ### 6.19c User guide
-- **What it is:** 47 step by step guides for all services and calculators, with pictures of the real screens and answers when something does not work. Every guide can be printed.
+- **What it is:** 48 step by step guides for all services and calculators, with pictures of the real screens and answers when something does not work. Every guide can be printed.
 - **Good subject for videos:** one guide is one tutorial. Follow its numbered steps in the same order.
 - **Page:** heymariner.com/guide
 

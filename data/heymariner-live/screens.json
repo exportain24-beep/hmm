@@ -1,6 +1,6 @@
 {
- "version": "2026-12-27.9c99e723",
- "readAt": "28 Dec 2026, 00:25 UTC",
+ "version": "2026-12-28.5f797323",
+ "readAt": "28 Dec 2026, 06:24 UTC",
  "screens": [
   {
    "src": "kit/screens/account-1.webp",
@@ -586,6 +586,51 @@
    "step": 2,
    "title": "Add beam, draught and length",
    "text": "With them you also get the rolling period. The dark field shows the fluid GM first."
+  },
+  {
+   "src": "kit/screens/gmdss-1.webp",
+   "guide": "gmdss",
+   "service": null,
+   "page": "https://heymariner.com/gmdss",
+   "step": 1,
+   "title": "Choose the sea area and the ship",
+   "text": "Take the furthest sea area of the voyage. The list under it shows what SOLAS asks for, with the number of the rule."
+  },
+  {
+   "src": "kit/screens/gmdss-2.webp",
+   "guide": "gmdss",
+   "service": null,
+   "page": "https://heymariner.com/gmdss",
+   "step": 2,
+   "title": "Look up the test of today",
+   "text": "The table shows the tests of the day, the week, the month and the year, and what to write in the radio log. “Print this page” makes a copy for the bridge."
+  },
+  {
+   "src": "kit/screens/gmdss-3.webp",
+   "guide": "gmdss",
+   "service": null,
+   "page": "https://heymariner.com/gmdss",
+   "step": 3,
+   "title": "Find the date of the yearly EPIRB test",
+   "text": "Open EPIRB. Enter the date on which the Safety Radio Certificate ends. The page shows each window, and says when one is open now."
+  },
+  {
+   "src": "kit/screens/gmdss-4.webp",
+   "guide": "gmdss",
+   "service": null,
+   "page": "https://heymariner.com/gmdss",
+   "step": 4,
+   "title": "See a SART on radar",
+   "text": "Open SART and move the slider. The twelve dots become arcs, then circles, as you come closer."
+  },
+  {
+   "src": "kit/screens/gmdss-5.webp",
+   "guide": "gmdss",
+   "service": null,
+   "page": "https://heymariner.com/gmdss",
+   "step": 5,
+   "title": "Read a NAVTEX code",
+   "text": "Open NAVTEX and type the first line of a message, such as ZCZC FE01. You see the station letter with its times, the subject and the number."
   },
   {
    "src": "kit/screens/great-circle-1.webp",
