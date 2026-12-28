@@ -1,0 +1,511 @@
+{
+  "id": "2026-12-28-enc-t-and-p-notices-admiralty-information-overlay",
+  "template": "navigation-scenario",
+  "pillar": "deck",
+  "series": "ECDIS in Practice",
+  "level": "L3",
+  "audience": [
+    "OOW",
+    "Second Officer",
+    "Deck Cadet",
+    "Master"
+  ],
+  "title": "ENC T&P notices: why an updated ECDIS can still miss them",
+  "thumbnailText": "UPDATED ENC, MISSING NOTICE",
+  "aspect": "9:16",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "tp-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "label": "ECDIS",
+      "heading": "ENCs up to date. The dredging area is missing.",
+      "motif": "chart",
+      "narration": "Your ENCs are fully updated. Yet the temporary dredging area in your approach is not on the ECDIS. Why?",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ecdis",
+            "x": 500,
+            "y": 400,
+            "s": 2.3
+          },
+          {
+            "type": "buoy",
+            "x": 620,
+            "y": 330,
+            "variant": "special",
+            "on": "dredging"
+          },
+          {
+            "type": "cross",
+            "x": 620,
+            "y": 470,
+            "on": "not"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tp-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "label": "THE SITUATION",
+      "heading": "T&P notices: temporary works, new buoys",
+      "narration": "You are the Second Officer, planning the approach. T and P notices, temporary and preliminary, warn of dredging, works and coming changes.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 250,
+            "y": 600,
+            "view": "top",
+            "variant": "container",
+            "len": 260,
+            "r": -35
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                250,
+                600
+              ],
+              [
+                480,
+                430
+              ],
+              [
+                760,
+                230
+              ]
+            ],
+            "color": "#FF4FA3",
+            "on": "approach"
+          },
+          {
+            "type": "doc",
+            "x": 780,
+            "y": 560,
+            "text": "T&P NM",
+            "on": "notices"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                420,
+                360
+              ],
+              [
+                560,
+                360
+              ],
+              [
+                560,
+                480
+              ],
+              [
+                420,
+                480
+              ]
+            ],
+            "color": "#F59E0B",
+            "on": "dredging"
+          },
+          {
+            "type": "label",
+            "x": 300,
+            "y": 250,
+            "text": "DREDGING AREA",
+            "to": [
+              450,
+              370
+            ],
+            "on": "works"
+          },
+          {
+            "type": "buoy",
+            "x": 620,
+            "y": 300,
+            "variant": "special",
+            "on": "changes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tp-gap",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "THE GAP",
+      "heading": "Some producers leave T&P out of their ENCs",
+      "narration": "The catch: some ENC producer nations leave T and P notices out of their ENCs. The weekly update can be complete and still not contain them.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "ecdis",
+            "x": 270,
+            "y": 330,
+            "s": 1.2
+          },
+          {
+            "type": "ecdis",
+            "x": 730,
+            "y": 330,
+            "s": 1.2,
+            "on": "producer"
+          },
+          {
+            "type": "cross",
+            "x": 730,
+            "y": 520,
+            "on": "out"
+          },
+          {
+            "type": "label",
+            "x": 730,
+            "y": 160,
+            "text": "NO T&P INSIDE",
+            "on": "ENCs"
+          },
+          {
+            "type": "doc",
+            "x": 500,
+            "y": 650,
+            "text": "WEEKLY UPDATE",
+            "on": "weekly"
+          },
+          {
+            "type": "arrow",
+            "x": 580,
+            "y": 650,
+            "to": [
+              700,
+              560
+            ],
+            "on": "contain"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tp-aio",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "THE FIX",
+      "heading": "ADMIRALTY Information Overlay (AIO)",
+      "narration": "With AVCS, the ADMIRALTY Information Overlay fills the gap. It draws the missing notices as polygons over the ENC, updated every week.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ecdis",
+            "x": 500,
+            "y": 380,
+            "s": 2.2
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 80,
+            "text": "AIO OVERLAY",
+            "on": "Overlay"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                380,
+                280
+              ],
+              [
+                560,
+                250
+              ],
+              [
+                600,
+                400
+              ],
+              [
+                420,
+                430
+              ]
+            ],
+            "color": "#F59E0B",
+            "on": "polygons",
+            "pulse": true
+          },
+          {
+            "type": "ring",
+            "x": 490,
+            "y": 340,
+            "r2": 130,
+            "on": "ENC"
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 690,
+            "text": "EVERY WEEK",
+            "on": "week"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tp-example",
+      "kind": "diagram",
+      "beat": "example",
+      "label": "ON THE BRIDGE",
+      "heading": "Overlay on, notice read, plan amended",
+      "narration": "So you switch the overlay on, see a polygon across the channel and open the notice in the pick report. Then you add it to the passage plan.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 200,
+            "y": 640,
+            "view": "top",
+            "variant": "container",
+            "len": 240,
+            "r": -35
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                200,
+                640
+              ],
+              [
+                500,
+                420
+              ],
+              [
+                800,
+                220
+              ]
+            ],
+            "color": "#FF4FA3"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                420,
+                360
+              ],
+              [
+                580,
+                360
+              ],
+              [
+                580,
+                480
+              ],
+              [
+                420,
+                480
+              ]
+            ],
+            "color": "#F59E0B",
+            "on": "polygon"
+          },
+          {
+            "type": "arrow",
+            "x": 720,
+            "y": 500,
+            "to": [
+              590,
+              440
+            ],
+            "on": "notice"
+          },
+          {
+            "type": "doc",
+            "x": 800,
+            "y": 520,
+            "text": "PICK REPORT",
+            "on": "pick"
+          },
+          {
+            "type": "tick",
+            "x": 800,
+            "y": 380,
+            "on": "passage"
+          },
+          {
+            "type": "label",
+            "x": 250,
+            "y": 250,
+            "text": "T&P NM IN PLAN",
+            "to": [
+              420,
+              380
+            ],
+            "on": "plan"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tp-mistake",
+      "kind": "diagram",
+      "beat": "mistake",
+      "label": "COMMON MISTAKE",
+      "heading": "Trusting 'up to date' alone",
+      "narration": "The common mistake: trusting 'up to date' alone. SOLAS wants charts adequate and up to date, and inspectors ask how you manage T and P.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "ecdis",
+            "x": 330,
+            "y": 360,
+            "s": 1.4
+          },
+          {
+            "type": "cross",
+            "x": 330,
+            "y": 590,
+            "on": "alone"
+          },
+          {
+            "type": "doc",
+            "x": 740,
+            "y": 260,
+            "text": "SOLAS V/27",
+            "on": "SOLAS"
+          },
+          {
+            "type": "label",
+            "x": 740,
+            "y": 400,
+            "text": "ADEQUATE + UP TO DATE",
+            "on": "adequate"
+          },
+          {
+            "type": "person",
+            "x": 740,
+            "y": 600,
+            "color": "#1D2B4F",
+            "on": "inspectors"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tp-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "Up to date is not the same as complete",
+      "motif": "inspection",
+      "narration": "Up to date is not complete. Check the overlay, NAVTEX and local warnings."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ADMIRALTY Information Overlay (AIO) user guide",
+      "publisher": "UKHO / ADMIRALTY",
+      "url": "https://assets.admiralty.co.uk/public/2021-11/AIO%20-%20User%20Guide.pdf"
+    },
+    {
+      "title": "ADMIRALTY Information Overlay, paper to IHO WENDWG5",
+      "publisher": "IHO",
+      "url": "https://docs.iho.int/mtg_docs/com_wg/WEND/WENDWG5/20150515%20WENDWG5%20Action%205_02%20Admiralty%20Information%20Overlay%20Final%202.pdf",
+      "date": "2015-05-15"
+    },
+    {
+      "title": "IHO advice to Port State Control on ECDIS and ENCs (SOLAS V/27, V/19)",
+      "publisher": "IHO",
+      "url": "https://iho.int/mtg_docs/enc/PSC_Advice_IHO_V1.1.pdf"
+    },
+    {
+      "title": "Hydrographic data, nautical charts and nautical publications",
+      "publisher": "IMO",
+      "url": "https://imo.org/en/OurWork/Safety/Pages/Charts.aspx"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-28",
+    "notes": "AIO user guide: worldwide dataset displayed over ENCs in ECDIS; contains ADMIRALTY T&P NMs where the producer nation does not confirm it includes temporary information in its ENCs (plus EPNMs); shown as polygons over the ENC; notice read via the ECDIS Pick Report; updated weekly with the AVCS weekly update; AIO permit free for AVCS users on AIO-compatible ECDIS; list of producers that include T&P in ENCs is published by ADMIRALTY and in the INFO folder; inspections expect a system for obtaining and assessing temporary information (AIO, NAVTEX, local authorities). IHO WENDWG5 paper: some ENC producers that issue T&P for paper charts do not include them in their ENCs; PSC and SIRE inspectors want evidence that T&P information is managed. SOLAS V/27: nautical charts and publications shall be adequate and up to date (IHO PSC advice). AIO availability depends on the chart service (AVCS) and ECDIS model; other services may handle T&P differently. Dredging area and approach scenario is illustrative. No producer percentages used (the 2015 figure is dated)."
+  },
+  "meta": {
+    "description": "Why an ECDIS with fully updated ENCs can still miss temporary and preliminary (T&P) notices to mariners: some ENC producer nations do not include them in their ENCs. With AVCS, the ADMIRALTY Information Overlay shows the missing notices as polygons over the ENC, updated weekly, so the OOW can add them to the passage plan.",
+    "keywords": [
+      "T&P notices to mariners",
+      "ENC T&P",
+      "ADMIRALTY Information Overlay",
+      "AIO ECDIS",
+      "what is AIO",
+      "ECDIS passage planning",
+      "SOLAS V/27",
+      "temporary and preliminary notices",
+      "AVCS"
+    ],
+    "hashtags": [
+      "#ECDIS",
+      "#Navigation",
+      "#PassagePlanning",
+      "#DeckOfficer",
+      "#Seafarers"
+    ],
+    "question": "How does your ship check temporary notices for ENCs: AIO, a T&P file or something else?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Navigation",
+    "category": "ECDIS and electronic charts",
+    "subcategory": "Chart corrections",
+    "concept": "T&P notices missing from some ENCs",
+    "microConcept": "Some producer nations leave T&P NMs out of their ENCs; with AVCS the ADMIRALTY Information Overlay shows them as polygons, updated weekly, read via the pick report",
+    "contentType": "Myth vs Reality",
+    "audience": "Cadet / OOW / Second Officer",
+    "department": "deck",
+    "knowledgeLevel": "Intermediate",
+    "shipType": "All ECDIS ships",
+    "regulation": "SOLAS V/27; SOLAS V/34 (passage planning)",
+    "equipment": "ECDIS, AVCS, ADMIRALTY Information Overlay",
+    "calculation": "None",
+    "operationalStage": "Passage planning / port approach",
+    "safetyCriticality": "high",
+    "series": "ECDIS in Practice",
+    "episode": 1,
+    "keyTakeaway": "Up to date is not complete: check the overlay, NAVTEX and local warnings.",
+    "commonMistake": "Assuming fully updated ENCs already contain every temporary and preliminary notice.",
+    "relatedTopics": [
+      "ENC producer T&P status list",
+      "EPNM: ENC preliminary notices in AIO",
+      "NAVTEX navigational warnings into the passage plan",
+      "ECDIS pick report: reading object information",
+      "Manual updates on ECDIS"
+    ]
+  }
+}

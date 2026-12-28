@@ -793,9 +793,11 @@
     "https://www.admiralty.co.uk/charts/digital-charts/admiralty-vector-chart-service/updates-support"
    ],
    "origin": "UKHO warns some ENC producers omit T&P NMs; PSC checks chart corrections",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-11-15",
-   "addedBy": "weekly-scout"
+   "addedBy": "weekly-scout",
+   "usedBy": "2026-12-28-enc-t-and-p-notices-admiralty-information-overlay",
+   "usedAt": "2026-12-28"
   },
   {
    "id": "fuel-flashpoint-and-the-bdn-solas-ii-2-4",
@@ -3227,6 +3229,25 @@
    "addedBy": "daily-video-desk"
   },
   {
+   "id": "navtex-navigational-warnings-into-the-passage-plan",
+   "title": "NAVTEX navigational warnings into the passage plan",
+   "stream": "deck",
+   "pillar": "D Navigation",
+   "level": "L2",
+   "priority": 62,
+   "tags": [
+    "psc",
+    "critical"
+   ],
+   "startFrom": [
+    "https://iho.int/mtg_docs/enc/PSC_Advice_IHO_V1.1.pdf"
+   ],
+   "origin": "chained from 2026-12-28-enc-t-and-p-notices-admiralty-information-overlay",
+   "status": "open",
+   "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
    "id": "ecdis-alarms-vs-indications",
    "title": "ECDIS alarms vs indications",
    "stream": "deck",
@@ -3796,6 +3817,25 @@
    "status": "open",
    "addedAt": "2026-12-27",
    "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "manual-updates-on-ecdis",
+   "title": "Manual updates on ECDIS",
+   "stream": "deck",
+   "pillar": "D Navigation",
+   "level": "L3",
+   "priority": 60,
+   "tags": [
+    "psc",
+    "exam"
+   ],
+   "startFrom": [
+    "https://iho.int/mtg_docs/enc/PSC_Advice_IHO_V1.1.pdf"
+   ],
+   "origin": "chained from 2026-12-28-enc-t-and-p-notices-admiralty-information-overlay",
+   "status": "open",
+   "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
   },
   {
    "id": "mooring-winch-brakes-and-brake-rendering",
@@ -5141,6 +5181,25 @@
     "https://www.gov.uk/government/publications/mgn-700-m-carriage-of-cargoes-guidance-on-the-safe-use-of-pesticides-in-ships/mgn-700-m-carriage-of-cargoes-guidance-on-the-safe-use-of-pesticides-in-ships"
    ],
    "origin": "chained from 2026-12-28-in-transit-fumigation-crew-safety",
+   "status": "open",
+   "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "enc-producer-t-p-status-list",
+   "title": "ENC producer T&P status list",
+   "stream": "deck",
+   "pillar": "D Navigation",
+   "level": "L3",
+   "priority": 56,
+   "tags": [
+    "psc",
+    "faq"
+   ],
+   "startFrom": [
+    "https://assets.admiralty.co.uk/public/2021-11/AIO%20-%20User%20Guide.pdf"
+   ],
+   "origin": "chained from 2026-12-28-enc-t-and-p-notices-admiralty-information-overlay",
    "status": "open",
    "addedAt": "2026-12-28",
    "addedBy": "daily-video-desk"
@@ -7014,6 +7073,44 @@
     "https://gard.no/insights/beware-of-the-danger-of-in-transit-fumigation"
    ],
    "origin": "chained from 2026-12-28-in-transit-fumigation-crew-safety",
+   "status": "open",
+   "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "epnm-enc-preliminary-notices-in-aio",
+   "title": "EPNM: ENC preliminary notices in AIO",
+   "stream": "deck",
+   "pillar": "D Navigation",
+   "level": "L3",
+   "priority": 42,
+   "tags": [
+    "faq",
+    "visual"
+   ],
+   "startFrom": [
+    "https://assets.admiralty.co.uk/public/2021-11/AIO%20-%20User%20Guide.pdf"
+   ],
+   "origin": "chained from 2026-12-28-enc-t-and-p-notices-admiralty-information-overlay",
+   "status": "open",
+   "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "ecdis-pick-report-reading-object-information",
+   "title": "ECDIS pick report: reading object information",
+   "stream": "deck",
+   "pillar": "D Navigation",
+   "level": "L2",
+   "priority": 42,
+   "tags": [
+    "faq",
+    "visual"
+   ],
+   "startFrom": [
+    "https://assets.admiralty.co.uk/public/2021-11/AIO%20-%20User%20Guide.pdf"
+   ],
+   "origin": "chained from 2026-12-28-enc-t-and-p-notices-admiralty-information-overlay",
    "status": "open",
    "addedAt": "2026-12-28",
    "addedBy": "daily-video-desk"
