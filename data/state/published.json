@@ -1624,5 +1624,38 @@
         "at": "2026-12-28T20:02:25.244Z"
       }
     }
+  },
+  "ad-2026-12-29-sart-twelve-dots": {
+    "title": "New on HeyMariner: GMDSS pages for EPIRB, SART and NAVTEX",
+    "fingerprint": "ad-sart-twelve-dots",
+    "producedAt": "2026-12-28T20:36:02.270Z",
+    "platforms": {
+      "youtube": {
+        "id": "Sgh6jIxZH4k",
+        "url": "https://www.youtube.com/watch?v=Sgh6jIxZH4k",
+        "at": "2026-12-28T22:00:15.396Z"
+      },
+      "facebook": {
+        "id": "2365054660957442",
+        "url": "https://www.facebook.com/reel/2365054660957442",
+        "at": "2026-12-28T22:00:38.959Z"
+      },
+      "instagram": {
+        "id": "18007943631105631",
+        "at": "2026-12-28T22:01:55.086Z"
+      },
+      "tiktok": {
+        "id": "6b32dc5426472f34b88a80f4",
+        "at": "2026-12-28T22:02:06.760Z"
+      },
+      "linkedin": {
+        "id": "6b32dc5fbea32627000b8461",
+        "at": "2026-12-28T22:02:17.981Z"
+      },
+      "x": {
+        "id": "6b32dc6afc98c37142590951",
+        "at": "2026-12-28T22:02:25.174Z"
+      }
+    }
   }
 }
