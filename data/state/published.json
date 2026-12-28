@@ -1462,5 +1462,37 @@
         "at": "2026-12-28T12:02:59.674Z"
       }
     }
+  },
+  "2026-12-28-false-vhf-dsc-distress-alert-cancel": {
+    "title": "False VHF DSC distress alert: how to cancel it the IMO way (A.814)",
+    "producedAt": "2026-12-28T12:07:34.557Z",
+    "platforms": {
+      "youtube": {
+        "id": "5XpbTJIbs3w",
+        "url": "https://www.youtube.com/watch?v=5XpbTJIbs3w",
+        "at": "2026-12-28T13:00:09.515Z"
+      },
+      "facebook": {
+        "id": "1940040670488761",
+        "url": "https://www.facebook.com/reel/1940040670488761",
+        "at": "2026-12-28T13:00:26.125Z"
+      },
+      "instagram": {
+        "id": "18151102180580696",
+        "at": "2026-12-28T13:02:33.303Z"
+      },
+      "tiktok": {
+        "id": "6b325e0a20fdbc2800099bec",
+        "at": "2026-12-28T13:03:16.927Z"
+      },
+      "linkedin": {
+        "id": "6b325e22d281bb90e8610ffb",
+        "at": "2026-12-28T13:03:41.131Z"
+      },
+      "x": {
+        "id": "6b325e3e08f19e7bb3fb79e0",
+        "at": "2026-12-28T13:04:06.409Z"
+      }
+    }
   }
 }
