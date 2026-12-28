@@ -1,0 +1,407 @@
+{
+  "id": "ad-2026-12-29-tide-twelfths",
+  "template": "site-lesson",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "OOW",
+    "Chief Officer",
+    "Master",
+    "Deck Cadet"
+  ],
+  "title": "The rule of twelfths, and the height of tide at any hour",
+  "thumbnailText": "1, 2, 3, 3, 2, 1",
+  "aspect": "9:16",
+  "mood": "calm",
+  "promo": {
+    "service": "Tide tables",
+    "guide": "tides",
+    "page": "https://heymariner.com/tides",
+    "guideUrl": "https://heymariner.com/guide/tides",
+    "style": "lesson-to-tool",
+    "hook": "Two metres of tide can be the difference between floating and waiting.",
+    "safety": "For planning, not for navigation. Use your official tide tables.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-28.5f797323",
+    "facts": [
+      {
+        "fact": "Two metres of tide can be the difference between floating and waiting",
+        "source": "brief 6.6, spoken lines"
+      },
+      {
+        "fact": "Rule of twelfths: in the six hours from low to high water the level rises by 1, 2, 3, 3, 2 and 1 twelfths of the range",
+        "source": "brief 6.6, good subject for lessons"
+      },
+      {
+        "fact": "Middle two hours = 3/12 + 3/12 = half the range; first and last hour 1/12 each",
+        "source": "arithmetic on brief 6.6 rule of twelfths"
+      },
+      {
+        "fact": "Find the station; go to Height at any time, give date and time, press Show the height",
+        "source": "guide tides, steps 1 and 3"
+      },
+      {
+        "fact": "Heights come from the station's harmonic constants; the height at the minute you ask is worked out",
+        "source": "brief 6.6"
+      },
+      {
+        "fact": "245 places in New Zealand now have tide tables above chart datum",
+        "source": "live feed news 2026-12-27 (feed read 28 Dec 2026, 07:18 UTC)"
+      },
+      {
+        "fact": "The next 7 days are open to all, no account needed",
+        "source": "brief 6.6; guide tides, step 2"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "w-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "UNDER THE KEEL",
+      "motif": "voyage",
+      "heading": "Floating, or waiting?",
+      "narration": "Two metres of tide can be the difference between floating and waiting. And the tide does not rise the same in every hour.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 450,
+            "y": 560,
+            "variant": "general",
+            "len": 480,
+            "on": "tide"
+          },
+          {
+            "type": "seabed",
+            "x": 0,
+            "y": 700,
+            "h": 30,
+            "on": "floating"
+          },
+          {
+            "type": "quay",
+            "x": 870,
+            "y": 520,
+            "on": "waiting"
+          },
+          {
+            "type": "arrow",
+            "x": 140,
+            "y": 640,
+            "to": [
+              140,
+              520
+            ],
+            "color": "#C2410C",
+            "on": "rise"
+          }
+        ]
+      }
+    },
+    {
+      "id": "w-rule",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "RULE OF TWELFTHS",
+      "motif": "chart",
+      "heading": "1, 2, 3, 3, 2, 1",
+      "narration": "Here is the rule of twelfths. In the six hours from low to high water, the level rises by one, two, three, three, two and one twelfths of the range.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 100,
+            "text": "RULE OF TWELFTHS",
+            "on": "rule"
+          },
+          {
+            "type": "label",
+            "x": 200,
+            "y": 700,
+            "text": "LOW WATER",
+            "to": [
+              160,
+              630
+            ],
+            "on": "low"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                160,
+                630
+              ],
+              [
+                260,
+                610
+              ],
+              [
+                360,
+                550
+              ],
+              [
+                460,
+                460
+              ],
+              [
+                560,
+                370
+              ],
+              [
+                660,
+                300
+              ],
+              [
+                760,
+                265
+              ],
+              [
+                840,
+                260
+              ]
+            ],
+            "mover": "dot",
+            "on": "high"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 180,
+            "text": "HIGH WATER",
+            "to": [
+              840,
+              260
+            ],
+            "on": "water"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 760,
+            "text": "1 + 2 + 3 + 3 + 2 + 1 = 12 twelfths",
+            "on": "one"
+          },
+          {
+            "type": "dim",
+            "x": 920,
+            "y": 630,
+            "to": [
+              920,
+              260
+            ],
+            "text": "RANGE",
+            "color": "#C2410C",
+            "on": "range"
+          }
+        ]
+      }
+    },
+    {
+      "id": "w-half",
+      "kind": "diagram",
+      "beat": "example",
+      "label": "THE MIDDLE HOURS",
+      "motif": "clock",
+      "heading": "Half the range in two hours",
+      "narration": "So the middle two hours bring half the range. The first hour and the last hour bring only one twelfth each.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                160,
+                630
+              ],
+              [
+                260,
+                610
+              ],
+              [
+                360,
+                550
+              ],
+              [
+                460,
+                460
+              ],
+              [
+                560,
+                370
+              ],
+              [
+                660,
+                300
+              ],
+              [
+                760,
+                265
+              ],
+              [
+                840,
+                260
+              ]
+            ],
+            "on": "middle"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                360,
+                240
+              ],
+              [
+                560,
+                240
+              ],
+              [
+                560,
+                660
+              ],
+              [
+                360,
+                660
+              ]
+            ],
+            "color": "#0B7482",
+            "on": "two"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 140,
+            "text": "3/12 + 3/12 = 6/12 = HALF",
+            "variant": "result",
+            "color": "#C2410C",
+            "on": "half"
+          },
+          {
+            "type": "label",
+            "x": 200,
+            "y": 720,
+            "text": "FIRST HOUR: 1/12",
+            "to": [
+              210,
+              620
+            ],
+            "on": "first"
+          },
+          {
+            "type": "label",
+            "x": 800,
+            "y": 720,
+            "text": "LAST HOUR: 1/12",
+            "to": [
+              800,
+              262
+            ],
+            "on": "last"
+          }
+        ]
+      }
+    },
+    {
+      "id": "w-tool",
+      "kind": "screen",
+      "beat": "takeaway",
+      "label": "ON HEYMARINER",
+      "motif": "inspection",
+      "heading": "The height at any hour",
+      "narration": "On HeyMariner you skip the sum. Find your station, go to Height at any time, give the date and time, and press Show the height. It is worked out from the station's harmonic constants. New: 245 places in New Zealand.",
+      "screen": {
+        "src": "kit/screens/tides-3.webp",
+        "style": "float",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 400,
+          "zoom": 1.2,
+          "on": "date"
+        },
+        "marks": [
+          {
+            "on": "date",
+            "x": 22,
+            "y": 250,
+            "w": 541,
+            "h": 112,
+            "label": "Date and Time (UTC)",
+            "step": 1
+          },
+          {
+            "on": "press",
+            "x": 18,
+            "y": 380,
+            "w": 549,
+            "h": 82,
+            "label": "Show the height",
+            "step": 2
+          },
+          {
+            "on": "worked",
+            "x": 24,
+            "y": 480,
+            "w": 537,
+            "h": 96,
+            "label": "Your height",
+            "step": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "w-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Tide tables. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner tide tables guide",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/tides"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-28",
+    "notes": "Brief 6.6 (rule of twelfths, harmonic constants, spoken line), guide tides steps 1 and 3, live feed news of 27 Dec 2026 (New Zealand, read 28 Dec 07:18 UTC). The height and time on the screenshot are not read out."
+  },
+  "meta": {
+    "description": "The tide does not rise the same in every hour: 1, 2, 3, 3, 2 and 1 twelfths of the range. Or let HeyMariner work out the height at any hour for you, now also for 245 places in New Zealand.",
+    "keywords": [
+      "rule of twelfths",
+      "tide tables",
+      "height of tide",
+      "New Zealand tides",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#Tides",
+      "#Navigation",
+      "#DeckCadet"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-tide-twelfths"
+  }
+}

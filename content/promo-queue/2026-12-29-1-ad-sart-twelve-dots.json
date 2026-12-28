@@ -1,0 +1,289 @@
+{
+  "id": "ad-2026-12-29-sart-twelve-dots",
+  "template": "site-new",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "OOW",
+    "Chief Officer",
+    "Master",
+    "Deck Cadet",
+    "GMDSS Operator"
+  ],
+  "title": "New on HeyMariner: GMDSS pages for EPIRB, SART and NAVTEX",
+  "thumbnailText": "TWELVE DOTS ON RADAR?",
+  "aspect": "9:16",
+  "mood": "curious",
+  "promo": {
+    "service": "GMDSS: EPIRB, SART and NAVTEX",
+    "guide": "gmdss",
+    "page": "https://heymariner.com/gmdss",
+    "guideUrl": "https://heymariner.com/guide/gmdss",
+    "style": "new-feature",
+    "hook": "Twelve dots on the radar. Do you know what they mean?",
+    "safety": "For planning and training. Your GMDSS equipment and the ship's procedures come first.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-28.5f797323",
+    "facts": [
+      {
+        "fact": "New on the site: four pages on the distress radios of a ship",
+        "source": "live feed news 2026-12-28 (feed read 28 Dec 2026, 07:18 UTC); brief 6.19d"
+      },
+      {
+        "fact": "Hook line: Twelve dots on the radar. Do you know what they mean? / Your EPIRB test is due. Do you know the date?",
+        "source": "brief 6.19d, spoken lines"
+      },
+      {
+        "fact": "Open SART and move the slider; the twelve dots become arcs, then circles, as you come closer",
+        "source": "guide gmdss, step 4"
+      },
+      {
+        "fact": "A radar SART shows as 12 dots, then arcs, then circles, on X-band radar only",
+        "source": "brief 6.19d"
+      },
+      {
+        "fact": "Open EPIRB, enter the date on which the Safety Radio Certificate ends; the page shows each window of the yearly test",
+        "source": "guide gmdss, step 3"
+      },
+      {
+        "fact": "What she must carry in each sea area; tests of the day, week, month and year; a reader for NAVTEX codes",
+        "source": "live feed news 2026-12-28; guide gmdss, steps 1, 2, 5"
+      },
+      {
+        "fact": "Never test an EPIRB by switching it on for real",
+        "source": "brief 6.19d"
+      },
+      {
+        "fact": "Safety line: HeyMariner does not replace the GMDSS receiver or the ship's own procedures (6.19d gives no own line)",
+        "source": "brief section 3"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "g-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "NEW ON HEYMARINER",
+      "motif": "radar",
+      "heading": "Twelve dots. What do they mean?",
+      "narration": "Twelve dots on the radar. Do you know what they mean? New on HeyMariner: four pages on the distress radios of your ship.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "radar",
+            "x": 430,
+            "y": 380,
+            "s": 1.3,
+            "on": "radar"
+          },
+          {
+            "type": "ship",
+            "x": 160,
+            "y": 680,
+            "view": "top",
+            "variant": "general",
+            "len": 220,
+            "on": "know"
+          },
+          {
+            "type": "liferaft",
+            "x": 800,
+            "y": 620,
+            "on": "mean"
+          },
+          {
+            "type": "ring",
+            "x": 430,
+            "y": 380,
+            "r2": 260,
+            "color": "#C2410C",
+            "on": "distress"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g-sart",
+      "kind": "screen",
+      "beat": "explain",
+      "label": "SART ON RADAR",
+      "motif": "radar",
+      "heading": "Dots, then arcs, then circles",
+      "narration": "Open SART and move the slider. On X-band radar, the twelve dots of a SART turn into arcs, then circles, as you come closer.",
+      "screen": {
+        "src": "kit/screens/gmdss-4.webp",
+        "style": "phone",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 380,
+          "zoom": 1.15,
+          "on": "slider"
+        },
+        "marks": [
+          {
+            "on": "slider",
+            "x": 40,
+            "y": 612,
+            "w": 508,
+            "h": 80,
+            "label": "Distance to the SART",
+            "step": 1
+          },
+          {
+            "on": "dots",
+            "x": 328,
+            "y": 76,
+            "w": 118,
+            "h": 136,
+            "label": "Twelve marks",
+            "step": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "g-epirb",
+      "kind": "screen",
+      "beat": "example",
+      "label": "EPIRB TEST",
+      "motif": "inspection",
+      "heading": "When is the yearly test?",
+      "narration": "Your EPIRB test is due. Do you know the date? Open EPIRB and enter the date your Safety Radio Certificate ends. The page shows each window for the yearly test.",
+      "screen": {
+        "src": "kit/screens/gmdss-3.webp",
+        "style": "tilt",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 330,
+          "zoom": 1.2,
+          "on": "enter"
+        },
+        "marks": [
+          {
+            "on": "enter",
+            "x": 44,
+            "y": 150,
+            "w": 498,
+            "h": 80,
+            "label": "Certificate ends on",
+            "step": 3
+          },
+          {
+            "on": "window",
+            "x": 30,
+            "y": 385,
+            "w": 520,
+            "h": 345,
+            "label": "Yearly test windows",
+            "step": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "g-more",
+      "kind": "diagram",
+      "beat": "takeaway",
+      "label": "ALL IN ONE PLACE",
+      "motif": "bridge",
+      "heading": "Carry, test, read",
+      "narration": "You also get what your ship must carry in each sea area, the tests of the day, week, month and year, and a reader for NAVTEX codes. And never test an EPIRB by switching it on for real.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 100,
+            "text": "FOUR PAGES",
+            "on": "also"
+          },
+          {
+            "type": "doc",
+            "x": 200,
+            "y": 330,
+            "text": "SEA AREA",
+            "on": "carry"
+          },
+          {
+            "type": "clock",
+            "x": 500,
+            "y": 330,
+            "s": 1.0,
+            "value": 0.5,
+            "on": "tests"
+          },
+          {
+            "type": "doc",
+            "x": 800,
+            "y": 330,
+            "text": "ZCZC FE01",
+            "on": "NAVTEX"
+          },
+          {
+            "type": "cross",
+            "x": 500,
+            "y": 600,
+            "on": "never"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 700,
+            "text": "NEVER SWITCH ON FOR REAL",
+            "to": [
+              500,
+              620
+            ],
+            "color": "#C2410C",
+            "on": "real"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "GMDSS: EPIRB, SART and NAVTEX. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner GMDSS guide",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/gmdss"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-28",
+    "notes": "Live feed news of 28 Dec 2026 (read 07:18 UTC), brief 6.19d and section 3, guide gmdss steps 1-5. No live figures. Dates and distances on the screenshots are not read out."
+  },
+  "meta": {
+    "description": "New on HeyMariner: four pages on the distress radios of a ship. See how a SART looks on radar, find the window for the yearly EPIRB test, and read a NAVTEX code.",
+    "keywords": [
+      "GMDSS",
+      "EPIRB test",
+      "SART radar",
+      "NAVTEX",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#GMDSS",
+      "#EPIRB",
+      "#DeckOfficer"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-sart-twelve-dots"
+  }
+}

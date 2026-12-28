@@ -7,3 +7,5 @@ date,service,guide,hook,format,main picture,file
 2026-12-28,Ports of the world,ports,"Arrival tomorrow. Your port facts are in an old email, a book and somebody's memory.",comparison,ports-4,2026-12-28-3-ad-port-one-page.json
 2026-12-28,Navigational warnings,warnings,"Your watch, your area. Which warnings are in force right now?",walkthrough,warnings-3,2026-12-28-4-ad-warnings-three-steps.json
 2026-12-28,Ship calculators,squat-ukc,Ten knots in shallow water. How far does your ship sink?,calculator,squat-ukc-2,2026-12-28-5-ad-squat-sum.json
+2026-12-29,GMDSS: EPIRB SART and NAVTEX,gmdss,Twelve dots on the radar. Do you know what they mean?,new-feature,gmdss-4,2026-12-29-1-ad-sart-twelve-dots.json
+2026-12-29,Tide tables,tides,Two metres of tide can be the difference between floating and waiting.,lesson-to-tool,tides-3,2026-12-29-2-ad-tide-twelfths.json
