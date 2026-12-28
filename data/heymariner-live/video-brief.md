@@ -1,7 +1,7 @@
 # HeyMariner: complete brief for video making
 
 Newest version, with the live figures of this minute: https://heymariner.com/video-brief.md
-This copy was made on 28 Dec 2026, 12:24 UTC.
+This copy was made on 28 Dec 2026, 18:25 UTC.
 
 ## 0. How to use this file (read first)
 
@@ -37,12 +37,12 @@ You make explaining videos with graphics for HeyMariner, a free website for seaf
 
 ## 2. Live figures
 
-Read at 28 Dec 2026, 12:24 UTC. These figures change all day. Write the time on the picture when you use one.
+Read at 28 Dec 2026, 18:25 UTC. These figures change all day. Write the time on the picture when you use one.
 
-- Navigational warnings in force: 1,277, new in 24 hours: 118
+- Navigational warnings in force: 1,300, new in 24 hours: 149
 - Tropical storms now: none
-- Highest sea in our 14 seas (model): 5.3 m, Mid North Pacific
-- Bulletins: hurricane warnings in METAREA IV; storm warnings in METAREA I, VII, X, XI, XII, XVII, XVIII, XX; gale warnings in METAREA III, V, VI, XIV, XIX
+- Highest sea in our 14 seas (model): 5.6 m, Mid North Pacific
+- Bulletins: hurricane warnings in METAREA IV; storm warnings in METAREA I, X, XII, XVII, XVIII, XX; gale warnings in METAREA III, V, VI, VII, XI, XIV, XIX
 - **Service of the day for a video:** Sanctions check (https://heymariner.com/sanctions-check)
 
 **All services on the site at this moment.** If one is not in section 6 yet, it is new: read its page and make a video about it.
@@ -75,6 +75,7 @@ Read at 28 Dec 2026, 12:24 UTC. These figures change all day. Write the time on 
 
 **New on the site**, newest first:
 
+- 2026-12-28: [NAVTEX and coastguard broadcasts of the United Kingdom](https://heymariner.com/navigational-warnings/coast-radio). The British NAVTEX letters on 518 and 490 kHz with their times, the VHF broadcasts of ten coastguard stations with the time left to the next one, the channel of 85 masts and six MF frequencies.
 - 2026-12-28: [Traffic separation schemes on the chart](https://heymariner.com/traffic-separation-schemes). The lanes of the world on every chart of the site: arrows for the direction of traffic, separation zones, precautionary areas and names. Touch one to read who adopted it and which official text its positions were compared with. A list by sea area leads to each scheme.
 - 2026-12-28: [GMDSS: EPIRB, SART and NAVTEX](https://heymariner.com/gmdss). Four pages on the distress radios of a ship: what she must carry in each sea area, which test is due on which day, a calculator for the yearly EPIRB test, a radar screen where the twelve dots of a SART turn into arcs and circles, and a reader for NAVTEX codes with the station letter that is on the air now.
 - 2026-12-27: [Coast radio of New Zealand and Australia](https://heymariner.com/navigational-warnings/coast-radio). The broadcasts of Taupo Maritime Radio with the time left to the next one, its distress and working frequencies, and the HF weather of Charleville VMC and Wiluna VMW: which area is read at which hour, by day and by night, voice and fax.
@@ -296,7 +297,7 @@ Each service has: what it is, the need, steps on the screen, facts, scenes, spok
 - **Page:** heymariner.com/navigational-warnings/notices-to-mariners
 
 ### 6.9b NAVTEX and coast radio
-- **What it is:** US NAVTEX stations with letter, call sign and times, the VHF safety broadcasts of the US Coast Guard, Taupo Maritime Radio in New Zealand, and the HF weather of Charleville and Wiluna in Australia. More countries follow.
+- **What it is:** NAVTEX stations of the United States and the United Kingdom with letter and times, the VHF safety broadcasts of the US Coast Guard and of HM Coastguard with the channel of each mast, Taupo Maritime Radio in New Zealand, and the HF weather of Charleville and Wiluna in Australia. More countries follow.
 - **On the screen:** Find the letter of the station. Read the times and how long it is to the next broadcast.
 - **Facts:** NAVTEX sends text on 518 kHz. A station sends every four hours. In "FE01", F is Boston, E is a weather forecast, 01 is the number. Boston sends at 0050, 0450, 0850, 1250, 1650 and 2050 UTC.
 - **Scenes:** Four characters on a paper strip: F, E, 01. Each one opens into its meaning.

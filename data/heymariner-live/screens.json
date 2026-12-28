@@ -1,6 +1,6 @@
 {
- "version": "2026-12-28.923c6730",
- "readAt": "28 Dec 2026, 12:24 UTC",
+ "version": "2026-12-28.8b593760",
+ "readAt": "28 Dec 2026, 18:24 UTC",
  "screens": [
   {
    "src": "kit/screens/account-1.webp",
@@ -225,7 +225,7 @@
    "page": "https://heymariner.com/navigational-warnings/coast-radio",
    "step": 1,
    "title": "Find the station",
-   "text": "The large letter is the one you choose on your receiver. The name and the call sign stand beside it. NAVTEX covers the United States for now. New Zealand and Australia stand further down, with their voice broadcasts."
+   "text": "The large letter is the one you choose on your receiver. The name and the call sign stand beside it. The United States come first. The United Kingdom, New Zealand and Australia stand further down, and the links at the top take you there."
   },
   {
    "src": "kit/screens/coast-radio-2.webp",
@@ -260,8 +260,8 @@
    "service": null,
    "page": "https://heymariner.com/navigational-warnings/coast-radio",
    "step": 5,
-   "title": "Look up New Zealand and Australia",
-   "text": "Taupo Maritime Radio stands with its own local times, and Charleville and Wiluna with the area they read at each hour. The frequencies are in the tables below the times."
+   "title": "Look up the other countries",
+   "text": "The British part has the NAVTEX letters on 518 and 490 kHz, the times of each coastguard and the channel of each mast. Taupo Maritime Radio stands with its own local times, and Charleville and Wiluna with the area they read at each hour. The frequencies are in the tables below the times."
   },
   {
    "src": "kit/screens/compass-error-1.webp",
