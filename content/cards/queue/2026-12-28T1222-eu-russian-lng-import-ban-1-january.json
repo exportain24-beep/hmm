@@ -1,0 +1,80 @@
+{
+  "id": "eu-russian-lng-import-ban-1-january",
+  "type": "regulation",
+  "headline": "EU Ban on Russian LNG Starts 1 January",
+  "headlineAccent": "Starts 1 January",
+  "subheadline": "Final Yamal cargoes due at EU terminals",
+  "location": "EU LNG TERMINALS",
+  "dateLabel": "FROM 1 JAN 2027",
+  "insight": "From 1 January the EU bans Russian LNG imports, including cargoes under long-term contracts, ending deliveries that cover about 7% of EU gas needs.",
+  "publishAtUtc": "2026-12-28T12:22:00Z",
+  "eventId": "HM-2026-122803",
+  "priorityScore": 65,
+  "pillar": "regulation",
+  "audience": [
+    "Ship Owner",
+    "LNG Carrier Master",
+    "Charterer",
+    "Terminal Operator",
+    "Ship Manager",
+    "Compliance Officer"
+  ],
+  "sources": [
+    {
+      "title": "Russian gas imports: Council gives final greenlight to a stepwise ban",
+      "publisher": "Council of the EU (via EEAS)",
+      "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en",
+      "date": "2026-01-26"
+    },
+    {
+      "title": "Yamal LNG Delivers 200th Cargo to EU as Import Ban Approaches",
+      "publisher": "gCaptain",
+      "url": "https://gcaptain.com/yamal-lng-delivers-200th-cargo-to-eu-as-import-ban-approaches/",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter",
+      "publisher": "Bloomberg via gCaptain",
+      "url": "https://gcaptain.com/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban",
+      "publisher": "Hellenic Shipping News (citing Bloomberg)",
+      "url": "https://www.hellenicshippingnews.com/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban/",
+      "date": "2026-12-27"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-28T10:20:00Z",
+    "notes": "VERIFIED (Council of the EU, 26 Jan 2026: full ban on Russian LNG imports from the beginning of 2027, pipeline gas from autumn 2027) and CORROBORATED (gCaptain 9 Dec: ban covers existing long-term contracts from 1 Jan; 200th 2026 Yamal cargo to EU, 195 cargoes / 14.18 Mt Jan-Nov; Bloomberg/gCaptain 18 Dec: about one cargo every other day, about 7% of EU gas needs). Card framed as a countdown to an effective date fixed in January 2026, not as new law. Bloomberg tracking of the last two Yamal departures (Hellenic, 27 Dec) not opened this run: not used as fact. Photo: representative U.S. Coast Guard (public domain) image of an LNG carrier under security escort in Boston Harbor; not a Russian or Yamal vessel. The Commons file page could not be opened this run; its categories (Coast Guard Station Boston, BW GDF Suez Boston (ship, 2003)) and USCG Flickr origin establish subject and public-domain status."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coast_Guard_Station_Boston_on_security_patrol_in_Boston_Harbor_(29850519022).jpg?width=1600",
+    "credit": "U.S. Coast Guard / Wikimedia Commons",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "The EU ban on imports of Russian liquefied natural gas takes full effect on 1 January 2027 under the regulation the Council of the EU adopted on 26 January 2026, extending to cargoes delivered under existing long-term contracts; Russian pipeline gas follows in autumn 2027. Russian LNG has been arriving at EU terminals roughly every other day, about 7% of EU gas needs, and Yamal LNG delivered 195 cargoes (14.18 million tonnes) to the EU from January to November 2026. After the ban, Arctic cargoes must find buyers further afield, with a round trip to China estimated at about 80 days.",
+    "keywords": [
+      "Russian LNG ban",
+      "EU sanctions",
+      "Yamal LNG",
+      "LNG carriers",
+      "REPowerEU",
+      "LNG shipping"
+    ],
+    "hashtags": [
+      "#LNG",
+      "#LNGShipping",
+      "#Sanctions",
+      "#EU",
+      "#MaritimeRegulation"
+    ],
+    "question": "Where will the Arc7 fleet trade once EU terminals close to Russian LNG?",
+    "altText": "Representative U.S. Coast Guard photo of an LNG carrier under security escort in Boston Harbor, with HeyMariner card text: EU ban on Russian LNG starts 1 January."
+  }
+}
