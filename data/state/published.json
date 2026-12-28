@@ -1267,5 +1267,38 @@
         "at": "2026-12-27T22:01:39.277Z"
       }
     }
+  },
+  "ad-2026-12-28-navtex-fe01": {
+    "title": "F, E, 01: read a NAVTEX message header, then find the station",
+    "fingerprint": "ad-navtex-fe01",
+    "producedAt": "2026-12-28T00:41:16.664Z",
+    "platforms": {
+      "youtube": {
+        "id": "-jN1s1cLARA",
+        "url": "https://www.youtube.com/watch?v=-jN1s1cLARA",
+        "at": "2026-12-28T02:00:18.567Z"
+      },
+      "facebook": {
+        "id": "1967289571317292",
+        "url": "https://www.facebook.com/reel/1967289571317292",
+        "at": "2026-12-28T02:00:49.438Z"
+      },
+      "instagram": {
+        "id": "18123840215109046",
+        "at": "2026-12-28T02:01:33.099Z"
+      },
+      "tiktok": {
+        "id": "6b31c2fecd21efd262d7e3f5",
+        "at": "2026-12-28T02:01:44.417Z"
+      },
+      "linkedin": {
+        "id": "6b31c309d04507edc8b79960",
+        "at": "2026-12-28T02:01:55.548Z"
+      },
+      "x": {
+        "id": "6b31c31431208f43e1cc8025",
+        "at": "2026-12-28T02:02:02.426Z"
+      }
+    }
   }
 }
