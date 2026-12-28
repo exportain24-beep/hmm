@@ -1,7 +1,7 @@
 # HeyMariner: complete brief for video making
 
 Newest version, with the live figures of this minute: https://heymariner.com/video-brief.md
-This copy was made on 28 Dec 2026, 06:24 UTC.
+This copy was made on 28 Dec 2026, 07:18 UTC.
 
 ## 0. How to use this file (read first)
 
@@ -37,9 +37,9 @@ You make explaining videos with graphics for HeyMariner, a free website for seaf
 
 ## 2. Live figures
 
-Read at 28 Dec 2026, 06:24 UTC. These figures change all day. Write the time on the picture when you use one.
+Read at 28 Dec 2026, 07:18 UTC. These figures change all day. Write the time on the picture when you use one.
 
-- Navigational warnings in force: 1,207, new in 24 hours: 84
+- Navigational warnings in force: 1,209, new in 24 hours: 85
 - Tropical storms now: none
 - Highest sea in our 14 seas (model): 5.0 m, Mid North Pacific
 - Bulletins: hurricane warnings in METAREA IV; storm warnings in METAREA I, X, XI, XII, XVII, XVIII, XX; gale warnings in METAREA III, V, VI, VII, XIV, XIX
@@ -87,6 +87,7 @@ Read at 28 Dec 2026, 06:24 UTC. These figures change all day. Write the time on 
 
 **Newest articles**, for a video about the subject:
 
+- [Man Overboard: Williamson, Anderson and Scharnow Turns](https://heymariner.com/articles/man-overboard-williamson-anderson-scharnow-turns)
 - [Draft Survey Step by Step for Deck Officers](https://heymariner.com/articles/draft-survey-step-by-step-guide)
 - [Hours of Rest at Sea: STCW and MLC Rules Explained](https://heymariner.com/articles/hours-of-rest-stcw-mlc-explained)
 - [Mooring Line Snap-Back: How to Stay Out of Danger](https://heymariner.com/articles/mooring-line-snap-back-safety)
@@ -94,7 +95,6 @@ Read at 28 Dec 2026, 06:24 UTC. These figures change all day. Write the time on 
 - [MARPOL Annex VI, CII Ratings and EU ETS: Managing Fleet Carbon Compliance in Daily Voyages](https://heymariner.com/articles/marpol-annex-vi-cii-ratings-eu-ets-compliance)
 - [IMO Emission Rules Explained: EEXI, CII and Net-Zero](https://heymariner.com/articles/imo-approves-new-emission-rules-global-shipping)
 - [Understanding SOLAS: Key Safety Requirements for Ships](https://heymariner.com/articles/understanding-solas-key-safety-requirements-ships)
-- [Enclosed Space Entry Safety: Mandatory Atmosphere Testing and Rescue Readiness Discipline](https://heymariner.com/articles/enclosed-space-entry-atmosphere-testing-protocol)
 
 ## 3. Rules that every video must keep
 
