@@ -2029,6 +2029,68 @@
     }
    ],
    "notes": "Card for 00:22 (28 Dec) slot; environment mix balance. UPDATE on uprighting, pollution or investigation findings."
+  },
+  "HM-2026-122801": {
+   "eventId": "HM-2026-122801",
+   "slug": "hanwha-geoje-worker-killed-platform-fall",
+   "type": "casualty",
+   "title": "Shipyard Worker Killed in Fall at Hanwha Geoje",
+   "location": "GEOJE, SOUTH KOREA",
+   "eventDate": "25 DEC 2026",
+   "sources": [
+    {
+     "title": "Worker in His 40s Dies After Falling at Hanwha Ocean's Geoje Site",
+     "publisher": "The Asia Business Daily (citing Yonhap)",
+     "url": "https://view.asiae.co.kr/en/article/2026122520520869156",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "Hanwha Ocean Geoje shipyard fatal fall",
+     "publisher": "SBS News",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910059",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "Worker Falls to His Death During Block Transport at Hanwha Ocean Geoje",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/worker-falls-to-his-death-during-block-transport-at-hanwha-ocean-geoje",
+     "date": "2026-12-28"
+    }
+   ],
+   "verifiedFacts": [
+    "~15:30 KST 25 Dec 2026: transporter carrying a block collided with an aerial work platform at Hanwha Ocean Geoje shipyard",
+    "Worker in his 40s (direct employee) fell, cardiac arrest, died ~18:10",
+    "Union halted work from 18:15; Ministry of Employment and Labor and other agencies investigating; Hanwha cooperating"
+   ],
+   "unverifiedClaims": [
+    "Worker reportedly wearing safety gear",
+    "Fall height not disclosed"
+   ],
+   "conflicts": [
+    "Time of death 18:10 (SBS) vs 18:12 (Asiae): minor, 'about 18:10' used"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 61,
+   "scoreBreakdown": {
+    "recency": 12,
+    "safety": 16,
+    "operational": 6,
+    "regulatory": 4,
+    "human": 9,
+    "industry": 7,
+    "source": 7
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-28T04:10Z",
+   "versions": [
+    {
+     "card": "hanwha-geoje-worker-killed-platform-fall",
+     "publishAtUtc": "2026-12-28T06:22:00Z",
+     "at": "2026-12-28T04:10Z"
+    }
+   ],
+   "notes": "Card for 06:22 (28 Dec) slot; shipyard safety mix. UPDATE on investigation findings or enforcement."
   }
  }
 }

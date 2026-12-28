@@ -1,0 +1,74 @@
+{
+  "id": "hanwha-geoje-worker-killed-platform-fall",
+  "type": "casualty",
+  "headline": "Shipyard Worker Killed in Fall at Hanwha Geoje",
+  "headlineAccent": "at Hanwha Geoje",
+  "subheadline": "Block transporter struck an aerial work platform",
+  "location": "GEOJE, SOUTH KOREA",
+  "dateLabel": "25 DEC 2026",
+  "insight": "A transporter carrying a ship block hit an aerial work platform at Hanwha Ocean's Geoje yard. A worker in his 40s fell and died; the labour ministry is investigating.",
+  "publishAtUtc": "2026-12-28T06:22:00Z",
+  "eventId": "HM-2026-122801",
+  "priorityScore": 61,
+  "pillar": "safety",
+  "audience": [
+    "Shipyard Workers",
+    "Site Superintendent",
+    "HSE Manager",
+    "Newbuilding Supervisor",
+    "Ship Owner",
+    "Class Surveyor"
+  ],
+  "sources": [
+    {
+      "title": "Worker in His 40s Dies After Falling at Hanwha Ocean's Geoje Site",
+      "publisher": "The Asia Business Daily (citing Yonhap)",
+      "url": "https://view.asiae.co.kr/en/article/2026122520520869156",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Hanwha Ocean Geoje shipyard fatal fall",
+      "publisher": "SBS News",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910059",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Worker Falls to His Death During Block Transport at Hanwha Ocean Geoje",
+      "publisher": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/worker-falls-to-his-death-during-block-transport-at-hanwha-ocean-geoje",
+      "date": "2026-12-28"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-28T04:10:00Z",
+    "notes": "CORROBORATED (Asia Business Daily citing Yonhap; SBS News; The Maritime Executive citing the company and local officials): at about 15:29-15:30 KST on 25 Dec 2026 a transporter carrying a block collided with an aerial work platform at Hanwha Ocean's Geoje shipyard; a directly employed worker in his 40s on the platform fell, went into cardiac arrest, and died at about 18:10-18:12. Reportedly wearing safety gear (reported, not used as fact). Union halted work from 18:15. Ministry of Employment and Labor and other agencies investigating; Hanwha Ocean says it is cooperating fully. Fall height and cause not disclosed: not used. Event date 25 Dec shown; not presented as today's news. Photo is a representative public-domain U.S. Navy image of shipyard contractors building a work platform aboard a ship in Newport News, 2021, not the accident site."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2107/6723541/2000w_q95.jpg",
+    "credit": "U.S. Navy photo by MCSN Thomas Willis / DVIDS",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "A shipyard worker in his 40s died after falling from an aerial work platform at Hanwha Ocean's Geoje shipyard in South Korea on 25 December 2026, when a transporter carrying a ship block collided with the platform at about 15:30 local time. He went into cardiac arrest on the way to hospital and died at about 18:10. The union halted work that evening, and the Ministry of Employment and Labor and other agencies are investigating the cause; Hanwha Ocean says it is cooperating fully.",
+    "keywords": [
+      "Hanwha Ocean",
+      "Geoje shipyard",
+      "shipyard safety",
+      "fall from height",
+      "block transporter",
+      "aerial work platform"
+    ],
+    "hashtags": [
+      "#ShipyardSafety",
+      "#Shipbuilding",
+      "#WorkAtHeight",
+      "#SafetyFirst",
+      "#SouthKorea"
+    ],
+    "question": "How does your yard keep block-transport routes clear of people working at height?",
+    "altText": "Representative U.S. Navy photo of two shipyard contractors in hard hats building a work platform aboard a ship, with HeyMariner card text: shipyard worker killed in fall at Hanwha Geoje."
+  }
+}
