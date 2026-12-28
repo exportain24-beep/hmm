@@ -1,0 +1,152 @@
+{
+  "id": "ad-2026-12-29-name-changes-imo-stays",
+  "template": "site-teaser",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "Master",
+    "Chief Officer",
+    "Shore staff",
+    "Ship managers"
+  ],
+  "title": "The name can change. The IMO number does not. Check the number",
+  "thumbnailText": "CHECK THE IMO NUMBER",
+  "aspect": "9:16",
+  "mood": "upbeat",
+  "promo": {
+    "service": "Sanctions check",
+    "guide": "sanctions-check",
+    "page": "https://heymariner.com/sanctions-check",
+    "guideUrl": "https://heymariner.com/guide/sanctions-check",
+    "style": "teaser",
+    "hook": "The name on the bow can change. The IMO number does not.",
+    "safety": "A first look, not legal advice.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-28.8b593760",
+    "facts": [
+      {
+        "fact": "The IMO number stays with the hull, the name can change",
+        "source": "brief 6.17"
+      },
+      {
+        "fact": "Type the IMO number (the safest search, because names change), then press Check",
+        "source": "guide sanctions-check, step 1"
+      },
+      {
+        "fact": "Searches the lists of the United States (OFAC SDN) and the United Kingdom",
+        "source": "brief 6.17; guide sanctions-check"
+      },
+      {
+        "fact": "No hit does not mean that all is well",
+        "source": "brief 6.17; guide sanctions-check, step 3"
+      },
+      {
+        "fact": "Service of the day: Sanctions check",
+        "source": "live feed, read 28 Dec 2026 18:24 UTC"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "name-c-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "label": "SANCTIONS CHECK",
+      "heading": "The name changes. The number stays.",
+      "narration": "The name on the bow can change. The IMO number does not. So which one do you check?",
+      "motif": "inspection",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 560,
+            "variant": "tanker",
+            "len": 520,
+            "view": "side",
+            "on": "name"
+          },
+          {
+            "type": "ring",
+            "x": 330,
+            "y": 500,
+            "r2": 60,
+            "color": "#C2410C",
+            "on": "number"
+          }
+        ]
+      }
+    },
+    {
+      "id": "name-c-check",
+      "kind": "screen",
+      "beat": "example",
+      "label": "ONE SEARCH",
+      "heading": "Type the IMO number, press Check",
+      "narration": "On HeyMariner's sanctions check, type the IMO number and press Check. It looks in the lists of the United States and the United Kingdom.",
+      "screen": {
+        "src": "kit/screens/sanctions-check-1.webp",
+        "style": "float",
+        "tone": "light",
+        "focus": {
+          "x": 290,
+          "y": 500,
+          "zoom": 1.3,
+          "on": "type"
+        },
+        "marks": [
+          {
+            "on": "type",
+            "x": 16,
+            "y": 456,
+            "w": 400,
+            "h": 86,
+            "label": "Type the IMO number",
+            "step": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "name-c-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Sanctions check. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: sanctions check",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/sanctions-check"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-28",
+    "notes": "Facts from brief 6.17 and guide sanctions-check steps 1 and 3; service of the day from the live feed (28 Dec 2026 18:24 UTC). Screenshot shows an invented IMO number; no ship is shown as listed."
+  },
+  "meta": {
+    "description": "A ship's name can change, her IMO number does not. Type the IMO number into HeyMariner's sanctions check to search the US and UK lists. No hit does not mean all is well: it is a first look, not legal advice.",
+    "keywords": [
+      "sanctions check",
+      "IMO number",
+      "OFAC SDN",
+      "ship screening",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#Sanctions",
+      "#Compliance",
+      "#Shipping"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-name-changes-imo-stays"
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "id": "ad-2026-12-29-noon-report-steps",
+  "template": "site-walkthrough",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "Master",
+    "Chief Officer",
+    "Chief Engineer",
+    "OOW"
+  ],
+  "title": "Noon report in three steps: speed, slip, fuel, CO2 and ETA",
+  "thumbnailText": "NOON REPORT IN 3 STEPS",
+  "aspect": "9:16",
+  "mood": "warm",
+  "promo": {
+    "service": "Noon report",
+    "guide": "noon-report",
+    "page": "https://heymariner.com/noon-report",
+    "guideUrl": "https://heymariner.com/guide/noon-report",
+    "style": "walkthrough",
+    "hook": "Noon. Position, miles, rpm, fuel. The same sums every day.",
+    "safety": "Your entries stay in this browser. Check the figures before you send them.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-28.8b593760",
+    "facts": [
+      {
+        "fact": "Slip = (engine miles - miles sailed) / engine miles x 100; engine miles from rpm and pitch",
+        "source": "brief 6.15"
+      },
+      {
+        "fact": "Add the figures of the day: time in UTC, position, average rpm and fuel used",
+        "source": "guide noon-report, step 2"
+      },
+      {
+        "fact": "Press 'Add entry'; the table shows speed, slip, fuel, CO2 and ETA for each day",
+        "source": "guide noon-report, steps 3 and 4"
+      },
+      {
+        "fact": "Press 'Copy message' and paste it into your email, or take all entries as CSV for Excel",
+        "source": "guide noon-report, step 5"
+      },
+      {
+        "fact": "The entries stay in the browser and are not sent to anybody",
+        "source": "brief 6.15; guide noon-report"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "noon-r-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "12:00 ON BOARD",
+      "heading": "The same sums every day",
+      "narration": "Noon. Position, miles, rpm, fuel. The same sums every day.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "clock",
+            "x": 820,
+            "y": 200,
+            "value": 0.5,
+            "on": "noon"
+          },
+          {
+            "type": "ship",
+            "x": 450,
+            "y": 560,
+            "variant": "container",
+            "len": 480,
+            "view": "side",
+            "on": "position"
+          },
+          {
+            "type": "doc",
+            "x": 200,
+            "y": 230,
+            "text": "NOON REPORT",
+            "on": "same"
+          },
+          {
+            "type": "badge",
+            "x": 200,
+            "y": 380,
+            "text": "EVERY DAY",
+            "color": "#C2410C",
+            "on": "every"
+          }
+        ]
+      }
+    },
+    {
+      "id": "noon-r-hand",
+      "kind": "diagram",
+      "beat": "context",
+      "label": "BY HAND",
+      "heading": "Engine miles, slip, fuel, ETA",
+      "narration": "By hand, it is engine miles from rpm and pitch, then the slip, the fuel, the CO2 and the ETA. Every noon, and one wrong figure spoils it all.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 250,
+            "y": 480,
+            "on": "engine"
+          },
+          {
+            "type": "eq",
+            "x": 560,
+            "y": 150,
+            "text": "Slip % = (engine - sailed) / engine x 100",
+            "on": "slip"
+          },
+          {
+            "type": "doc",
+            "x": 760,
+            "y": 400,
+            "text": "FUEL  CO2  ETA",
+            "on": "fuel"
+          },
+          {
+            "type": "cross",
+            "x": 760,
+            "y": 600,
+            "color": "#C2410C",
+            "on": "wrong"
+          }
+        ]
+      }
+    },
+    {
+      "id": "noon-r-s1",
+      "kind": "screen",
+      "beat": "explain",
+      "label": "STEP 1",
+      "heading": "Add the figures of the day",
+      "narration": "On HeyMariner, step one: add the figures of the day. Time, position, average rpm and fuel used.",
+      "screen": {
+        "src": "kit/screens/noon-report-2.webp",
+        "style": "phone",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 520,
+          "zoom": 1.15,
+          "on": "average"
+        },
+        "marks": [
+          {
+            "on": "rpm",
+            "x": 48,
+            "y": 414,
+            "w": 490,
+            "h": 86,
+            "label": "Average rpm",
+            "step": 1
+          },
+          {
+            "on": "fuel",
+            "x": 48,
+            "y": 550,
+            "w": 490,
+            "h": 86,
+            "label": "Fuel oil used",
+            "step": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "noon-r-s2",
+      "kind": "screen",
+      "beat": "explain",
+      "label": "STEP 2",
+      "heading": "Press Add entry",
+      "narration": "Step two: press Add entry. Speed, slip, fuel, CO2 and ETA are worked out for each day.",
+      "screen": {
+        "src": "kit/screens/noon-report-3.webp",
+        "style": "tilt",
+        "tone": "dark",
+        "focus": {
+          "x": 200,
+          "y": 480,
+          "zoom": 1.3,
+          "on": "add"
+        },
+        "marks": [
+          {
+            "on": "add",
+            "x": 52,
+            "y": 444,
+            "w": 178,
+            "h": 78,
+            "label": "Add entry",
+            "step": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "noon-r-s3",
+      "kind": "screen",
+      "beat": "takeaway",
+      "label": "STEP 3",
+      "heading": "Copy it into your email",
+      "narration": "Step three: press Copy message and paste it into your email, or take all entries as CSV for Excel.",
+      "screen": {
+        "src": "kit/screens/noon-report-5.webp",
+        "style": "float",
+        "tone": "light",
+        "focus": {
+          "x": 290,
+          "y": 560,
+          "zoom": 1.15,
+          "on": "copy"
+        },
+        "marks": [
+          {
+            "on": "copy",
+            "x": 16,
+            "y": 568,
+            "w": 240,
+            "h": 88,
+            "label": "Copy message",
+            "step": 4
+          },
+          {
+            "on": "csv",
+            "x": 264,
+            "y": 573,
+            "w": 264,
+            "h": 78,
+            "label": "CSV for Excel",
+            "step": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "noon-r-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Noon report. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: noon report",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/noon-report"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-28",
+    "notes": "Facts from brief 6.15 and guide noon-report steps 2-5. No live figures; the example figures on the screenshots are not read out."
+  },
+  "meta": {
+    "description": "Add the figures of the day, press Add entry, and HeyMariner works out speed, slip, fuel, CO2 and ETA. Copy the message into your email or take a CSV. Your entries stay in your browser.",
+    "keywords": [
+      "noon report",
+      "propeller slip",
+      "fuel consumption",
+      "CO2",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#NoonReport",
+      "#ShipOperations",
+      "#MarineEngineering"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-noon-report-steps"
+  }
+}

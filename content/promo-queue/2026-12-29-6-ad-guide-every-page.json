@@ -1,0 +1,240 @@
+{
+  "id": "ad-2026-12-29-guide-every-page",
+  "template": "site-compare",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "Deck Cadet",
+    "Engine Cadet",
+    "OOW",
+    "Master"
+  ],
+  "title": "Not sure how a page works? Every service has its own step by step guide",
+  "thumbnailText": "A GUIDE FOR EVERY PAGE",
+  "aspect": "9:16",
+  "mood": "hopeful",
+  "promo": {
+    "service": "User guide",
+    "guide": "first-steps",
+    "page": "https://heymariner.com/guide",
+    "guideUrl": "https://heymariner.com/guide/first-steps",
+    "style": "comparison",
+    "hook": "Where is the button you need?",
+    "safety": "The guides explain the site. Your ship's own procedures come first.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-28.8b593760",
+    "facts": [
+      {
+        "fact": "A user guide for every service: guides explain the site step by step, with pictures of the real screens and answers when something does not work",
+        "source": "news 2026-12-26 'A user guide for every service', live feed, read 28 Dec 2026 18:24 UTC; brief 6.19c"
+      },
+      {
+        "fact": "Many pages have the link 'How to use this page, step by step'; it opens the guide for that page",
+        "source": "guide first-steps, step 6"
+      },
+      {
+        "fact": "Every guide can be printed",
+        "source": "brief 6.19c"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "guide--hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "A NEW PAGE",
+      "heading": "Where is the button you need?",
+      "narration": "Where is the button you need? You open a page you have never used, and you are not sure where to start.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "badge",
+            "x": 680,
+            "y": 240,
+            "text": "WHERE?",
+            "color": "#C2410C",
+            "on": "button"
+          },
+          {
+            "type": "doc",
+            "x": 360,
+            "y": 400,
+            "text": "NEW PAGE",
+            "on": "page"
+          },
+          {
+            "type": "arrow",
+            "x": 620,
+            "y": 290,
+            "to": [
+              450,
+              370
+            ],
+            "on": "never"
+          },
+          {
+            "type": "ring",
+            "x": 360,
+            "y": 400,
+            "r2": 130,
+            "on": "start"
+          }
+        ]
+      }
+    },
+    {
+      "id": "guide--old",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "THE OLD WAY",
+      "heading": "Ask, search, or guess",
+      "narration": "The old way: ask a colleague, search an old forum, or press every button and hope.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "person",
+            "x": 200,
+            "y": 460,
+            "on": "colleague"
+          },
+          {
+            "type": "doc",
+            "x": 500,
+            "y": 320,
+            "text": "OLD FORUM",
+            "on": "forum"
+          },
+          {
+            "type": "badge",
+            "x": 800,
+            "y": 440,
+            "text": "TRIAL AND ERROR",
+            "on": "press"
+          },
+          {
+            "type": "cross",
+            "x": 800,
+            "y": 600,
+            "color": "#C2410C",
+            "on": "hope"
+          }
+        ]
+      }
+    },
+    {
+      "id": "guide--link",
+      "kind": "screen",
+      "beat": "example",
+      "label": "THE NEW WAY",
+      "heading": "How to use this page",
+      "narration": "On HeyMariner, many pages have the link How to use this page, step by step. It opens the guide for that page.",
+      "screen": {
+        "src": "kit/screens/first-steps-6.webp",
+        "style": "phone",
+        "tone": "dark",
+        "focus": {
+          "x": 230,
+          "y": 470,
+          "zoom": 1.35,
+          "on": "how"
+        },
+        "marks": [
+          {
+            "on": "how",
+            "x": 14,
+            "y": 448,
+            "w": 400,
+            "h": 52,
+            "label": "How to use this page",
+            "step": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "guide--what",
+      "kind": "diagram",
+      "beat": "takeaway",
+      "label": "EVERY SERVICE",
+      "heading": "Steps, real screens, answers",
+      "narration": "A guide for every service: numbered steps, pictures of the real screens, and answers when something does not work. Every guide can be printed.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 200,
+            "y": 300,
+            "text": "STEP 1  2  3",
+            "on": "numbered"
+          },
+          {
+            "type": "doc",
+            "x": 500,
+            "y": 300,
+            "text": "REAL SCREENS",
+            "on": "pictures"
+          },
+          {
+            "type": "tick",
+            "x": 800,
+            "y": 300,
+            "color": "#047857",
+            "on": "answers"
+          },
+          {
+            "type": "doc",
+            "x": 500,
+            "y": 580,
+            "text": "PRINT",
+            "color": "#C2410C",
+            "on": "printed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "guide--end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "User guides for every service. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-28",
+    "notes": "Facts from the live feed news (A user guide for every service, read 28 Dec 2026 18:24 UTC), brief 6.19c and guide first-steps step 6. Number of guides left out (feed says 47, brief 48)."
+  },
+  "meta": {
+    "description": "Not sure how a page works? Every HeyMariner service now has its own step by step guide, with pictures of the real screens and answers when something does not work. Look for How to use this page.",
+    "keywords": [
+      "user guide",
+      "how to use",
+      "step by step",
+      "seafarer tools",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#Seafarers",
+      "#MaritimeTraining",
+      "#Navigation"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-guide-every-page"
+  }
+}

@@ -9,3 +9,7 @@ date,service,guide,hook,format,main picture,file
 2026-12-28,Ship calculators,squat-ukc,Ten knots in shallow water. How far does your ship sink?,calculator,squat-ukc-2,2026-12-28-5-ad-squat-sum.json
 2026-12-29,GMDSS: EPIRB SART and NAVTEX,gmdss,Twelve dots on the radar. Do you know what they mean?,new-feature,gmdss-4,2026-12-29-1-ad-sart-twelve-dots.json
 2026-12-29,Tide tables,tides,Two metres of tide can be the difference between floating and waiting.,lesson-to-tool,tides-3,2026-12-29-2-ad-tide-twelfths.json
+2026-12-29,Lights and positions on the chart (Go to a position),chart-position,"A message gives you a position. Where is it, and what is the weather there?",problem-solution,chart-position-2,2026-12-29-3-ad-position-in-message.json
+2026-12-29,Sanctions check,sanctions-check,The name on the bow can change. The IMO number does not.,teaser,sanctions-check-1,2026-12-29-4-ad-name-changes-imo-stays.json
+2026-12-29,Noon report,noon-report,"Noon. Position, miles, rpm, fuel. The same sums every day.",walkthrough,noon-report-2,2026-12-29-5-ad-noon-report-steps.json
+2026-12-29,User guide,first-steps,Where is the button you need?,comparison,first-steps-6,2026-12-29-6-ad-guide-every-page.json
