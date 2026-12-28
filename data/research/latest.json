@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:25:12.445Z",
+  "updatedAt": "2026-12-28T06:46:08.952Z",
   "feedStatus": {
     "safety4sea": "failed: HTTP 415",
     "gcaptain": "ok (12)",
@@ -53,30 +53,6 @@
         "maritimeRelevance": 1,
         "educationalValue": 1,
         "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "58ea1da07b3e792a3f2b5046e15dc429a5674f81",
-      "storyKey": "77c04831d17447277991840d12f6b02289711ca7",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Fake-Flagged Container Ship Abandoned With $100,000 In Unpaid Crew Wages Leaves Chinese Waters",
-      "url": "https://www.marineinsight.com/china-closes-probe-abandoned-ship-jin-hai-star/?utm_source=rss utm_medium=rss utm_campaign=china-closes-probe-abandoned-ship-jin-hai-star",
-      "summary": "China has closed its probe into the abandoned container ship Jin Hai Star after it left Chinese waters. Its 18 crew were owed $100,000 under a fake Comoros flag.",
-      "publishedAt": "2026-12-26T08:19:24.000Z",
-      "score": 56,
-      "scores": {
-        "recency": 0.34,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 1,
         "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
@@ -156,6 +132,30 @@
       }
     },
     {
+      "fingerprint": "58ea1da07b3e792a3f2b5046e15dc429a5674f81",
+      "storyKey": "77c04831d17447277991840d12f6b02289711ca7",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Fake-Flagged Container Ship Abandoned With $100,000 In Unpaid Crew Wages Leaves Chinese Waters",
+      "url": "https://www.marineinsight.com/china-closes-probe-abandoned-ship-jin-hai-star/?utm_source=rss utm_medium=rss utm_campaign=china-closes-probe-abandoned-ship-jin-hai-star",
+      "summary": "China has closed its probe into the abandoned container ship Jin Hai Star after it left Chinese waters. Its 18 crew were owed $100,000 under a fake Comoros flag.",
+      "publishedAt": "2026-12-26T08:19:24.000Z",
+      "score": 55,
+      "scores": {
+        "recency": 0.34,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 1,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "ea47303676ced2ab57af88cbec94dc1239169ded",
       "storyKey": "4fecfd65c0955083b9e5cc74235fa942673221d5",
       "sourceId": "marex",
@@ -168,7 +168,7 @@
       "publishedAt": "2026-12-27T20:35:00.000Z",
       "score": 52,
       "scores": {
-        "recency": 0.8,
+        "recency": 0.79,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -192,7 +192,7 @@
       "publishedAt": "2026-12-27T18:17:16.000Z",
       "score": 51,
       "scores": {
-        "recency": 0.76,
+        "recency": 0.75,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -312,7 +312,7 @@
       "publishedAt": "2026-12-28T01:44:00.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.89,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -360,7 +360,7 @@
       "publishedAt": "2026-12-27T23:23:00.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.85,
+        "recency": 0.84,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -384,7 +384,7 @@
       "publishedAt": "2026-12-27T19:05:00.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -408,7 +408,7 @@
       "publishedAt": "2026-12-27T18:21:24.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.76,
+        "recency": 0.75,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -528,7 +528,7 @@
       "publishedAt": "2026-12-28T02:44:00.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.92,
+        "recency": 0.91,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -550,33 +550,9 @@
       "url": "https://gcaptain.com/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban/",
       "summary": "By Elena Mazneva Dec 26, 2026 (Bloomberg) -Tankers carrying Russian liquefied natural gas are rushing to make it to the European Union by New Year’s Eve, as the region’s ban on...",
       "publishedAt": "2026-12-26T22:27:35.000Z",
-      "score": 41,
-      "scores": {
-        "recency": 0.48,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "fab875dc22d28d1449f81a94c01f0119259e3e03",
-      "storyKey": "43e90b7ac28d2a701f690253329520a3d7278d90",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "YILPORT Oslo Marks a Year of Cleaner Cargo Handling",
-      "url": "https://maritime-executive.com/article/yilport-oslo-marks-a-year-of-cleaner-cargo-handling",
-      "summary": "Electric equipment at Sjursøya and the first steps toward automation in 2027As Christmas approaches, YILPORT Oslo thanks its employees, customers, par...",
-      "publishedAt": "2026-12-26T17:01:00.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.42,
+        "recency": 0.47,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -636,6 +612,30 @@
       }
     },
     {
+      "fingerprint": "fab875dc22d28d1449f81a94c01f0119259e3e03",
+      "storyKey": "43e90b7ac28d2a701f690253329520a3d7278d90",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "YILPORT Oslo Marks a Year of Cleaner Cargo Handling",
+      "url": "https://maritime-executive.com/article/yilport-oslo-marks-a-year-of-cleaner-cargo-handling",
+      "summary": "Electric equipment at Sjursøya and the first steps toward automation in 2027As Christmas approaches, YILPORT Oslo thanks its employees, customers, par...",
+      "publishedAt": "2026-12-26T17:01:00.000Z",
+      "score": 39,
+      "scores": {
+        "recency": 0.42,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "766e361793fb6151161387eef8a0ad9b715ba51d",
       "storyKey": "1e99accb8438385d04b5f8ba4032c9a7cc160c98",
       "sourceId": "marex",
@@ -672,7 +672,7 @@
       "publishedAt": "2026-12-26T15:21:00.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.41,
+        "recency": 0.4,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -756,30 +756,6 @@
       }
     },
     {
-      "fingerprint": "42ad7218d736d9173b71a9392f4e241d4ad6d520",
-      "storyKey": "059a624c1d8b2e56012a712988a92ca7318d3700",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Captain And Chief Engineer Of Sunken MSC Elsa 3 Allowed To Leave India After 19 Months",
-      "url": "https://www.marineinsight.com/msc-elsa-3-captain-chief-engineer-leave-india/?utm_source=rss utm_medium=rss utm_campaign=msc-elsa-3-captain-chief-engineer-leave-india",
-      "summary": "The Kerala High Court has allowed the captain and chief engineer of the sunken MSC Elsa 3 to return home under bond conditions.",
-      "publishedAt": "2026-12-26T08:20:07.000Z",
-      "score": 38,
-      "scores": {
-        "recency": 0.34,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 0,
-        "visualPotential": 0.5,
-        "regulatoryImportance": 0.5,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "3af2b07589caa14194f9618e2f6087d68a182b8a",
       "storyKey": "e7502f603923ed78253a37b530b25d40d0a59609",
       "sourceId": "marineinsight",
@@ -840,7 +816,7 @@
       "publishedAt": "2026-12-28T01:49:00.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.89,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -864,7 +840,7 @@
       "publishedAt": "2026-12-26T03:18:00.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.31,
+        "recency": 0.3,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -872,6 +848,30 @@
         "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "42ad7218d736d9173b71a9392f4e241d4ad6d520",
+      "storyKey": "059a624c1d8b2e56012a712988a92ca7318d3700",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Captain And Chief Engineer Of Sunken MSC Elsa 3 Allowed To Leave India After 19 Months",
+      "url": "https://www.marineinsight.com/msc-elsa-3-captain-chief-engineer-leave-india/?utm_source=rss utm_medium=rss utm_campaign=msc-elsa-3-captain-chief-engineer-leave-india",
+      "summary": "The Kerala High Court has allowed the captain and chief engineer of the sunken MSC Elsa 3 to return home under bond conditions.",
+      "publishedAt": "2026-12-26T08:20:07.000Z",
+      "score": 37,
+      "scores": {
+        "recency": 0.34,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0.5,
+        "shareability": 0,
+        "visualPotential": 0.5,
+        "regulatoryImportance": 0.5,
         "corroboratingOutlets": 1
       }
     },
@@ -1056,7 +1056,7 @@
       "publishedAt": "2026-12-27T21:09:00.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.81,
+        "recency": 0.8,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1104,7 +1104,7 @@
       "publishedAt": "2026-12-27T19:43:00.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.78,
+        "recency": 0.77,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1176,7 +1176,7 @@
       "publishedAt": "2026-12-27T15:55:00.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.72,
+        "recency": 0.71,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1260,30 +1260,6 @@
       }
     },
     {
-      "fingerprint": "49ebbf58b0078db12f9a6900d75a90bf798360d9",
-      "storyKey": "4b9e564bfaeb76a1039958c80541ba20634edf11",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Taiwan's First Home-Built Submarine Hai Kun Performs Its First Deep-Water Dive",
-      "url": "https://www.marineinsight.com/taiwan-hai-kun-submarine-first-deep-dive/?utm_source=rss utm_medium=rss utm_campaign=taiwan-hai-kun-submarine-first-deep-dive",
-      "summary": "Taiwan's first home-built submarine Hai Kun has made its first deep-water dive after completing shallow-water tests, its builder CSBC said on December 24.",
-      "publishedAt": "2026-12-26T08:19:00.000Z",
-      "score": 28,
-      "scores": {
-        "recency": 0.34,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "c1b738232c62003e98e931470f6b2a285d76bb56",
       "storyKey": "1fbcc783b235e42d769625d1193035cde996c86d",
       "sourceId": "hellenic",
@@ -1326,6 +1302,30 @@
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "49ebbf58b0078db12f9a6900d75a90bf798360d9",
+      "storyKey": "4b9e564bfaeb76a1039958c80541ba20634edf11",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Taiwan's First Home-Built Submarine Hai Kun Performs Its First Deep-Water Dive",
+      "url": "https://www.marineinsight.com/taiwan-hai-kun-submarine-first-deep-dive/?utm_source=rss utm_medium=rss utm_campaign=taiwan-hai-kun-submarine-first-deep-dive",
+      "summary": "Taiwan's first home-built submarine Hai Kun has made its first deep-water dive after completing shallow-water tests, its builder CSBC said on December 24.",
+      "publishedAt": "2026-12-26T08:19:00.000Z",
+      "score": 27,
+      "scores": {
+        "recency": 0.34,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -1392,7 +1392,7 @@
       "publishedAt": "2026-12-26T03:20:00.000Z",
       "score": 26,
       "scores": {
-        "recency": 0.31,
+        "recency": 0.3,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1416,7 +1416,7 @@
       "publishedAt": "2026-12-26T03:19:00.000Z",
       "score": 26,
       "scores": {
-        "recency": 0.31,
+        "recency": 0.3,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
