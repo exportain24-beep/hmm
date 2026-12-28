@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:24:56.797Z",
+  "updatedAt": "2026-12-28T03:25:01.851Z",
   "feedStatus": {
     "safety4sea": "failed: HTTP 500",
     "gcaptain": "ok (12)",
@@ -22,9 +22,9 @@
       "url": "https://www.hellenicshippingnews.com/lamprianos-tech-launches-100-offline-onboard-ai-to-help-ships-with-sire-2-0-psc-and-sms-compliance/",
       "summary": "Lamprianos Tech, a maritime technology start-up based in Piraeus, today launched an onboard artificial intelligence system for merchant vessels that runs completely offline. It gives masters, officers and engineers instant answers from their company's Safety Management System (SMS), technical manuals and inspection guidance, without sending any data off the ship. Tanker and bulk operators work ...",
       "publishedAt": "2026-12-27T22:00:44.000Z",
-      "score": 73,
+      "score": 72,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.88,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -46,9 +46,9 @@
       "url": "https://www.hellenicshippingnews.com/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban/",
       "summary": "Tankers carrying Russian liquefied natural gas are racing to reach European Union ports before New Year’s Eve ahead of the bloc’s Jan. 1 ban on seaborne Russian LNG supplies, Bloomberg News reported on Saturday. Ship-tracking data compiled by Bloomberg shows two vessels that recently departed Russia’s Arctic Yamal LNG plant may be the final cargoes ...",
       "publishedAt": "2026-12-27T22:00:56.000Z",
-      "score": 62,
+      "score": 61,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.88,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 1,
@@ -70,9 +70,9 @@
       "url": "https://www.hellenicshippingnews.com/imo-submission-on-practical-implementation-of-local-restrictions-on-grey-water-discharges/",
       "summary": "A growing number of ports and coastal areas ban grey water discharges, even though the IMO does not regulate them. Many existing ships can't hold grey water on board. In a paper to PPR 14, India and BIMCO call for local rules that allow realistic retention planning and are backed by adequate reception facilities. Grey ...",
       "publishedAt": "2026-12-27T22:00:48.000Z",
-      "score": 58,
+      "score": 57,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.88,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -94,39 +94,15 @@
       "url": "https://www.hellenicshippingnews.com/unibarge-to-train-crews-on-worlds-first-inland-simulator-with-true-curve-dvled/",
       "summary": "UniBarge and VSTEP are extending their partnership with two new NAUTIS Inland Simulators for the UniBarge Academy. They are the world’s first inland maritime simulators featuring a seamless, true-curve direct-view LED (dvLED) cylindrical display. UniBarge’s inland tank barges carry mineral oils, fuels, chemicals and biofuels across North-West Europe. In 2024, the company founded the UniBarge ...",
       "publishedAt": "2026-12-27T22:00:36.000Z",
-      "score": 58,
+      "score": 57,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.88,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 0.5,
         "shareability": 1,
         "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "52cc930a80cfd0bd17ad1d0bb90e479299e13bf2",
-      "storyKey": "266be9cb944a039cf8efbf9a4531e3aa52ae77ef",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "SDHI Secures Order from Norway's Wilson ASA for Four Dry Cargo Vessels",
-      "url": "https://maritime-executive.com/article/sdhi-secures-order-from-norway-s-wilson-asa-for-four-dry-cargo-vessels",
-      "summary": "Swan Defence and Heavy Industries Limited (SDHI), India's largest shipbuilding and heavy engineering company, has secured an order from leading Norweg...",
-      "publishedAt": "2026-12-26T16:52:00.000Z",
-      "score": 56,
-      "scores": {
-        "recency": 0.46,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 1,
-        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -144,13 +120,37 @@
       "publishedAt": "2026-12-26T08:19:24.000Z",
       "score": 56,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 1,
         "shareability": 1,
         "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "52cc930a80cfd0bd17ad1d0bb90e479299e13bf2",
+      "storyKey": "266be9cb944a039cf8efbf9a4531e3aa52ae77ef",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "SDHI Secures Order from Norway's Wilson ASA for Four Dry Cargo Vessels",
+      "url": "https://maritime-executive.com/article/sdhi-secures-order-from-norway-s-wilson-asa-for-four-dry-cargo-vessels",
+      "summary": "Swan Defence and Heavy Industries Limited (SDHI), India's largest shipbuilding and heavy engineering company, has secured an order from leading Norweg...",
+      "publishedAt": "2026-12-26T16:52:00.000Z",
+      "score": 55,
+      "scores": {
+        "recency": 0.45,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0.5,
+        "shareability": 1,
+        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -168,7 +168,7 @@
       "publishedAt": "2026-12-27T20:35:00.000Z",
       "score": 53,
       "scores": {
-        "recency": 0.87,
+        "recency": 0.85,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -192,7 +192,7 @@
       "publishedAt": "2026-12-27T18:17:16.000Z",
       "score": 52,
       "scores": {
-        "recency": 0.83,
+        "recency": 0.81,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -214,9 +214,9 @@
       "url": "https://www.hellenicshippingnews.com/bio-lng-accelerating-the-transition-towards-sustainable-shipping/",
       "summary": "LNG has established a significant presence in the maritime fuel mix, supported by a growing fleet of LNG-capable vessels, which account for 75% of the alternative-fuel-capable fleet (in terms of dwt) on average. A similar trend is reflected in the orderbook, with the share of LNG-capable vessels averaging around 75%. According to the IMO DCS, ...",
       "publishedAt": "2026-12-27T22:00:57.000Z",
-      "score": 52,
+      "score": 51,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.88,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -238,9 +238,9 @@
       "url": "https://www.hellenicshippingnews.com/quy-nhon-port-set-a-double-record-for-throughput-in-2026/",
       "summary": "On December 25, 2026, at pier TC01, Quy Nhon Port Joint Stock Company welcomed the 12 millionth ton of cargo handled at the port in 2026. This ton of cargo belonged to the container ship KUO LONG, with a deadweight tonnage of 23,534 DWT. Container throughput for the year also reached 200,000 TEU. These are ...",
       "publishedAt": "2026-12-27T22:00:30.000Z",
-      "score": 52,
+      "score": 51,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.88,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -264,7 +264,7 @@
       "publishedAt": "2026-12-27T22:00:40.000Z",
       "score": 50,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.88,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -286,9 +286,9 @@
       "url": "https://maritime-executive.com/article/two-russia-linked-shadow-fleet-tankers-spotted-loitering-near-subsea-cable",
       "summary": "Two shadow-fleet tankers with ties to Russia have been spotted loitering near subsea communications cables off the coast of the Faroe Islands, reports...",
       "publishedAt": "2026-12-28T01:44:00.000Z",
-      "score": 49,
+      "score": 48,
       "scores": {
-        "recency": 0.98,
+        "recency": 0.96,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -312,7 +312,7 @@
       "publishedAt": "2026-12-27T23:23:00.000Z",
       "score": 48,
       "scores": {
-        "recency": 0.93,
+        "recency": 0.91,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -336,7 +336,7 @@
       "publishedAt": "2026-12-27T19:05:00.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.84,
+        "recency": 0.82,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -360,32 +360,8 @@
       "publishedAt": "2026-12-27T18:21:24.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.83,
+        "recency": 0.81,
         "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "5fcc36a5d07477e4025fac974c3c39908603d1f4",
-      "storyKey": "43cae231b9326bc18f1d2759eb818f25176bd065",
-      "sourceId": "hellenic",
-      "sourceName": "Hellenic Shipping News",
-      "tier": "press",
-      "reliability": 0.75,
-      "title": "China's Landmark Canal Reduces Shipping Costs, Opens Fresh Trade Horizons",
-      "url": "https://www.hellenicshippingnews.com/chinas-landmark-canal-reduces-shipping-costs-opens-fresh-trade-horizons/",
-      "summary": "Five to seven days saved, 500 kilometers cut from a shipping route and 150,000 yuan (about 22,387 U.S. dollars) shaved off a logistics bill - all from a single shipment of fertilizer raw materials. These are the tangible gains the landmark Pinglu Canal delivers. It is reshaping trade logistics between southwest China and Southeast Asia, ...",
-      "publishedAt": "2026-12-27T22:00:32.000Z",
-      "score": 46,
-      "scores": {
-        "recency": 0.9,
-        "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 0,
@@ -408,7 +384,7 @@
       "publishedAt": "2026-12-27T22:00:26.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.88,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -432,10 +408,58 @@
       "publishedAt": "2026-12-27T22:00:59.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.88,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "5fcc36a5d07477e4025fac974c3c39908603d1f4",
+      "storyKey": "43cae231b9326bc18f1d2759eb818f25176bd065",
+      "sourceId": "hellenic",
+      "sourceName": "Hellenic Shipping News",
+      "tier": "press",
+      "reliability": 0.75,
+      "title": "China's Landmark Canal Reduces Shipping Costs, Opens Fresh Trade Horizons",
+      "url": "https://www.hellenicshippingnews.com/chinas-landmark-canal-reduces-shipping-costs-opens-fresh-trade-horizons/",
+      "summary": "Five to seven days saved, 500 kilometers cut from a shipping route and 150,000 yuan (about 22,387 U.S. dollars) shaved off a logistics bill - all from a single shipment of fertilizer raw materials. These are the tangible gains the landmark Pinglu Canal delivers. It is reshaping trade logistics between southwest China and Southeast Asia, ...",
+      "publishedAt": "2026-12-27T22:00:32.000Z",
+      "score": 45,
+      "scores": {
+        "recency": 0.88,
+        "reliability": 0.75,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "9b459eba401219d317f5a387382371bc78d6879c",
+      "storyKey": "a7894a82fb3a8d0c7c95b0430d60a77708ee323a",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Worker Falls to His Death During Block Transport at Hanwha Ocean Geoje",
+      "url": "https://maritime-executive.com/article/worker-falls-to-his-death-during-block-transport-at-hanwha-ocean-geoje",
+      "summary": "A worker at South Korean shipbuilder Hanwha Ocean fell to their death on Christmas Day, according to the company and local officials. At about 1529 ho...",
+      "publishedAt": "2026-12-28T02:44:00.000Z",
+      "score": 44,
+      "scores": {
+        "recency": 0.98,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
@@ -456,7 +480,7 @@
       "publishedAt": "2026-12-27T22:00:58.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.88,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -480,7 +504,7 @@
       "publishedAt": "2026-12-26T22:27:35.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.52,
+        "recency": 0.51,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -504,7 +528,7 @@
       "publishedAt": "2026-12-27T22:00:42.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.88,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -528,7 +552,7 @@
       "publishedAt": "2026-12-27T22:00:34.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.88,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -552,7 +576,7 @@
       "publishedAt": "2026-12-26T17:01:00.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.46,
+        "recency": 0.45,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -576,7 +600,7 @@
       "publishedAt": "2026-12-27T22:00:58.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.88,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -600,7 +624,7 @@
       "publishedAt": "2026-12-27T22:00:54.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.88,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -624,7 +648,7 @@
       "publishedAt": "2026-12-27T22:00:28.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.88,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -648,7 +672,7 @@
       "publishedAt": "2026-12-26T16:19:00.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.45,
+        "recency": 0.44,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -672,7 +696,7 @@
       "publishedAt": "2026-12-26T15:21:00.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.44,
+        "recency": 0.43,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -696,7 +720,7 @@
       "publishedAt": "2026-12-26T08:17:54.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -720,7 +744,7 @@
       "publishedAt": "2026-12-27T22:00:46.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.88,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -744,7 +768,7 @@
       "publishedAt": "2026-12-26T03:18:00.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.34,
+        "recency": 0.33,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -768,7 +792,7 @@
       "publishedAt": "2026-12-26T08:20:07.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -792,7 +816,7 @@
       "publishedAt": "2026-12-27T16:20:20.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.79,
+        "recency": 0.77,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -840,7 +864,7 @@
       "publishedAt": "2026-12-27T22:00:52.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.88,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -862,9 +886,9 @@
       "url": "https://www.hellenicshippingnews.com/fujairah-fuel-oil-inventories-rise-39-in-december/",
       "summary": "Fujairah has held 39% more fuel oil on average so far in December than it did in November, Fujairah Oil Industry Zone (FOIZ) and S P Global data shows. Changes in monthly average Fujairah stocks from November to December (so far): Heavy distillate and residual stocks up 1.72 million bbls to 6.10 million bbls Middle distillate ...",
       "publishedAt": "2026-12-27T22:00:38.000Z",
-      "score": 35,
+      "score": 34,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.88,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0.5,
@@ -888,7 +912,7 @@
       "publishedAt": "2026-12-26T08:16:38.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -912,7 +936,7 @@
       "publishedAt": "2026-12-26T08:18:37.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -936,7 +960,7 @@
       "publishedAt": "2026-12-27T01:25:47.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.56,
+        "recency": 0.55,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -960,31 +984,7 @@
       "publishedAt": "2026-12-27T21:09:00.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.89,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "6023c0b82b47da297c51a6206de212ba66f5ed7b",
-      "storyKey": "595c493a7400fba4137def3a80d65e97eb50c539",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "AIS Spoofers for Sale",
-      "url": "https://maritime-executive.com/article/ais-spoofers-for-sale",
-      "summary": "Sophisticated systems for automating the jamming and spoofing of Automatic Identification System (AIS) signals are on sale, manufactured by many compa...",
-      "publishedAt": "2026-12-27T19:43:00.000Z",
-      "score": 31,
-      "scores": {
-        "recency": 0.86,
+        "recency": 0.87,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1008,9 +1008,33 @@
       "publishedAt": "2026-12-26T21:44:30.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.52,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "6023c0b82b47da297c51a6206de212ba66f5ed7b",
+      "storyKey": "595c493a7400fba4137def3a80d65e97eb50c539",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "AIS Spoofers for Sale",
+      "url": "https://maritime-executive.com/article/ais-spoofers-for-sale",
+      "summary": "Sophisticated systems for automating the jamming and spoofing of Automatic Identification System (AIS) signals are on sale, manufactured by many compa...",
+      "publishedAt": "2026-12-27T19:43:00.000Z",
+      "score": 30,
+      "scores": {
+        "recency": 0.84,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -1032,7 +1056,7 @@
       "publishedAt": "2026-12-27T18:47:00.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.84,
+        "recency": 0.82,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1056,7 +1080,7 @@
       "publishedAt": "2026-12-27T18:43:00.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.84,
+        "recency": 0.82,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1080,7 +1104,7 @@
       "publishedAt": "2026-12-25T03:50:00.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.2,
+        "recency": 0.19,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1104,36 +1128,12 @@
       "publishedAt": "2026-12-25T03:47:00.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.2,
+        "recency": 0.19,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "c1b738232c62003e98e931470f6b2a285d76bb56",
-      "storyKey": "1fbcc783b235e42d769625d1193035cde996c86d",
-      "sourceId": "hellenic",
-      "sourceName": "Hellenic Shipping News",
-      "tier": "press",
-      "reliability": 0.75,
-      "title": "2026 broke the budget. 2027 gives buyers a window to rebuild it",
-      "url": "https://www.hellenicshippingnews.com/2026-broke-the-budget-2027-gives-buyers-a-window-to-rebuild-it/",
-      "summary": "Freight buyers who signed contracts in early 2026 priced them for a falling market. As we now know, the market changed direction on 27 February. The philosopher Søren Kierkegaard once wrote that “life can only be understood backwards; but it must be lived forwards.” Freight works the same way. At this year’s Xeneta summit, I ...",
-      "publishedAt": "2026-12-27T22:00:50.000Z",
-      "score": 30,
-      "scores": {
-        "recency": 0.9,
-        "reliability": 0.75,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -1152,7 +1152,7 @@
       "publishedAt": "2026-12-26T18:01:20.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.47,
+        "recency": 0.46,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1176,9 +1176,33 @@
       "publishedAt": "2026-12-25T03:49:00.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.2,
+        "recency": 0.19,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "c1b738232c62003e98e931470f6b2a285d76bb56",
+      "storyKey": "1fbcc783b235e42d769625d1193035cde996c86d",
+      "sourceId": "hellenic",
+      "sourceName": "Hellenic Shipping News",
+      "tier": "press",
+      "reliability": 0.75,
+      "title": "2026 broke the budget. 2027 gives buyers a window to rebuild it",
+      "url": "https://www.hellenicshippingnews.com/2026-broke-the-budget-2027-gives-buyers-a-window-to-rebuild-it/",
+      "summary": "Freight buyers who signed contracts in early 2026 priced them for a falling market. As we now know, the market changed direction on 27 February. The philosopher Søren Kierkegaard once wrote that “life can only be understood backwards; but it must be lived forwards.” Freight works the same way. At this year’s Xeneta summit, I ...",
+      "publishedAt": "2026-12-27T22:00:50.000Z",
+      "score": 29,
+      "scores": {
+        "recency": 0.88,
+        "reliability": 0.75,
+        "maritimeRelevance": 0,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -1200,7 +1224,7 @@
       "publishedAt": "2026-12-26T08:19:00.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1224,7 +1248,7 @@
       "publishedAt": "2026-12-26T03:20:00.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.34,
+        "recency": 0.33,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1248,7 +1272,7 @@
       "publishedAt": "2026-12-26T03:19:00.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.34,
+        "recency": 0.33,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1272,7 +1296,7 @@
       "publishedAt": "2026-12-26T08:19:50.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1296,7 +1320,7 @@
       "publishedAt": "2026-12-26T08:15:54.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1320,7 +1344,7 @@
       "publishedAt": "2026-12-26T08:15:22.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1344,37 +1368,13 @@
       "publishedAt": "2026-12-26T08:16:17.000Z",
       "score": 26,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0.5,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "8805d6c689dbae426bbe5937930c9f7cb4dd05a1",
-      "storyKey": "32afa2114625b3725c4d0a43d4e773a9f6cb837d",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Iran Designates Australian Navy As Terrorist Organization'",
-      "url": "https://gcaptain.com/iran-designates-australian-navy-as-terrorist-organization/",
-      "summary": "Dec 25 (Reuters) - Iran has designated the Australian navy as a terrorist organization in response to Australia's listing of the Islamic Revolutionary Guard Corps (IRGC) as a state sponsor of terrorism, the Iranian...",
-      "publishedAt": "2026-12-26T22:00:49.000Z",
-      "score": 25,
-      "scores": {
-        "recency": 0.52,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -1404,6 +1404,30 @@
       }
     },
     {
+      "fingerprint": "8805d6c689dbae426bbe5937930c9f7cb4dd05a1",
+      "storyKey": "32afa2114625b3725c4d0a43d4e773a9f6cb837d",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Iran Designates Australian Navy As Terrorist Organization'",
+      "url": "https://gcaptain.com/iran-designates-australian-navy-as-terrorist-organization/",
+      "summary": "Dec 25 (Reuters) - Iran has designated the Australian navy as a terrorist organization in response to Australia's listing of the Islamic Revolutionary Guard Corps (IRGC) as a state sponsor of terrorism, the Iranian...",
+      "publishedAt": "2026-12-26T22:00:49.000Z",
+      "score": 24,
+      "scores": {
+        "recency": 0.51,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "664e1c99e1e47b52882b5b74e043fce98ab7da4a",
       "storyKey": "a06c596712c2fcc3a1f4f304d7ff960a1d74495f",
       "sourceId": "marex",
@@ -1416,7 +1440,7 @@
       "publishedAt": "2026-12-25T03:53:00.000Z",
       "score": 24,
       "scores": {
-        "recency": 0.2,
+        "recency": 0.19,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1440,7 +1464,7 @@
       "publishedAt": "2026-12-25T03:51:00.000Z",
       "score": 19,
       "scores": {
-        "recency": 0.2,
+        "recency": 0.19,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1464,7 +1488,7 @@
       "publishedAt": "2026-12-25T03:48:00.000Z",
       "score": 19,
       "scores": {
-        "recency": 0.2,
+        "recency": 0.19,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
