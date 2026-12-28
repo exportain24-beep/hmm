@@ -1,7 +1,7 @@
 # HeyMariner: complete brief for video making
 
 Newest version, with the live figures of this minute: https://heymariner.com/video-brief.md
-This copy was made on 28 Dec 2026, 18:25 UTC.
+This copy was made on 28 Dec 2026, 22:55 UTC.
 
 ## 0. How to use this file (read first)
 
@@ -37,12 +37,12 @@ You make explaining videos with graphics for HeyMariner, a free website for seaf
 
 ## 2. Live figures
 
-Read at 28 Dec 2026, 18:25 UTC. These figures change all day. Write the time on the picture when you use one.
+Read at 28 Dec 2026, 22:55 UTC. These figures change all day. Write the time on the picture when you use one.
 
-- Navigational warnings in force: 1,300, new in 24 hours: 149
+- Navigational warnings in force: 1,310, new in 24 hours: 155
 - Tropical storms now: none
-- Highest sea in our 14 seas (model): 5.6 m, Mid North Pacific
-- Bulletins: hurricane warnings in METAREA IV; storm warnings in METAREA I, X, XII, XVII, XVIII, XX; gale warnings in METAREA III, V, VI, VII, XI, XIV, XIX
+- Highest sea in our 14 seas (model): 5.9 m, Mid North Pacific
+- Bulletins: hurricane warnings in METAREA IV; storm warnings in METAREA I, X, XII, XVII, XVIII, XX; gale warnings in METAREA II, III, V, VI, VII, XI, XIV, XIX
 - **Service of the day for a video:** Sanctions check (https://heymariner.com/sanctions-check)
 
 **All services on the site at this moment.** If one is not in section 6 yet, it is new: read its page and make a video about it.
