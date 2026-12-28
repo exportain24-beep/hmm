@@ -1494,5 +1494,34 @@
         "at": "2026-12-28T13:04:06.409Z"
       }
     }
+  },
+  "ad-2026-12-28-warnings-three-steps": {
+    "title": "Navigational warnings for your area in three steps: open, copy, download",
+    "fingerprint": "ad-warnings-three-steps",
+    "producedAt": "2026-12-28T14:45:31.604Z",
+    "platforms": {
+      "youtube": {
+        "id": "xVSxqMB3mCQ",
+        "url": "https://www.youtube.com/watch?v=xVSxqMB3mCQ",
+        "at": "2026-12-28T16:00:09.810Z"
+      },
+      "facebook": {
+        "id": "1168292955803715",
+        "url": "https://www.facebook.com/reel/1168292955803715",
+        "at": "2026-12-28T16:00:27.568Z"
+      },
+      "instagram": {
+        "id": "18358892719285011",
+        "at": "2026-12-28T16:01:37.171Z"
+      },
+      "tiktok": {
+        "id": "6b3287ee26472f34b86574b8",
+        "at": "2026-12-28T16:02:01.570Z"
+      },
+      "x": {
+        "id": "6b32885261da62bb5d150d73",
+        "at": "2026-12-28T16:03:36.228Z"
+      }
+    }
   }
 }

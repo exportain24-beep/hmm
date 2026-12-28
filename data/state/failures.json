@@ -193,5 +193,12 @@
     "error": "container processing ERROR",
     "at": "2026-11-21T18:34:41.672Z",
     "run": "44933266341"
+  },
+  {
+    "id": "ad-2026-12-28-warnings-three-steps",
+    "stage": "publish:linkedin",
+    "error": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n",
+    "at": "2026-12-28T16:02:28.916Z",
+    "run": "52314689790"
   }
 ]
