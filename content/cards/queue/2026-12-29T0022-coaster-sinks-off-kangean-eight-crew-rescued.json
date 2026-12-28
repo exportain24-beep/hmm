@@ -1,0 +1,73 @@
+{
+  "id": "coaster-sinks-off-kangean-eight-crew-rescued",
+  "type": "incident",
+  "headline": "Coaster Sinks Off Kangean, Eight Crew Rescued",
+  "headlineAccent": "Eight Crew Rescued",
+  "subheadline": "Engine failure in heavy seas",
+  "location": "KANGEAN WATERS, INDONESIA",
+  "dateLabel": "DEC 2026",
+  "insight": "Naga Sejahtera II lost her engine and flooded in 2-3 m waves near Sakala Island. All eight crew took to liferafts and were picked up by the passing bulker Flag Seaman.",
+  "publishAtUtc": "2026-12-29T00:22:00Z",
+  "eventId": "HM-2026-122811",
+  "priorityScore": 56,
+  "pillar": "safety",
+  "audience": [
+    "Master",
+    "OOW",
+    "Chief Engineer",
+    "DPA",
+    "Ship Manager"
+  ],
+  "sources": [
+    {
+      "title": "Indonesian Freighter Sinks Off Bali, Eight Rescued",
+      "publisher": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/indonesian-freighter-sinks-off-bali-eight-rescued",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Dihantam Ombak, Kapal Naga Sejahtera II Tenggelam di Sumenep",
+      "publisher": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261227163858-20-1443369/dihantam-ombak-kapal-naga-sejahtera-ii-tenggelam-di-sumenep",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "KM Naga Sejahtera II Tenggelam Dihantam Ombak di Kangean, Delapan Kru Dievakuasi ke Lembar",
+      "publisher": "Kabar NTB",
+      "url": "https://www.kabarntb.net/daerah-ntb/lobar/km-naga-sejahtera-ii-tenggelam-dihantam-ombak-di-kangean-delapan-kru-dievakuasi-ke-lembar/",
+      "date": "2026-12-27"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-28T22:00:00Z",
+    "notes": "CORROBORATED: CNN Indonesia and Kabar NTB (both quoting Capt. Subuh Fathurahman, head of KSOP Class III Lembar) and The Maritime Executive agree: general cargo ship KM Naga Sejahtera II sank in Kangean waters about 20 miles from Sakala Island (Sumenep, East Java) after engine failure and 2-3 m waves; eight crew in two liferafts rescued by passing MV Flag Seaman, transferred to Basarnas vessel off Lombok, landed at Lembar, flown to Surabaya. CONFLICT: MarEx headline says 'off Bali' (northeast of Bali); local officials say Kangean/Sumenep, so card uses Kangean. Exact sinking date not officially given (MarEx: AIS suggests before evening of 23 Dec); dateLabel shows month only and the card does not call it new. MarEx details (built 1987, about 670 dwt, no PSC record) kept to description, attributed. Photo representative (USCG, public domain)."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coast_Guard_rescues_3_mariners_from_life_raft_near_Kodiak,_Alaska_150421-G-MF861-098.jpg?width=1600",
+    "credit": "U.S. Coast Guard / Wikimedia Commons",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "The Indonesian general cargo ship KM Naga Sejahtera II sank in the Kangean waters, about 20 miles from Sakala Island off Sumenep, East Java, after her engine failed and 2-3 m waves flooded her, the head of the Lembar port authority said on 27 December 2026. All eight crew abandoned ship into two liferafts and were rescued by the passing bulk carrier Flag Seaman, then transferred to a Basarnas rescue vessel off Lombok, landed at Lembar and flown to Surabaya. The Maritime Executive reports the ship was built in 1987, of about 670 dwt, with AIS data suggesting the loss happened before the evening of 23 December. The port authority urged masters to check BMKG weather forecasts before and during voyages.",
+    "keywords": [
+      "Naga Sejahtera II",
+      "Kangean",
+      "ship sinking",
+      "abandon ship",
+      "liferaft rescue",
+      "Basarnas"
+    ],
+    "hashtags": [
+      "#MaritimeSafety",
+      "#ShipSinking",
+      "#Indonesia",
+      "#SearchAndRescue",
+      "#Seafarers"
+    ],
+    "question": "Engine down in heavy seas: how long would your crew wait before abandoning ship?",
+    "altText": "Representative US Coast Guard photo of a rescue from a liferaft at sea, with HeyMariner incident card text: Indonesian coaster Naga Sejahtera II sank off Kangean after engine failure in heavy seas; all eight crew rescued from liferafts by the bulker Flag Seaman."
+  }
+}

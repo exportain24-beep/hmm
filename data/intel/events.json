@@ -2444,6 +2444,132 @@
    "conflicts": [],
    "versions": [],
    "notes": "Rejected (score 50): routine list revision (PMC 13 of 2026, effective 24 Dec), single secondary source."
+  },
+  "HM-2026-122810": {
+   "eventId": "HM-2026-122810",
+   "slug": "fire-hits-oceania-sonata-at-marghera-yard",
+   "type": "incident",
+   "title": "Fire Hits Oceania Sonata at Marghera Yard",
+   "location": "MARGHERA, VENICE, ITALY",
+   "eventDate": "2026-12-28",
+   "sources": [
+    {
+     "title": "Fire Damages Oceania Cruise Ship Under Construction in Italy",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/fire-damages-oceania-cruise-ship-under-construction-in-italy",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "A Fincantieri Marghera fiamme nella notte sulla nuova nave di Oceania Cruises",
+     "publisher": "Shipping Italy",
+     "url": "https://shippingitaly.it/2026/12/28/a-fincantieri-marghera-fiamme-nella-notte-sulla-nuova-nave-di-oceania-cruises",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Incendio a una nave in costruzione, due intossicati",
+     "publisher": "VeneziaToday",
+     "url": "https://veneziatoday.it/cronaca/incendio-nave-oceania-fincantieri-marghera-venezia-due-intossicati.html",
+     "date": "2026-12-28"
+    }
+   ],
+   "verifiedFacts": [
+    "28 Dec 2026 about 01:30 local, Oceania Sonata at Fincantieri Marghera",
+    "Deck 3 crew area",
+    "Venice and Mestre fire crews; extinguished in early morning",
+    "Two security staff with smoke inhalation; no workers on site",
+    "Cause under investigation; electrical fault one hypothesis",
+    "Service planned August 2027, no delay reported"
+   ],
+   "unverifiedClaims": [
+    "Extent of damage",
+    "Any delivery delay"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 64,
+   "scoreBreakdown": {
+    "recency": 19,
+    "safety": 14,
+    "operational": 8,
+    "regulatory": 3,
+    "human": 5,
+    "industry": 8,
+    "source": 7
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-28T22:00Z",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-28T2222-fire-hits-oceania-sonata-at-marghera-yard.json",
+     "at": "2026-12-28T22:00Z"
+    }
+   ],
+   "notes": "28 Dec 21:48 desk run."
+  },
+  "HM-2026-122811": {
+   "eventId": "HM-2026-122811",
+   "slug": "coaster-sinks-off-kangean-eight-crew-rescued",
+   "type": "incident",
+   "title": "Coaster Sinks Off Kangean, Eight Crew Rescued",
+   "location": "KANGEAN WATERS, INDONESIA",
+   "eventDate": "2026-12 (before 24 Dec per AIS, MarEx)",
+   "sources": [
+    {
+     "title": "Indonesian Freighter Sinks Off Bali, Eight Rescued",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/indonesian-freighter-sinks-off-bali-eight-rescued",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Dihantam Ombak, Kapal Naga Sejahtera II Tenggelam di Sumenep",
+     "publisher": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261227163858-20-1443369/dihantam-ombak-kapal-naga-sejahtera-ii-tenggelam-di-sumenep",
+     "date": "2026-12-27"
+    },
+    {
+     "title": "KM Naga Sejahtera II Tenggelam Dihantam Ombak di Kangean, Delapan Kru Dievakuasi ke Lembar",
+     "publisher": "Kabar NTB",
+     "url": "https://www.kabarntb.net/daerah-ntb/lobar/km-naga-sejahtera-ii-tenggelam-dihantam-ombak-di-kangean-delapan-kru-dievakuasi-ke-lembar/",
+     "date": "2026-12-27"
+    }
+   ],
+   "verifiedFacts": [
+    "General cargo KM Naga Sejahtera II sank in Kangean waters about 20 miles from Sakala Island, Sumenep",
+    "Engine failure, 2-3 m waves, flooding",
+    "Eight crew in two liferafts rescued by passing MV Flag Seaman",
+    "Transferred to Basarnas vessel off Lombok, landed Lembar, flown to Surabaya"
+   ],
+   "unverifiedClaims": [
+    "Exact sinking date (AIS suggests before evening 23 Dec)",
+    "Built 1987, about 670 dwt, no PSC record (MarEx)"
+   ],
+   "conflicts": [
+    "MarEx 'off Bali' vs local officials 'Kangean/Sumenep'"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 56,
+   "scoreBreakdown": {
+    "recency": 12,
+    "safety": 15,
+    "operational": 8,
+    "regulatory": 3,
+    "human": 6,
+    "industry": 4,
+    "source": 8
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-28T22:00Z",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-29T0022-coaster-sinks-off-kangean-eight-crew-rescued.json",
+     "at": "2026-12-28T22:00Z"
+    }
+   ],
+   "notes": "28 Dec 21:48 desk run."
   }
  }
 }

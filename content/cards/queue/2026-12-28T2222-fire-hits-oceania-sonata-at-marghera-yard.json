@@ -1,0 +1,73 @@
+{
+  "id": "fire-hits-oceania-sonata-at-marghera-yard",
+  "type": "incident",
+  "headline": "Fire Hits Oceania Sonata at Marghera Yard",
+  "headlineAccent": "Marghera Yard",
+  "subheadline": "Cause under investigation",
+  "location": "MARGHERA, VENICE, ITALY",
+  "dateLabel": "28 DEC 2026",
+  "insight": "Fire broke out around 01:30 on deck 3 of the cruise newbuild during fitting-out. Crews fought it until about 05:00; two security guards suffered smoke inhalation.",
+  "publishAtUtc": "2026-12-28T22:22:00Z",
+  "eventId": "HM-2026-122810",
+  "priorityScore": 64,
+  "pillar": "safety",
+  "audience": [
+    "Master",
+    "Chief Engineer",
+    "Shipyard Safety",
+    "Ship Manager",
+    "Fire Safety Officer"
+  ],
+  "sources": [
+    {
+      "title": "Fire Damages Oceania Cruise Ship Under Construction in Italy",
+      "publisher": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/fire-damages-oceania-cruise-ship-under-construction-in-italy",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "A Fincantieri Marghera fiamme nella notte sulla nuova nave di Oceania Cruises",
+      "publisher": "Shipping Italy",
+      "url": "https://shippingitaly.it/2026/12/28/a-fincantieri-marghera-fiamme-nella-notte-sulla-nuova-nave-di-oceania-cruises",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Incendio a una nave in costruzione, due intossicati",
+      "publisher": "VeneziaToday",
+      "url": "https://veneziatoday.it/cronaca/incendio-nave-oceania-fincantieri-marghera-venezia-due-intossicati.html",
+      "date": "2026-12-28"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-28T22:00:00Z",
+    "notes": "CORROBORATED: The Maritime Executive and Shipping Italy agree: Oceania Sonata (86,000 GT, 1,390 passengers, first of five Sonata class) at Fincantieri Marghera, fire around 01:30 local on 28 Dec, deck 3 crew area, Venice and Mestre fire crews, extinguishing into the early morning (MarEx: until about 05:00), two security/safety staff with smoke inhalation, no workers aboard (yard closed for holidays), cause under investigation with an electrical panel/short as one hypothesis, no official damage assessment, Fincantieri statement thanking firefighters. VeneziaToday headline (two intoxicated) seen in search only. UNCONFIRMED: damage extent, any delivery delay (none reported; service planned August 2027). Photo is representative (US Navy, public domain), not this ship."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US_Navy_101109-N-5684M-067_The_Carnival_cruise_ship_C-V_Splendor_sits_adrift_approximately_150_nautical_miles_southwest_of_San_Diego.jpg?width=1600",
+    "credit": "U.S. Navy / Wikimedia Commons",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "A fire broke out at about 01:30 local time on 28 December 2026 aboard the cruise ship Oceania Sonata, which is fitting out at Fincantieri's Marghera yard in Venice for Oceania Cruises. The fire was on deck 3, in an area intended for crew; fire crews from Venice and Mestre fought it through the night, and two security staff aboard were treated for smoke inhalation, with no workers on site as the yard was closed. The cause is under investigation, with an electrical fault among the hypotheses, and no official damage figures or delivery impact have been given; the 86,000 GT, 1,390-passenger ship is due to enter service in August 2027.",
+    "keywords": [
+      "Oceania Sonata",
+      "Fincantieri Marghera",
+      "shipyard fire",
+      "cruise newbuild",
+      "fire safety during construction",
+      "hot work and electrical fire risk"
+    ],
+    "hashtags": [
+      "#ShipyardSafety",
+      "#FireSafety",
+      "#CruiseShips",
+      "#Fincantieri",
+      "#MaritimeSafety"
+    ],
+    "question": "Ships under construction have no crew and partial fire systems: who watches for fire on your yard at night?",
+    "altText": "Representative US Navy photo of a large cruise ship at sea, with HeyMariner incident card text: fire hits cruise newbuild Oceania Sonata at Fincantieri's Marghera yard on 28 December 2026; two security guards treated for smoke inhalation, cause under investigation."
+  }
+}
