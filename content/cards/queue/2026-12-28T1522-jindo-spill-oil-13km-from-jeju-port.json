@@ -1,0 +1,41 @@
+{
+  "id": "jindo-spill-oil-13km-from-jeju-port",
+  "type": "incident",
+  "headline": "Jindo Spill Oil Found 13 km From Jeju Port",
+  "headlineAccent": "13 km From Jeju Port",
+  "subheadline": "Update: oil from 25 Dec tanker collision drifts south",
+  "location": "OFF JEJU, SOUTH KOREA",
+  "dateLabel": "28 DEC 2026",
+  "insight": "Korea Coast Guard found oil clumps 13 km northeast of Jeju Port on 28 Dec, three days after two tankers collided off Jindo. 25 vessels and 7 aircraft respond.",
+  "publishAtUtc": "2026-12-28T15:22:00Z",
+  "eventId": "HM-2026-122601",
+  "update": true,
+  "priorityScore": 73,
+  "pillar": "safety",
+  "audience": ["Master", "Chief Officer", "OOW", "DPA", "Ship Manager", "Marine Superintendent"],
+  "sources": [
+    {"title": "Bunker C Oil from Jindo Tanker Collision Spotted 13 km Northeast of Jeju Port", "publisher": "SBS News", "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008913110", "date": "2026-12-28"},
+    {"title": "Oil Spilled in Tanker Collision off Jindo Found in Jeju Waters, Coast Guard Responds", "publisher": "The Kukmin Daily", "url": "https://www.kmib.co.kr/en/article/20261227501114", "date": "2026-12-27"},
+    {"title": "Oil spill from tanker collision off South Korea reaches Jeju waters", "publisher": "SAFETY4SEA", "url": "https://safety4sea.com/oil-spill-from-tanker-collision-off-south-korea-reaches-jeju-waters/", "date": "2026-12-28"},
+    {"title": "Fuel spill estimated at over 422,000 litres following collision between two tankers off South Korea", "publisher": "Baird Maritime (citing Korea Coast Guard)", "url": "https://www.bairdmaritime.com/security/incidents/accidents/south-korea-tanker-fuel-spill", "date": "2026-12-28"}
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-28T13:30:00Z",
+    "notes": "UPDATE to HM-2026-122601 (first card 26 Dec). CORROBORATED: SBS (28 Dec, Jeju Coast Guard data): oil clumps about 13 km NE of Jeju Port at about 11:46 local 28 Dec; as of 16:00 28 Dec about 2,280 kg of waste incl. waste oil collected, 25 vessels and 7 aircraft deployed, 9-agency countermeasures meeting at Jeju Coast Guard. Kukmin Daily (27 Dec): Jeju Coast Guard found patches west of Hwado on 27 Dec and set up a regional response HQ; tankers named DL Amber (7,333 t) and New Challenge (4,060 t). SAFETY4SEA (28 Dec): Ministry of the Interior and Safety confirms oil reached waters near Jeju. Vessel names now corroborated by two outlets (Kukmin, Baird, SAFETY4SEA). Not stated: oil ashore on Jeju main island (not reported; Chuja Island sheens 26 Dec dissipated). Distance of 27 Dec patches differs between outlets (27.5 vs 32 km) and is not used. Photo: representative USCG public-domain image of tanker Eagle Otome after the 2010 Port Arthur collision spill; not either Korean ship."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Port_Arthur_Oil_Spill_DVIDS1094142.jpg?width=1600",
+    "credit": "PO2 Prentice Danner, U.S. Coast Guard / Wikimedia Commons",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "Bunker C fuel oil from the 25 December collision between the product tanker DL Amber and the chemical tanker New Challenge off Jindo, South Korea, has drifted toward Jeju: the Korea Coast Guard found several oil clumps about 13 km northeast of Jeju Port at about 11:46 local time on 28 December, a day after patches were spotted west of Hwado. The Coast Guard initially estimated that about 422,000 litres spilled from the product tanker's holed port-side fuel tank. As of the afternoon of 28 December, 25 vessels and 7 aircraft were working the spill and about 2,280 kg of waste including oil had been recovered, with patrols stepped up around fishing grounds and fish farms. No oil has been reported ashore on Jeju's main island so far.",
+    "keywords": ["oil spill", "Jeju", "Jindo", "tanker collision", "Korea Coast Guard", "bunker C"],
+    "hashtags": ["#OilSpill", "#MaritimeSafety", "#SouthKorea", "#Tankers", "#MarinePollution"],
+    "question": "Three days after the collision, oil is off another island: does your SOPEP drill plan for how far bunker oil can travel?",
+    "altText": "Representative public-domain U.S. Coast Guard photo of a tanker held by tugs after a 2010 collision oil spill in Port Arthur, Texas, with HeyMariner update card text: oil from the Jindo tanker collision found 13 km from Jeju Port on 28 December 2026."
+  }
+}

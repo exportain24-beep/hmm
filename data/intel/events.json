@@ -1209,6 +1209,24 @@
      "publisher": "Baird Maritime (citing Korea Coast Guard)",
      "url": "https://www.bairdmaritime.com/security/incidents/accidents/south-korea-tanker-fuel-spill",
      "date": "2026-12-28"
+    },
+    {
+     "title": "Oil Spilled in Tanker Collision off Jindo Found in Jeju Waters, Coast Guard Responds",
+     "publisher": "The Kukmin Daily",
+     "url": "https://www.kmib.co.kr/en/article/20261227501114",
+     "date": "2026-12-27"
+    },
+    {
+     "title": "Bunker C Oil from Jindo Tanker Collision Spotted 13 km Northeast of Jeju Port",
+     "publisher": "SBS News",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008913110",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Oil spill from tanker collision off South Korea reaches Jeju waters",
+     "publisher": "SAFETY4SEA",
+     "url": "https://safety4sea.com/oil-spill-from-tanker-collision-off-south-korea-reaches-jeju-waters/",
+     "date": "2026-12-28"
     }
    ],
    "verifiedFacts": [
@@ -1217,37 +1235,50 @@
     "Port-side fuel tank near stern holed; est. 422,000 L of 645,000 L bunker C spilled (Coast Guard estimate via Yonhap)",
     "35 crew aboard both ships, none injured (JoongAng; Marine Insight)",
     "Damaged tanker reached Mokpo ~21:30 25 Dec, hole temporarily sealed; no coastal/fishery damage reported as of 26 Dec",
-    "Chemical tanker master and product tanker third mate under investigation (Marine Environment Management Act)"
+    "Chemical tanker master and product tanker third mate under investigation (Marine Environment Management Act)",
+    "Vessels DL Amber (7,333 t product tanker) and New Challenge (4,060 t chemical tanker) (Kukmin; Baird; SAFETY4SEA)",
+    "Thin sheens at Chuja Island 26 Dec dissipated; fist-sized clumps SW of Chuja collected 26 Dec (SBS; Kukmin)",
+    "Jeju Coast Guard regional response HQ from 09:00 27 Dec; patches found west of Hwado 27 Dec (Kukmin; SBS)",
+    "Oil clumps ~13 km NE of Jeju Port ~11:46 local 28 Dec (SBS, Jeju CG data); Ministry of Interior and Safety confirms oil reached waters near Jeju (SAFETY4SEA)",
+    "As of 16:00 28 Dec: 25 vessels, 7 aircraft, ~2,280 kg waste incl. oil collected (SBS)"
    ],
    "unverifiedClaims": [
     "Level 3 response (single source)",
     "22 vessels and 3 aircraft deployed (Yonhap via JoongAng only)",
     "Both vessels at fault (preliminary Coast Guard view)",
-    "Vessel names DL Amber / New Challenge; tar balls ashore Donggeochado (Baird single source, citing KCG)"
+    "Oil ashore on Jeju main island (not reported as of 28 Dec)"
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Distance of 27 Dec patches from Jeju Port: 27.5 km (Kukmin) vs 32 km (SBS); not used"
+   ],
    "verificationStatus": "CORROBORATED",
-   "priorityScore": 72,
+   "priorityScore": 73,
    "scoreBreakdown": {
-    "recency": 17,
-    "safety": 15,
-    "operational": 11,
+    "recency": 19,
+    "safety": 14,
+    "operational": 12,
     "regulatory": 6,
     "human": 5,
     "industry": 8,
-    "source": 10
+    "source": 9
    },
    "status": "queued",
    "published": false,
-   "last_updated": "2026-12-28T07:20Z",
+   "last_updated": "2026-12-28T13:30Z",
    "versions": [
     {
      "card": "tankers-collide-off-jindo-oil-spill",
      "publishAtUtc": "2026-12-26T20:22:00Z",
      "at": "2026-12-26T19:05Z"
+    },
+    {
+     "card": "jindo-spill-oil-13km-from-jeju-port",
+     "publishAtUtc": "2026-12-28T15:22:00Z",
+     "at": "2026-12-28T13:30Z",
+     "update": true
     }
    ],
-   "notes": "26 Dec 18:48 desk run: quota 1 (20:22 slot). Selected over Gulf/Oman tanker attacks (24 Dec, older, needs casualty confirmation) and Viking Queen rudder jam near-miss (single source). UPDATE card only if spill impact or investigation findings change materially. 28 Dec: Baird (28 Dec, citing KCG) names DL Amber (product) and New Challenge (chemical); tar balls recovered on Donggeochado and thin sheen off Chuja Island 27 Dec; NW 452/26 caution 2 nm around 34-11N 125-56E to 8 Jan 2027. Single new source; held as candidate UPDATE, not carded this run (back-to-back Korea cards)."
+   "notes": "26 Dec 18:48 desk run: quota 1 (20:22 slot). Selected over Gulf/Oman tanker attacks (24 Dec, older, needs casualty confirmation) and Viking Queen rudder jam near-miss (single source). UPDATE card only if spill impact or investigation findings change materially. 28 Dec: Baird (28 Dec, citing KCG) names DL Amber (product) and New Challenge (chemical); tar balls recovered on Donggeochado and thin sheen off Chuja Island 27 Dec; NW 452/26 caution 2 nm around 34-11N 125-56E to 8 Jan 2027. Single new source; held as candidate UPDATE, not carded this run (back-to-back Korea cards). 28 Dec 12:48 desk run: UPDATE card (spill drifted to waters near Jeju, 13 km from Jeju Port; response scaled to 25 vessels/7 aircraft). Next update only on shoreline impact on Jeju, final spill volume or investigation findings."
   },
   "HM-2026-122602": {
    "eventId": "HM-2026-122602",
