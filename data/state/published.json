@@ -1657,5 +1657,38 @@
         "at": "2026-12-28T22:02:25.174Z"
       }
     }
+  },
+  "ad-2026-12-29-tide-twelfths": {
+    "title": "The rule of twelfths, and the height of tide at any hour",
+    "fingerprint": "ad-tide-twelfths",
+    "producedAt": "2026-12-29T00:41:56.348Z",
+    "platforms": {
+      "youtube": {
+        "id": "uaY4-J2grhw",
+        "url": "https://www.youtube.com/watch?v=uaY4-J2grhw",
+        "at": "2026-12-29T02:00:09.735Z"
+      },
+      "facebook": {
+        "id": "1465649582219567",
+        "url": "https://www.facebook.com/reel/1465649582219567",
+        "at": "2026-12-29T02:00:25.985Z"
+      },
+      "instagram": {
+        "id": "18158126899544041",
+        "at": "2026-12-29T02:02:11.021Z"
+      },
+      "tiktok": {
+        "id": "6b3314a413c76ae0620f3662",
+        "at": "2026-12-29T02:02:22.355Z"
+      },
+      "linkedin": {
+        "id": "6b3314aff01cea63a0c6f31d",
+        "at": "2026-12-29T02:02:33.330Z"
+      },
+      "x": {
+        "id": "6b3314ba87798c4a5e6f623c",
+        "at": "2026-12-29T02:02:40.522Z"
+      }
+    }
   }
 }
