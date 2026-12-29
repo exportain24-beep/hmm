@@ -1,0 +1,451 @@
+{
+  "template": "colreg-scenario",
+  "pillar": "colreg",
+  "series": "COLREG Night Navigation",
+  "level": "L2",
+  "audience": [
+    "OOW",
+    "Deck Cadet",
+    "Second Officer",
+    "Master"
+  ],
+  "title": "Three red lights in a vertical line: constrained by draught, COLREG Rule 28",
+  "thumbnailText": "THREE REDS: KEEP CLEAR?",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "cbd-hook",
+      "kind": "hook",
+      "label": "NIGHT NAVIGATION",
+      "heading": "Three reds in a line above her masthead lights. Who acts?",
+      "motif": "lighthouse",
+      "beat": "hook",
+      "narration": "Three red lights in a vertical line above a ship's masthead lights. Hold your course, or keep out of her way?",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 500,
+            "y": 600,
+            "bearing": 20,
+            "len": 560,
+            "status": "cbd",
+            "makingWay": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "cbd-ctx",
+      "kind": "diagram",
+      "label": "THE SITUATION",
+      "heading": "Three reds, two masthead lights, a green",
+      "motif": "bridge",
+      "beat": "context",
+      "narration": "You are the OOW near a dredged channel at night. On your port bow: three all-round reds, two masthead lights and a green sidelight.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 500,
+            "y": 600,
+            "bearing": 30,
+            "len": 480,
+            "status": "cbd",
+            "makingWay": true
+          },
+          {
+            "type": "ring",
+            "x": 512,
+            "y": 317,
+            "r2": 80,
+            "on": "three"
+          },
+          {
+            "type": "label",
+            "x": 240,
+            "y": 200,
+            "text": "3 ALL-ROUND RED",
+            "to": [
+              500,
+              300
+            ],
+            "on": "reds"
+          },
+          {
+            "type": "ring",
+            "x": 512,
+            "y": 443,
+            "r2": 70,
+            "color": "#F8FAFC",
+            "on": "masthead"
+          },
+          {
+            "type": "ring",
+            "x": 566,
+            "y": 520,
+            "r2": 34,
+            "color": "#22E06B",
+            "on": "green"
+          },
+          {
+            "type": "label",
+            "x": 800,
+            "y": 660,
+            "text": "GREEN SIDELIGHT",
+            "to": [
+              570,
+              525
+            ],
+            "on": "sidelight"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cbd-def",
+      "kind": "diagram",
+      "label": "RULE 3(h)",
+      "heading": "Her draught pins her to the deep water",
+      "motif": "chart",
+      "beat": "explain",
+      "narration": "Rule 3(h): a power-driven vessel whose draught, for the depth and width of water available, severely restricts her ability to deviate from her course.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 480,
+            "y": 610,
+            "variant": "tanker",
+            "len": 760
+          },
+          {
+            "type": "seabed",
+            "x": 500,
+            "y": 680,
+            "h": 24
+          },
+          {
+            "type": "label",
+            "x": 330,
+            "y": 200,
+            "text": "POWER-DRIVEN",
+            "on": "power"
+          },
+          {
+            "type": "dim",
+            "x": 640,
+            "y": 612,
+            "to": [
+              640,
+              676
+            ],
+            "text": "LITTLE WATER",
+            "on": "depth"
+          },
+          {
+            "type": "arrow",
+            "x": 860,
+            "y": 500,
+            "to": [
+              950,
+              380
+            ],
+            "color": "#EF4444",
+            "on": "deviate"
+          },
+          {
+            "type": "cross",
+            "x": 900,
+            "y": 300,
+            "on": "course"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cbd-rule",
+      "kind": "diagram",
+      "label": "RULES 28 AND 18(d)",
+      "heading": "She may show the signals; others avoid impeding",
+      "motif": "lighthouse",
+      "beat": "explain",
+      "narration": "Rule 28: she may show three all-round reds, or a cylinder by day. Rule 18(d): every vessel except NUC and RAM shall, if circumstances admit, avoid impeding her.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 330,
+            "y": 620,
+            "bearing": 90,
+            "len": 380,
+            "status": "cbd",
+            "makingWay": true
+          },
+          {
+            "type": "ring",
+            "x": 349,
+            "y": 350,
+            "r2": 75,
+            "on": "three"
+          },
+          {
+            "type": "dayshape",
+            "x": 780,
+            "y": 200,
+            "shapes": [
+              "cylinder"
+            ],
+            "on": "cylinder"
+          },
+          {
+            "type": "label",
+            "x": 780,
+            "y": 330,
+            "text": "BY DAY",
+            "on": "day"
+          },
+          {
+            "type": "label",
+            "x": 720,
+            "y": 480,
+            "text": "NUC + RAM EXEMPT",
+            "on": "except"
+          },
+          {
+            "type": "label",
+            "x": 720,
+            "y": 600,
+            "text": "AVOID IMPEDING",
+            "on": "impeding"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cbd-example",
+      "kind": "diagram",
+      "label": "YOUR ACTION",
+      "heading": "Act early, let her keep the deep water",
+      "motif": "radar",
+      "beat": "example",
+      "narration": "So act early: reduce speed or alter course while she is still far off, and let her pass ahead in the deep water.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                40,
+                330
+              ],
+              [
+                960,
+                330
+              ],
+              [
+                960,
+                470
+              ],
+              [
+                40,
+                470
+              ]
+            ],
+            "color": "#2563EB"
+          },
+          {
+            "type": "ship",
+            "x": 180,
+            "y": 400,
+            "view": "top",
+            "len": 300,
+            "move": {
+              "to": [
+                760,
+                400
+              ],
+              "on": "pass"
+            }
+          },
+          {
+            "type": "path",
+            "x": 500,
+            "y": 720,
+            "points": [
+              [
+                500,
+                730
+              ],
+              [
+                500,
+                640
+              ]
+            ],
+            "mover": "ship",
+            "on": "reduce"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 640,
+            "text": "REDUCE SPEED",
+            "on": "speed"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 260,
+            "text": "DEEP WATER",
+            "on": "deep"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cbd-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "Her lights do not beat NUC or RAM",
+      "motif": "inspection",
+      "beat": "mistake",
+      "narration": "The common mistake: thinking her lights give her rights over everyone. NUC and RAM are exempt, and she must navigate with particular caution herself.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 290,
+            "y": 620,
+            "bearing": 300,
+            "len": 340,
+            "status": "cbd",
+            "makingWay": true
+          },
+          {
+            "type": "cross",
+            "x": 290,
+            "y": 190,
+            "on": "rights"
+          },
+          {
+            "type": "nightvessel",
+            "x": 730,
+            "y": 620,
+            "bearing": 300,
+            "len": 340,
+            "status": "nuc",
+            "makingWay": true,
+            "on": "nuc"
+          },
+          {
+            "type": "label",
+            "x": 730,
+            "y": 200,
+            "text": "NUC: EXEMPT",
+            "on": "exempt"
+          },
+          {
+            "type": "label",
+            "x": 290,
+            "y": 730,
+            "text": "PARTICULAR CAUTION",
+            "on": "caution"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cbd-take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "Three reds in a line: give her the deep water, early",
+      "motif": "chart",
+      "beat": "takeaway",
+      "narration": "Three reds in a line: give her the deep water, early."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MSN 1781 (M+F) Amendment: The Merchant Shipping (Distress Signals and Prevention of Collisions) Regulations 1996 (COLREG text)",
+      "publisher": "Maritime and Coastguard Agency",
+      "url": "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf"
+    },
+    {
+      "title": "COLREG Rule 28: vessels constrained by their draught",
+      "publisher": "IALA COLREG",
+      "url": "https://www.ialacolreg.com/en/colreg/rule-28"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-29",
+    "notes": "Checked against the COLREG text (MSN 1781): Rule 3(h) definition (power-driven vessel, draught in relation to available depth and width of navigable water, severely restricted in ability to deviate from course); Rule 28 'may' exhibit, in addition to the Rule 23 power-driven lights, three all-round red lights in a vertical line or a cylinder; Rule 18(d)(i) any vessel other than NUC or RAM shall, if the circumstances of the case admit, avoid impeding the safe passage of a CBD vessel exhibiting the Rule 28 signals; Rule 18(d)(ii) CBD shall navigate with particular caution having full regard to her special condition. Lights in the diagrams are computed by the renderer from the COLREG arcs for a vessel of 50 m or more (two masthead lights). Example action (early speed reduction or course alteration, leaving her the channel) is general good practice under Rules 8 and 18(d); no direction of alteration is prescribed."
+  },
+  "meta": {
+    "description": "What do three all-round red lights in a vertical line mean? A vessel constrained by her draught (COLREG Rules 3(h) and 28) may show them, or a cylinder by day. Rule 18(d) tells every vessel except NUC and RAM to avoid impeding her, so the OOW acts early and leaves her the deep water.",
+    "keywords": [
+      "COLREG Rule 28",
+      "constrained by draught",
+      "three red lights vertical",
+      "vessel constrained by her draught lights",
+      "COLREG Rule 18(d)",
+      "navigation lights at night",
+      "cylinder day shape",
+      "OOW COLREG"
+    ],
+    "hashtags": [
+      "#COLREG",
+      "#NavigationLights",
+      "#OOW",
+      "#DeckOfficer",
+      "#Seafarers"
+    ],
+    "question": "Have you ever met a vessel showing three red lights in a vertical line? What did you do?"
+  },
+  "concept": {
+    "domain": "Navigation",
+    "category": "COLREG",
+    "subcategory": "Lights and shapes",
+    "concept": "Vessel constrained by her draught: lights and who avoids impeding her",
+    "microConcept": "Three all-round reds over Rule 23 lights (or a cylinder); others except NUC and RAM avoid impeding under Rule 18(d); CBD still navigates with particular caution",
+    "contentType": "Night Navigation Challenge",
+    "audience": "Cadet / OOW",
+    "department": "deck",
+    "knowledgeLevel": "Beginner",
+    "shipType": "Deep-draught vessels (tankers, bulk carriers)",
+    "regulation": "COLREG Rules 3(h), 18(d), 28",
+    "equipment": "Navigation lights, day shapes",
+    "operationalStage": "Coastal and channel navigation at night",
+    "safetyCriticality": "high",
+    "series": "COLREG Night Navigation",
+    "episode": 6,
+    "keyTakeaway": "Three reds in a line: give her the deep water, early.",
+    "commonMistake": "Thinking the CBD signals give her priority over everyone, when NUC and RAM vessels are exempt and she must herself navigate with particular caution.",
+    "relatedTopics": [
+      "Avoid impeding versus keep out of the way (Rule 8(f))",
+      "NUC versus CBD: two reds or three reds",
+      "Narrow channel Rule 9: do not impede a vessel that can only navigate within it",
+      "Vessel aground lights: two all-round reds plus anchor lights"
+    ]
+  },
+  "id": "2026-12-29-constrained-by-draught-three-red-lights",
+  "aspect": "9:16",
+  "origin": {
+    "type": "queue"
+  }
+}

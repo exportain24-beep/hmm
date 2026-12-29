@@ -1,0 +1,473 @@
+{
+  "template": "educational-explainer",
+  "pillar": "engine",
+  "series": "Engine Room Fire Prevention",
+  "level": "L2",
+  "audience": [
+    "Third Engineer",
+    "Second Engineer",
+    "Engine Cadet",
+    "Chief Engineer"
+  ],
+  "title": "Fuel spray on a hot surface: why SOLAS wants everything above 220°C insulated",
+  "thumbnailText": "220°C + FUEL SPRAY = FIRE",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "hs-hook",
+      "kind": "hook",
+      "label": "ENGINE ROOM FIRE",
+      "heading": "Fuel spray on a turbocharger: fire in seconds",
+      "motif": "fire",
+      "beat": "hook",
+      "narration": "Fuel sprays from a filter cover onto a turbocharger. The engine room is on fire in seconds. Why so fast?",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 440,
+            "y": 600
+          },
+          {
+            "type": "fire",
+            "x": 662,
+            "y": 520,
+            "size": 60
+          },
+          {
+            "type": "smoke",
+            "x": 662,
+            "y": 430
+          }
+        ]
+      }
+    },
+    {
+      "id": "hs-ctx",
+      "kind": "diagram",
+      "label": "THE SITUATION",
+      "heading": "A filter change beside a hot exhaust",
+      "motif": "engine",
+      "beat": "context",
+      "narration": "You are the Third Engineer. A generator fuel filter was just changed, beside exhaust parts hot enough to ignite fuel without any flame.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 440,
+            "y": 700
+          },
+          {
+            "type": "pipe",
+            "x": 860,
+            "y": 700,
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                -320
+              ],
+              [
+                -140,
+                -320
+              ]
+            ],
+            "flow": true,
+            "color": "#F59E0B",
+            "on": "fuel"
+          },
+          {
+            "type": "label",
+            "x": 860,
+            "y": 300,
+            "text": "FUEL FILTER",
+            "to": [
+              860,
+              390
+            ],
+            "on": "filter"
+          },
+          {
+            "type": "ring",
+            "x": 662,
+            "y": 640,
+            "r2": 60,
+            "color": "#EF4444",
+            "on": "exhaust"
+          },
+          {
+            "type": "label",
+            "x": 360,
+            "y": 330,
+            "text": "HOT EXHAUST PARTS",
+            "to": [
+              640,
+              620
+            ],
+            "on": "hot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hs-rule",
+      "kind": "diagram",
+      "label": "SOLAS II-2/4",
+      "heading": "Above 220°C: insulate it",
+      "motif": "engine",
+      "beat": "explain",
+      "narration": "IMO guidance calls any surface above 220 degrees a high-temperature surface. SOLAS chapter II-2 requires those that leaking fuel could reach to be insulated.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 400,
+            "y": 700
+          },
+          {
+            "type": "value",
+            "x": 800,
+            "y": 260,
+            "from": 0,
+            "to2": 220,
+            "unit": "°C",
+            "on": "220"
+          },
+          {
+            "type": "zone",
+            "x": 622,
+            "y": 640,
+            "r2": 80,
+            "color": "#EF4444",
+            "on": "high"
+          },
+          {
+            "type": "label",
+            "x": 640,
+            "y": 470,
+            "text": "HIGH-TEMP SURFACE",
+            "to": [
+              622,
+              600
+            ],
+            "on": "surface"
+          },
+          {
+            "type": "doc",
+            "x": 870,
+            "y": 600,
+            "text": "SOLAS II-2",
+            "s": 0.8,
+            "on": "solas"
+          },
+          {
+            "type": "tick",
+            "x": 622,
+            "y": 640,
+            "on": "insulated"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hs-barriers",
+      "kind": "diagram",
+      "label": "TWO MORE BARRIERS",
+      "heading": "Contain the leak, starve the fire",
+      "motif": "pump",
+      "beat": "explain",
+      "narration": "Contain the leak: spray shields on flanged joints, jacketed high-pressure fuel pipes. Starve the fire: quick-closing valves shut the tanks from outside the space.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "pipe",
+            "x": 80,
+            "y": 230,
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                820,
+                0
+              ]
+            ],
+            "flow": true,
+            "color": "#F59E0B"
+          },
+          {
+            "type": "ring",
+            "x": 420,
+            "y": 230,
+            "r2": 50,
+            "on": "shields"
+          },
+          {
+            "type": "label",
+            "x": 420,
+            "y": 130,
+            "text": "SPRAY SHIELD",
+            "on": "flanged"
+          },
+          {
+            "type": "pipe",
+            "x": 80,
+            "y": 380,
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                500,
+                0
+              ]
+            ],
+            "flow": true,
+            "color": "#F59E0B",
+            "on": "jacketed"
+          },
+          {
+            "type": "label",
+            "x": 330,
+            "y": 470,
+            "text": "JACKETED HP PIPE",
+            "on": "pipes"
+          },
+          {
+            "type": "valve",
+            "x": 640,
+            "y": 640,
+            "on": "quick"
+          },
+          {
+            "type": "tank",
+            "x": 700,
+            "y": 430,
+            "w": 240,
+            "h": 200,
+            "level": 0.7,
+            "color": "#8B5A2B",
+            "on": "tanks"
+          },
+          {
+            "type": "label",
+            "x": 360,
+            "y": 640,
+            "text": "CLOSE FROM OUTSIDE",
+            "on": "outside"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hs-example",
+      "kind": "diagram",
+      "label": "AFTER THE JOB",
+      "heading": "Walk it: lagging, shields, joints",
+      "motif": "inspection",
+      "beat": "example",
+      "narration": "After the job, walk it: lagging refitted and dry, shields back on, no weeping joints. A thermal camera can show hot spots the eye misses.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 440,
+            "y": 700
+          },
+          {
+            "type": "tick",
+            "x": 662,
+            "y": 560,
+            "on": "lagging"
+          },
+          {
+            "type": "tick",
+            "x": 360,
+            "y": 440,
+            "on": "shields"
+          },
+          {
+            "type": "tick",
+            "x": 560,
+            "y": 440,
+            "on": "weeping"
+          },
+          {
+            "type": "detector",
+            "x": 860,
+            "y": 380,
+            "text": "IR",
+            "on": "thermal"
+          },
+          {
+            "type": "ring",
+            "x": 662,
+            "y": 640,
+            "r2": 64,
+            "color": "#F97316",
+            "pulse": true,
+            "on": "spots"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hs-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "Lagging left off, valve tied open",
+      "motif": "fire",
+      "beat": "mistake",
+      "narration": "The common mistake: lagging left off until the next job, or a quick-closing valve tied open. Insurers keep finding both.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 400,
+            "y": 700
+          },
+          {
+            "type": "zone",
+            "x": 622,
+            "y": 640,
+            "r2": 70,
+            "color": "#EF4444",
+            "on": "lagging"
+          },
+          {
+            "type": "label",
+            "x": 560,
+            "y": 470,
+            "text": "BARE HOT SURFACE",
+            "to": [
+              622,
+              600
+            ],
+            "on": "off"
+          },
+          {
+            "type": "valve",
+            "x": 860,
+            "y": 640,
+            "on": "valve"
+          },
+          {
+            "type": "cross",
+            "x": 860,
+            "y": 520,
+            "on": "tied"
+          },
+          {
+            "type": "label",
+            "x": 820,
+            "y": 400,
+            "text": "TIED OPEN",
+            "on": "open"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hs-take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "No fuel spray, no bare hot surface, no fire",
+      "motif": "pump",
+      "beat": "takeaway",
+      "narration": "No fuel spray, no bare hot surface. Remove either, and no fire."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MSC.1/Circ.1321: Guidelines for measures to prevent fires in engine-rooms and cargo pump-rooms",
+      "publisher": "IMO",
+      "date": "2009-06-11",
+      "url": "https://safety4sea.com/wp-content/uploads/2018/10/IMO-Guidelines-for-measures-to-prevent-fires-in-engine-rooms-and-cargo-pump-rooms-2009_06.pdf"
+    },
+    {
+      "title": "Fuel oil leaks and engine room 'hot spots': pro-active detection and fire avoidance",
+      "publisher": "Maritime Mutual",
+      "url": "https://maritime-mutual.com/risk-bulletins/fuel-oil-leaks-and-engine-room-hot-spots-pro-active-detection-and-fire-avoidance"
+    },
+    {
+      "title": "Fuel oil quick closing valves (loss prevention bulletin)",
+      "publisher": "West P&I",
+      "url": "https://www.westpandi.com/News-and-Resources/Loss-Prevention-Bulletins/Fuel-Oil-Quick-Closing-Valves/"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-29",
+    "notes": "MSC.1/Circ.1321 section 3.3 defines high temperature surfaces as surfaces above 220°C; it calls for spray shields around flanged joints, bonnets and threaded connections and protection (jacketing) of all external high-pressure fuel delivery lines between HP pumps and injectors, and states oil impingement on uninsulated hot surfaces has started fires. Maritime Mutual: SOLAS II-2/4 (probability of ignition) makes insulation of high temperature surfaces above 220°C mandatory where oil could impinge after a line failure; recommends checks for damaged insulation and missing spray shields, and thermography as a non-mandatory option. West P&I: quick-closing valves let fuel tanks be closed remotely to stop feeding a fire; valves found blocked or tied open, release wires disconnected. Turbocharger/exhaust ignition scenario is illustrative, no specific casualty claimed. 'Hot enough to ignite fuel without any flame' refers to hot-surface ignition as described in the guidance; no autoignition figure is stated."
+  },
+  "meta": {
+    "description": "Why does a small fuel leak become an engine room fire so fast? Fuel spray on a surface above 220°C can ignite without a flame, so SOLAS II-2 requires those surfaces to be insulated, with spray shields, jacketed high-pressure pipes and quick-closing valves as the next barriers. What to check after every fuel system job.",
+    "keywords": [
+      "engine room fire prevention",
+      "hot surface 220 degrees",
+      "SOLAS II-2 regulation 4",
+      "fuel spray fire",
+      "spray shields",
+      "quick-closing valves",
+      "MSC.1/Circ.1321",
+      "marine engineering safety"
+    ],
+    "hashtags": [
+      "#MarineEngineering",
+      "#EngineRoom",
+      "#FireSafety",
+      "#SOLAS",
+      "#Seafarers"
+    ],
+    "question": "After a fuel filter change on your ship, who checks that the lagging and spray shields are back in place?"
+  },
+  "concept": {
+    "domain": "Marine engineering",
+    "category": "Fire prevention",
+    "subcategory": "Fuel systems and hot surfaces",
+    "concept": "Fuel spray on hot surfaces above 220°C",
+    "microConcept": "Insulate surfaces above 220°C that leaking fuel can reach; contain leaks with spray shields and jacketed HP pipes; starve fires with remotely closed quick-closing valves",
+    "contentType": "Common Mistake",
+    "audience": "Engine cadet / Junior engineer",
+    "department": "engine",
+    "knowledgeLevel": "Intermediate",
+    "shipType": "All",
+    "regulation": "SOLAS II-2/4; MSC.1/Circ.1321",
+    "equipment": "Exhaust lagging, spray shields, jacketed fuel pipes, quick-closing valves",
+    "operationalStage": "Maintenance and engine room rounds",
+    "safetyCriticality": "high",
+    "series": "Engine Room Fire Prevention",
+    "episode": 1,
+    "keyTakeaway": "No fuel spray, no bare hot surface: remove either and there is no fire.",
+    "commonMistake": "Leaving lagging off after maintenance, or tying a quick-closing valve open.",
+    "relatedTopics": [
+      "Quick-closing valve test and remote release",
+      "Purifier room fire: separate room and fixed local protection",
+      "Oil-soaked lagging: why it must be replaced",
+      "Thermographic survey of the engine room"
+    ]
+  },
+  "id": "2026-12-29-fuel-spray-hot-surfaces-220-degrees",
+  "aspect": "9:16",
+  "origin": {
+    "type": "queue"
+  }
+}
