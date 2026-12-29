@@ -1787,5 +1787,38 @@
         "at": "2026-12-29T07:02:46.501Z"
       }
     }
+  },
+  "ad-2026-12-29-name-changes-imo-stays": {
+    "title": "The name can change. The IMO number does not. Check the number",
+    "fingerprint": "ad-name-changes-imo-stays",
+    "producedAt": "2026-12-29T07:35:14.424Z",
+    "platforms": {
+      "youtube": {
+        "id": "lzAwEGPI_YQ",
+        "url": "https://www.youtube.com/watch?v=lzAwEGPI_YQ",
+        "at": "2026-12-29T07:35:23.510Z"
+      },
+      "facebook": {
+        "id": "1183481921105793",
+        "url": "https://www.facebook.com/reel/1183481921105793",
+        "at": "2026-12-29T07:35:38.784Z"
+      },
+      "instagram": {
+        "id": "18069424433523328",
+        "at": "2026-12-29T07:36:22.359Z"
+      },
+      "tiktok": {
+        "id": "6b3362f77cf40506c885371d",
+        "at": "2026-12-29T07:36:33.623Z"
+      },
+      "linkedin": {
+        "id": "6b3363027cf40506c8853963",
+        "at": "2026-12-29T07:36:44.589Z"
+      },
+      "x": {
+        "id": "6b33630df01cea63a0e25128",
+        "at": "2026-12-29T07:36:50.454Z"
+      }
+    }
   }
 }
