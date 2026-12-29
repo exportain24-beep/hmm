@@ -1852,5 +1852,38 @@
         "at": "2026-12-29T10:02:19.120Z"
       }
     }
+  },
+  "ad-2026-12-29-noon-report-steps": {
+    "title": "Noon report in three steps: speed, slip, fuel, CO2 and ETA",
+    "fingerprint": "ad-noon-report-steps",
+    "producedAt": "2026-12-29T10:42:39.576Z",
+    "platforms": {
+      "youtube": {
+        "id": "-vCptvEGbdo",
+        "url": "https://www.youtube.com/watch?v=-vCptvEGbdo",
+        "at": "2026-12-29T12:00:24.030Z"
+      },
+      "facebook": {
+        "id": "4383906288408641",
+        "url": "https://www.facebook.com/reel/4383906288408641",
+        "at": "2026-12-29T12:00:41.628Z"
+      },
+      "instagram": {
+        "id": "18126931034318728",
+        "at": "2026-12-29T12:02:20.379Z"
+      },
+      "tiktok": {
+        "id": "6b33a14d7e0aa6b99b25f053",
+        "at": "2026-12-29T12:02:32.056Z"
+      },
+      "linkedin": {
+        "id": "6b33a158915474806abed2cf",
+        "at": "2026-12-29T12:02:43.136Z"
+      },
+      "x": {
+        "id": "6b33a1643dd7e557e4189ab8",
+        "at": "2026-12-29T12:02:53.491Z"
+      }
+    }
   }
 }
