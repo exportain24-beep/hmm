@@ -7,12 +7,12 @@
 - Weakness (seen in the published 29 Dec videos): list, stability and cargo topics showed the hull as a flat dashed blue polygon with a pipe as crane; the
   worked example was a board of formulas on an empty panel; counters stood at "1 h" and "2 h" while the voice said six and ten.
 - Change: element `section`: real midship section of a bulk carrier, tanker, container or general cargo ship with double bottom, tanks, cargo, crane;
-  she heels on a spoken word while sea, liquid cargo and hanging load stay level and plumb. Numbers up to 12 appear finished, larger ones count faster.
+  she heels on a spoken word (rings, badges and leader points go with her) while sea, liquid cargo and hanging load stay level and plumb. Numbers up to 12 appear finished, larger ones count faster.
 - Files: src/video/scenes/section.tsx (new), illustration.tsx, framing.ts, src/shared/types.ts, src/pipeline/spec.ts, prompts/script.md, docs/VISUAL-QUALITY.md,
   tests/picture.test.ts
 - Test: typecheck, tests, validate; before/after stills of 3 specs plus a sheet of all ship types; an 8 s scene 43 s -> 49 s with a section, old specs
   unchanged (43 s -> 44 s).
-- Result: kept. Watch: does the script desk use `section`, and are ring and label points right when she heels? Revert commit: none.
+- Result: kept. Watch: does the script desk use `section`? Revert commit: none.
 - Next idea: papers (`doc`) are blank lines - real forms with readable fields; the cover (Thumbnail) still uses the flat backdrop.
 
 ## 2026-12-29 Scenes push on without an empty frame, machines stand on frames

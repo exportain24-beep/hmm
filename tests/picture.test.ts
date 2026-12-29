@@ -3,7 +3,7 @@ import {test} from 'node:test';
 import type {ContentSpec, DiagramEl, SceneTiming} from '../src/shared/types';
 import {handover} from '../src/video/scenes/handover';
 import {elementBox} from '../src/video/scenes/framing';
-import {DIAGRAM_TYPES, diagramTimes, isObject, ownPicture, placeTanks, standsFor} from '../src/video/scenes/illustration';
+import {carry, DIAGRAM_TYPES, diagramTimes, isObject, ownPicture, placeTanks, standsFor} from '../src/video/scenes/illustration';
 
 const words = 'you are the officer the detector shows smoke and the tank vents'.split(' ').map((text, i) => ({text, start: i * 0.5, end: i * 0.5 + 0.4}));
 const timing = {id: 's', start: 0, end: 7, cueTimes: [], words} as SceneTiming;
@@ -49,4 +49,11 @@ test('a ship section takes its room in the frame, more with a crane, and passes 
   assert.ok(x0 < 400 - 210 && x1 > 400 + 210 && y0 < 690 - 260 && y1 >= 690);
   assert.ok(elementBox({...at, crane: true})[2] > 400 + 0.82 * 420); // the crane head is inside
   assert.ok(DIAGRAM_TYPES.includes('section') && isObject(at));
+});
+test('marks on a section go over with her, things on the quay stay', () => {
+  const sec = {type: 'section', x: 400, y: 690, w: 420, crane: true} as DiagramEl;
+  const [x, y] = carry(sec, 10, 744, 234); // crane head, list to starboard: outboard and down
+  assert.ok(x > 744 && y > 234 && Math.abs(Math.hypot(x - 400, y - 534) - Math.hypot(344, 300)) < 1);
+  assert.deepEqual(carry(sec, 10, 900, 600), [900, 600]);
+  assert.deepEqual(carry(sec, 0, 744, 234), [744, 234]);
 });

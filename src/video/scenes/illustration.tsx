@@ -6,7 +6,7 @@ import type {ContentSpec, DiagramEl, DiagramSpec, SceneSpec, SceneTiming} from '
 import {Carried, Title, useScene, type SceneProps} from '../components/SceneShell';
 import {C, clamp01, FONT_BODY, FONT_HEAD} from '../theme';
 import {viewAt, viewKeys} from './framing';
-import {ShipSection} from './section';
+import {sectionSize, ShipSection} from './section';
 import {glowId, Lamp, RealismDefs, SeaScape, Shadow, smoother, springy, sway, Waterline} from './realism';
 
 const VW = 1000;
@@ -593,7 +593,24 @@ const SHAPES: Record<string, Draw> = {
 
 export const DIAGRAM_TYPES = Object.keys(SHAPES);
 
-const Element: React.FC<{e: DiagramEl; t: number; at: number; timing: SceneTiming; accent: string; bg: string}> = ({e, t, at, timing, accent, bg}) => {
+/** List of a section in degrees at scene time t: she heels over on her word, or lies like that from the start. */
+const heelAt = (e: DiagramEl, at: number, timing: SceneTiming, t: number): number => {
+  if (!e.heel) return 0;
+  const ht = e.heelOn ? wordTime(e.heelOn, timing, 0) ?? at + 1.5 : -9;
+  return t < ht ? 0 : e.heel * springy((t - ht) * 0.55, 1.1, 0.5);
+};
+const MARKS = ['ring', 'badge', 'tick', 'cross'];
+/** Where a point of the upright ship is after she has heeled (about the middle of her waterline). Points away from her stay. */
+export const carry = (sec: DiagramEl, heel: number, x: number, y: number): [number, number] => {
+  const {w, h} = sectionSize(sec);
+  if (!heel || x < sec.x - w * 0.6 || x > sec.x + w * (sec.crane ? 0.95 : 0.6) || y > sec.y + 20 || y < sec.y - h * (sec.crane ? 1.95 : 1.25)) return [x, y];
+  const a = (heel * Math.PI) / 180;
+  const cy = sec.y - h * (sec.value ?? 0.6);
+  return [sec.x + (x - sec.x) * Math.cos(a) - (y - cy) * Math.sin(a), cy + (x - sec.x) * Math.sin(a) + (y - cy) * Math.cos(a)];
+};
+
+const Element: React.FC<{e: DiagramEl; t: number; at: number; timing: SceneTiming; accent: string; bg: string; carrier?: {e: DiagramEl; at: number}}> = ({e: raw, t, at, timing, accent, bg, carrier}) => {
+  let e = raw;
   // progress of the element's own animation: counters and movers take longer than a simple appear
   const dur = e.type === 'path' ? 2.6 : e.type === 'value' ? 1.4 : e.type === 'ladder' || e.type === 'section' || e.type === 'tank' || e.type === 'gauge' ? 1.2 : 0.9;
   const k = clamp01((t - at) / dur);
@@ -610,12 +627,10 @@ const Element: React.FC<{e: DiagramEl; t: number; at: number; timing: SceneTimin
     x = x + (e.move.to[0] - x) * mk;
     y = y + (e.move.to[1] - y) * mk;
   }
-  // a section heels over on its word (at once when it has none)
-  let heel = 0;
-  if (e.type === 'section' && e.heel) {
-    const ht = e.heelOn ? wordTime(e.heelOn, timing, 0) ?? at + 1.5 : -9;
-    heel = e.heel * (t < ht ? 0 : springy((t - ht) * 0.55, 1.1, 0.5));
-  }
+  const heel = e.type === 'section' ? heelAt(e, at, timing, t) : 0;
+  // marks on the ship (positions given for her upright) go over with her
+  if (carrier && MARKS.includes(e.type)) [x, y] = carry(carrier.e, heelAt(carrier.e, carrier.at, timing, t), x, y);
+  if (carrier && e.type === 'label' && e.to) e = {...e, to: carry(carrier.e, heelAt(carrier.e, carrier.at, timing, t), e.to[0], e.to[1])};
   const age = t - at;
   const appear = e.anim === 'none' ? 1 : smoother(age / 0.36);
   const sp = springy(age, 1.35, 0.7); // position and size follow a damped spring, opacity a short fade
@@ -729,6 +744,7 @@ export const DiagramSvg: React.FC<{d: {bg?: string; elements: DiagramEl[]}; t: n
   const carried = useContext(Carried).in;
   const times = settled ? d.elements.map(() => -9) : diagramTimes(d.elements, timing).map((at, i) => (carried && (at <= 0.2 || (at < 1 && !d.elements[i].on)) ? -0.4 : at));
   const bg = d.bg ?? 'blueprint';
+  const sections = d.elements.flatMap((e, i) => (e.type === 'section' && e.heel ? [i] : []));
   const view = viewAt(viewKeys(d.elements, times), t);
   const cam = 1.004 + 0.026 * smoother(t / Math.max(1, timing.end - timing.start));
   return (
@@ -738,7 +754,7 @@ export const DiagramSvg: React.FC<{d: {bg?: string; elements: DiagramEl[]}; t: n
       <g transform={`translate(${VW / 2 + 2.2 * sway(t * 0.6, 1)} ${VH / 2 + 1.6 * sway(t * 0.5, 4)}) scale(${cam * view.zoom}) translate(${-view.cx} ${-view.cy})`}>
         <Backdrop bg={bg} t={t} />
         {bg === 'engine' ? standsFor(d.elements, times).map((s, i) => <g key={`s${i}`} opacity={smoother((t - s.at) / 0.36)}><StandArt s={s} /></g>) : null}
-        {d.elements.map((e, i) => <Element key={i} e={e} t={t} at={times[i]} timing={timing} accent={accent} bg={bg} />)}
+        {d.elements.map((e, i) => <Element key={i} e={e} t={t} at={times[i]} timing={timing} accent={accent} bg={bg} carrier={sections.map((q) => ({e: d.elements[q], at: times[q]})).sort((a, b) => Math.abs(a.e.x - (e.to?.[0] ?? e.x)) - Math.abs(b.e.x - (e.to?.[0] ?? e.x)))[0]} />)}
       </g>
       <rect width={VW} height={VH} fill="url(#rx-vignette)" />
     </svg>
