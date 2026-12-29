@@ -992,6 +992,28 @@
     "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf"
    ],
    "origin": "chained from 2026-12-29-constrained-by-draught-three-red-lights",
+   "status": "used",
+   "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk",
+   "usedBy": "2026-12-29-narrow-channel-rule-9-sailing-yacht-not-impede",
+   "usedAt": "2026-12-29"
+  },
+  {
+   "id": "approaching-a-bend-in-a-narrow-channel-one-prolonged-blast-rule-34-e",
+   "title": "Approaching a bend in a narrow channel: one prolonged blast (Rule 34(e))",
+   "stream": "deck",
+   "pillar": "colreg",
+   "level": "L2",
+   "priority": 76,
+   "tags": [
+    "exam",
+    "critical",
+    "colreg"
+   ],
+   "startFrom": [
+    "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf"
+   ],
+   "origin": "chained from 2026-12-29-narrow-channel-rule-9-sailing-yacht-not-impede",
    "status": "open",
    "addedAt": "2026-12-29",
    "addedBy": "daily-video-desk"
@@ -5558,6 +5580,44 @@
     "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
    ],
    "origin": "chained from 2026-12-29-heavy-lift-list-suspended-weight-calculation",
+   "status": "open",
+   "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "overtaking-in-a-narrow-channel-rule-9-e-and-the-rule-34-c-signals",
+   "title": "Overtaking in a narrow channel: Rule 9(e) and the Rule 34(c) signals",
+   "stream": "deck",
+   "pillar": "colreg",
+   "level": "L2",
+   "priority": 56,
+   "tags": [
+    "exam",
+    "colreg"
+   ],
+   "startFrom": [
+    "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf"
+   ],
+   "origin": "chained from 2026-12-29-narrow-channel-rule-9-sailing-yacht-not-impede",
+   "status": "open",
+   "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "fishing-vessels-in-a-narrow-channel-rule-9-c",
+   "title": "Fishing vessels in a narrow channel (Rule 9(c))",
+   "stream": "deck",
+   "pillar": "colreg",
+   "level": "L2",
+   "priority": 56,
+   "tags": [
+    "exam",
+    "colreg"
+   ],
+   "startFrom": [
+    "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf"
+   ],
+   "origin": "chained from 2026-12-29-narrow-channel-rule-9-sailing-yacht-not-impede",
    "status": "open",
    "addedAt": "2026-12-29",
    "addedBy": "daily-video-desk"

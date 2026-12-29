@@ -1,0 +1,201 @@
+{
+  "id": "2026-12-29-narrow-channel-rule-9-sailing-yacht-not-impede",
+  "template": "colreg-scenario",
+  "pillar": "colreg",
+  "series": "COLREG Night Navigation",
+  "level": "L2",
+  "audience": ["OOW", "Deck Cadet", "Second Officer", "Master"],
+  "title": "Narrow channel COLREG Rule 9(b): a sailing yacht crossing ahead of your ship",
+  "thumbnailText": "SAIL VS TANKER IN A CHANNEL",
+  "aspect": "9:16",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "nc-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "label": "NARROW CHANNEL",
+      "heading": "A red sidelight, no masthead light, crossing your channel",
+      "motif": "lighthouse",
+      "narration": "At night, a red sidelight with no masthead light starts crossing the channel ahead of your loaded tanker. Who keeps clear?",
+      "diagram": {"bg": "night", "elements": [
+        {"type": "nightvessel", "x": 500, "y": 600, "bearing": 290, "len": 560, "status": "sailing", "makingWay": true}
+      ]}
+    },
+    {
+      "id": "nc-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "label": "THE SITUATION",
+      "heading": "Deep tanker in the channel, yacht crossing",
+      "motif": "chart",
+      "narration": "You are the OOW, and your draught keeps you inside the dredged channel. The light is a sailing yacht. Power gives way to sail, right?",
+      "diagram": {"bg": "chart", "elements": [
+        {"type": "zone", "x": 0, "y": 0, "points": [[40, 330], [960, 330], [960, 490], [40, 490]], "color": "#2563EB"},
+        {"type": "ship", "x": 300, "y": 410, "view": "top", "len": 380},
+        {"type": "label", "x": 300, "y": 560, "text": "DREDGED CHANNEL", "on": "dredged"},
+        {"type": "path", "x": 0, "y": 0, "points": [[760, 170], [740, 300], [720, 470], [700, 640]], "mover": "dot", "color": "#F8FAFC", "on": "yacht"},
+        {"type": "label", "x": 560, "y": 160, "text": "SAILING YACHT", "to": [760, 175], "on": "sailing"},
+        {"type": "badge", "x": 760, "y": 700, "text": "RULE 18?", "on": "Power"}
+      ]}
+    },
+    {
+      "id": "nc-rule",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "RULES 18 AND 9(b)",
+      "heading": "Rule 9 comes before 'power gives way to sail'",
+      "motif": "inspection",
+      "cues": ["except where", "Rule 9(b)"],
+      "narration": "But Rule 18 begins: except where Rules 9, 10 and 13 otherwise require. Rule 9(b): a sailing vessel shall not impede a vessel that can safely navigate only within a narrow channel.",
+      "diagram": {"bg": "blueprint", "elements": [
+        {"type": "doc", "x": 270, "y": 250, "text": "RULE 18"},
+        {"type": "label", "x": 270, "y": 120, "text": "EXCEPT RULES 9, 10, 13", "on": "except"},
+        {"type": "doc", "x": 700, "y": 250, "text": "RULE 9(b)", "on": "9(b)"},
+        {"type": "arrow", "x": 590, "y": 250, "to": [390, 250], "on": "shall"},
+        {"type": "zone", "x": 0, "y": 0, "points": [[60, 500], [940, 500], [940, 640], [60, 640]], "color": "#2563EB", "on": "safely"},
+        {"type": "ship", "x": 480, "y": 570, "view": "top", "len": 420, "on": "navigate"},
+        {"type": "label", "x": 500, "y": 710, "text": "SAFE ONLY IN CHANNEL", "on": "within"}
+      ]}
+    },
+    {
+      "id": "nc-8f",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "RULE 8(f)",
+      "heading": "Not impeding means early action and sea room",
+      "motif": "radar",
+      "narration": "Under Rule 8(f), not impeding means early action that leaves you enough sea room, before any risk of collision develops.",
+      "diagram": {"bg": "chart", "elements": [
+        {"type": "zone", "x": 0, "y": 0, "points": [[40, 380], [960, 380], [960, 540], [40, 540]], "color": "#2563EB"},
+        {"type": "ship", "x": 260, "y": 460, "view": "top", "len": 360, "move": {"to": [420, 460], "on": "leaves"}},
+        {"type": "path", "x": 0, "y": 0, "points": [[820, 180], [800, 260], [740, 300], [700, 240]], "mover": "dot", "color": "#F8FAFC", "on": "early"},
+        {"type": "tick", "x": 880, "y": 280, "on": "action"},
+        {"type": "dim", "x": 600, "y": 460, "to": [760, 300], "text": "SEA ROOM", "on": "room"},
+        {"type": "label", "x": 700, "y": 680, "text": "BEFORE RISK OF COLLISION", "on": "before"}
+      ]}
+    },
+    {
+      "id": "nc-example",
+      "kind": "diagram",
+      "beat": "example",
+      "label": "YOUR ACTION",
+      "heading": "Keep to starboard, ease speed, signal if in doubt",
+      "motif": "bridge",
+      "cues": ["starboard side", "ease speed", "five short"],
+      "narration": "So you keep to the starboard side of the channel and ease speed. In doubt about her intention? Sound at least five short and rapid blasts.",
+      "diagram": {"bg": "sea", "elements": [
+        {"type": "ship", "x": 480, "y": 590, "variant": "tanker", "len": 760},
+        {"type": "badge", "x": 760, "y": 330, "text": "STARBOARD SIDE", "on": "starboard"},
+        {"type": "arrow", "x": 900, "y": 440, "to": [800, 440], "color": "#F59E0B", "on": "ease"},
+        {"type": "label", "x": 760, "y": 400, "text": "EASE SPEED", "on": "speed"},
+        {"type": "ring", "x": 190, "y": 330, "r2": 60, "on": "Sound"},
+        {"type": "value", "x": 230, "y": 180, "from": 0, "to2": 5, "unit": "SHORT BLASTS", "decimals": 0, "on": "five"},
+        {"type": "label", "x": 420, "y": 120, "text": "RULE 34(d)", "on": "blasts"}
+      ]}
+    },
+    {
+      "id": "nc-mistake",
+      "kind": "diagram",
+      "beat": "mistake",
+      "label": "COMMON MISTAKE",
+      "heading": "'Not impede' does not make you stand-on",
+      "motif": "voyage",
+      "narration": "The common mistake: reading not impede as stand on. If risk of collision still develops, you remain fully bound by the steering rules.",
+      "diagram": {"bg": "blueprint", "elements": [
+        {"type": "ship", "x": 380, "y": 460, "view": "top", "len": 460},
+        {"type": "cross", "x": 380, "y": 300, "on": "stand on"},
+        {"type": "path", "x": 0, "y": 0, "points": [[780, 240], [760, 340], [740, 440]], "mover": "dot", "color": "#F8FAFC", "on": "risk"},
+        {"type": "zone", "x": 740, "y": 440, "r2": 120, "color": "#EF4444", "on": "collision"},
+        {"type": "label", "x": 740, "y": 630, "text": "RISK OF COLLISION", "on": "develops"},
+        {"type": "label", "x": 380, "y": 640, "text": "YOU STILL ACT", "on": "bound"}
+      ]}
+    },
+    {
+      "id": "nc-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "She keeps clear early. You never stop avoiding collision.",
+      "motif": "chart",
+      "narration": "She keeps clear early. You never stop avoiding collision."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MSN 1781 (M+F): The Merchant Shipping (Distress Signals and Prevention of Collisions) Regulations 1996 (COLREG text)",
+      "publisher": "Maritime and Coastguard Agency",
+      "url": "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf"
+    },
+    {
+      "title": "Navigation Rules and Regulations Handbook (International Rules 8, 9, 18, 34)",
+      "publisher": "U.S. Coast Guard / NOAA",
+      "url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/docs/NavigationRulesStandardSize.pdf"
+    },
+    {
+      "title": "COLREGS Rule 9: Narrow Channels (loss prevention poster)",
+      "publisher": "Steamship Mutual / The Ship Safety Trust",
+      "url": "https://www.steamshipmutual.com/colregs-rule-9-narrow-channels"
+    },
+    {
+      "title": "Convention on the International Regulations for Preventing Collisions at Sea, 1972 (COLREGs)",
+      "publisher": "IMO",
+      "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-29",
+    "notes": "Checked against the COLREG text (USCG/NOAA handbook International column; Steamship Mutual Rule 9 poster): Rule 18 opens 'Except where Rules 9, 10 and 13 otherwise require'; Rule 18(a)(iv) power-driven vessel keeps out of the way of a sailing vessel; Rule 9(a) keep near the outer limit on the starboard side as is safe and practicable; Rule 9(b) a vessel of less than 20 m or a sailing vessel shall not impede the passage of a vessel which can safely navigate only within a narrow channel or fairway; Rule 9(d) shall not cross if that impedes such a vessel, which may use the Rule 34(d) signal if in doubt; Rule 8(f)(i) a vessel required not to impede shall, when required by the circumstances, take early action to allow sufficient sea room; 8(f)(ii) not relieved of that obligation if risk of collision develops; 8(f)(iii) the vessel not to be impeded remains fully obliged to comply with the Part B rules when risk of collision exists; Rule 34(d) at least five short and rapid blasts, vessels in sight. Sailing vessel underway shows sidelights and sternlight, no masthead light (Rule 25); lights in the hook are computed by the renderer. Easing speed is general good practice, not a prescribed action; scenario is illustrative."
+  },
+  "meta": {
+    "description": "A sailing yacht crosses a narrow channel ahead of your deep-draught ship: does power give way to sail? COLREG Rule 18 starts with 'except where Rules 9, 10 and 13 otherwise require', and Rule 9(b) says the yacht shall not impede you. Rule 8(f) explains what not impeding means, and why the big ship still has to act if risk of collision develops.",
+    "keywords": [
+      "COLREG Rule 9",
+      "narrow channel rule",
+      "shall not impede",
+      "COLREG Rule 8(f)",
+      "sailing vessel in narrow channel",
+      "power gives way to sail exception",
+      "five short blasts Rule 34(d)",
+      "OOW COLREG"
+    ],
+    "hashtags": ["#COLREG", "#NarrowChannel", "#OOW", "#DeckOfficer", "#Seafarers"],
+    "question": "Have you had a yacht cross ahead in a channel? Did it keep clear early, or did you have to act?"
+  },
+  "concept": {
+    "domain": "Navigation",
+    "category": "COLREG",
+    "subcategory": "Steering and sailing rules: narrow channels",
+    "concept": "Not impeding a vessel that can safely navigate only within a narrow channel",
+    "microConcept": "Rule 18 yields to Rule 9: a sailing vessel shall not impede a deep-draught ship in a narrow channel (9(b), 9(d)); not impeding means early action and sea room (8(f)(i)); if risk of collision develops both still have duties (8(f)(ii), (iii)); Rule 34(d) signal if in doubt",
+    "contentType": "What Would You Do?",
+    "audience": "Cadet / OOW",
+    "department": "deck",
+    "knowledgeLevel": "Intermediate",
+    "shipType": "Deep-draught vessels (tankers, bulk carriers, container ships)",
+    "regulation": "COLREG Rules 8(f), 9(a), 9(b), 9(d), 18, 34(d)",
+    "equipment": "Navigation lights, whistle",
+    "operationalStage": "Port approach and channel navigation",
+    "safetyCriticality": "high",
+    "series": "COLREG Night Navigation",
+    "episode": 7,
+    "keyTakeaway": "She keeps clear early. You never stop avoiding collision.",
+    "commonMistake": "Reading 'shall not impede' as stand-on status for the big ship and holding course and speed into a close-quarters situation.",
+    "relatedTopics": [
+      "Avoid impeding versus keep out of the way (Rule 8(f))",
+      "Overtaking in a narrow channel: Rule 9(e) and the Rule 34(c) signals",
+      "Approaching a bend in a narrow channel: one prolonged blast (Rule 34(e))",
+      "Vessels under 20 m in a TSS: Rule 10(j)",
+      "Fishing vessels in a narrow channel (Rule 9(c))"
+    ]
+  },
+  "origin": {"type": "queue"}
+}
