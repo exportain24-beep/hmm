@@ -2772,6 +2772,68 @@
     }
    ],
    "notes": "29 Dec 09:48 desk run, quota 1 (12:22). Earlier run rejected the three-strikes story (no casualties then); fatality is materially new. Rejected: Iraq oil via Syria (industry, <55), HMS Glasgow flooding (naval, <55), Cape Don lift (<55), Kandla concession (<55)."
+  },
+  "HM-2026-122904": {
+   "eventId": "HM-2026-122904",
+   "slug": "barge-311-containers-aground-mersing",
+   "type": "incident",
+   "title": "Barge With 311 Containers Aground in Johor",
+   "location": "AIR PAPAN BEACH, MERSING",
+   "eventDate": "2026-12-27",
+   "sources": [
+    {
+     "title": "Container barge runs aground at Johor beach amid rough weather",
+     "publisher": "Free Malaysia Today (citing Marine Department of Malaysia)",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/container-barge-runs-aground-at-johor-beach-amid-rough-weather",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Barge Carrying 311 Containers Runs Aground On Malaysian Beach After Towline Is Released",
+     "publisher": "Marine Insight (citing Bernama, FMT)",
+     "url": "https://www.marineinsight.com/barge-311-containers-aground-malaysia-beach/",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Barge carrying 311 containers runs aground off Mersing",
+     "publisher": "New Straits Times (discovery only, not opened)",
+     "url": "https://www.nst.com.my/amp/news/regional/2026/12/1607808/barge-carrying-311-containers-runs-aground-mersing",
+     "date": "2026-12-28"
+    }
+   ],
+   "verifiedFacts": [
+    "Barge Mitra 3007 (91 m, 311 containers) towed by Indonesian-registered tug Victory 2017, Pasir Panjang to Kuantan, departed 23 Dec (JLM via FMT, Bernama)",
+    "Anchored off Penyabong, Mersing ~02:00 27 Dec to shelter; control compromised ~09:00 as weather worsened; towline released to protect tug and crew; barge grounded at Pantai Air Papan (JLM)",
+    "NAVTEX warnings and port circular issued; Section 381 MSO 1952 notice to owners to recover; site inspected 28 Dec; cause under investigation",
+    "No injuries reported; barge unmanned"
+   ],
+   "unverifiedClaims": [
+    "None material; pollution and container losses not reported either way"
+   ],
+   "conflicts": [
+    "Reports differ on whether the department or the tug released the towline; card does not attribute"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 63,
+   "scoreBreakdown": {
+    "recency": 17,
+    "safety": 12,
+    "operational": 11,
+    "regulatory": 6,
+    "human": 3,
+    "industry": 6,
+    "source": 8
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-29T13:20Z",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-29T1522-barge-311-containers-aground-mersing.json",
+     "at": "2026-12-29T13:20Z"
+    }
+   ],
+   "notes": "29 Dec 12:48 desk run, quota 1 (15:22). Chosen for mix (last four cards Gulf security/incidents). Rejected/held: MT Sea Gull 9 auction order (Orissa HC, order 24 Dec; ~52, below 55); CENTCOM strike on IRGC mine-laying USV 28 Dec (third similar strike, Hormuz saturated, ~58, held); Korea DL Amber/New Challenge third officer booked (already in HM-2026-122601 since 26 Dec, not new); Iran 'three tankers hit mines' claim (IRGC only, UNCONFIRMED); 56 vessels stranded on Parana (no material change to HM-2026-122902, single unofficial figure)."
   }
  }
 }
