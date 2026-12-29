@@ -1820,5 +1820,37 @@
         "at": "2026-12-29T07:36:50.454Z"
       }
     }
+  },
+  "2026-12-29-fuel-spray-hot-surfaces-220-degrees": {
+    "title": "Fuel spray on a hot surface: why SOLAS wants everything above 220°C insulated",
+    "producedAt": "2026-12-29T08:50:42.188Z",
+    "platforms": {
+      "youtube": {
+        "id": "u_dK7tK8cRE",
+        "url": "https://www.youtube.com/watch?v=u_dK7tK8cRE",
+        "at": "2026-12-29T10:00:09.252Z"
+      },
+      "facebook": {
+        "id": "1907591200479273",
+        "url": "https://www.facebook.com/reel/1907591200479273",
+        "at": "2026-12-29T10:00:21.943Z"
+      },
+      "instagram": {
+        "id": "18075935570510286",
+        "at": "2026-12-29T10:01:48.953Z"
+      },
+      "tiktok": {
+        "id": "6b33850e540cfa94439ac187",
+        "at": "2026-12-29T10:02:00.320Z"
+      },
+      "linkedin": {
+        "id": "6b3385192e0f5d2fa070527e",
+        "at": "2026-12-29T10:02:11.853Z"
+      },
+      "x": {
+        "id": "6b33852413c76ae06238059c",
+        "at": "2026-12-29T10:02:19.120Z"
+      }
+    }
   }
 }
