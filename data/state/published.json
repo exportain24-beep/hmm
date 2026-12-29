@@ -1722,5 +1722,38 @@
         "at": "2026-12-29T04:03:10.900Z"
       }
     }
+  },
+  "ad-2026-12-29-position-in-message": {
+    "title": "A position in a message? See it on the chart with its weather",
+    "fingerprint": "ad-position-in-message",
+    "producedAt": "2026-12-29T04:41:59.558Z",
+    "platforms": {
+      "youtube": {
+        "id": "v_toUTgaK6g",
+        "url": "https://www.youtube.com/watch?v=v_toUTgaK6g",
+        "at": "2026-12-29T06:00:07.719Z"
+      },
+      "facebook": {
+        "id": "2070371033936180",
+        "url": "https://www.facebook.com/reel/2070371033936180",
+        "at": "2026-12-29T06:00:24.901Z"
+      },
+      "instagram": {
+        "id": "18674084413039783",
+        "at": "2026-12-29T06:01:12.329Z"
+      },
+      "tiktok": {
+        "id": "6b334ca913c76ae06221a574",
+        "at": "2026-12-29T06:01:23.684Z"
+      },
+      "linkedin": {
+        "id": "6b334cb413c76ae06221a7cd",
+        "at": "2026-12-29T06:01:35.012Z"
+      },
+      "x": {
+        "id": "6b334cc013c76ae06221b361",
+        "at": "2026-12-29T06:01:42.362Z"
+      }
+    }
   }
 }
