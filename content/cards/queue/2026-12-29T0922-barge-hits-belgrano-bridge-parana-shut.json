@@ -1,0 +1,85 @@
+{
+  "id": "barge-hits-belgrano-bridge-parana-shut",
+  "type": "navigation",
+  "headline": "Barge Hits Belgrano Bridge, Paraná Passage Shut",
+  "headlineAccent": "Paraná Passage Shut",
+  "subheadline": "Second strike on the same pier in under three months",
+  "location": "PARANÁ RIVER, ARGENTINA",
+  "dateLabel": "23 DEC 2026",
+  "insight": "A barge in the iron ore tow pushed by Gamarra struck pier 5 of the Chaco-Corrientes bridge and took on water. Prefectura shut the passage; about 20 vessels are waiting.",
+  "publishAtUtc": "2026-12-29T09:22:00Z",
+  "eventId": "HM-2026-122902",
+  "priorityScore": 61,
+  "pillar": "safety",
+  "audience": [
+    "Master",
+    "Pilot",
+    "OOW",
+    "Tug Operator",
+    "Ship Manager"
+  ],
+  "sources": [
+    {
+      "title": "Un convoy boliviano rozó el puente Belgrano y una barcaza sufrió ingreso de agua",
+      "publisher": "El Litoral",
+      "url": "https://www.ellitoral.com.ar/policiales/2026-12-24-15-38-0-un-convoy-boliviano-rozo-el-puente-belgrano-y-una-barcaza-sufrio-ingreso-de-agua",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Navegación cerrada en puente Belgrano sin fecha de apertura por falta de fichaje técnico",
+      "publisher": "Noticiero 9",
+      "url": "https://www.noticiero9.com.ar/38082-navegacion-cerrada-en-puente-belgrano-sin-fecha-de-apertura-por-falta-de-fichaje-tecnico",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "20 convoyes varados en el puente General Belgrano por una crecida y un nuevo choque",
+      "publisher": "GlobalPorts",
+      "url": "https://www.globalports.com.ar/hidrovia-convoyes-varados-puente-general-belgrano-crecida-choque/",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "Prefectura suspende la navegación bajo el puente Belgrano tras choque de una barcaza",
+      "publisher": "DataPortuaria",
+      "url": "https://dataportuaria.com/es/destacadas/prefectura-suspende-la-navegacion-bajo-el-puente-belgrano-tras-choque-de-una-barcaza-c50a1b",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Bridge Over Parana River Hit By Barge Tow for Second Time in Three Months",
+      "publisher": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/bridge-over-parana-river-hit-by-barge-tow-for-second-time-in-three-months",
+      "date": "2026-12-28"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-29T07:10:00Z",
+    "notes": "CORROBORATED (El Litoral, Noticiero 9, GlobalPorts, DataPortuaria citing Prefectura Naval Argentina; MarEx headline): 23 Dec 2026 about 07:22, barge MAG 11 in the tow of pusher Gamarra (12 barges, over 30,500 t iron ore, Asuncion to Nueva Palmira) contacted the fender and pier 5 of the General Manuel Belgrano bridge (Chaco-Corrientes) southbound and took on water; master first reported a crossing without incident and radioed the contact about 14:40; Prefectura closed the passage preventively, no reopening date pending technical inspection (as of 26-28 Dec); about 20 vessels and tows waiting (GlobalPorts, DataPortuaria); convoy crossed in three groups of four, 153.96 x 31 m, inside the 180 x 50 m limit set after the 3 Oct strike by Paraguayan tug Tio Jan on the same pier; river above 8 m at Corrientes; Corrientes federal prosecutor opened proceedings, no restrictive measures on tug or crew. Not stated: structural damage to the bridge, injuries (none reported). Flag of Gamarra/MAG 11: reported as Bolivian convoy; not stated in the card. Event 23 Dec, card labelled with event date, not called new; closure status as last reported 28 Dec. MarEx article not opened (fetch refused); facts taken from the Spanish-language reports. Photo: the actual bridge (file photo, not the incident), Commons file by Pertile, GFDL/CC BY 3.0, licence read from a Commons mirror (Commons not reachable from this run)."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/General_Belgrano_Bridge_and_Corrientes_beach.jpg?width=1600",
+    "credit": "Pertile / Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "representative": true
+  },
+  "meta": {
+    "description": "On 23 December 2026 at about 07:22, the barge MAG 11, part of a 12-barge iron ore tow pushed by Gamarra from Asuncion to Nueva Palmira, struck the fender and pier 5 of the General Manuel Belgrano bridge between Chaco and Corrientes and took on water; the master first reported the crossing as without incident and radioed the contact about seven hours later. Prefectura Naval Argentina closed navigation under the bridge until technical inspections confirm the piers and protection system are sound, and as of 28 December about 20 vessels and tows were waiting with no reopening date. The convoy, crossing in groups of four, was within the 180 m by 50 m limit imposed after the tug Tio Jan hit the same pier on 3 October, with the Parana running above 8 m at Corrientes. The Corrientes federal prosecutor has opened proceedings; no injuries were reported.",
+    "keywords": [
+      "Parana waterway",
+      "bridge allision",
+      "barge convoy",
+      "Prefectura Naval Argentina",
+      "Hidrovia",
+      "inland navigation safety"
+    ],
+    "hashtags": [
+      "#MaritimeSafety",
+      "#InlandShipping",
+      "#Hidrovia",
+      "#BridgeStrike",
+      "#Towing"
+    ],
+    "question": "In a flooding river with strong current, what margin do you plan before committing a tow to a bridge span?",
+    "altText": "Representative file photo of the cable-stayed General Belgrano bridge over the Parana River seen from a Corrientes beach, with HeyMariner text: barge hits Belgrano bridge, Parana passage shut after a tow struck pier 5 on 23 December 2026."
+  }
+}

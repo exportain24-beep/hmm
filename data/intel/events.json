@@ -2632,6 +2632,83 @@
     }
    ],
    "notes": "29 Dec 03:48 desk run. Rejected same run: Iran harassment strikes (already covered by ongoing Gulf events), HMS Glasgow flooding (naval, low merchant relevance), Dominican diesel seizure (score <55)."
+  },
+  "HM-2026-122902": {
+   "eventId": "HM-2026-122902",
+   "slug": "barge-hits-belgrano-bridge-parana-shut",
+   "type": "navigation",
+   "title": "Barge Hits Belgrano Bridge, Paraná Passage Shut",
+   "location": "PARANÁ RIVER, ARGENTINA",
+   "eventDate": "2026-12-23 (allision); closure ongoing as of 2026-12-28",
+   "sources": [
+    {
+     "title": "Un convoy boliviano rozó el puente Belgrano y una barcaza sufrió ingreso de agua",
+     "publisher": "El Litoral",
+     "url": "https://www.ellitoral.com.ar/policiales/2026-12-24-15-38-0-un-convoy-boliviano-rozo-el-puente-belgrano-y-una-barcaza-sufrio-ingreso-de-agua",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Navegación cerrada en puente Belgrano sin fecha de apertura por falta de fichaje técnico",
+     "publisher": "Noticiero 9",
+     "url": "https://www.noticiero9.com.ar/38082-navegacion-cerrada-en-puente-belgrano-sin-fecha-de-apertura-por-falta-de-fichaje-tecnico",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "20 convoyes varados en el puente General Belgrano por una crecida y un nuevo choque",
+     "publisher": "GlobalPorts",
+     "url": "https://www.globalports.com.ar/hidrovia-convoyes-varados-puente-general-belgrano-crecida-choque/",
+     "date": "2026-12-27"
+    },
+    {
+     "title": "Prefectura suspende la navegación bajo el puente Belgrano tras choque de una barcaza",
+     "publisher": "DataPortuaria",
+     "url": "https://dataportuaria.com/es/destacadas/prefectura-suspende-la-navegacion-bajo-el-puente-belgrano-tras-choque-de-una-barcaza-c50a1b",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Bridge Over Parana River Hit By Barge Tow for Second Time in Three Months",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/bridge-over-parana-river-hit-by-barge-tow-for-second-time-in-three-months",
+     "date": "2026-12-28"
+    }
+   ],
+   "verifiedFacts": [
+    "23 Dec 2026 ~07:22: barge MAG 11 (tow of pusher Gamarra, 12 barges, >30,500 t iron ore, Asuncion to Nueva Palmira) hit fender and pier 5 of General Manuel Belgrano bridge, took on water",
+    "Master initially reported crossing without incident; radioed contact ~14:40",
+    "Prefectura Naval Argentina closed passage preventively, no reopening date pending technical inspection (26-28 Dec reports)",
+    "About 20 vessels/tows waiting (GlobalPorts 27 Dec, DataPortuaria 28 Dec)",
+    "Convoy crossed in groups of four, 153.96 x 31 m, within 180 x 50 m limit set after 3 Oct Tio Jan strike on same pier",
+    "Parana above 8 m at Corrientes; Corrientes federal prosecutor opened proceedings; no restrictive measures on tug/crew; no injuries reported"
+   ],
+   "unverifiedClaims": [
+    "Bolivian flag of convoy/barge (reported by El Litoral, GlobalPorts; not independently checked)",
+    "Structural damage to bridge (not stated by Prefectura)"
+   ],
+   "conflicts": [
+    "Oct restriction: Nortecorrientes describes Tio Jan hitting 'a protective defense' (date given as Saturday before 6 Oct); GlobalPorts/Noticiero 9 date it 3 Oct at pier 5 fender"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 61,
+   "scoreBreakdown": {
+    "recency": 12,
+    "safety": 14,
+    "operational": 13,
+    "regulatory": 7,
+    "human": 2,
+    "industry": 6,
+    "source": 7
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-29T07:10Z",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-29T0922-barge-hits-belgrano-bridge-parana-shut.json",
+     "at": "2026-12-29T07:10Z"
+    }
+   ],
+   "notes": "29 Dec 06:48 desk run, quota 1 (09:22). Rejected: Iran three more strikes (ongoing Gulf conflict, already heavily covered today: Al Tarf, Jubail, Ras Isa), tug cocaine seizure off West Africa (could not verify primary details, score <55), COSCO VLCC expansion (industry, <55), Cape Don lift (<55)."
   }
  }
 }
