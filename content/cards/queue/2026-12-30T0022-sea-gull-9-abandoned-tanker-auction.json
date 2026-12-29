@@ -1,0 +1,40 @@
+{
+  "id": "sea-gull-9-abandoned-tanker-auction",
+  "type": "seafarer",
+  "headline": "Court Orders Sale of Abandoned Tanker Sea Gull 9",
+  "headlineAccent": "Tanker Sea Gull 9",
+  "subheadline": "Crew unpaid since September",
+  "location": "PARADIP, INDIA",
+  "dateLabel": "24 DEC 2026",
+  "insight": "Orissa High Court ordered the auction of MT Sea Gull 9 at Paradip after her owners abandoned her in October. Crew wages have been unpaid since September.",
+  "publishAtUtc": "2026-12-30T00:22:00Z",
+  "eventId": "HM-2026-122908",
+  "priorityScore": 56,
+  "pillar": "career",
+  "audience": ["Seafarers", "Master", "Crew Manager", "P&I", "Port Authority"],
+  "sources": [
+    {"title": "Orissa HC moves to auction arrested vessel off Paradip", "publisher": "OrissaPOST (UNI)", "url": "https://www.orissapost.com/orissa-hc-moves-to-auction-arrested-vessel-off-paradip/", "date": "2026-12-25"},
+    {"title": "Orissa HC Orders Auction Of Damaged Cargo Ship MT Seagull-9 Stranded At Paradip Port", "publisher": "OdishaBytes", "url": "https://odishabytes.com/orissa-hc-orders-auction-of-damaged-cargo-ship-mt-seagull-9-stranded-at-paradip-port/", "date": "2026-12-25"},
+    {"title": "Indian Court Orders Auction Of Abandoned Tanker MT Sea Gull 9 After Crew Go Unpaid Since September", "publisher": "Marine Insight", "url": "https://www.marineinsight.com/mt-sea-gull-9-auction-orissa-high-court/", "date": "2026-12-29"},
+    {"title": "India Orders Auction of Abandoned Tanker After Rescue Months Ago", "publisher": "The Maritime Executive", "url": "https://maritime-executive.com/article/india-orders-auction-of-abandoned-tanker-after-rescue-months-ago", "date": "2026-12-29"}
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-29T22:00:00Z",
+    "notes": "VERIFIED (court order reported by UNI/OrissaPOST, OdishaBytes, Marine Insight, MarEx): Orissa High Court (Justice V. Narasingh) on Thu 24 Dec 2026 ordered judicial sale of MT Sea Gull 9, arrested 1 Dec at Paradip on application of The London Steam-Ship Owners' Mutual Insurance Association, claiming Rs 48.48 lakh; owners told the club in October they had abandoned the vessel; crew wages unpaid since September; provisions, water, bunkers and repatriation not provided by owners, club meeting essentials on humanitarian grounds; valuation within 15 days, auction notice by 14 Jan 2027, bids due 11 Feb, opened 18 Feb 2027. CORROBORATED background: Sept 2026 Indian Coast Guard assisted the Belize-flagged tanker after engine loss and ballast tank flooding about 35 nm off Paradip with about 9,000 t palm oil (Marine Insight; ICG Sept reports). CONFLICT: legal costs Rs 2 lakh (OrissaPOST, Marine Insight) vs Rs 20 lakh (OdishaBytes), not used. UNCONFIRMED: current crew number and nationalities. Order 24 Dec, reported 25-29 Dec. Photo: representative public-domain U.S. Navy tanker photo, not Sea Gull 9."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sirius_Star_2008e.jpg?width=1600",
+    "credit": "AWO2 William S. Stevens, U.S. Navy / Wikimedia Commons",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "On 24 December 2026 the Orissa High Court ordered the judicial sale of the Belize-flagged tanker MT Sea Gull 9, arrested at Paradip Port on 1 December on a Rs 48.48 lakh claim by The London Steam-Ship Owners' Mutual Insurance Association. The owners told the insurer in October they had abandoned the vessel; crew wages have been unpaid since September and the club has been meeting essential needs on humanitarian grounds. The tanker was brought into Paradip in September after the Indian Coast Guard assisted her following engine failure and ballast tank flooding. Bids are due on 11 February 2027, with crew claims to be handled separately under India's Admiralty Act 2017.",
+    "keywords": ["seafarer abandonment", "Sea Gull 9", "Paradip", "judicial sale", "Admiralty Act", "unpaid wages"],
+    "hashtags": ["#Seafarers", "#CrewWelfare", "#MaritimeLaw", "#India", "#ShippingNews"],
+    "question": "Should a judicial sale pay the crew's wage claims before every other creditor?",
+    "altText": "Representative photo of a large oil tanker at anchor, with HeyMariner text: Orissa High Court orders sale of abandoned tanker Sea Gull 9 at Paradip, 24 December 2026."
+  }
+}

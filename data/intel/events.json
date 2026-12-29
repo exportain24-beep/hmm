@@ -2980,6 +2980,128 @@
     "HM-2026-111403"
    ],
    "notes": "29 Dec 18:48 desk run, quota 1 (20:22; 22:22 left for next run). Rejected/held: Sea Gull 9 auction, Iran mine claims (JMIC: unconfirmed), 53 Iranian tankers stranded (blockade context, analysis), FMC SoCal port-fee probe (industry, <55), newbuild orders (<55), Oceania Sonata fire (already HM-2026-122810)."
+  },
+  "HM-2026-122907": {
+   "eventId": "HM-2026-122907",
+   "slug": "kavita-crew-unpaid-five-months-mombasa",
+   "type": "seafarer",
+   "title": "22 Kavita Crew Unpaid Five Months in Mombasa",
+   "location": "MOMBASA, KENYA",
+   "eventDate": "ongoing since 19 Oct 2026 (reported 28-29 Dec)",
+   "sources": [
+    {
+     "title": "How Sh112m dispute left 22 sailors stranded in Mombasa for five months",
+     "publisher": "Daily Nation (Kenya)",
+     "url": "https://nation.africa/kenya/counties/mombasa/how-sh112m-dispute-left-22-sailors-stranded-in-mombasa-for-five-months-11263032",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "22 Seafarers Including Indians Stranded In Kenya Without Pay For 5 Months",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/22-seafarers-stranded-kenya-mv-kavita-unpaid/",
+     "date": "2026-12-29"
+    }
+   ],
+   "verifiedFacts": [
+    "Vanuatu-flagged bulker MV Kavita arrived Mombasa from Dubai 19 Oct 2026 to bunker; held under court order over unpaid bunkers (Aram Petroleum, Sh112,609,384.65 as of 30 Oct)",
+    "22 crew (India, Sri Lanka, South Sudan) unpaid five months; food and water short; chief cook hospitalised",
+    "Mission to Seafarers Mombasa supporting crew; KMA and ITF at 21 Dec meeting"
+   ],
+   "unverifiedClaims": [
+    "Owner/manager identity and response",
+    "ILO abandonment database listing"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 57,
+   "scoreBreakdown": {
+    "recency": 14,
+    "safety": 6,
+    "operational": 6,
+    "regulatory": 8,
+    "human": 10,
+    "industry": 5,
+    "source": 8
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-29T22:00Z",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-29T2222-kavita-crew-unpaid-five-months-mombasa.json",
+     "at": "2026-12-29T22:00Z"
+    }
+   ],
+   "notes": "29 Dec 21:48 desk run, quota 2 (22:22, 00:22). Rejected this run: Korea Jindo collision arrests (HM-2026-122601 update) - MarEx says arrested, Marine Insight/Yonhap say booked, conflicting on which ship the Filipino third officer served; not materially significant enough for UPDATE with conflicts; gCaptain 'Drone attack kills Indian seafarer' = HM-2026-122903 (already carded); LNG tankers divert from Florida Straits (AIS-only, intent unverified, <55); newbuild/market items (<55)."
+  },
+  "HM-2026-122908": {
+   "eventId": "HM-2026-122908",
+   "slug": "sea-gull-9-abandoned-tanker-auction",
+   "type": "seafarer",
+   "title": "Court Orders Sale of Abandoned Tanker Sea Gull 9",
+   "location": "PARADIP, INDIA",
+   "eventDate": "2026-12-24 (court order)",
+   "sources": [
+    {
+     "title": "Orissa HC moves to auction arrested vessel off Paradip",
+     "publisher": "OrissaPOST (UNI)",
+     "url": "https://www.orissapost.com/orissa-hc-moves-to-auction-arrested-vessel-off-paradip/",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "Orissa HC Orders Auction Of Damaged Cargo Ship MT Seagull-9 Stranded At Paradip Port",
+     "publisher": "OdishaBytes",
+     "url": "https://odishabytes.com/orissa-hc-orders-auction-of-damaged-cargo-ship-mt-seagull-9-stranded-at-paradip-port/",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "Indian Court Orders Auction Of Abandoned Tanker MT Sea Gull 9 After Crew Go Unpaid Since September",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/mt-sea-gull-9-auction-orissa-high-court/",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "India Orders Auction of Abandoned Tanker After Rescue Months Ago",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/india-orders-auction-of-abandoned-tanker-after-rescue-months-ago",
+     "date": "2026-12-29"
+    }
+   ],
+   "verifiedFacts": [
+    "Orissa HC (Justice V. Narasingh) 24 Dec 2026 ordered judicial sale of MT Sea Gull 9, arrested 1 Dec at Paradip",
+    "Applicant London Steam-Ship Owners' Mutual Insurance Association, claim Rs 48.48 lakh",
+    "Owners told club in October they abandoned the vessel; crew wages unpaid since September; club meeting essentials",
+    "Valuation 15 days; notice by 14 Jan 2027; bids due 11 Feb; opening 18 Feb 2027",
+    "Sept 2026 ICG assisted Belize-flagged tanker after engine loss and ballast flooding ~35 nm off Paradip, ~9,000 t palm oil"
+   ],
+   "unverifiedClaims": [
+    "Current crew size and nationalities"
+   ],
+   "conflicts": [
+    "Legal costs Rs 2 lakh (OrissaPOST, Marine Insight) vs Rs 20 lakh (OdishaBytes)"
+   ],
+   "verificationStatus": "VERIFIED",
+   "priorityScore": 56,
+   "scoreBreakdown": {
+    "recency": 12,
+    "safety": 6,
+    "operational": 7,
+    "regulatory": 8,
+    "human": 9,
+    "industry": 6,
+    "source": 8
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-29T22:00Z",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-30T0022-sea-gull-9-abandoned-tanker-auction.json",
+     "at": "2026-12-29T22:00Z"
+    }
+   ]
   }
  }
 }

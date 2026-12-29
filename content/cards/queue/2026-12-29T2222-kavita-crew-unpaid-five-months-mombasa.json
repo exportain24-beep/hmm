@@ -1,0 +1,38 @@
+{
+  "id": "kavita-crew-unpaid-five-months-mombasa",
+  "type": "seafarer",
+  "headline": "22 Kavita Crew Unpaid Five Months in Mombasa",
+  "headlineAccent": "Five Months in Mombasa",
+  "subheadline": "Bulker held over unpaid fuel bill",
+  "location": "MOMBASA, KENYA",
+  "dateLabel": "29 DEC 2026",
+  "insight": "22 seafarers from India, Sri Lanka and South Sudan remain on the court-held bulker MV Kavita, unpaid for five months and short of food and water.",
+  "publishAtUtc": "2026-12-29T22:22:00Z",
+  "eventId": "HM-2026-122907",
+  "priorityScore": 57,
+  "pillar": "career",
+  "audience": ["Seafarers", "Master", "Crew Manager", "Port Welfare", "Flag State"],
+  "sources": [
+    {"title": "How Sh112m dispute left 22 sailors stranded in Mombasa for five months", "publisher": "Daily Nation (Kenya)", "url": "https://nation.africa/kenya/counties/mombasa/how-sh112m-dispute-left-22-sailors-stranded-in-mombasa-for-five-months-11263032", "date": "2026-12-28"},
+    {"title": "22 Seafarers Including Indians Stranded In Kenya Without Pay For 5 Months", "publisher": "Marine Insight (citing Daily Nation and Mission to Seafarers Mombasa)", "url": "https://www.marineinsight.com/22-seafarers-stranded-kenya-mv-kavita-unpaid/", "date": "2026-12-29"}
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-29T22:00:00Z",
+    "notes": "CORROBORATED (Daily Nation citing court documents and Mission to Seafarers Mombasa; Marine Insight 29 Dec): Vanuatu-flagged dry bulk carrier MV Kavita arrived Mombasa from Dubai 19 Oct 2026, mainly to bunker; held under court order over unpaid bunker bills claimed by Aram Petroleum, Sh112,609,384.65 (about US$865,893) as of 30 Oct; 22 crew from India, Sri Lanka and South Sudan unpaid five months; food, water and necessities running short; chief cook hospitalised; Mission to Seafarers providing meals, welfare and medical support; KMA and ITF attended 21 Dec meeting with agency and crew. UNCONFIRMED: owner/manager identity and response (not reported); ILO abandonment database listing (not checked). Ongoing situation, reported 28-29 Dec. Photo: representative bulk carrier (Aeolian Vision), not MV Kavita."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aeolian_Vision_2012-04-15_JDohrn.jpg?width=1600",
+    "credit": "Jens Dohrn / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "representative": true
+  },
+  "meta": {
+    "description": "22 seafarers from India, Sri Lanka and South Sudan are stranded on the Vanuatu-flagged dry bulk carrier MV Kavita at the Port of Mombasa, Kenya, unpaid for five months. The ship arrived from Dubai on 19 October 2026 to bunker and is held under a court order over unpaid fuel bills of about Sh112.6 million (around US$866,000) claimed by supplier Aram Petroleum. Food and water are running short, the chief cook was hospitalised, and the Mission to Seafarers Mombasa is supporting the crew; the Kenya Maritime Authority and ITF met the crew and agency on 21 December.",
+    "keywords": ["seafarer abandonment", "unpaid wages", "MV Kavita", "Mombasa", "Maritime Labour Convention", "crew welfare"],
+    "hashtags": ["#Seafarers", "#CrewWelfare", "#MLC2006", "#Mombasa", "#ShippingNews"],
+    "question": "When an owner stops paying wages and provisions, what should a crew do first to protect itself?",
+    "altText": "Representative photo of a loaded bulk carrier underway, with HeyMariner text: 22 crew of MV Kavita unpaid for five months in Mombasa, Kenya, December 2026."
+  }
+}
