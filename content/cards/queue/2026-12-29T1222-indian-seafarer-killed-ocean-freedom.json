@@ -1,0 +1,39 @@
+{
+  "id": "indian-seafarer-killed-ocean-freedom",
+  "type": "security",
+  "headline": "Seafarer Killed as Bulker Struck Off Musandam",
+  "headlineAccent": "Off Musandam",
+  "subheadline": "Third seafarer death in Gulf attacks within a week",
+  "location": "OFF KUMZAR, OMAN",
+  "dateLabel": "28 DEC 2026",
+  "insight": "Bulker Ocean Freedom was hit on the bridge by a projectile 9 nm east of Kumzar. India says an Indian crewman died of his injuries; the other 16 crew are safe.",
+  "publishAtUtc": "2026-12-29T12:22:00Z",
+  "eventId": "HM-2026-122903",
+  "priorityScore": 77,
+  "pillar": "safety",
+  "audience": ["Master", "Chief Officer", "OOW", "Ship Security Officer", "CSO", "Ship Manager"],
+  "sources": [
+    {"title": "Dubai consulate pledges support after Indian sailor killed in drone strike on ship near UAE", "publisher": "The National (citing Indian Consulate Dubai, India's Ministry of External Affairs and Shipping Minister)", "url": "https://www.thenationalnews.com/news/uae/2026/12/29/dubai-consulate-pledges-support-after-indian-sailor-killed-in-drone-strike-on-ship-near-uae/", "date": "2026-12-29"},
+    {"title": "Seafarer killed after projectiles strike at least four vessels in Strait of Hormuz over three-day period", "publisher": "Baird Maritime (citing UKMTO warnings 273-276/26)", "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/strait-hormuz-vessels-projectile-strikes", "date": "2026-12-29"},
+    {"title": "Iran Continues Harassing Vessel Traffic With Three More Strikes", "publisher": "The Maritime Executive", "url": "https://maritime-executive.com/article/iran-continues-harassing-tanker-traffic-with-three-more-strikes", "date": "2026-12-28"}
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-29T10:15:00Z",
+    "notes": "CORROBORATED: UKMTO warning 275-26 (via Baird Maritime): vessel struck 28 Dec 2026 about 10:10 UTC, about 9 nm east of Kumzar, Oman, outbound, projectile hit the starboard side of the bridge, vessel proceeded under own power, one crew injured. Orbital Risk Intelligence identified her as bulker Ocean Freedom (IMO 9700017), position and time match (MarEx, Baird). Indian Consulate Dubai, MEA and Shipping Minister Sonowal (via The National, 29 Dec): Indian seafarer on MV Ocean Freedom (Antigua and Barbuda flag, 17 Indian crew) died of serious injuries; other 16 safe; ship diverted to Khor Fakkan. Manager Ozellar Ship Management confirmed a death (via TradeWinds, cited by Baird; not opened). CONFLICT: MarEx (28 Dec 20:32) reported no casualties; superseded by government statements. Attacker not attributed in card (UKMTO does not attribute). 'Drone' (The National) vs 'projectile' (UKMTO): card uses projectile. 'Third seafarer death within a week' = two Al Tarf seafarers (24 Dec, IMO-confirmed, event HM-2026-122703) plus this one. Event 28 Dec, reported 28-29 Dec. Deceased's name published by the consulate but left out of the card. Photo: representative bulk carrier, not Ocean Freedom."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aeolian_Vision_2012-04-15_JDohrn.jpg?width=1600",
+    "credit": "Jens Dohrn / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "representative": true
+  },
+  "meta": {
+    "description": "On 28 December 2026 at about 10:10 UTC the outbound bulk carrier Ocean Freedom (Antigua and Barbuda flag) was struck on the starboard side of the bridge by a projectile about 9 nautical miles east of Kumzar, Oman, near the Strait of Hormuz, according to UKMTO. India's consulate in Dubai and Ministry of External Affairs said an Indian seafarer died of his injuries and the other 16 Indian crew are safe; the ship continued under her own power and diverted to Khor Fakkan. UKMTO reported further strikes on the tankers An Lan and Egypt Prosperity and a fourth tanker between 26 and 28 December, all with crews reported safe.",
+    "keywords": ["Strait of Hormuz", "UKMTO", "seafarer fatality", "bulk carrier attack", "maritime security", "Gulf of Oman"],
+    "hashtags": ["#MaritimeSecurity", "#StraitOfHormuz", "#Seafarers", "#UKMTO", "#ShippingNews"],
+    "question": "With bridges being targeted, where does your ship keep the watch and non-essential crew during a high-risk transit?",
+    "altText": "Representative photo of a loaded bulk carrier underway, with HeyMariner text: seafarer killed as bulker struck off Musandam, 28 December 2026."
+  }
+}

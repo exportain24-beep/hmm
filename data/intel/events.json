@@ -2709,6 +2709,69 @@
     }
    ],
    "notes": "29 Dec 06:48 desk run, quota 1 (09:22). Rejected: Iran three more strikes (ongoing Gulf conflict, already heavily covered today: Al Tarf, Jubail, Ras Isa), tug cocaine seizure off West Africa (could not verify primary details, score <55), COSCO VLCC expansion (industry, <55), Cape Don lift (<55)."
+  },
+  "HM-2026-122903": {
+   "eventId": "HM-2026-122903",
+   "slug": "indian-seafarer-killed-ocean-freedom",
+   "type": "security",
+   "title": "Seafarer Killed as Bulker Struck Off Musandam",
+   "location": "OFF KUMZAR, OMAN",
+   "eventDate": "2026-12-28 (strike ~10:10 UTC); death confirmed 2026-12-29",
+   "sources": [
+    {
+     "title": "Dubai consulate pledges support after Indian sailor killed in drone strike on ship near UAE",
+     "publisher": "The National (citing Indian Consulate Dubai, India's Ministry of External Affairs and Shipping Minister)",
+     "url": "https://www.thenationalnews.com/news/uae/2026/12/29/dubai-consulate-pledges-support-after-indian-sailor-killed-in-drone-strike-on-ship-near-uae/",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Seafarer killed after projectiles strike at least four vessels in Strait of Hormuz over three-day period",
+     "publisher": "Baird Maritime (citing UKMTO warnings 273-276/26)",
+     "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/strait-hormuz-vessels-projectile-strikes",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Iran Continues Harassing Vessel Traffic With Three More Strikes",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/iran-continues-harassing-tanker-traffic-with-three-more-strikes",
+     "date": "2026-12-28"
+    }
+   ],
+   "verifiedFacts": [
+    "UKMTO 275-26: vessel hit 28 Dec ~10:10 UTC ~9 nm E of Kumzar, Oman; projectile struck starboard side of bridge; proceeded under own power; one crew injured",
+    "Vessel identified as bulker Ocean Freedom (IMO 9700017) by Orbital Risk Intelligence; Antigua and Barbuda flag (The National)",
+    "Indian Consulate Dubai/MEA/Shipping Minister: one Indian seafarer died of injuries; 16 other Indian crew safe; ship diverted to Khor Fakkan (manager Ozellar Ship Management confirmation reported by TradeWinds, via Baird Maritime)",
+    "Same period UKMTO 273-26 (An Lan, 27 Dec 19:02 UTC, 18 nm NE Khasab, crew safe), 274-26 (Egypt Prosperity, 26 Dec 06:00 UTC, crew safe), 276-26 (unnamed tanker, late 28 Dec, crew safe)"
+   ],
+   "unverifiedClaims": [
+    "Attribution to Iran (MarEx, Orbital)",
+    "Weapon was a drone (The National)"
+   ],
+   "conflicts": [
+    "MarEx 28 Dec reported no crew casualties; contradicted by UKMTO injury report and Indian government confirmation of death"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 77,
+   "scoreBreakdown": {
+    "recency": 19,
+    "safety": 17,
+    "operational": 10,
+    "regulatory": 3,
+    "human": 10,
+    "industry": 9,
+    "source": 9
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-29T10:15Z",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-29T1222-indian-seafarer-killed-ocean-freedom.json",
+     "at": "2026-12-29T10:15Z"
+    }
+   ],
+   "notes": "29 Dec 09:48 desk run, quota 1 (12:22). Earlier run rejected the three-strikes story (no casualties then); fatality is materially new. Rejected: Iraq oil via Syria (industry, <55), HMS Glasgow flooding (naval, <55), Cape Don lift (<55), Kandla concession (<55)."
   }
  }
 }
