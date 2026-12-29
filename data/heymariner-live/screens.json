@@ -1,6 +1,6 @@
 {
- "version": "2026-12-28.8b593760",
- "readAt": "28 Dec 2026, 22:55 UTC",
+ "version": "2026-12-28.cbeb4ba1",
+ "readAt": "29 Dec 2026, 00:24 UTC",
  "screens": [
   {
    "src": "kit/screens/account-1.webp",
@@ -72,7 +72,7 @@
    "page": "https://heymariner.com/notes",
    "step": 1,
    "title": "Open a note",
-   "text": "The newest stands at the top. Touch its title to read all of it, or to see the answer to a question."
+   "text": "The newest stands at the top, with its time in UTC. Touch a title to read all of it. News names its sources, so you can check them."
   },
   {
    "src": "kit/screens/bridge-notes-2.webp",
@@ -81,7 +81,7 @@
    "page": "https://heymariner.com/notes",
    "step": 2,
    "title": "Go to the lessons behind it",
-   "text": "The button under a note opens the lessons of the rank it belongs to."
+   "text": "The button under a short lesson opens all lessons of the rank it belongs to."
   },
   {
    "src": "kit/screens/calculators-1.webp",
