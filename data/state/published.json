@@ -1885,5 +1885,37 @@
         "at": "2026-12-29T12:02:53.491Z"
       }
     }
+  },
+  "2026-12-29-gmdss-reserve-source-of-energy-batteries": {
+    "title": "GMDSS reserve source of energy: why the radio batteries must work after a blackout",
+    "producedAt": "2026-12-29T11:52:56.691Z",
+    "platforms": {
+      "youtube": {
+        "id": "zJTj0tZkoXs",
+        "url": "https://www.youtube.com/watch?v=zJTj0tZkoXs",
+        "at": "2026-12-29T13:00:24.926Z"
+      },
+      "facebook": {
+        "id": "1500414198221336",
+        "url": "https://www.facebook.com/reel/1500414198221336",
+        "at": "2026-12-29T13:00:37.045Z"
+      },
+      "instagram": {
+        "id": "18126885569472766",
+        "at": "2026-12-29T13:02:29.309Z"
+      },
+      "tiktok": {
+        "id": "6b33af66f825697b223baa56",
+        "at": "2026-12-29T13:02:40.514Z"
+      },
+      "linkedin": {
+        "id": "6b33af71ee76f8b08ef1f5b7",
+        "at": "2026-12-29T13:02:51.693Z"
+      },
+      "x": {
+        "id": "6b33af7c929979eff73d9dd9",
+        "at": "2026-12-29T13:02:59.857Z"
+      }
+    }
   }
 }
