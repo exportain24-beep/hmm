@@ -1,7 +1,7 @@
 # HeyMariner: complete brief for video making
 
 Newest version, with the live figures of this minute: https://heymariner.com/video-brief.md
-This copy was made on 29 Dec 2026, 07:36 UTC.
+This copy was made on 29 Dec 2026, 12:25 UTC.
 
 ## 0. How to use this file (read first)
 
@@ -37,9 +37,9 @@ You make explaining videos with graphics for HeyMariner, a free website for seaf
 
 ## 2. Live figures
 
-Read at 29 Dec 2026, 07:36 UTC. These figures change all day. Write the time on the picture when you use one.
+Read at 29 Dec 2026, 12:25 UTC. These figures change all day. Write the time on the picture when you use one.
 
-- Navigational warnings in force: 1,325, new in 24 hours: 115
+- Navigational warnings in force: 1,379, new in 24 hours: 116
 - Tropical storms now: none
 - Highest sea in our 14 seas (model): 6.9 m, Mid North Pacific
 - Bulletins: storm warnings in METAREA I, IV, X, XII, XVII, XVIII; gale warnings in METAREA II, III, VI, VII, XI, XIV, XIX, XX
@@ -85,7 +85,7 @@ Read at 29 Dec 2026, 07:36 UTC. These figures change all day. Write the time on 
 - 2026-12-26: [NAVTEX stations and coast radio times](https://heymariner.com/navigational-warnings/coast-radio). The US NAVTEX stations with letter and call sign, the times in UTC of the six Atlantic, Gulf and Caribbean stations with the time to the next broadcast, the message letters A to Z, and the VHF safety broadcasts of the US Coast Guard. More countries follow.
 - 2026-12-26: [About 51,000 lights on the chart](https://heymariner.com/weather). Lights of the world stand on the chart in their own colour. Find one by its name or its international number. The card has the character, the phases, the height, the range, the structure and the sectors, and the chart draws where each colour is seen.
 - 2026-12-26: [Go to a position](https://heymariner.com/weather). Type a latitude and longitude, and the chart goes there and shows the forecast for that place. Touch any other place to read its position.
-- 2026-12-26: [Port facts from official port documents](https://heymariner.com/world-ports). For 58 ports the page now has pilotage, boarding places, notice times, VHF channels, reports and contacts from the port’s own documents, each with its source and its date.
+- 2026-12-26: [Port facts from official port documents](https://heymariner.com/world-ports). For 59 ports the page now has pilotage, boarding places, notice times, VHF channels, reports and contacts from the port’s own documents, each with its source and its date.
 - 2026-12-26: [Tide tables for any dates, and a PDF to print](https://heymariner.com/tides). The next 7 days are open to all. With the free account you choose any dates or a whole year. The PDF is set like a page of a tide table book.
 - 2026-12-26: [A user guide for every service](https://heymariner.com/guide). 47 guides explain the site step by step, with pictures of the real screens and answers when something does not work.
 
@@ -240,7 +240,7 @@ Each service has: what it is, the need, steps on the screen, facts, scenes, spok
 - **What it is:** One page for every port.
 - **The need:** Port facts sit in old emails, books and other people's memory.
 - **On the screen:** 1. Write a port, country or UN/LOCODE. 2. Open the port. 3. Read depths, largest ship, tugs, supplies, tides, weather and warnings now. 4. Go to “Pilots, VHF and port contacts”: pilots, traffic service, port, coastguard and locks, in the order of a radio signals book. About 200 ports of the United States also have the official pilotage text, traffic centre and sailing directions of the Coast Pilot.
-- **From the ports' own documents:** For 58 ports, among them Singapore, Auckland, Liverpool, Dublin, Colombo, Fujairah, Hong Kong, Rotterdam, Antwerp, Hamburg and Sydney, the page also has what the documents of the port authority say: pilotage, boarding places, notice times, VHF channels, reports and contacts. Each has its source and the date it was read. Other ports do not have this part. Never read out a channel or a boarding position in a video: it can change.
+- **From the ports' own documents:** For 59 ports, among them Singapore, Auckland, Liverpool, Dublin, Colombo, Fujairah, Hong Kong, Rotterdam, Antwerp, Hamburg and Sydney, the page also has what the documents of the port authority say: pilotage, boarding places, notice times, VHF channels, reports and contacts. Each has its source and the date it was read. Other ports do not have this part. Never read out a channel or a boarding position in a video: it can change.
 - **Facts:** 18,593 ports in 239 countries. Weather and warnings are live, port facts are read again every month. Not every port has every fact, and the page says so when something is not known.
 - **Scenes:** A dark world map with thousands of small lights. One is chosen, the camera dives, and the harbour opens with cards for depth, pilot and VHF.
 - **Spoken lines:** "A new port tomorrow. What is the pilot channel?" / "Write the name. The port opens like a book."
