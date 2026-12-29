@@ -1950,5 +1950,38 @@
         "at": "2026-12-29T13:39:42.019Z"
       }
     }
+  },
+  "ad-2026-12-29-tss-lanes-on-chart": {
+    "title": "New on HeyMariner: traffic separation schemes on the chart",
+    "fingerprint": "ad-tss-lanes-on-chart",
+    "producedAt": "2026-12-29T14:50:11.044Z",
+    "platforms": {
+      "youtube": {
+        "id": "KWvOAgFCH-c",
+        "url": "https://www.youtube.com/watch?v=KWvOAgFCH-c",
+        "at": "2026-12-29T16:00:08.291Z"
+      },
+      "facebook": {
+        "id": "1842511263522743",
+        "url": "https://www.facebook.com/reel/1842511263522743",
+        "at": "2026-12-29T16:00:28.929Z"
+      },
+      "instagram": {
+        "id": "18124052954121293",
+        "at": "2026-12-29T16:01:51.839Z"
+      },
+      "tiktok": {
+        "id": "6b33d970131484acae0a82b5",
+        "at": "2026-12-29T16:02:03.198Z"
+      },
+      "linkedin": {
+        "id": "6b33d97c2a68e87cc665cfb8",
+        "at": "2026-12-29T16:02:14.578Z"
+      },
+      "x": {
+        "id": "6b33d987ee76f8b08e04d50f",
+        "at": "2026-12-29T16:02:22.116Z"
+      }
+    }
   }
 }
