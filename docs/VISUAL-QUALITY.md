@@ -28,3 +28,8 @@ The diagram renderer draws light, metal, water, glass, bloom and spring motion b
   seen until it has left the frame). Neighbouring scenes should not show the same picture twice.
 - **Machines stand on the floor.** In `engine` scenes the floor is y 700-740. The renderer puts engines, pumps and extinguishers that are drawn higher on a
   frame or platform; keep labels out of the strip below them. A `tank` is placed by its top-left corner: x + w at most 960.
+- **Cut the ship open (30 Dec 2026).** List, free surface, ballast, stowage, liquefaction, heavy lift: use the `section` element (fields in
+  `prompts/script.md`), w 380-460 alone or two of w 360-380 at x 270 / 730 to compare right and wrong. Water and liquid stay level and a hanging load
+  stays plumb while she heels on her `heelOn` word. Rings, badges and leader points do not turn with her: point at her while she is upright, or give
+  the list its own scene. A calculation always has its object in the picture, never a board of `eq` lines alone.
+- Numbers from 0 up to 12 now appear finished on their word (no more "2 h" while the voice says ten); larger ones count up quickly.

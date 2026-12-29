@@ -6,6 +6,7 @@ import type {ContentSpec, DiagramEl, DiagramSpec, SceneSpec, SceneTiming} from '
 import {Carried, Title, useScene, type SceneProps} from '../components/SceneShell';
 import {C, clamp01, FONT_BODY, FONT_HEAD} from '../theme';
 import {viewAt, viewKeys} from './framing';
+import {ShipSection} from './section';
 import {glowId, Lamp, RealismDefs, SeaScape, Shadow, smoother, springy, sway, Waterline} from './realism';
 
 const VW = 1000;
@@ -110,7 +111,7 @@ const Backdrop: React.FC<{bg: string; t: number}> = ({bg, t}) => {
 };
 
 // ---------- shapes (drawn at local origin, scaled by s) ----------
-type Draw = (e: DiagramEl & {_bg?: string}, k: number, t: number, accent: string) => React.ReactNode;
+type Draw = (e: DiagramEl & {_bg?: string; _heel?: number}, k: number, t: number, accent: string) => React.ReactNode;
 
 const Shaded: React.FC<{d: string; fill: string; shade?: string; sw?: number}> = ({d, fill, shade = 'rx-shade', sw = 2}) => <g><path d={d} fill={fill} stroke={ink} strokeWidth={sw} strokeOpacity={0.75} strokeLinejoin="round" /><path d={d} fill={`url(#${shade})`} /></g>;
 const box = (x: number, y: number, w: number, h: number) => `M ${x} ${y} h ${w} v ${h} h ${-w} Z`;
@@ -213,6 +214,7 @@ const lightPreset = (status: string | undefined, makingWay: boolean): Partial<Di
 
 const SHAPES: Record<string, Draw> = {
   ship: (e, _k, t) => (e.view === 'top' ? shipTop(e.len ?? 300, e.color ?? '#20324F') : shipSide(e.variant ?? 'general', e.len ?? 520, e.color ?? '#20324F', t, e._bg)),
+  section: (e, k, t) => <ShipSection e={e} k={k} t={t} heel={e._heel ?? 0} />,
   hull: (e) => {
     const w = e.w ?? 260;
     const h = e.h ?? 600;
@@ -568,7 +570,10 @@ const SHAPES: Record<string, Draw> = {
   cross: (_e, k) => <g transform={`scale(${0.4 + 0.6 * springy(k * 0.9, 1.9, 0.5)})`}><circle cx={3} cy={6} r={35} fill="#000" opacity={0.3} /><circle r={34} fill="#DC2626" /><circle r={34} fill="url(#rx-ball)" opacity={0.6} /><path d="M -13 -13 L 13 13 M 13 -13 L -13 13" stroke="#fff" strokeWidth={8} strokeLinecap="round" /></g>,
   badge: (e, k, _t, accent) => <g transform={`scale(${0.4 + 0.6 * springy(k * 0.9, 1.9, 0.5)})`}><circle r={30} fill={e.color ?? accent} stroke={ink} strokeWidth={3} /><text y={11} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={900} fontSize={32} fill={inkOn(e.color ?? accent)}>{e.text ?? '1'}</text></g>,
   value: (e, k) => {
-    const v = (e.from ?? 0) + ((e.to2 ?? 100) - (e.from ?? 0)) * ease(k);
+    // the voice has just said the number, so a wrong one must not stand there: a small number appears finished, a large one counts fast
+    const from = e.from ?? 0;
+    const to = e.to2 ?? 100;
+    const v = from === 0 && Math.abs(to) <= 12 ? to : from + (to - from) * ease(clamp01(k * (from === 0 ? 1.9 : 1)));
     const s = v.toFixed(e.decimals ?? 0);
     return <g><text textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={900} fontSize={e.size ?? 84} fill={e.color ?? '#FDE047'} stroke={ink} strokeWidth={3} paintOrder="stroke">{s}<tspan fontSize={(e.size ?? 84) * 0.5}>{e.unit ?? ''}</tspan></text></g>;
   },
@@ -590,7 +595,7 @@ export const DIAGRAM_TYPES = Object.keys(SHAPES);
 
 const Element: React.FC<{e: DiagramEl; t: number; at: number; timing: SceneTiming; accent: string; bg: string}> = ({e, t, at, timing, accent, bg}) => {
   // progress of the element's own animation: counters and movers take longer than a simple appear
-  const dur = e.type === 'path' ? 2.6 : e.type === 'value' ? 1.4 : e.type === 'ladder' || e.type === 'tank' || e.type === 'gauge' ? 1.2 : 0.9;
+  const dur = e.type === 'path' ? 2.6 : e.type === 'value' ? 1.4 : e.type === 'ladder' || e.type === 'section' || e.type === 'tank' || e.type === 'gauge' ? 1.2 : 0.9;
   const k = clamp01((t - at) / dur);
   if (t < at) return null;
   const off = wordTime(e.off, timing, at);
@@ -605,6 +610,12 @@ const Element: React.FC<{e: DiagramEl; t: number; at: number; timing: SceneTimin
     x = x + (e.move.to[0] - x) * mk;
     y = y + (e.move.to[1] - y) * mk;
   }
+  // a section heels over on its word (at once when it has none)
+  let heel = 0;
+  if (e.type === 'section' && e.heel) {
+    const ht = e.heelOn ? wordTime(e.heelOn, timing, 0) ?? at + 1.5 : -9;
+    heel = e.heel * (t < ht ? 0 : springy((t - ht) * 0.55, 1.1, 0.5));
+  }
   const age = t - at;
   const appear = e.anim === 'none' ? 1 : smoother(age / 0.36);
   const sp = springy(age, 1.35, 0.7); // position and size follow a damped spring, opacity a short fade
@@ -616,7 +627,7 @@ const Element: React.FC<{e: DiagramEl; t: number; at: number; timing: SceneTimin
   if (!draw) return null;
   return (
     <g transform={`translate(${x} ${y + slide}) rotate(${e.r ?? 0}) scale(${(e.flip ? -1 : 1) * s} ${s})`} opacity={appear * fadeOut}>
-      {draw({...e, _bg: bg}, k, t, accent)}
+      {draw({...e, _bg: bg, _heel: heel}, k, t, accent)}
     </g>
   );
 };

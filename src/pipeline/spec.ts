@@ -53,7 +53,7 @@ export const validateSpec = (s: ContentSpec): string[] => {
     if (x.diagram && !['diagram', 'hook', 'takeaway'].includes(x.kind)) e.push(`${at}: "diagram" belongs to a diagram, hook or takeaway scene`);
     if (x.kind === 'diagram' || (x.diagram && ['hook', 'takeaway'].includes(x.kind))) {
       const full = x.kind === 'diagram';
-      const TYPES = ['ship', 'hull', 'quay', 'seabed', 'ladder', 'person', 'lifeboat', 'davit', 'liferaft', 'lifebuoy', 'anchor', 'bollard', 'winch', 'engine', 'pump', 'valve', 'pipe', 'tank', 'gauge', 'detector', 'extinguisher', 'fire', 'smoke', 'buoy', 'light', 'sector', 'compass', 'radar', 'clock', 'doc', 'container', 'hatch', 'ecdis', 'nightvessel', 'dayshape', 'eq', 'arrow', 'dim', 'label', 'text', 'zone', 'ring', 'tick', 'cross', 'badge', 'value', 'path'];
+      const TYPES = ['ship', 'section', 'hull', 'quay', 'seabed', 'ladder', 'person', 'lifeboat', 'davit', 'liferaft', 'lifebuoy', 'anchor', 'bollard', 'winch', 'engine', 'pump', 'valve', 'pipe', 'tank', 'gauge', 'detector', 'extinguisher', 'fire', 'smoke', 'buoy', 'light', 'sector', 'compass', 'radar', 'clock', 'doc', 'container', 'hatch', 'ecdis', 'nightvessel', 'dayshape', 'eq', 'arrow', 'dim', 'label', 'text', 'zone', 'ring', 'tick', 'cross', 'badge', 'value', 'path'];
       const els = x.diagram?.elements ?? [];
       if (els.length < (full ? 4 : 1)) e.push(`${at}: diagram needs at least ${full ? 4 : 1} elements (a real picture, not a title)`);
       if (els.length > 30) e.push(`${at}: diagram has more than 30 elements`);
@@ -75,6 +75,11 @@ export const validateSpec = (s: ContentSpec): string[] => {
         if (el.type === 'eq' && !el.text) e.push(`${at}: diagram element ${j} (eq) needs "text"`);
         if (el.type === 'nightvessel' && el.status && !['power', 'sailing', 'nuc', 'ram', 'cbd', 'anchored', 'aground', 'trawling', 'fishing', 'pilot', 'towing', 'towing-long'].includes(el.status)) e.push(`${at}: nightvessel status "${el.status}"`);
         if (el.type === 'nightvessel' && (el.bearing == null || el.bearing < 0 || el.bearing > 360)) e.push(`${at}: nightvessel needs "bearing" 0-360 (observer's relative bearing from her head)`);
+        if (el.type === 'section') {
+          if (el.variant && !['bulk', 'tanker', 'container', 'general'].includes(el.variant)) e.push(`${at}: section variant "${el.variant}" (bulk, tanker, container, general)`);
+          if (el.heel != null && !(Math.abs(el.heel) <= 40)) e.push(`${at}: section heel must be -40 to 40 degrees`);
+          if (el.heelOn && !words.includes(el.heelOn.toLowerCase().replace(/[^a-z0-9']/g, ''))) e.push(`${at}: section heelOn "${el.heelOn}" is not in the narration`);
+        }
         if (el.type === 'dayshape' && !(el.shapes ?? []).every((x) => ['ball', 'cone-up', 'cone-down', 'cylinder', 'diamond'].includes(x))) e.push(`${at}: dayshape shapes must be ball, cone-up, cone-down, cylinder, diamond`);
       });
       if (full && els.filter((el) => el.on).length < 3) e.push(`${at}: diagram needs at least 3 elements timed to spoken words ("on")`);

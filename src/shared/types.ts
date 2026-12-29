@@ -154,6 +154,12 @@ export type DiagramEl = {
   decimals?: number;
   mover?: 'ship' | 'dot';
   move?: {to: [number, number]; on: string; dur?: number};
+  /** section (ship cut open amidships): list in degrees, + = to starboard (right); the word it heels on; hanging load; ballast 0-1; cargo tanks side by side */
+  heel?: number;
+  heelOn?: string;
+  crane?: boolean;
+  ballast?: number;
+  cells?: number;
   /** nightvessel: observer's relative bearing from the vessel's head (0 ahead, 90 her starboard beam, 180 astern) */
   bearing?: number;
   masthead?: 0 | 1 | 2;

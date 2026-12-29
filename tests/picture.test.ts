@@ -2,7 +2,8 @@ import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import type {ContentSpec, DiagramEl, SceneTiming} from '../src/shared/types';
 import {handover} from '../src/video/scenes/handover';
-import {diagramTimes, ownPicture, placeTanks, standsFor} from '../src/video/scenes/illustration';
+import {elementBox} from '../src/video/scenes/framing';
+import {DIAGRAM_TYPES, diagramTimes, isObject, ownPicture, placeTanks, standsFor} from '../src/video/scenes/illustration';
 
 const words = 'you are the officer the detector shows smoke and the tank vents'.split(' ').map((text, i) => ({text, start: i * 0.5, end: i * 0.5 + 0.4}));
 const timing = {id: 's', start: 0, end: 7, cueTimes: [], words} as SceneTiming;
@@ -40,4 +41,12 @@ test('a tank that would leave the picture is placed by its centre, a normal one 
   const ok = [{type: 'tank', x: 500, y: 200, w: 400}] as DiagramEl[];
   assert.equal(placeTanks(ok), ok);
   assert.deepEqual(placeTanks([{type: 'tank', x: 280, y: 330, w: 380, h: 180}, {type: 'tank', x: 720, y: 330, w: 380, h: 180}] as DiagramEl[]).map((e) => e.x), [90, 530]);
+});
+
+test('a ship section takes its room in the frame, more with a crane, and passes the validator types', () => {
+  const at = {type: 'section', x: 400, y: 690, w: 420} as DiagramEl;
+  const [x0, y0, x1, y1] = elementBox(at);
+  assert.ok(x0 < 400 - 210 && x1 > 400 + 210 && y0 < 690 - 260 && y1 >= 690);
+  assert.ok(elementBox({...at, crane: true})[2] > 400 + 0.82 * 420); // the crane head is inside
+  assert.ok(DIAGRAM_TYPES.includes('section') && isObject(at));
 });
