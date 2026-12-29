@@ -1,0 +1,73 @@
+{
+  "id": "china-msa-warns-bulk-cargo-liquefaction",
+  "type": "safety",
+  "badge": "SAFETY ALERT",
+  "headline": "China MSA Warns of Bulk Cargo Liquefaction",
+  "headlineAccent": "Cargo Liquefaction",
+  "subheadline": "Wet cargo shifted, the list grew, she capsized",
+  "location": "CHINA",
+  "dateLabel": "DEC 2026",
+  "insight": "After a bulker capsized, China MSA banned loading above the TML and told operators to train crews in on-site moisture tests and to refuse or retest doubtful cargo.",
+  "publishAtUtc": "2026-12-29T06:22:00Z",
+  "eventId": "HM-2026-122901",
+  "priorityScore": 72,
+  "pillar": "safety",
+  "audience": [
+    "Master",
+    "Chief Officer",
+    "OOW",
+    "DPA",
+    "Ship Manager"
+  ],
+  "sources": [
+    {
+      "title": "After a Sudden Sinking, China Warns of Risk of Bulk Cargo Liquefaction",
+      "publisher": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/after-a-sudden-sinking-china-warns-of-risk-of-bulk-cargo-liquefaction",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "China MSA Warns of Bulk Cargo Liquefaction Risk After Iron Ore Concentrate Bulker Sinks",
+      "publisher": "Shanghai Metals Market (SMM)",
+      "url": "https://news.metal.com/newscontent/AF3R6BWL7MBIP4JCKJSYGCK4QO6XBL6QPUAT2TQ-china-msa-warns-of-bulk-cargo-liquefaction-risk-after-iron-ore-concentrate-bulker-sinks",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Eight missing, three rescued after bulk carrier sinks in Chinese waters",
+      "publisher": "Baird Maritime",
+      "url": "https://www.bairdmaritime.com/security/incidents/accidents/baifuyang-sinks-off-zhanjiang"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-29T04:30:00Z",
+    "notes": "CORROBORATED: The Maritime Executive and SMM both report a China Maritime Safety Administration notice of 21 December 2026 to shipping companies: preliminary findings in a recent capsizing indicate cargo moisture above safe limits, cargo turned fluid and shifted as the ship rolled, list increased until capsize; measures: train crews in simple on-site moisture tests, refuse cargo or demand retest, loading above TML strictly prohibited, check hatch covers, holds, bilge wells and piping before loading, trim cargo and inspect it under way, retrain crews on pre-voyage seaworthiness checks and response to liquefaction or sudden list. Notice is dated 21 Dec, reported 28-29 Dec; card shows month only and does not call it new. UNCONFIRMED: MSA did not name the ship; media link it to the bulker Baifuyang (built 2008, about 5,000 t iron ore, Beihai to Yangjiang, AIS lost early 16 Dec, wreck about 10 nm SE of Naozhou Island off Zhanjiang). CONFLICT on Baifuyang casualties: early Baird report eight missing, three rescued; MarEx/SMM citing local officials as of 23 Dec: 11 aboard, 5 survived, 3 dead, 3 missing. Card text names no ship and gives no casualty figures; description attributes them. Photo representative: Library of Congress FSA/OWI photo of iron ore unloading from a lake freighter, public domain (US government work); Commons page could not be opened from this run, filename taken from Commons search results."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Unloading_a_lake_freighter_at_the_Pennsylvania_Railroad_iron_ore_docks1a34831v.jpg?width=1600",
+    "credit": "Library of Congress, FSA/OWI Collection / Wikimedia Commons",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "China's Maritime Safety Administration issued a notice to shipping companies on 21 December 2026 after preliminary findings in a recent bulker capsizing showed the cargo was likely too wet: it turned fluid and shifted as the ship rolled, and the list grew until she capsized. The MSA strictly prohibits loading above the transportable moisture limit (TML) and requires operators to train crews in simple on-site moisture tests, refuse cargo or demand a retest when in doubt, check hatch covers, holds, bilge wells and piping before loading, trim cargo and inspect it under way, and drill responses to liquefaction or a sudden list. The MSA did not name the ship; The Maritime Executive links the notice to the small bulker Baifuyang, lost with about 5,000 tonnes of iron ore off Zhanjiang on 16 December, where local officials reported three dead and three missing of 11 aboard as of 23 December. INTERCARGO data cited by the same report attributes 37 of 71 bulker deaths in the past decade to cargo liquefaction.",
+    "keywords": [
+      "cargo liquefaction",
+      "transportable moisture limit",
+      "IMSBC Code",
+      "China MSA",
+      "bulk carrier safety",
+      "iron ore concentrate"
+    ],
+    "hashtags": [
+      "#MaritimeSafety",
+      "#BulkCarrier",
+      "#CargoLiquefaction",
+      "#IMSBC",
+      "#Seafarers"
+    ],
+    "question": "When did your ship last run its own can test instead of trusting the shipper's TML certificate?",
+    "altText": "Representative public-domain photo of iron ore being unloaded from a bulk freighter's hold, with HeyMariner safety alert text: China MSA warns of bulk cargo liquefaction after a bulker capsized, bans loading above the TML and orders on-site moisture testing."
+  }
+}

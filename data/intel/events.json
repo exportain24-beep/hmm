@@ -2570,6 +2570,68 @@
     }
    ],
    "notes": "28 Dec 21:48 desk run."
+  },
+  "HM-2026-122901": {
+   "eventId": "HM-2026-122901",
+   "slug": "china-msa-warns-bulk-cargo-liquefaction",
+   "type": "safety",
+   "title": "China MSA Warns of Bulk Cargo Liquefaction",
+   "location": "CHINA",
+   "eventDate": "2026-12-21 (MSA notice); related sinking 2026-12-16 per media",
+   "sources": [
+    {
+     "title": "After a Sudden Sinking, China Warns of Risk of Bulk Cargo Liquefaction",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/after-a-sudden-sinking-china-warns-of-risk-of-bulk-cargo-liquefaction",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "China MSA Warns of Bulk Cargo Liquefaction Risk After Iron Ore Concentrate Bulker Sinks",
+     "publisher": "Shanghai Metals Market (SMM)",
+     "url": "https://news.metal.com/newscontent/AF3R6BWL7MBIP4JCKJSYGCK4QO6XBL6QPUAT2TQ-china-msa-warns-of-bulk-cargo-liquefaction-risk-after-iron-ore-concentrate-bulker-sinks",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Eight missing, three rescued after bulk carrier sinks in Chinese waters",
+     "publisher": "Baird Maritime",
+     "url": "https://www.bairdmaritime.com/security/incidents/accidents/baifuyang-sinks-off-zhanjiang"
+    }
+   ],
+   "verifiedFacts": [
+    "China MSA notice to shipping companies dated 21 Dec 2026",
+    "Preliminary findings: cargo moisture likely above limits, cargo liquefied and shifted as ship rolled, list increased to capsize",
+    "Loading above TML strictly prohibited; on-site moisture tests; refuse or retest doubtful cargo",
+    "Pre-loading checks of hatch covers, holds, bilge wells, piping; trimming and inspection under way; retraining on liquefaction / sudden list response"
+   ],
+   "unverifiedClaims": [
+    "Ship in the notice is Baifuyang (MSA did not name it; media link)",
+    "Baifuyang: built 2008, ~5,000 t iron ore, Beihai to Yangjiang, AIS lost 16 Dec, wreck ~10 nm SE of Naozhou Island"
+   ],
+   "conflicts": [
+    "Baifuyang casualties: Baird early 8 missing/3 rescued vs MarEx/SMM (as of 23 Dec) 5 survived, 3 dead, 3 missing of 11"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 72,
+   "scoreBreakdown": {
+    "recency": 12,
+    "safety": 19,
+    "operational": 12,
+    "regulatory": 9,
+    "human": 7,
+    "industry": 6,
+    "source": 7
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-29T04:30Z",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-29T0622-china-msa-warns-bulk-cargo-liquefaction.json",
+     "at": "2026-12-29T04:30Z"
+    }
+   ],
+   "notes": "29 Dec 03:48 desk run. Rejected same run: Iran harassment strikes (already covered by ongoing Gulf events), HMS Glasgow flooding (naval, low merchant relevance), Dominican diesel seizure (score <55)."
   }
  }
 }
