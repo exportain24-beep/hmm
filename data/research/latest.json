@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:24:53.517Z",
+  "updatedAt": "2026-12-29T09:40:48.174Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -22,7 +22,7 @@
       "url": "https://www.marineinsight.com/al-tarf-tanker-two-seafarers-dead-oman/?utm_source=rss utm_medium=rss utm_campaign=al-tarf-tanker-two-seafarers-dead-oman",
       "summary": "Al Tarf tanker attack off Oman left two seafarers dead and three injured, the IMO confirmed, with 13 Indian crew on board the Nicaragua-flagged vessel.",
       "publishedAt": "2026-12-28T12:55:07.000Z",
-      "score": 61,
+      "score": 60,
       "scores": {
         "recency": 0.62,
         "reliability": 0.85,
@@ -48,7 +48,7 @@
       "publishedAt": "2026-12-29T00:35:00.000Z",
       "score": 58,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.81,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -96,7 +96,7 @@
       "publishedAt": "2026-12-28T22:00:43.000Z",
       "score": 56,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -118,7 +118,7 @@
       "url": "https://maritime-executive.com/article/top-10-stories-of-2026",
       "summary": "While the headlines of 2026 were dominated by the conflict with Iran and the safety concerns for seafarers, readers found a broad range of topics of i...",
       "publishedAt": "2026-12-29T00:17:45.000Z",
-      "score": 53,
+      "score": 52,
       "scores": {
         "recency": 0.81,
         "reliability": 0.85,
@@ -142,9 +142,9 @@
       "url": "https://maritime-executive.com/article/chinese-ports-continue-to-record-large-container-volume-increases",
       "summary": "Despite the efforts to slow some Chinese trade, including tariffs in the U.S. and restrictions in Europe, Chinese ports continue to report strong volu...",
       "publishedAt": "2026-12-29T00:15:28.000Z",
-      "score": 52,
+      "score": 51,
       "scores": {
-        "recency": 0.81,
+        "recency": 0.8,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -168,7 +168,7 @@
       "publishedAt": "2026-12-28T22:00:57.000Z",
       "score": 50,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -192,7 +192,7 @@
       "publishedAt": "2026-12-29T08:56:22.000Z",
       "score": 49,
       "scores": {
-        "recency": 0.99,
+        "recency": 0.98,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -240,7 +240,7 @@
       "publishedAt": "2026-12-28T22:00:58.000Z",
       "score": 49,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -264,7 +264,7 @@
       "publishedAt": "2026-12-28T22:00:37.000Z",
       "score": 49,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -288,7 +288,7 @@
       "publishedAt": "2026-12-28T09:37:21.000Z",
       "score": 48,
       "scores": {
-        "recency": 0.58,
+        "recency": 0.57,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -312,7 +312,7 @@
       "publishedAt": "2026-12-28T22:00:59.000Z",
       "score": 48,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -336,7 +336,7 @@
       "publishedAt": "2026-12-28T22:00:50.000Z",
       "score": 48,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -360,7 +360,7 @@
       "publishedAt": "2026-12-28T08:07:40.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.56,
+        "recency": 0.55,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -456,37 +456,13 @@
       "publishedAt": "2026-12-28T22:00:59.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 1,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "0afd0ad8b50bb47133943580aa47ae1f064917fb",
-      "storyKey": "122baa6d41b2d4711e368353915b1447b8f82da1",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Trump Administration Cites U.S. LNG Export Security in Justifying Cuba Strikes",
-      "url": "https://gcaptain.com/trump-administration-cites-u-s-lng-export-security-in-justifying-cuba-strikes/",
-      "summary": "The Trump administration is citing the security of American energy exports as part of its justification for Monday’s military strikes on Cuba, highlighting the island’s strategic position alongside shipping lanes...",
-      "publishedAt": "2026-12-28T20:09:24.000Z",
-      "score": 45,
-      "scores": {
-        "recency": 0.74,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -509,6 +485,30 @@
         "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 0.5,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "0afd0ad8b50bb47133943580aa47ae1f064917fb",
+      "storyKey": "122baa6d41b2d4711e368353915b1447b8f82da1",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Trump Administration Cites U.S. LNG Export Security in Justifying Cuba Strikes",
+      "url": "https://gcaptain.com/trump-administration-cites-u-s-lng-export-security-in-justifying-cuba-strikes/",
+      "summary": "The Trump administration is citing the security of American energy exports as part of its justification for Monday’s military strikes on Cuba, highlighting the island’s strategic position alongside shipping lanes...",
+      "publishedAt": "2026-12-28T20:09:24.000Z",
+      "score": 44,
+      "scores": {
+        "recency": 0.73,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
@@ -552,7 +552,7 @@
       "publishedAt": "2026-12-28T17:05:27.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.69,
+        "recency": 0.68,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -600,7 +600,7 @@
       "publishedAt": "2026-12-28T12:35:06.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.62,
+        "recency": 0.61,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -624,7 +624,7 @@
       "publishedAt": "2026-12-28T22:00:53.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -648,7 +648,7 @@
       "publishedAt": "2026-12-28T22:00:33.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -672,7 +672,7 @@
       "publishedAt": "2026-12-29T02:19:00.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.85,
+        "recency": 0.84,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -696,7 +696,7 @@
       "publishedAt": "2026-12-28T12:30:09.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.62,
+        "recency": 0.61,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -840,7 +840,7 @@
       "publishedAt": "2026-12-27T23:23:00.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.46,
+        "recency": 0.45,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -912,33 +912,9 @@
       "publishedAt": "2026-12-27T18:21:24.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.41,
+        "recency": 0.4,
         "reliability": 0.85,
         "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "f50ef8f771e626a2f11cdf43a88b7951f4a92d57",
-      "storyKey": "5d801c72e5232fe2c7a801020557f17695fd9624",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "US Shipping Was Threatened Says Trump Justifying Attack on Cuba",
-      "url": "https://maritime-executive.com/article/us-shipping-was-threatened-says-trump-justifying-attack-on-cuba",
-      "summary": "Shipping from the Gulf, and specifically LNG shipments the U.S. asserted were being threatened by Cuba’s amassing drones. Donald Trump cited these thr...",
-      "publishedAt": "2026-12-28T17:45:33.000Z",
-      "score": 39,
-      "scores": {
-        "recency": 0.7,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -960,7 +936,7 @@
       "publishedAt": "2026-12-28T17:15:12.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.69,
+        "recency": 0.68,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1044,6 +1020,30 @@
       }
     },
     {
+      "fingerprint": "f50ef8f771e626a2f11cdf43a88b7951f4a92d57",
+      "storyKey": "5d801c72e5232fe2c7a801020557f17695fd9624",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "US Shipping Was Threatened Says Trump Justifying Attack on Cuba",
+      "url": "https://maritime-executive.com/article/us-shipping-was-threatened-says-trump-justifying-attack-on-cuba",
+      "summary": "Shipping from the Gulf, and specifically LNG shipments the U.S. asserted were being threatened by Cuba’s amassing drones. Donald Trump cited these thr...",
+      "publishedAt": "2026-12-28T17:45:33.000Z",
+      "score": 38,
+      "scores": {
+        "recency": 0.69,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "bf56abffe1734a0f34cc2846851b09cd1bffa1e4",
       "storyKey": "bd51b88e42e4b29f9075d0abf4c58a5e56ea9b4a",
       "sourceId": "hellenic",
@@ -1056,7 +1056,7 @@
       "publishedAt": "2026-12-28T22:00:51.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1080,7 +1080,7 @@
       "publishedAt": "2026-12-28T22:00:50.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1104,7 +1104,7 @@
       "publishedAt": "2026-12-28T22:00:49.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -1128,7 +1128,7 @@
       "publishedAt": "2026-12-28T22:00:39.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1176,7 +1176,7 @@
       "publishedAt": "2026-12-28T12:25:08.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.62,
+        "recency": 0.61,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1200,7 +1200,7 @@
       "publishedAt": "2026-12-28T08:01:01.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.56,
+        "recency": 0.55,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1344,7 +1344,7 @@
       "publishedAt": "2026-12-28T23:37:02.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.8,
+        "recency": 0.79,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1440,7 +1440,7 @@
       "publishedAt": "2026-12-28T17:55:00.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.7,
+        "recency": 0.69,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0.5,
@@ -1464,7 +1464,7 @@
       "publishedAt": "2026-12-28T22:00:55.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1488,7 +1488,7 @@
       "publishedAt": "2026-12-28T22:00:45.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1512,7 +1512,7 @@
       "publishedAt": "2026-12-28T22:00:41.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1536,7 +1536,7 @@
       "publishedAt": "2026-12-28T22:00:35.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1560,7 +1560,7 @@
       "publishedAt": "2026-12-28T22:00:31.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1680,7 +1680,7 @@
       "publishedAt": "2026-12-27T16:20:20.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1704,7 +1704,7 @@
       "publishedAt": "2026-12-28T19:44:11.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.73,
+        "recency": 0.72,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1740,30 +1740,6 @@
       }
     },
     {
-      "fingerprint": "622e4aee6a390d3e51dff338de5a29013cf31a05",
-      "storyKey": "e15f71516b853ea394875a94efbfa6cc8678873d",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Iran Designates Royal Australian Navy As Terrorist Organisation In Retaliation For IRGC Listing",
-      "url": "https://www.marineinsight.com/iran-designates-royal-australian-navy-terrorist/?utm_source=rss utm_medium=rss utm_campaign=iran-designates-royal-australian-navy-terrorist",
-      "summary": "Royal Australian Navy designated a terrorist organisation by Iran's Foreign Ministry in a reciprocal move after Australia listed the IRGC in November 2025.",
-      "publishedAt": "2026-12-28T12:59:14.000Z",
-      "score": 27,
-      "scores": {
-        "recency": 0.62,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "42f4ef7ff99963e78906364271518b56f19bf287",
       "storyKey": "189decf35af6ab868f55df940a20ac7aa6d0d1bf",
       "sourceId": "hellenic",
@@ -1776,7 +1752,7 @@
       "publishedAt": "2026-12-28T22:00:57.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1800,8 +1776,32 @@
       "publishedAt": "2026-12-28T22:00:47.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.75,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "622e4aee6a390d3e51dff338de5a29013cf31a05",
+      "storyKey": "e15f71516b853ea394875a94efbfa6cc8678873d",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Iran Designates Royal Australian Navy As Terrorist Organisation In Retaliation For IRGC Listing",
+      "url": "https://www.marineinsight.com/iran-designates-royal-australian-navy-terrorist/?utm_source=rss utm_medium=rss utm_campaign=iran-designates-royal-australian-navy-terrorist",
+      "summary": "Royal Australian Navy designated a terrorist organisation by Iran's Foreign Ministry in a reciprocal move after Australia listed the IRGC in November 2025.",
+      "publishedAt": "2026-12-28T12:59:14.000Z",
+      "score": 26,
+      "scores": {
+        "recency": 0.62,
+        "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
         "seafarerValue": 0,
@@ -1824,7 +1824,7 @@
       "publishedAt": "2026-12-28T03:55:06.000Z",
       "score": 24,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
