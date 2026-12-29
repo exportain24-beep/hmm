@@ -2834,6 +2834,80 @@
     }
    ],
    "notes": "29 Dec 12:48 desk run, quota 1 (15:22). Chosen for mix (last four cards Gulf security/incidents). Rejected/held: MT Sea Gull 9 auction order (Orissa HC, order 24 Dec; ~52, below 55); CENTCOM strike on IRGC mine-laying USV 28 Dec (third similar strike, Hormuz saturated, ~58, held); Korea DL Amber/New Challenge third officer booked (already in HM-2026-122601 since 26 Dec, not new); Iran 'three tankers hit mines' claim (IRGC only, UNCONFIRMED); 56 vessels stranded on Parana (no material change to HM-2026-122902, single unofficial figure)."
+  },
+  "HM-2026-122905": {
+   "eventId": "HM-2026-122905",
+   "slug": "barge-sinks-convoy-hits-remanso-bridge",
+   "type": "incident",
+   "title": "Barge Sinks After Convoy Hits Remanso Bridge",
+   "location": "REMANSO BRIDGE, PARAGUAY",
+   "eventDate": "2026-12-28",
+   "sources": [
+    {
+     "title": "Convoy de barcazas choca contra el Puente Remanso y una de ellas se hunde",
+     "publisher": "Ultima Hora (citing naval prefect Vice Adm. Oscar Chamorro)",
+     "url": "https://www.ultimahora.com/convoy-de-barcazas-choca-contra-el-puente-remanso-y-una-de-ellas-se-hunde",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Paraguay: Reportan hundimiento de barcaza tras choque de remolcador con un puente en la Hidrovia",
+     "publisher": "PortalPortuario (citing La Nacion PY)",
+     "url": "https://portalportuario.cl/paraguay-reportan-hundimiento-de-barcaza-tras-choque-de-remolcador-con-un-puente-en-la-hidrovia",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Reportan hundimiento de barcazas tras choque contra el puente Remanso",
+     "publisher": "La Nacion (Paraguay), early report",
+     "url": "https://www.lanacion.com.py/pais/2026/12/28/reportan-hundimiento-de-barcazas-tras-choque-contra-el-puente-remanso/",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Barge Carrying Over 2,900 Tonnes Of Iron Ore Sinks After Convoy Hits Bridge In Paraguay",
+     "publisher": "Marine Insight (citing ABC Color, Ultima Hora)",
+     "url": "https://www.marineinsight.com/iron-ore-barge-sinks-paraguay-bridge/",
+     "date": "2026-12-29"
+    }
+   ],
+   "verifiedFacts": [
+    "~midday 28 Dec 2026: convoy pushed by tug Don Cavalier VI hit upstream fender of Remanso (Heroes del Chaco) Bridge, Paraguay River (naval prefect)",
+    "At least three barges broke loose; two against a pier; one flooded and sank downstream of the bridge",
+    "No injuries or deaths; channel not obstructed; visible bridge damage not major, MOPC to inspect",
+    "Cause under investigation; flood current one variable"
+   ],
+   "unverifiedClaims": [
+    "Sunken barge carried ~2,900 t iron ore (ABC Color via Marine Insight only)",
+    "Tug owned by LHG Mining (reports)"
+   ],
+   "conflicts": [
+    "Tug flag Paraguayan (Marine Insight) vs Bolivian (PortalPortuario)",
+    "Convoy size 9 vs 3 barges",
+    "Early report two barges sank; official account one"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 61,
+   "scoreBreakdown": {
+    "recency": 18,
+    "safety": 11,
+    "operational": 11,
+    "regulatory": 5,
+    "human": 2,
+    "industry": 6,
+    "source": 8
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-29T16:20Z",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-29T1822-barge-sinks-convoy-hits-remanso-bridge.json",
+     "at": "2026-12-29T16:20Z"
+    }
+   ],
+   "related": [
+    "HM-2026-122902"
+   ],
+   "notes": "29 Dec 15:48 desk run, quota 1 (18:22). Distinct event from HM-2026-122902 (Belgrano Bridge, Argentina, 23 Dec). Rejected/held: MV Kavita 22 crew unpaid at Mombasa (Marine Insight only, Daily Nation not found, ~54, held for corroboration); Sea Gull 9 auction, Iran mine claim, Korea third officer booking, 56 vessels on Parana (see HM-2026-122904 notes, unchanged); Russian LNG Arctic transit (industry, below 55)."
   }
  }
 }

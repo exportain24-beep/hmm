@@ -1,0 +1,39 @@
+{
+  "id": "barge-sinks-convoy-hits-remanso-bridge",
+  "type": "incident",
+  "headline": "Barge Sinks After Convoy Hits Remanso Bridge",
+  "headlineAccent": "Remanso Bridge",
+  "subheadline": "Flood-swollen Paraguay River; channel still open",
+  "location": "REMANSO BRIDGE, PARAGUAY",
+  "dateLabel": "28 DEC 2026",
+  "insight": "A barge convoy pushed by the tug Don Cavalier VI struck the fender of the Remanso Bridge near Asuncion. Three barges broke loose and one sank. No injuries.",
+  "publishAtUtc": "2026-12-29T18:22:00Z",
+  "eventId": "HM-2026-122905",
+  "priorityScore": 61,
+  "pillar": "safety",
+  "audience": ["Tug Master", "Pilot", "Master", "OOW", "Marine Superintendent", "Inland Waterway Operator"],
+  "sources": [
+    {"title": "Convoy de barcazas choca contra el Puente Remanso y una de ellas se hunde", "publisher": "Ultima Hora (citing Vice Admiral Oscar Chamorro, Paraguayan naval prefect)", "url": "https://www.ultimahora.com/convoy-de-barcazas-choca-contra-el-puente-remanso-y-una-de-ellas-se-hunde", "date": "2026-12-28"},
+    {"title": "Paraguay: Reportan hundimiento de barcaza tras choque de remolcador con un puente en la Hidrovia", "publisher": "PortalPortuario (citing La Nacion Paraguay and the naval prefect)", "url": "https://portalportuario.cl/paraguay-reportan-hundimiento-de-barcaza-tras-choque-de-remolcador-con-un-puente-en-la-hidrovia", "date": "2026-12-28"},
+    {"title": "Barge Carrying Over 2,900 Tonnes Of Iron Ore Sinks After Convoy Hits Bridge In Paraguay", "publisher": "Marine Insight (citing ABC Color and Ultima Hora)", "url": "https://www.marineinsight.com/iron-ore-barge-sinks-paraguay-bridge/", "date": "2026-12-29"}
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-29T16:20:00Z",
+    "notes": "CORROBORATED (Paraguayan naval prefect Vice Admiral Oscar Chamorro quoted by Ultima Hora 28 Dec and by La Nacion via PortalPortuario 28 Dec; Marine Insight 29 Dec): around midday 28 Dec 2026 a barge convoy pushed by tug Don Cavalier VI hit the upstream fender (defence) of the Remanso Bridge (Heroes del Chaco Bridge), Mariano Roque Alonso, on the Paraguay River; at least three barges broke loose, two came to rest against a pier, one flooded and sank downstream of the bridge; no injuries or deaths; the navigation channel is not obstructed; visible bridge damage not major, MOPC to inspect; cause under investigation, high current from flooding is one variable studied. UNCONFIRMED (single chain, ABC Color via Marine Insight): sunken barge carried ~2,900 t iron ore; tug owned by LHG Mining. CONFLICT: tug flag reported as Paraguayan (Marine Insight) and Bolivian (PortalPortuario); convoy size 9 vs 3 barges; early La Nacion report said two barges sank, later official account one. Card uses only the corroborated facts. Event 28 Dec, reported 28-29 Dec. Photo: representative public-domain USACE photo of a towboat pushing barges into a lock, not Don Cavalier VI."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2404/8345873/2000w_q95.jpg",
+    "credit": "Janet Meredith / U.S. Army Corps of Engineers, St. Louis District (DVIDS)",
+    "license": "Public domain (U.S. government work)",
+    "representative": true
+  },
+  "meta": {
+    "description": "Around midday on 28 December 2026 a barge convoy pushed by the tug Don Cavalier VI struck the protective fender of the Remanso Bridge on the Paraguay River near Asuncion. According to Paraguay's naval prefect, Vice Admiral Oscar Chamorro, at least three barges broke loose: two came to rest against a bridge pier and one flooded and sank after passing the bridge. No one was injured, the navigation channel is not obstructed and visible damage to the bridge does not appear major, with Public Works engineers to inspect it. The cause is under investigation; the strong current of the flooded river is one factor being examined.",
+    "keywords": ["barge convoy", "bridge allision", "Paraguay River", "Hidrovia", "pusher tug", "river flooding"],
+    "hashtags": ["#MaritimeSafety", "#InlandShipping", "#Paraguay", "#Towage", "#ShippingNews"],
+    "question": "On a flooded river with a strong following current, what extra margin does your passage plan give a bridge transit?",
+    "altText": "Representative photo of a towboat pushing barges towards a river lock, with HeyMariner text: barge sinks after convoy hits Remanso Bridge, Paraguay, 28 December 2026."
+  }
+}
