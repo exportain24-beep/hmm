@@ -1,0 +1,39 @@
+{
+  "id": "qatari-lng-carrier-bu-samra-hit-hormuz",
+  "type": "security",
+  "headline": "Qatari LNG Carrier Bu Samra Hit in Hormuz",
+  "headlineAccent": "Hit in Hormuz",
+  "subheadline": "Nakilat confirms damage; crew unhurt",
+  "location": "STRAIT OF HORMUZ",
+  "dateLabel": "28 DEC 2026",
+  "insight": "Nakilat says its LNG carrier Bu Samra was struck by multiple unidentified objects while transiting the strait. No crew injured; damage still being assessed.",
+  "publishAtUtc": "2026-12-29T20:22:00Z",
+  "eventId": "HM-2026-122906",
+  "priorityScore": 73,
+  "pillar": "safety",
+  "audience": ["Master", "Chief Officer", "Ship Security Officer", "OOW", "Company Security Officer", "Gas Carrier Operator"],
+  "sources": [
+    {"title": "Qatar's LNG carrier hit by multiple unidentified objects in Strait of Hormuz", "publisher": "The Peninsula Qatar (citing Nakilat press statement)", "url": "https://thepeninsulaqatar.com/article/29/12/2026/qatars-lng-carrier-hit-by-multiple-unidentified-objects-in-strait-of-hormuz", "date": "2026-12-29"},
+    {"title": "Qatari Gas Transport company confirms tanker hit in Strait of Hormuz Monday", "publisher": "Arab News (citing Nakilat)", "url": "https://www.arabnews.pk/middle-east/qatari-gas-transport-company-confirms-tanker-hit-in-strait-of-hormuz-monday-3011340", "date": "2026-12-29"},
+    {"title": "Qatar's LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens", "publisher": "gCaptain (citing Nakilat, UKMTO, JMIC, Orbital Risk)", "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens", "date": "2026-12-29"}
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-29T19:05:00Z",
+    "notes": "VERIFIED (operator statement, Qatar Gas Transport Company Nakilat, reported by The Peninsula, Arab News, Anadolu and gCaptain 29 Dec): on Monday 28 Dec 2026 Nakilat's LNG carrier Bu Samra was hit by multiple unidentified objects while transiting the Strait of Hormuz; no crew injured; vessel sustained damage, extent and any pollution under assessment; Nakilat coordinating with regional maritime and security authorities. CORROBORATED context (gCaptain citing JMIC 27 Dec advisory): Hormuz threat level SEVERE. UNCONFIRMED: source of the objects (not identified by Nakilat); whether Bu Samra is one of the two tankers in UKMTO's 28 Dec report; analyst counts of Qatari vessels struck (Orbital Risk only). Event 28 Dec, reported 29 Dec. Photo: representative public-domain USCG photo of the LNG carrier Norman Lady at Cove Point (2003), not Bu Samra."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1312/1074290/2000w_q95.jpg",
+    "credit": "Donnie Brzuska / U.S. Coast Guard (DVIDS)",
+    "license": "Public domain (U.S. government work)",
+    "representative": true
+  },
+  "meta": {
+    "description": "Qatar Gas Transport Company (Nakilat) confirmed that its LNG carrier Bu Samra was hit by multiple unidentified objects while transiting the Strait of Hormuz on Monday 28 December 2026. No crew members were injured. The vessel sustained damage, and assessments of the extent of the damage and of any pollution or environmental impact are under way. Nakilat said it is coordinating with the crew and regional maritime and security authorities; the source of the objects has not been identified.",
+    "keywords": ["LNG carrier", "Strait of Hormuz", "Nakilat", "maritime security", "Bu Samra", "Persian Gulf"],
+    "hashtags": ["#MaritimeSecurity", "#StraitOfHormuz", "#LNG", "#Seafarers", "#ShippingNews"],
+    "question": "For a gas carrier transiting a SEVERE threat area, which ship security measures make the biggest difference to crew safety?",
+    "altText": "Representative photo of an LNG carrier with spherical cargo tanks assisted by tugs, with HeyMariner text: Qatari LNG carrier Bu Samra hit in Strait of Hormuz, 28 December 2026."
+  }
+}

@@ -2908,6 +2908,78 @@
     "HM-2026-122902"
    ],
    "notes": "29 Dec 15:48 desk run, quota 1 (18:22). Distinct event from HM-2026-122902 (Belgrano Bridge, Argentina, 23 Dec). Rejected/held: MV Kavita 22 crew unpaid at Mombasa (Marine Insight only, Daily Nation not found, ~54, held for corroboration); Sea Gull 9 auction, Iran mine claim, Korea third officer booking, 56 vessels on Parana (see HM-2026-122904 notes, unchanged); Russian LNG Arctic transit (industry, below 55)."
+  },
+  "HM-2026-122906": {
+   "eventId": "HM-2026-122906",
+   "slug": "qatari-lng-carrier-bu-samra-hit-hormuz",
+   "type": "security",
+   "title": "Qatari LNG Carrier Bu Samra Hit in Hormuz",
+   "location": "STRAIT OF HORMUZ",
+   "eventDate": "2026-12-28",
+   "sources": [
+    {
+     "title": "Qatar's LNG carrier hit by multiple unidentified objects in Strait of Hormuz",
+     "publisher": "The Peninsula Qatar (citing Nakilat)",
+     "url": "https://thepeninsulaqatar.com/article/29/12/2026/qatars-lng-carrier-hit-by-multiple-unidentified-objects-in-strait-of-hormuz",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Qatari Gas Transport company confirms tanker hit in Strait of Hormuz Monday",
+     "publisher": "Arab News (citing Nakilat)",
+     "url": "https://www.arabnews.pk/middle-east/qatari-gas-transport-company-confirms-tanker-hit-in-strait-of-hormuz-monday-3011340",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Qatari LNG tanker struck by 'unidentified objects' in Strait of Hormuz, crew unharmed",
+     "publisher": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/middle-east/qatari-lng-tanker-struck-by-unidentified-objects-in-strait-of-hormuz-crew-unharmed/4174141",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Qatar's LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
+     "publisher": "gCaptain",
+     "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens",
+     "date": "2026-12-29"
+    }
+   ],
+   "verifiedFacts": [
+    "Nakilat: LNG carrier Bu Samra hit by multiple unidentified objects while transiting Strait of Hormuz, Mon 28 Dec 2026",
+    "No crew injured; vessel damaged; extent and any pollution under assessment",
+    "Nakilat coordinating with crew and regional maritime/security authorities"
+   ],
+   "unverifiedClaims": [
+    "Source/attacker of the objects (not identified by Nakilat; attributed to IRGC by analysts)",
+    "Six LNG carriers struck in December; seven Qatari vessels struck since war began (Orbital Risk via gCaptain)"
+   ],
+   "conflicts": [
+    "Unclear whether Bu Samra is one of the two tankers in UKMTO's 28 Dec report near Oman"
+   ],
+   "verificationStatus": "VERIFIED",
+   "priorityScore": 73,
+   "scoreBreakdown": {
+    "recency": 18,
+    "safety": 15,
+    "operational": 13,
+    "regulatory": 4,
+    "human": 5,
+    "industry": 9,
+    "source": 9
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-29T19:05Z",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-29T2022-qatari-lng-carrier-bu-samra-hit-hormuz.json",
+     "at": "2026-12-29T19:05Z"
+    }
+   ],
+   "related": [
+    "HM-2026-122903",
+    "HM-2026-111403"
+   ],
+   "notes": "29 Dec 18:48 desk run, quota 1 (20:22; 22:22 left for next run). Rejected/held: Sea Gull 9 auction, Iran mine claims (JMIC: unconfirmed), 53 Iranian tankers stranded (blockade context, analysis), FMC SoCal port-fee probe (industry, <55), newbuild orders (<55), Oceania Sonata fire (already HM-2026-122810)."
   }
  }
 }
