@@ -1,0 +1,398 @@
+{
+  "template": "educational-explainer",
+  "pillar": "deck",
+  "series": "Cargo Hazards",
+  "level": "L2",
+  "audience": [
+    "Chief Officer",
+    "Master",
+    "Second Officer",
+    "Deck Cadet"
+  ],
+  "title": "IMSBC shipper's declaration: the certificates to check before loading bulk cargo",
+  "thumbnailText": "NO VALID CERT, NO LOADING",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "sd-hook",
+      "kind": "hook",
+      "label": "BULK CARGO",
+      "heading": "Rain overnight, a ten-day-old certificate. Load?",
+      "motif": "cargo",
+      "beat": "hook",
+      "narration": "Nickel ore alongside, rain overnight, a ten-day-old moisture certificate. Do you start loading?",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 470,
+            "y": 600,
+            "variant": "bulk",
+            "len": 760
+          },
+          {
+            "type": "doc",
+            "x": 820,
+            "y": 330,
+            "text": "MOISTURE CERT."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sd-ctx",
+      "kind": "diagram",
+      "label": "THE SITUATION",
+      "heading": "The shipper must declare the cargo first",
+      "motif": "inspection",
+      "beat": "context",
+      "narration": "You are the Chief Officer. Under the IMSBC Code, the shipper must give you cargo information and a signed declaration before loading starts.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 600,
+            "y": 640,
+            "variant": "bulk",
+            "len": 720
+          },
+          {
+            "type": "doc",
+            "x": 160,
+            "y": 260,
+            "text": "SHIPPER",
+            "s": 1.2,
+            "on": "shipper"
+          },
+          {
+            "type": "label",
+            "x": 640,
+            "y": 200,
+            "text": "CARGO INFORMATION",
+            "on": "information"
+          },
+          {
+            "type": "label",
+            "x": 640,
+            "y": 310,
+            "text": "SIGNED DECLARATION",
+            "on": "signed"
+          },
+          {
+            "type": "label",
+            "x": 640,
+            "y": 420,
+            "text": "BEFORE LOADING",
+            "on": "before"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sd-docs",
+      "kind": "diagram",
+      "label": "WHAT IT CONTAINS",
+      "heading": "Shipping name, group, two certificates",
+      "motif": "cargo",
+      "beat": "explain",
+      "narration": "It gives the Bulk Cargo Shipping Name and group. A Group A cargo, which may liquefy, adds signed certificates of its TML and moisture content.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 200,
+            "y": 300,
+            "text": "DECLARATION",
+            "s": 1.2
+          },
+          {
+            "type": "label",
+            "x": 640,
+            "y": 170,
+            "text": "BULK CARGO SHIPPING NAME",
+            "on": "shipping"
+          },
+          {
+            "type": "label",
+            "x": 640,
+            "y": 280,
+            "text": "GROUP A",
+            "on": "group"
+          },
+          {
+            "type": "tank",
+            "x": 420,
+            "y": 360,
+            "w": 300,
+            "h": 150,
+            "level": 0.7,
+            "color": "#8B6B3D",
+            "on": "liquefy"
+          },
+          {
+            "type": "doc",
+            "x": 240,
+            "y": 640,
+            "text": "TML CERT.",
+            "on": "tml"
+          },
+          {
+            "type": "doc",
+            "x": 820,
+            "y": 620,
+            "text": "MOISTURE CERT.",
+            "on": "moisture"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sd-dates",
+      "kind": "diagram",
+      "label": "CHECK THE DATES",
+      "heading": "TML: 6 months. Moisture: 7 days.",
+      "motif": "clock",
+      "beat": "explain",
+      "narration": "Check the dates. TML test: within six months. Moisture sampling and testing: within seven days of loading. Heavy rain since? A check test is needed.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 200,
+            "y": 260,
+            "text": "TML CERT."
+          },
+          {
+            "type": "value",
+            "x": 500,
+            "y": 290,
+            "to2": 6,
+            "unit": " MONTHS",
+            "on": "six",
+            "from": 0
+          },
+          {
+            "type": "doc",
+            "x": 200,
+            "y": 580,
+            "text": "MOISTURE CERT.",
+            "on": "moisture"
+          },
+          {
+            "type": "value",
+            "x": 500,
+            "y": 610,
+            "to2": 7,
+            "unit": " DAYS",
+            "on": "seven",
+            "from": 0
+          },
+          {
+            "type": "label",
+            "x": 780,
+            "y": 450,
+            "text": "RAIN? CHECK TEST",
+            "on": "rain"
+          },
+          {
+            "type": "tick",
+            "x": 780,
+            "y": 560,
+            "on": "check"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sd-example",
+      "kind": "diagram",
+      "label": "YOUR DECISION",
+      "heading": "Ten days old: loading waits",
+      "motif": "weather",
+      "beat": "example",
+      "narration": "So, no. Loading waits for a valid certificate. Can tests on deck can warn you, but never clear a cargo.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 620,
+            "y": 650,
+            "variant": "bulk",
+            "len": 740
+          },
+          {
+            "type": "cross",
+            "x": 780,
+            "y": 220,
+            "on": "no"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 150,
+            "text": "LOADING WAITS",
+            "on": "loading"
+          },
+          {
+            "type": "doc",
+            "x": 170,
+            "y": 300,
+            "text": "VALID CERT.",
+            "on": "valid"
+          },
+          {
+            "type": "label",
+            "x": 620,
+            "y": 400,
+            "text": "CAN TEST: WARNING ONLY",
+            "on": "can"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sd-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "A trade name hides the right schedule",
+      "motif": "inspection",
+      "beat": "mistake",
+      "narration": "The common mistake: accepting a trade name. Without the Code's shipping name, you may check the wrong schedule.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 250,
+            "y": 360,
+            "text": "TRADE NAME",
+            "s": 1.2
+          },
+          {
+            "type": "cross",
+            "x": 250,
+            "y": 170,
+            "on": "trade"
+          },
+          {
+            "type": "arrow",
+            "x": 370,
+            "y": 360,
+            "to": [
+              600,
+              360
+            ],
+            "on": "shipping"
+          },
+          {
+            "type": "doc",
+            "x": 720,
+            "y": 360,
+            "text": "IMSBC SCHEDULE",
+            "s": 1.2,
+            "on": "check"
+          },
+          {
+            "type": "label",
+            "x": 720,
+            "y": 600,
+            "text": "WRONG SCHEDULE",
+            "on": "wrong"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sd-take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "No valid certificates, no loading",
+      "motif": "tank",
+      "beat": "takeaway",
+      "narration": "No valid certificates, no loading: paperwork is your first defence against liquefaction."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cargo advice: liquefaction",
+      "publisher": "The Swedish Club",
+      "date": "2025-12",
+      "url": "https://www.swedishclub.com/uploads/2025/12/Cargo-Advice-Liquefaction.pdf"
+    },
+    {
+      "title": "Cargo declarations under the International Maritime Solid Bulk Cargoes Code",
+      "publisher": "West P&I",
+      "date": "2021-08",
+      "url": "https://www.westpandi.com/News-and-Resources/News/August-2021/Cargo-Declarations-under-The-International-Maritim/"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-29",
+    "notes": "IMSBC Code section 4 (as summarised by West P&I and The Swedish Club): the shipper provides the master with appropriate cargo information and declares it correct before loading; declaration includes the BCSN and group (4.2.2); Group A cargoes need signed certificates of TML and moisture content; TML test not more than six months before loading (and retested if composition changes); interval between moisture sampling/testing and loading never more than seven days; check tests required where significant rain or snow occurred after testing; master must not allow loading without the required information; can test is a check only and cannot be the sole basis (Swedish Club). Nickel ore is a Group A schedule in the IMSBC Code. Scenario is illustrative. 'Wrong schedule' mistake is a practical consequence of a non-BCSN name; no statistic claimed."
+  },
+  "meta": {
+    "description": "What must the shipper give the master before bulk loading starts? Under the IMSBC Code: cargo information and a signed declaration with the Bulk Cargo Shipping Name and group, and for Group A cargoes certificates of TML (within six months) and moisture content (within seven days). Why an out-of-date certificate means loading waits.",
+    "keywords": [
+      "IMSBC Code shipper declaration",
+      "cargo declaration bulk",
+      "TML certificate",
+      "moisture content certificate",
+      "Group A cargo liquefaction",
+      "bulk carrier chief officer",
+      "can test",
+      "Bulk Cargo Shipping Name"
+    ],
+    "hashtags": [
+      "#BulkCarrier",
+      "#IMSBC",
+      "#ChiefOfficer",
+      "#CargoSafety",
+      "#Seafarers"
+    ],
+    "question": "Has a shipper ever handed you a moisture certificate that was too old? What happened next?"
+  },
+  "concept": {
+    "domain": "Cargo",
+    "category": "Solid bulk",
+    "subcategory": "Cargo information",
+    "concept": "Shipper's cargo declaration and certificates before loading",
+    "microConcept": "BCSN and group in a signed declaration; Group A: TML certificate within six months, moisture certificate within seven days, check test after significant rain; no valid documents, no loading",
+    "contentType": "Pre-Cargo Checklist Concept",
+    "audience": "Cadet / OOW / Chief Officer",
+    "department": "deck",
+    "knowledgeLevel": "Intermediate",
+    "shipType": "Bulk carrier",
+    "regulation": "SOLAS VI and VII; IMSBC Code section 4",
+    "equipment": "Cargo declaration, TML and moisture content certificates",
+    "operationalStage": "Pre-loading",
+    "safetyCriticality": "high",
+    "series": "Cargo Hazards",
+    "episode": 3,
+    "keyTakeaway": "No valid certificates, no loading: the paperwork is the first defence against liquefaction.",
+    "commonMistake": "Accepting a declaration with a trade name instead of the Bulk Cargo Shipping Name, so the wrong schedule is checked.",
+    "relatedTopics": [
+      "Can test: how to do it and what it can't prove",
+      "Competent authority approval of the shipper's sampling procedure",
+      "Nickel ore: why it liquefies",
+      "Bilge soundings and cargo surface checks on passage"
+    ]
+  },
+  "id": "2026-12-29-imsbc-shipper-declaration-before-loading-bulk",
+  "aspect": "9:16",
+  "origin": {
+    "type": "queue"
+  }
+}

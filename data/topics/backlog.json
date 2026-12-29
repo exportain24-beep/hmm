@@ -482,9 +482,11 @@
     "https://gov.uk/government/publications/mgn-641-amendment-1-m-guidance-on-radiocommunications-under-chapter-iv-of-solas/mgn-641-amendment-1"
    ],
    "origin": "A distress at blackout is exactly when the batteries are needed; PSC tests them",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-12-27",
-   "addedBy": "weekly-discovery"
+   "addedBy": "weekly-discovery",
+   "usedBy": "2026-12-29-gmdss-reserve-source-of-energy-batteries",
+   "usedAt": "2026-12-29"
   },
   {
    "id": "in-transit-fumigation-of-bulk-cargo",
@@ -539,9 +541,11 @@
     "https://assets.publishing.service.gov.uk/media/69e78c96d36883a64473b7ce/MIN_653_Deck_Oral_Exam_Syllabus_-_Amendment_1__April_2026_.pdf"
    ],
    "origin": "Liquefaction casualties start with missing or doubtful shipper certificates",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-12-27",
-   "addedBy": "weekly-discovery"
+   "addedBy": "weekly-discovery",
+   "usedBy": "2026-12-29-imsbc-shipper-declaration-before-loading-bulk",
+   "usedAt": "2026-12-29"
   },
   {
    "id": "solid-bulk-cargo-liquefaction-imsbc",
@@ -622,9 +626,11 @@
     "https://www.ntsb.gov/news/press-releases/Pages/NR20260915.aspx"
    ],
    "origin": "Fire safety is the top Paris MoU deficiency area (16.8%)",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-11-15",
-   "addedBy": "weekly-scout"
+   "addedBy": "weekly-scout",
+   "usedBy": "2026-12-29-fuel-spray-hot-surfaces-220-degrees",
+   "usedAt": "2026-12-29"
   },
   {
    "id": "mlc-2025-shore-leave-without-visa",
@@ -936,9 +942,11 @@
     "https://assets.publishing.service.gov.uk/media/6441189f22ef3b000f66f5dc/MSIS43_Intact_Stability_R05.23.pdf"
    ],
    "origin": "Heavy-lift lists catch crews out on multipurpose ships; the syllabus requires list from cargo gear",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-12-27",
-   "addedBy": "weekly-discovery"
+   "addedBy": "weekly-discovery",
+   "usedBy": "2026-12-29-heavy-lift-list-suspended-weight-calculation",
+   "usedAt": "2026-12-29"
   },
   {
    "id": "tidal-window-for-a-deep-draught-bar-crossing",
@@ -967,6 +975,26 @@
    "status": "open",
    "addedAt": "2026-12-27",
    "addedBy": "weekly-discovery"
+  },
+  {
+   "id": "narrow-channel-rule-9-do-not-impede-a-vessel-that-can-only-navigate-wi",
+   "title": "Narrow channel Rule 9: do not impede a vessel that can only navigate within it",
+   "stream": "deck",
+   "pillar": "colreg",
+   "level": "L2",
+   "priority": 76,
+   "tags": [
+    "exam",
+    "critical",
+    "colreg"
+   ],
+   "startFrom": [
+    "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf"
+   ],
+   "origin": "chained from 2026-12-29-constrained-by-draught-three-red-lights",
+   "status": "open",
+   "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
   },
   {
    "id": "loose-gear-proof-test-and-certificates",
@@ -1083,6 +1111,26 @@
    "origin": "chained from 2026-12-28-in-transit-fumigation-crew-safety",
    "status": "open",
    "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "gmdss-daily-weekly-and-monthly-tests",
+   "title": "GMDSS daily, weekly and monthly tests",
+   "stream": "safety",
+   "pillar": "J GMDSS & Communication",
+   "level": "L1",
+   "priority": 74,
+   "tags": [
+    "psc",
+    "exam",
+    "faq"
+   ],
+   "startFrom": [
+    "https://gov.uk/government/publications/mgn-641-amendment-1-m-guidance-on-radiocommunications-under-chapter-iv-of-solas/mgn-641-amendment-1"
+   ],
+   "origin": "chained from 2026-12-29-gmdss-reserve-source-of-energy-batteries",
+   "status": "open",
+   "addedAt": "2026-12-29",
    "addedBy": "daily-video-desk"
   },
   {
@@ -1784,7 +1832,9 @@
     "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
    ],
    "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-   "status": "open"
+   "status": "used",
+   "usedBy": "2026-12-29-constrained-by-draught-three-red-lights",
+   "usedAt": "2026-12-29"
   },
   {
    "id": "colreg-rule-30-anchored-and-aground-lights",
@@ -2169,6 +2219,26 @@
    "origin": "chained from 2026-12-28-pilot-vessel-lights-white-over-red",
    "status": "open",
    "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "can-test-how-to-do-it-and-what-it-can-t-prove",
+   "title": "Can test: how to do it and what it can't prove",
+   "stream": "deck",
+   "pillar": "H Cargo",
+   "level": "L1",
+   "priority": 66,
+   "tags": [
+    "exam",
+    "critical",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.swedishclub.com/uploads/2025/12/Cargo-Advice-Liquefaction.pdf"
+   ],
+   "origin": "chained from 2026-12-29-imsbc-shipper-declaration-before-loading-bulk",
+   "status": "open",
+   "addedAt": "2026-12-29",
    "addedBy": "daily-video-desk"
   },
   {
@@ -2800,6 +2870,46 @@
    "addedBy": "weekly-discovery"
   },
   {
+   "id": "nuc-versus-cbd-two-reds-or-three-reds",
+   "title": "NUC versus CBD: two reds or three reds",
+   "stream": "deck",
+   "pillar": "colreg",
+   "level": "L1",
+   "priority": 64,
+   "tags": [
+    "exam",
+    "visual",
+    "colreg"
+   ],
+   "startFrom": [
+    "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf"
+   ],
+   "origin": "chained from 2026-12-29-constrained-by-draught-three-red-lights",
+   "status": "open",
+   "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "vessel-aground-lights-two-all-round-reds-plus-anchor-lights",
+   "title": "Vessel aground lights: two all-round reds plus anchor lights",
+   "stream": "deck",
+   "pillar": "colreg",
+   "level": "L1",
+   "priority": 64,
+   "tags": [
+    "exam",
+    "visual",
+    "colreg"
+   ],
+   "startFrom": [
+    "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf"
+   ],
+   "origin": "chained from 2026-12-29-constrained-by-draught-three-red-lights",
+   "status": "open",
+   "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
    "id": "gnss-jamming-and-spoofing-what-to-watch-for",
    "title": "GNSS jamming and spoofing: what to watch for",
    "stream": "deck",
@@ -3245,6 +3355,63 @@
    "origin": "chained from 2026-12-28-enc-t-and-p-notices-admiralty-information-overlay",
    "status": "open",
    "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "quick-closing-valve-test-and-remote-release",
+   "title": "Quick-closing valve test and remote release",
+   "stream": "engine",
+   "pillar": "fire",
+   "level": "L2",
+   "priority": 62,
+   "tags": [
+    "psc",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.westpandi.com/News-and-Resources/Loss-Prevention-Bulletins/Fuel-Oil-Quick-Closing-Valves/"
+   ],
+   "origin": "chained from 2026-12-29-fuel-spray-hot-surfaces-220-degrees",
+   "status": "open",
+   "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "emergency-source-of-power-for-the-radio-installation",
+   "title": "Emergency source of power for the radio installation",
+   "stream": "safety",
+   "pillar": "J GMDSS & Communication",
+   "level": "L3",
+   "priority": 62,
+   "tags": [
+    "psc",
+    "critical"
+   ],
+   "startFrom": [
+    "https://legislation.gov.uk/uksi/1998/2070/regulation/17/data.pdf"
+   ],
+   "origin": "chained from 2026-12-29-gmdss-reserve-source-of-energy-batteries",
+   "status": "open",
+   "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "competent-authority-approval-of-the-shipper-s-sampling-procedure",
+   "title": "Competent authority approval of the shipper's sampling procedure",
+   "stream": "deck",
+   "pillar": "H Cargo",
+   "level": "L3",
+   "priority": 62,
+   "tags": [
+    "psc",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.swedishclub.com/uploads/2025/12/Cargo-Advice-Liquefaction.pdf"
+   ],
+   "origin": "chained from 2026-12-29-imsbc-shipper-declaration-before-loading-bulk",
+   "status": "open",
+   "addedAt": "2026-12-29",
    "addedBy": "daily-video-desk"
   },
   {
@@ -3838,6 +4005,26 @@
    "addedBy": "daily-video-desk"
   },
   {
+   "id": "gmdss-sea-areas-a1-to-a4-which-radios-you-must-carry",
+   "title": "GMDSS sea areas A1 to A4: which radios you must carry",
+   "stream": "safety",
+   "pillar": "J GMDSS & Communication",
+   "level": "L1",
+   "priority": 60,
+   "tags": [
+    "exam",
+    "faq",
+    "visual"
+   ],
+   "startFrom": [
+    "https://gov.uk/government/publications/mgn-641-amendment-1-m-guidance-on-radiocommunications-under-chapter-iv-of-solas/mgn-641-amendment-1"
+   ],
+   "origin": "chained from 2026-12-29-gmdss-reserve-source-of-energy-batteries",
+   "status": "open",
+   "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
    "id": "mooring-winch-brakes-and-brake-rendering",
    "title": "Mooring winch brakes and brake rendering",
    "stream": "deck",
@@ -4149,6 +4336,63 @@
    "origin": "chained from 2026-12-28-free-surface-correction-virtual-loss-of-gm",
    "status": "open",
    "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "distress-alert-by-mf-dsc-on-2187-5-khz",
+   "title": "Distress alert by MF DSC on 2187.5 kHz",
+   "stream": "safety",
+   "pillar": "J GMDSS & Communication",
+   "level": "L2",
+   "priority": 58,
+   "tags": [
+    "exam",
+    "critical"
+   ],
+   "startFrom": [
+    "https://gov.uk/government/publications/mgn-641-amendment-1-m-guidance-on-radiocommunications-under-chapter-iv-of-solas/mgn-641-amendment-1"
+   ],
+   "origin": "chained from 2026-12-29-gmdss-reserve-source-of-energy-batteries",
+   "status": "open",
+   "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "counter-ballasting-for-a-heavy-lift",
+   "title": "Counter-ballasting for a heavy lift",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L3",
+   "priority": 58,
+   "tags": [
+    "calc",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.marineinsight.com/naval-architecture/heavy-lifting-operations-and-vessel-stability/"
+   ],
+   "origin": "chained from 2026-12-29-heavy-lift-list-suspended-weight-calculation",
+   "status": "open",
+   "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "maximum-permissible-list-for-crane-operations",
+   "title": "Maximum permissible list for crane operations",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L3",
+   "priority": 58,
+   "tags": [
+    "exam",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.marineinsight.com/naval-architecture/heavy-lifting-operations-and-vessel-stability/"
+   ],
+   "origin": "chained from 2026-12-29-heavy-lift-list-suspended-weight-calculation",
+   "status": "open",
+   "addedAt": "2026-12-29",
    "addedBy": "daily-video-desk"
   },
   {
@@ -5205,6 +5449,120 @@
    "addedBy": "daily-video-desk"
   },
   {
+   "id": "avoid-impeding-versus-keep-out-of-the-way-rule-8-f",
+   "title": "Avoid impeding versus keep out of the way (Rule 8(f))",
+   "stream": "deck",
+   "pillar": "colreg",
+   "level": "L3",
+   "priority": 56,
+   "tags": [
+    "exam",
+    "colreg"
+   ],
+   "startFrom": [
+    "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf"
+   ],
+   "origin": "chained from 2026-12-29-constrained-by-draught-three-red-lights",
+   "status": "open",
+   "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "purifier-room-fire-separate-room-and-fixed-local-protection",
+   "title": "Purifier room fire: separate room and fixed local protection",
+   "stream": "engine",
+   "pillar": "fire",
+   "level": "L3",
+   "priority": 56,
+   "tags": [
+    "critical",
+    "accident"
+   ],
+   "startFrom": [
+    "https://safety4sea.com/wp-content/uploads/2018/10/IMO-Guidelines-for-measures-to-prevent-fires-in-engine-rooms-and-cargo-pump-rooms-2009_06.pdf"
+   ],
+   "origin": "chained from 2026-12-29-fuel-spray-hot-surfaces-220-degrees",
+   "status": "open",
+   "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "thermographic-survey-of-the-engine-room",
+   "title": "Thermographic survey of the engine room",
+   "stream": "engine",
+   "pillar": "fire",
+   "level": "L3",
+   "priority": 56,
+   "tags": [
+    "new",
+    "faq"
+   ],
+   "startFrom": [
+    "https://maritime-mutual.com/risk-bulletins/fuel-oil-leaks-and-engine-room-hot-spots-pro-active-detection-and-fire-avoidance"
+   ],
+   "origin": "chained from 2026-12-29-fuel-spray-hot-surfaces-220-degrees",
+   "status": "open",
+   "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "nickel-ore-why-it-liquefies",
+   "title": "Nickel ore: why it liquefies",
+   "stream": "deck",
+   "pillar": "H Cargo",
+   "level": "L2",
+   "priority": 56,
+   "tags": [
+    "accident",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.swedishclub.com/uploads/2025/12/Cargo-Advice-Liquefaction.pdf"
+   ],
+   "origin": "chained from 2026-12-29-imsbc-shipper-declaration-before-loading-bulk",
+   "status": "open",
+   "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "heavy-lift-and-mooring-lines-tending-during-the-lift",
+   "title": "Heavy lift and mooring lines: tending during the lift",
+   "stream": "deck",
+   "pillar": "C Deck Operations",
+   "level": "L2",
+   "priority": 56,
+   "tags": [
+    "critical",
+    "accident"
+   ],
+   "startFrom": [
+    "https://www.marineinsight.com/naval-architecture/heavy-lifting-operations-and-vessel-stability/"
+   ],
+   "origin": "chained from 2026-12-29-heavy-lift-list-suspended-weight-calculation",
+   "status": "open",
+   "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "km-from-hydrostatic-tables-at-the-new-displacement",
+   "title": "KM from hydrostatic tables at the new displacement",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L2",
+   "priority": 56,
+   "tags": [
+    "exam",
+    "calc"
+   ],
+   "startFrom": [
+    "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+   ],
+   "origin": "chained from 2026-12-29-heavy-lift-list-suspended-weight-calculation",
+   "status": "open",
+   "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
    "id": "pfos-foam-ban-what-crews-must-do",
    "title": "PFOS foam ban: what crews must do with old foam",
    "stream": "safety",
@@ -6015,6 +6373,25 @@
    "origin": "chained from 2026-12-28-in-transit-fumigation-crew-safety",
    "status": "open",
    "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "oil-soaked-lagging-why-it-must-be-replaced",
+   "title": "Oil-soaked lagging: why it must be replaced",
+   "stream": "engine",
+   "pillar": "fire",
+   "level": "L1",
+   "priority": 48,
+   "tags": [
+    "critical",
+    "visual"
+   ],
+   "startFrom": [
+    "https://safety4sea.com/wp-content/uploads/2018/10/IMO-Guidelines-for-measures-to-prevent-fires-in-engine-rooms-and-cargo-pump-rooms-2009_06.pdf"
+   ],
+   "origin": "chained from 2026-12-29-fuel-spray-hot-surfaces-220-degrees",
+   "status": "open",
+   "addedAt": "2026-12-29",
    "addedBy": "daily-video-desk"
   },
   {
@@ -7113,6 +7490,24 @@
    "origin": "chained from 2026-12-28-enc-t-and-p-notices-admiralty-information-overlay",
    "status": "open",
    "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "bilge-soundings-and-cargo-surface-checks-on-passage",
+   "title": "Bilge soundings and cargo surface checks on passage",
+   "stream": "deck",
+   "pillar": "H Cargo",
+   "level": "L2",
+   "priority": 40,
+   "tags": [
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.swedishclub.com/uploads/2025/12/Cargo-Advice-Liquefaction.pdf"
+   ],
+   "origin": "chained from 2026-12-29-imsbc-shipper-declaration-before-loading-bulk",
+   "status": "open",
+   "addedAt": "2026-12-29",
    "addedBy": "daily-video-desk"
   },
   {

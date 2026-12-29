@@ -1,0 +1,590 @@
+{
+  "template": "educational-explainer",
+  "pillar": "deck",
+  "series": "Stability Calculations",
+  "level": "L3",
+  "audience": [
+    "Chief Officer",
+    "Second Officer",
+    "Master",
+    "Deck Cadet"
+  ],
+  "title": "Heavy lift list calculation: why a suspended load acts at the crane head",
+  "thumbnailText": "THE LOAD HANGS AT THE HEAD",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "hl-hook",
+      "kind": "hook",
+      "label": "HEAVY LIFT STABILITY",
+      "heading": "Still over the quay, and she is already listing. Why?",
+      "motif": "mooring",
+      "beat": "hook",
+      "narration": "The crane lifts, the load is still over the quay, and she is already listing. Why?",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 420,
+            "y": 520,
+            "points": [
+              [
+                220,
+                400
+              ],
+              [
+                620,
+                400
+              ],
+              [
+                620,
+                610
+              ],
+              [
+                600,
+                640
+              ],
+              [
+                240,
+                640
+              ],
+              [
+                220,
+                610
+              ]
+            ],
+            "color": "#38BDF8"
+          },
+          {
+            "type": "pipe",
+            "x": 560,
+            "y": 400,
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                -120
+              ],
+              [
+                240,
+                -220
+              ]
+            ]
+          },
+          {
+            "type": "container",
+            "x": 800,
+            "y": 330,
+            "s": 0.7
+          },
+          {
+            "type": "quay",
+            "x": 740,
+            "y": 470,
+            "w": 220,
+            "h": 150
+          }
+        ]
+      }
+    },
+    {
+      "id": "hl-ctx",
+      "kind": "diagram",
+      "label": "THE SITUATION",
+      "heading": "150 tonnes with the ship's own crane",
+      "motif": "cargo",
+      "beat": "context",
+      "narration": "You are the Chief Officer of a multipurpose ship. Your own crane will lift a 150-tonne transformer from the quay.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 420,
+            "y": 610,
+            "variant": "general",
+            "len": 640
+          },
+          {
+            "type": "label",
+            "x": 420,
+            "y": 260,
+            "text": "OWN CRANE",
+            "on": "crane"
+          },
+          {
+            "type": "value",
+            "x": 860,
+            "y": 300,
+            "to2": 150,
+            "unit": " t",
+            "on": "150",
+            "from": 0
+          },
+          {
+            "type": "container",
+            "x": 860,
+            "y": 450,
+            "s": 0.8,
+            "on": "transformer"
+          },
+          {
+            "type": "quay",
+            "x": 760,
+            "y": 520,
+            "w": 200,
+            "h": 200,
+            "on": "quay"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hl-why",
+      "kind": "diagram",
+      "label": "THE PRINCIPLE",
+      "heading": "The weight acts at the point of suspension",
+      "motif": "tank",
+      "beat": "explain",
+      "narration": "The moment it lifts clear, its weight acts at the point of suspension: the crane head, high and outboard. G rises, and moves off the centreline.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 420,
+            "y": 520,
+            "points": [
+              [
+                220,
+                400
+              ],
+              [
+                620,
+                400
+              ],
+              [
+                620,
+                610
+              ],
+              [
+                600,
+                640
+              ],
+              [
+                240,
+                640
+              ],
+              [
+                220,
+                610
+              ]
+            ],
+            "color": "#38BDF8"
+          },
+          {
+            "type": "pipe",
+            "x": 560,
+            "y": 400,
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                -120
+              ],
+              [
+                240,
+                -250
+              ]
+            ]
+          },
+          {
+            "type": "container",
+            "x": 800,
+            "y": 470,
+            "s": 0.6,
+            "move": {
+              "to": [
+                800,
+                330
+              ],
+              "on": "lifts"
+            }
+          },
+          {
+            "type": "ring",
+            "x": 800,
+            "y": 150,
+            "r2": 40,
+            "on": "suspension"
+          },
+          {
+            "type": "label",
+            "x": 470,
+            "y": 110,
+            "text": "WEIGHT ACTS HERE",
+            "to": [
+              790,
+              150
+            ],
+            "on": "head"
+          },
+          {
+            "type": "badge",
+            "x": 420,
+            "y": 580,
+            "text": "G",
+            "move": {
+              "to": [
+                470,
+                520
+              ],
+              "on": "rises"
+            },
+            "on": "g"
+          },
+          {
+            "type": "dim",
+            "x": 420,
+            "y": 360,
+            "to": [
+              420,
+              660
+            ],
+            "text": "CL",
+            "on": "centreline"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hl-formula",
+      "kind": "diagram",
+      "label": "THE FORMULA",
+      "heading": "New KG, then tan list",
+      "motif": "chart",
+      "beat": "explain",
+      "narration": "Step one, new KG: displacement times KG, plus weight times head height, over new displacement. Step two, tan list: weight times outreach, over new displacement times GM.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 270,
+            "y": 620,
+            "points": [
+              [
+                120,
+                520
+              ],
+              [
+                420,
+                520
+              ],
+              [
+                420,
+                700
+              ],
+              [
+                405,
+                720
+              ],
+              [
+                135,
+                720
+              ],
+              [
+                120,
+                700
+              ]
+            ],
+            "color": "#38BDF8"
+          },
+          {
+            "type": "pipe",
+            "x": 380,
+            "y": 520,
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                -60
+              ],
+              [
+                220,
+                -150
+              ]
+            ]
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 150,
+            "text": "KG1 = (Δ x KG + w x h) / (Δ + w)",
+            "on": "kg"
+          },
+          {
+            "type": "dim",
+            "x": 680,
+            "y": 720,
+            "to": [
+              680,
+              370
+            ],
+            "text": "h",
+            "on": "height"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 260,
+            "text": "tan θ = w x d / ((Δ + w) x GM1)",
+            "on": "tan"
+          },
+          {
+            "type": "dim",
+            "x": 270,
+            "y": 330,
+            "to": [
+              600,
+              330
+            ],
+            "text": "d",
+            "on": "outreach"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hl-example",
+      "kind": "diagram",
+      "label": "ILLUSTRATIVE EXAMPLE",
+      "heading": "Illustrative: KG 7.19, GM 0.81, list 12.9°",
+      "motif": "inspection",
+      "beat": "example",
+      "narration": "Illustrative: 12,000 tonnes, KG 7.0, KM 8.0 metres. Head 22 metres above the keel, 15 outboard. New KG 7.19, GM 0.81. Tan list 0.229: nearly 13 degrees.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 100,
+            "text": "Δ 12,000 t  KG 7.0  KM 8.0  w 150 t"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 200,
+            "text": "h 22 m above keel, d 15 m outboard",
+            "on": "head"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 300,
+            "text": "KG1 = 87,300 / 12,150 = 7.19 m",
+            "on": "new"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 400,
+            "text": "GM1 = 8.0 - 7.19 = 0.81 m",
+            "on": "gm"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 500,
+            "text": "tan θ = 2,250 / 9,842 = 0.229",
+            "on": "tan"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 600,
+            "text": "LIST ≈ 12.9°",
+            "variant": "result",
+            "on": "degrees"
+          },
+          {
+            "type": "zone",
+            "x": 500,
+            "y": 705,
+            "points": [
+              [
+                380,
+                670
+              ],
+              [
+                620,
+                670
+              ],
+              [
+                620,
+                740
+              ],
+              [
+                380,
+                740
+              ]
+            ],
+            "r": 12.9,
+            "color": "#38BDF8",
+            "on": "degrees"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hl-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "The worst case is in the air, not in the hold",
+      "motif": "cargo",
+      "beat": "mistake",
+      "narration": "The common mistake: checking only the final stowage. The worst case is in the air, at full outreach. Press up slack tanks first.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 440,
+            "y": 610,
+            "variant": "general",
+            "len": 700
+          },
+          {
+            "type": "cross",
+            "x": 330,
+            "y": 330,
+            "on": "final"
+          },
+          {
+            "type": "container",
+            "x": 880,
+            "y": 380,
+            "s": 0.7,
+            "on": "air"
+          },
+          {
+            "type": "label",
+            "x": 560,
+            "y": 180,
+            "text": "WORST CASE: FULL OUTREACH",
+            "on": "outreach"
+          },
+          {
+            "type": "label",
+            "x": 440,
+            "y": 720,
+            "text": "PRESS UP SLACK TANKS",
+            "on": "press"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hl-take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "A hanging load acts at the crane head",
+      "motif": "tank",
+      "beat": "takeaway",
+      "narration": "A hanging load acts at the crane head: calculate the list there."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FAO publication i0625e, stability section: a suspended weight acts at the point of suspension",
+      "publisher": "FAO",
+      "url": "https://www.fao.org/4/i0625e/i0625e02b.pdf"
+    },
+    {
+      "title": "Understanding heavy lifting operations and vessel stability",
+      "publisher": "Marine Insight",
+      "url": "https://www.marineinsight.com/naval-architecture/heavy-lifting-operations-and-vessel-stability/"
+    },
+    {
+      "title": "Officer of the watch (unlimited) MCA digital assessment syllabus: stability and operations",
+      "publisher": "Maritime and Coastguard Agency",
+      "url": "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-29",
+    "notes": "Principle: the centre of gravity of a suspended weight acts at the point of suspension (FAO: same effect on G as if the weight were at the head of the boom; off-centreline load also heels the ship); Marine Insight: weight acts at the point of suspension, press up slack tanks, check GM at the lift positions. Standard stability: KG1 = (displacement x KG + w x Kg) / (displacement + w); tan list = w x d / ((displacement + w) x GM1). Illustrative data: 12,000 t, KG 7.0 m, KM 8.0 m held constant for simplicity (in practice KM is read from hydrostatics at the new displacement), w 150 t, head 22 m above keel, 15 m from centreline. Arithmetic: 84,000 + 3,300 = 87,300; / 12,150 = 7.185 -> 7.19 m; GM1 = 0.81 m; 150 x 15 = 2,250; 12,150 x 0.81 = 9,841.5 -> 9,842; tan = 0.2286 -> 0.229; atan = 12.9 deg ('nearly 13 degrees'). Free surface ignored (tanks pressed up)."
+  },
+  "meta": {
+    "description": "Why does a ship list the moment her crane lifts a heavy load? A suspended weight acts at the point of suspension, the crane head, so G rises and moves outboard. A worked example with illustrative data: new KG = (Δ x KG + w x h) / (Δ + w), then tan list = w x d / ((Δ + w) x GM), giving nearly 13 degrees.",
+    "keywords": [
+      "heavy lift stability",
+      "suspended weight point of suspension",
+      "list calculation",
+      "ship stability calculation",
+      "crane head",
+      "chief officer heavy lift",
+      "KG calculation",
+      "multipurpose vessel"
+    ],
+    "hashtags": [
+      "#ShipStability",
+      "#HeavyLift",
+      "#ChiefOfficer",
+      "#MaritimeEducation",
+      "#Seafarers"
+    ],
+    "question": "Before a heavy lift on your ship, who calculates the maximum list at full outreach?"
+  },
+  "concept": {
+    "domain": "Ship stability",
+    "category": "Heavy lifts",
+    "subcategory": "Suspended weight",
+    "concept": "A suspended load acts at the point of suspension",
+    "microConcept": "KG1 = (Δ x KG + w x h) / (Δ + w); tan list = w x d / ((Δ + w) x GM1); worst case at full outreach",
+    "contentType": "Practical Calculation",
+    "audience": "Cadet / OOW / Chief Officer",
+    "department": "deck",
+    "knowledgeLevel": "Intermediate",
+    "shipType": "Multipurpose / heavy-lift / general cargo",
+    "regulation": "Ship's approved stability booklet; 2008 IS Code principles",
+    "equipment": "Ship's cranes or derricks, loading computer",
+    "calculation": "KG1 = (Δ x KG + w x h) / (Δ + w); tan θ = w x d / ((Δ + w) x GM1)",
+    "operationalStage": "Cargo operations alongside",
+    "safetyCriticality": "high",
+    "series": "Stability Calculations",
+    "episode": 4,
+    "keyTakeaway": "A hanging load acts at the crane head: calculate the list there, before you lift.",
+    "commonMistake": "Calculating stability only with the load in its final stowage, not suspended at full outreach.",
+    "relatedTopics": [
+      "Counter-ballasting for a heavy lift",
+      "Heavy lift and mooring lines: tending during the lift",
+      "KM from hydrostatic tables at the new displacement",
+      "Maximum permissible list for crane operations"
+    ]
+  },
+  "id": "2026-12-29-heavy-lift-list-suspended-weight-calculation",
+  "aspect": "9:16",
+  "origin": {
+    "type": "queue"
+  }
+}

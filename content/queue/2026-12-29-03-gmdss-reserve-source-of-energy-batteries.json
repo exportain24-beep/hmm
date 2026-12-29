@@ -1,0 +1,506 @@
+{
+  "template": "equipment-explained",
+  "pillar": "equipment",
+  "series": "GMDSS on the Bridge",
+  "level": "L2",
+  "audience": [
+    "OOW",
+    "GMDSS Operator",
+    "Deck Cadet",
+    "Master"
+  ],
+  "title": "GMDSS reserve source of energy: why the radio batteries must work after a blackout",
+  "thumbnailText": "BLACKOUT: WHO POWERS MAYDAY?",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "rs-hook",
+      "kind": "hook",
+      "label": "GMDSS",
+      "heading": "No power, no generator. What sends your MAYDAY?",
+      "motif": "bridge",
+      "beat": "hook",
+      "narration": "Blackout, engine room fire, and the emergency generator won't start. What powers your MAYDAY?",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 600,
+            "variant": "general",
+            "len": 760
+          },
+          {
+            "type": "fire",
+            "x": 250,
+            "y": 520,
+            "size": 40
+          },
+          {
+            "type": "smoke",
+            "x": 250,
+            "y": 450
+          }
+        ]
+      }
+    },
+    {
+      "id": "rs-ctx",
+      "kind": "diagram",
+      "label": "THE SITUATION",
+      "heading": "All power gone, the console still lit",
+      "motif": "generator",
+      "beat": "context",
+      "narration": "You are the OOW. Main and emergency power are gone, yet the GMDSS console still lights up: it runs on the reserve source, its batteries.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 260,
+            "y": 360,
+            "s": 0.6
+          },
+          {
+            "type": "cross",
+            "x": 260,
+            "y": 140,
+            "on": "gone"
+          },
+          {
+            "type": "light",
+            "x": 720,
+            "y": 250,
+            "color": "#22C55E",
+            "on": "console"
+          },
+          {
+            "type": "label",
+            "x": 720,
+            "y": 150,
+            "text": "GMDSS CONSOLE",
+            "on": "lights"
+          },
+          {
+            "type": "pipe",
+            "x": 720,
+            "y": 440,
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                -160
+              ]
+            ],
+            "flow": true,
+            "color": "#FDE047",
+            "on": "runs"
+          },
+          {
+            "type": "label",
+            "x": 300,
+            "y": 560,
+            "text": "RESERVE SOURCE",
+            "to": [
+              560,
+              550
+            ],
+            "on": "reserve"
+          },
+          {
+            "type": "tank",
+            "x": 560,
+            "y": 440,
+            "w": 320,
+            "h": 220,
+            "level": 0.9,
+            "color": "#22C55E",
+            "on": "batteries"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rs-rule",
+      "kind": "diagram",
+      "label": "SOLAS IV/13",
+      "heading": "Independent, and it runs the distress sets",
+      "motif": "globe",
+      "beat": "explain",
+      "narration": "SOLAS chapter IV makes it independent of propulsion and the ship's electrical system. It must run the VHF, plus the MF, MF/HF or satellite set for your sea area.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 380,
+            "y": 320,
+            "w": 260,
+            "h": 200,
+            "level": 0.9,
+            "color": "#22C55E"
+          },
+          {
+            "type": "doc",
+            "x": 170,
+            "y": 200,
+            "text": "SOLAS IV",
+            "s": 0.8,
+            "on": "solas"
+          },
+          {
+            "type": "cross",
+            "x": 300,
+            "y": 600,
+            "on": "independent"
+          },
+          {
+            "type": "engine",
+            "x": 170,
+            "y": 720,
+            "s": 0.45,
+            "on": "propulsion"
+          },
+          {
+            "type": "pipe",
+            "x": 640,
+            "y": 420,
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                80,
+                0
+              ],
+              [
+                80,
+                -160
+              ]
+            ],
+            "flow": true,
+            "color": "#FDE047",
+            "on": "run"
+          },
+          {
+            "type": "label",
+            "x": 800,
+            "y": 200,
+            "text": "VHF",
+            "on": "vhf"
+          },
+          {
+            "type": "label",
+            "x": 780,
+            "y": 580,
+            "text": "MF, MF/HF OR SAT",
+            "on": "mf"
+          },
+          {
+            "type": "pipe",
+            "x": 640,
+            "y": 470,
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                160,
+                0
+              ],
+              [
+                160,
+                40
+              ]
+            ],
+            "flow": true,
+            "color": "#FDE047",
+            "on": "satellite"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rs-capacity",
+      "kind": "diagram",
+      "label": "CAPACITY",
+      "heading": "1 hour or 6 hours, recharged in 10",
+      "motif": "clock",
+      "beat": "explain",
+      "narration": "Capacity: at least one hour where a full emergency source also feeds the radios, else six hours. An automatic charger must recharge them within ten hours.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 80,
+            "y": 260,
+            "w": 300,
+            "h": 280,
+            "level": 0.9,
+            "color": "#22C55E"
+          },
+          {
+            "type": "value",
+            "x": 580,
+            "y": 320,
+            "to2": 1,
+            "unit": " h",
+            "on": "one",
+            "from": 0
+          },
+          {
+            "type": "label",
+            "x": 620,
+            "y": 410,
+            "text": "WITH EMERGENCY SOURCE",
+            "on": "emergency"
+          },
+          {
+            "type": "value",
+            "x": 830,
+            "y": 320,
+            "to2": 6,
+            "unit": " h",
+            "on": "six",
+            "from": 0
+          },
+          {
+            "type": "pipe",
+            "x": 230,
+            "y": 720,
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                -170
+              ]
+            ],
+            "flow": true,
+            "color": "#22C55E",
+            "on": "charger"
+          },
+          {
+            "type": "value",
+            "x": 600,
+            "y": 640,
+            "to2": 10,
+            "unit": " h",
+            "on": "ten",
+            "from": 0
+          },
+          {
+            "type": "label",
+            "x": 830,
+            "y": 650,
+            "text": "RECHARGE",
+            "on": "hours"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rs-example",
+      "kind": "diagram",
+      "label": "ON BOARD",
+      "heading": "Log the voltage, prove the capacity",
+      "motif": "inspection",
+      "beat": "example",
+      "narration": "Daily, read and log the battery voltage, as flag and company require. At least every 12 months, in port, a full discharge and recharge proves capacity.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "gauge",
+            "x": 260,
+            "y": 300,
+            "value": 0.75,
+            "text": "VOLTS"
+          },
+          {
+            "type": "doc",
+            "x": 640,
+            "y": 300,
+            "text": "GMDSS LOG",
+            "on": "log"
+          },
+          {
+            "type": "tick",
+            "x": 780,
+            "y": 190,
+            "on": "flag"
+          },
+          {
+            "type": "label",
+            "x": 260,
+            "y": 560,
+            "text": "EVERY 12 MONTHS",
+            "on": "12"
+          },
+          {
+            "type": "tank",
+            "x": 560,
+            "y": 470,
+            "w": 340,
+            "h": 190,
+            "level": 0.15,
+            "color": "#22C55E",
+            "on": "discharge"
+          },
+          {
+            "type": "label",
+            "x": 730,
+            "y": 720,
+            "text": "CAPACITY PROVED",
+            "on": "capacity"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rs-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "Full voltage is not full capacity",
+      "motif": "generator",
+      "beat": "mistake",
+      "narration": "The common mistake: trusting the voltage alone. An ageing battery can read full, then collapse within minutes on transmit.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "gauge",
+            "x": 260,
+            "y": 330,
+            "value": 0.9,
+            "text": "VOLTS"
+          },
+          {
+            "type": "cross",
+            "x": 260,
+            "y": 150,
+            "on": "trusting"
+          },
+          {
+            "type": "label",
+            "x": 260,
+            "y": 520,
+            "text": "READS FULL",
+            "on": "full"
+          },
+          {
+            "type": "tank",
+            "x": 560,
+            "y": 260,
+            "w": 320,
+            "h": 260,
+            "level": 0.06,
+            "color": "#EF4444",
+            "on": "collapse"
+          },
+          {
+            "type": "label",
+            "x": 720,
+            "y": 600,
+            "text": "ON TRANSMIT",
+            "on": "transmit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rs-take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "The batteries carry your MAYDAY. Prove them.",
+      "motif": "bridge",
+      "beat": "takeaway",
+      "narration": "When it all goes dark, the batteries carry your MAYDAY. Prove them."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MGN 641 (M) Amendment 1: Guidance on radiocommunications under Chapter IV of SOLAS",
+      "publisher": "Maritime and Coastguard Agency",
+      "url": "https://gov.uk/government/publications/mgn-641-amendment-1-m-guidance-on-radiocommunications-under-chapter-iv-of-solas/mgn-641-amendment-1"
+    },
+    {
+      "title": "The Merchant Shipping (Radio Installations) Regulations 1998, regulation 17: sources of energy",
+      "publisher": "legislation.gov.uk",
+      "url": "https://legislation.gov.uk/uksi/1998/2070/regulation/17/data.pdf"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-29",
+    "notes": "UK SI 1998/2070 reg 17 (implements SOLAS IV/13): reserve source independent of the propelling power and the ship's electrical system; supplies the VHF and, per sea area, the MF or MF/HF installation (SOLAS IV/13.2 also lists the ship earth station); capacity at least 1 hour on ships with an emergency source of electrical power (SOLAS: complying fully with II-1/42 or 43 including supply to the radio installations), 6 hours otherwise; automatic charger able to recharge to minimum capacity within 10 hours; capacity checked by an appropriate method at intervals not exceeding 12 months when not at sea. MGN 641 Amdt 1 section 4.3: an appropriate capacity check is to fully discharge and recharge the battery. Daily battery voltage check and log entry is flag/company and GMDSS log practice, stated as such. Voltage-versus-capacity point is general battery engineering (open-circuit voltage does not show capacity)."
+  },
+  "meta": {
+    "description": "What powers the GMDSS radios when main and emergency power are both lost? The reserve source of energy: batteries independent of the ship's electrical system that must run the VHF and MF, MF/HF or satellite station for 1 or 6 hours (SOLAS IV/13). How to check them, and why voltage alone is not enough.",
+    "keywords": [
+      "GMDSS reserve source of energy",
+      "GMDSS batteries",
+      "SOLAS chapter IV regulation 13",
+      "GMDSS battery test",
+      "blackout distress communication",
+      "GMDSS log",
+      "MGN 641",
+      "deck officer GMDSS"
+    ],
+    "hashtags": [
+      "#GMDSS",
+      "#SOLAS",
+      "#OOW",
+      "#MaritimeSafety",
+      "#Seafarers"
+    ],
+    "question": "How does your ship prove the GMDSS battery capacity once a year: full discharge, or something else?"
+  },
+  "concept": {
+    "domain": "GMDSS",
+    "category": "Power supply",
+    "subcategory": "Reserve source of energy",
+    "concept": "GMDSS batteries: independent reserve power for distress communication",
+    "microConcept": "Independent of propulsion and electrical system; runs VHF plus MF, MF/HF or SES; 1 h or 6 h; recharge within 10 h; capacity proven at least every 12 months in port",
+    "contentType": "Equipment Explained",
+    "audience": "Cadet / OOW / GMDSS operator",
+    "department": "deck",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All SOLAS ships",
+    "regulation": "SOLAS IV/13; MGN 641 Amendment 1 (UK guidance)",
+    "equipment": "GMDSS batteries, automatic charger, VHF, MF/HF, ship earth station",
+    "operationalStage": "Watchkeeping and emergencies",
+    "safetyCriticality": "high",
+    "series": "GMDSS on the Bridge",
+    "episode": 1,
+    "keyTakeaway": "When it all goes dark, the batteries carry your MAYDAY: prove their capacity, don't assume it.",
+    "commonMistake": "Trusting the battery voltage alone, when only a capacity test shows whether the battery will last on transmit.",
+    "relatedTopics": [
+      "GMDSS daily, weekly and monthly tests",
+      "GMDSS sea areas A1 to A4: which radios you must carry",
+      "Emergency source of power for the radio installation",
+      "Distress alert by MF DSC on 2187.5 kHz"
+    ]
+  },
+  "id": "2026-12-29-gmdss-reserve-source-of-energy-batteries",
+  "aspect": "9:16",
+  "origin": {
+    "type": "queue"
+  }
+}
