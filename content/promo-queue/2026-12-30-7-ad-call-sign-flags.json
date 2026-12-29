@@ -1,0 +1,168 @@
+{
+  "id": "ad-2026-12-30-call-sign-flags",
+  "template": "site-teaser",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "Deck Cadet",
+    "OOW",
+    "Deck Rating",
+    "Master"
+  ],
+  "title": "Your call sign in flags: type it and see the hoist",
+  "thumbnailText": "YOUR CALL SIGN IN FLAGS?",
+  "aspect": "9:16",
+  "mood": "upbeat",
+  "promo": {
+    "service": "Flags and signals",
+    "guide": "flags",
+    "page": "https://heymariner.com/tools/nautical-flags",
+    "guideUrl": "https://heymariner.com/guide/flags",
+    "style": "teaser",
+    "hook": "Your call sign, in flags. Could you hoist it right now?",
+    "safety": "For learning. Your ship's own documents and procedures come first.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-29.c1156ab6",
+    "facts": [
+      {
+        "fact": "Type a word or call sign and the flags appear; tick the box if you have only one set on board and substitutes are used",
+        "source": "guide flags, step 1"
+      },
+      {
+        "fact": "The international code flags with meanings, a speller, a quiz and the phonetic alphabet",
+        "source": "brief 2 (services list); brief 6.18"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "f-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "SIGNAL FLAGS",
+      "motif": "voyage",
+      "heading": "Your call sign in flags?",
+      "narration": "Your call sign, in flags. Could you hoist it right now?",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 480,
+            "y": 560,
+            "variant": "general",
+            "len": 480,
+            "view": "side",
+            "on": "call"
+          },
+          {
+            "type": "label",
+            "x": 780,
+            "y": 200,
+            "text": "SIGNAL HALYARD",
+            "to": [
+              560,
+              400
+            ],
+            "on": "flags"
+          },
+          {
+            "type": "arrow",
+            "x": 560,
+            "y": 470,
+            "to": [
+              560,
+              300
+            ],
+            "color": "#0B7482",
+            "on": "hoist"
+          },
+          {
+            "type": "badge",
+            "x": 240,
+            "y": 200,
+            "text": "RIGHT NOW?",
+            "color": "#C2410C",
+            "on": "now"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f-speller",
+      "kind": "screen",
+      "beat": "example",
+      "label": "WRITE A NAME IN FLAGS",
+      "motif": "bridge",
+      "heading": "Type it, see the hoist",
+      "narration": "On HeyMariner, type a name or call sign, and the flags appear with their names. Only one set on board? Tick the box, and substitutes are used.",
+      "screen": {
+        "src": "kit/screens/flags-1.webp",
+        "style": "tilt",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 460,
+          "zoom": 1.15,
+          "on": "type"
+        },
+        "marks": [
+          {
+            "on": "type",
+            "x": 48,
+            "y": 298,
+            "w": 490,
+            "h": 90,
+            "label": "A name or call sign",
+            "step": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "f-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Flags and signals. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: spell with flags and learn them",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/flags"
+    },
+    {
+      "title": "HeyMariner video brief",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/video-brief.md"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-29",
+    "notes": "Guide flags step 1, brief 6.18 and services list. No live figures. The example word on the screenshot is not read out. Brief 6.18 has no safety line; the learning line of the desk is used."
+  },
+  "meta": {
+    "description": "Type a name or call sign and HeyMariner shows the flag hoist, with substitutes if you have only one set on board. A speller, a quiz and the phonetic alphabet on one page.",
+    "keywords": [
+      "signal flags",
+      "international code of signals",
+      "call sign",
+      "phonetic alphabet",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#SignalFlags",
+      "#DeckCadet",
+      "#Seamanship"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-call-sign-flags"
+  }
+}

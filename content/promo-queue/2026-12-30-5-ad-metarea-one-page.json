@@ -1,0 +1,319 @@
+{
+  "id": "ad-2026-12-30-metarea-one-page",
+  "template": "site-compare",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "OOW",
+    "Second Officer",
+    "Master",
+    "Deck Cadet"
+  ],
+  "title": "21 METAREAs, many weather services: the bulletins of your area on one page",
+  "thumbnailText": "ONE PAGE, 21 METAREAS",
+  "aspect": "9:16",
+  "mood": "hopeful",
+  "promo": {
+    "service": "METAREA bulletins",
+    "guide": "metarea",
+    "page": "https://heymariner.com/weather/metarea",
+    "guideUrl": "https://heymariner.com/guide/metarea",
+    "style": "comparison",
+    "hook": "Twenty one METAREAs, many weather services, many websites. Or one page?",
+    "safety": "The bulletin you receive on board by GMDSS comes first.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-29.c1156ab6",
+    "facts": [
+      {
+        "fact": "High seas forecasts, meteorological warnings and ice bulletins of the national weather services for all 21 METAREAs, in one place",
+        "source": "brief 2 (services list); brief 6.12"
+      },
+      {
+        "fact": "Many maritime websites are heavy; an officer has ten minutes and a weak signal",
+        "source": "brief 1 (the problem it solves)"
+      },
+      {
+        "fact": "Choose your METAREA once from the list, or press 'Use my position'; the page remembers it on this device",
+        "source": "guide metarea, step 1"
+      },
+      {
+        "fact": "Each bulletin has its time of issue; touch it to read the full text as the weather service sent it; Copy takes the text",
+        "source": "guide metarea, step 2"
+      },
+      {
+        "fact": "Looked for every 15 minutes",
+        "source": "brief 2 (services list); brief 6.12"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "m-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "WEATHER AT SEA",
+      "motif": "globe",
+      "heading": "21 METAREAs. One page?",
+      "narration": "Twenty one METAREAs, many weather services, many websites. Or one page?",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 140,
+            "text": "21 METAREAS",
+            "color": "#C2410C",
+            "on": "twenty"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                120,
+                260
+              ],
+              [
+                480,
+                260
+              ],
+              [
+                480,
+                520
+              ],
+              [
+                120,
+                520
+              ]
+            ],
+            "color": "#B3126E",
+            "on": "metareas"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                520,
+                260
+              ],
+              [
+                880,
+                260
+              ],
+              [
+                880,
+                520
+              ],
+              [
+                520,
+                520
+              ]
+            ],
+            "color": "#0B7482"
+          },
+          {
+            "type": "doc",
+            "x": 300,
+            "y": 640,
+            "text": "BULLETIN",
+            "on": "services"
+          },
+          {
+            "type": "doc",
+            "x": 700,
+            "y": 640,
+            "text": "BULLETIN",
+            "on": "websites"
+          },
+          {
+            "type": "ring",
+            "x": 500,
+            "y": 390,
+            "r2": 120,
+            "on": "page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m-old",
+      "kind": "diagram",
+      "beat": "context",
+      "label": "THE OLD WAY",
+      "motif": "inspection",
+      "heading": "A website for each service",
+      "narration": "The old way: a different website for each weather service, a heavy page, a weak signal, and ten minutes before the watch.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 220,
+            "y": 200,
+            "text": "WEBSITE",
+            "on": "website"
+          },
+          {
+            "type": "doc",
+            "x": 520,
+            "y": 240,
+            "text": "ANOTHER WEBSITE",
+            "on": "service"
+          },
+          {
+            "type": "gauge",
+            "x": 820,
+            "y": 250,
+            "value": 0.2,
+            "danger": 0.3,
+            "text": "SIGNAL",
+            "on": "signal"
+          },
+          {
+            "type": "clock",
+            "x": 420,
+            "y": 580,
+            "value": 0.95,
+            "on": "ten"
+          },
+          {
+            "type": "cross",
+            "x": 760,
+            "y": 580,
+            "color": "#C2410C",
+            "on": "watch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m-area",
+      "kind": "screen",
+      "beat": "explain",
+      "label": "YOUR AREA FIRST",
+      "motif": "bridge",
+      "heading": "Choose your area once",
+      "narration": "On HeyMariner, open METAREA bulletins. Choose your area once, or press Use my position. The page remembers it on this device.",
+      "screen": {
+        "src": "kit/screens/metarea-1.webp",
+        "style": "tilt",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 385,
+          "zoom": 1.25,
+          "on": "choose"
+        },
+        "marks": [
+          {
+            "on": "choose",
+            "x": 50,
+            "y": 302,
+            "w": 486,
+            "h": 84,
+            "label": "Your METAREA",
+            "step": 1
+          },
+          {
+            "on": "position",
+            "x": 52,
+            "y": 396,
+            "w": 480,
+            "h": 74,
+            "label": "Use my position",
+            "step": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "m-text",
+      "kind": "screen",
+      "beat": "takeaway",
+      "label": "THE FULL TEXT",
+      "motif": "weather",
+      "heading": "As the weather service sent it",
+      "narration": "Touch a bulletin to read the full text, as the weather service sent it, with its time of issue. Copy takes the text. Looked for every fifteen minutes.",
+      "screen": {
+        "src": "kit/screens/metarea-2.webp",
+        "style": "float",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 260,
+          "zoom": 1.2,
+          "on": "bulletin"
+        },
+        "marks": [
+          {
+            "on": "bulletin",
+            "x": 28,
+            "y": 142,
+            "w": 540,
+            "h": 114,
+            "label": "High seas forecast",
+            "step": 3
+          },
+          {
+            "on": "copy",
+            "x": 414,
+            "y": 270,
+            "w": 118,
+            "h": 46,
+            "label": "Copy",
+            "step": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "m-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "METAREA bulletins. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: read the METAREA bulletins",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/metarea"
+    },
+    {
+      "title": "HeyMariner video brief",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/video-brief.md"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-29",
+    "notes": "Brief 1 and 6.12, services list, guide metarea steps 1-2. No live figures (gale and storm areas of the feed not used). Texts and times on the screenshots are not read out."
+  },
+  "meta": {
+    "description": "High seas forecasts and gale warnings of all 21 METAREAs, in the words of each weather service, on one light page. Choose your area once and it stays on top.",
+    "keywords": [
+      "METAREA",
+      "high seas forecast",
+      "gale warning",
+      "marine weather",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#MarineWeather",
+      "#GMDSS",
+      "#Navigation"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-metarea-one-page"
+  }
+}

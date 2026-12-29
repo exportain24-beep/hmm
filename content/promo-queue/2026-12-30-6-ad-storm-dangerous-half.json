@@ -1,0 +1,362 @@
+{
+  "id": "ad-2026-12-30-storm-dangerous-half",
+  "template": "site-lesson",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "OOW",
+    "Chief Officer",
+    "Master",
+    "Deck Cadet"
+  ],
+  "title": "Tropical storm ahead: the dangerous half, the 1-2-3 rule, and the courses that keep clear",
+  "thumbnailText": "WHICH SIDE IS DANGEROUS?",
+  "aspect": "9:16",
+  "mood": "curious",
+  "promo": {
+    "service": "Tropical storms",
+    "guide": "storms",
+    "page": "https://heymariner.com/weather/storms",
+    "guideUrl": "https://heymariner.com/guide/storms",
+    "style": "lesson-to-tool",
+    "hook": "Tropical storm ahead. Which side of her track is the dangerous one?",
+    "safety": "For planning. Follow the bulletins of the warning centre and your master.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-29.c1156ab6",
+    "facts": [
+      {
+        "fact": "In the northern hemisphere the dangerous half is to the right of the track, in the southern to the left",
+        "source": "brief 6.11"
+      },
+      {
+        "fact": "The 34 knot rule: stay outside the area where 34 knots or more are forecast",
+        "source": "brief 6.11"
+      },
+      {
+        "fact": "The 1-2-3 rule adds 100 miles to that radius at 24 hours, 200 at 48 and 300 at 72",
+        "source": "brief 6.11"
+      },
+      {
+        "fact": "Go to 'Which course keeps you clear?', choose the storm or 'From my own bulletin', then type your position, course and speed",
+        "source": "guide storms, step 2"
+      },
+      {
+        "fact": "The answer shows how close the centre comes and on which side you are; the ring shows every course at your speed: red into the gale field, yellow inside the error of the forecast, green keeps clear",
+        "source": "guide storms, step 3"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "st-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "STORM AHEAD",
+      "motif": "weather",
+      "heading": "Which side is dangerous?",
+      "narration": "Tropical storm ahead. Which side of her track is the dangerous one?",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 480,
+            "y": 430,
+            "r2": 150,
+            "color": "#B3126E",
+            "on": "storm"
+          },
+          {
+            "type": "ship",
+            "x": 840,
+            "y": 640,
+            "view": "top",
+            "variant": "bulk",
+            "len": 140,
+            "r": -45,
+            "on": "ahead"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                180,
+                740
+              ],
+              [
+                480,
+                430
+              ],
+              [
+                780,
+                140
+              ]
+            ],
+            "mover": "dot",
+            "on": "track"
+          },
+          {
+            "type": "badge",
+            "x": 250,
+            "y": 160,
+            "text": "DANGEROUS HALF?",
+            "color": "#C2410C",
+            "on": "dangerous"
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-half",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "THE DANGEROUS HALF",
+      "motif": "globe",
+      "heading": "North: right. South: left.",
+      "narration": "In the northern hemisphere, the dangerous half is to the right of the track. In the southern hemisphere, it is to the left.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "text",
+            "x": 500,
+            "y": 80,
+            "text": "NORTHERN HEMISPHERE",
+            "on": "northern"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                500,
+                150
+              ],
+              [
+                820,
+                150
+              ],
+              [
+                820,
+                700
+              ],
+              [
+                500,
+                700
+              ]
+            ],
+            "color": "#B3126E",
+            "on": "dangerous"
+          },
+          {
+            "type": "arrow",
+            "x": 560,
+            "y": 420,
+            "to": [
+              780,
+              420
+            ],
+            "color": "#C2410C",
+            "on": "right"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                500,
+                720
+              ],
+              [
+                500,
+                140
+              ]
+            ],
+            "mover": "dot",
+            "on": "track"
+          },
+          {
+            "type": "label",
+            "x": 220,
+            "y": 300,
+            "text": "SOUTH: LEFT",
+            "to": [
+              440,
+              420
+            ],
+            "on": "southern"
+          },
+          {
+            "type": "arrow",
+            "x": 440,
+            "y": 520,
+            "to": [
+              220,
+              520
+            ],
+            "color": "#0B7482",
+            "on": "left"
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-rule",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "34 KNOTS AND 1-2-3",
+      "motif": "radar",
+      "heading": "Keep outside the 34 knot winds",
+      "narration": "Keep outside the area of thirty four knot winds. The one two three rule adds one hundred miles to that radius at twenty four hours, two hundred at forty eight, and three hundred at seventy two.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 500,
+            "y": 420,
+            "r2": 80,
+            "color": "#B3126E",
+            "on": "thirty"
+          },
+          {
+            "type": "text",
+            "x": 500,
+            "y": 420,
+            "text": "34 KN",
+            "on": "knot"
+          },
+          {
+            "type": "badge",
+            "x": 820,
+            "y": 90,
+            "text": "1-2-3 RULE",
+            "on": "rule"
+          },
+          {
+            "type": "ring",
+            "x": 500,
+            "y": 420,
+            "r2": 150,
+            "on": "hundred"
+          },
+          {
+            "type": "ring",
+            "x": 500,
+            "y": 420,
+            "r2": 220,
+            "on": "two"
+          },
+          {
+            "type": "ring",
+            "x": 500,
+            "y": 420,
+            "r2": 290,
+            "color": "#C2410C",
+            "on": "seventy"
+          },
+          {
+            "type": "label",
+            "x": 820,
+            "y": 760,
+            "text": "+300 NM AT 72 H",
+            "to": [
+              700,
+              640
+            ],
+            "on": "seventy"
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-tool",
+      "kind": "screen",
+      "beat": "example",
+      "label": "WHICH COURSE KEEPS CLEAR",
+      "motif": "bridge",
+      "heading": "Every course at your speed",
+      "narration": "On HeyMariner's storm page, go to Which course keeps you clear, and give your position, course and speed. The answer shows on which side you are. The ring shows every course: red goes into the gale field, green keeps clear.",
+      "screen": {
+        "src": "kit/screens/storms-3.webp",
+        "style": "phone",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 520,
+          "zoom": 1.15,
+          "on": "ring"
+        },
+        "marks": [
+          {
+            "on": "side",
+            "x": 48,
+            "y": 230,
+            "w": 488,
+            "h": 46,
+            "label": "Your side",
+            "step": 1
+          },
+          {
+            "on": "ring",
+            "x": 114,
+            "y": 340,
+            "w": 358,
+            "h": 360,
+            "label": "Every course",
+            "step": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Tropical storms. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: keep clear of a tropical storm",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/storms"
+    },
+    {
+      "title": "HeyMariner video brief",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/video-brief.md"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-29",
+    "notes": "Brief 6.11 (dangerous half, 34 knot rule, 1-2-3 rule), guide storms steps 2-3. No live figures (no storm named, the feed's storm list not used). Bearings and distances on the screenshot are not read out."
+  },
+  "meta": {
+    "description": "North of the equator the dangerous half of a tropical storm is to the right of its track, south of it to the left. Keep outside the 34 knot winds and add the 1-2-3 rule. Then let HeyMariner show which courses keep you clear.",
+    "keywords": [
+      "tropical storm",
+      "dangerous semicircle",
+      "1-2-3 rule",
+      "heavy weather",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#HeavyWeather",
+      "#Typhoon",
+      "#Navigation"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-storm-dangerous-half"
+  }
+}

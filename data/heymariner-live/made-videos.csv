@@ -16,3 +16,8 @@ date,service,guide,hook,format,main picture,file
 2026-12-29,Separation schemes,tss,"New on HeyMariner. Two lanes, one zone between them. Which way does your lane go?",new-feature,tss-1,2026-12-29-7-ad-tss-lanes-on-chart.json
 2026-12-29,NAVTEX and coast radio (United Kingdom),coast-radio,"Night watch. The next coastguard broadcast: when is it, and on which channel?",problem-solution,coast-radio-2,2026-12-30-1-ad-coastguard-next-broadcast.json
 2026-12-29,IMO regulations,regulations,"SOLAS, MARPOL, STCW. You hear them every week. Do you know what each one covers?",teaser,regulations-1,2026-12-30-2-ad-which-convention.json
+2026-12-29,Ship calculators (Speed distance and ETA),eta,Three hundred miles to go at twelve knots. How many hours to arrival?,calculator,eta-2,2026-12-30-3-ad-eta-sum.json
+2026-12-29,Route check,route-check,Departure tomorrow. Your route is in the ECDIS. What lies along it?,walkthrough,route-check-2,2026-12-30-4-ad-route-check-steps.json
+2026-12-29,METAREA bulletins,metarea,"Twenty one METAREAs, many weather services, many websites. Or one page?",comparison,metarea-1,2026-12-30-5-ad-metarea-one-page.json
+2026-12-29,Tropical storms,storms,Tropical storm ahead. Which side of her track is the dangerous one?,lesson-to-tool,storms-3,2026-12-30-6-ad-storm-dangerous-half.json
+2026-12-29,Flags and signals,flags,"Your call sign, in flags. Could you hoist it right now?",teaser,flags-1,2026-12-30-7-ad-call-sign-flags.json

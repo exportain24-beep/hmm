@@ -1,0 +1,298 @@
+{
+  "id": "ad-2026-12-30-eta-sum",
+  "template": "site-calculator",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "OOW",
+    "Chief Officer",
+    "Master",
+    "Deck Cadet"
+  ],
+  "title": "300 miles at 12 knots: do the ETA sum, then let the calculator check it",
+  "thumbnailText": "HOW MANY HOURS TO GO?",
+  "aspect": "9:16",
+  "mood": "curious",
+  "promo": {
+    "service": "Ship calculators (Speed, distance and ETA)",
+    "guide": "eta",
+    "page": "https://heymariner.com/tools/speed-distance-time-eta",
+    "guideUrl": "https://heymariner.com/guide/eta",
+    "style": "calculator",
+    "hook": "Three hundred miles to go at twelve knots. How many hours to arrival?",
+    "safety": "To check your own sum and to study. The approved documents of your ship come first.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-29.c1156ab6",
+    "facts": [
+      {
+        "fact": "Time = distance / speed; 300 miles at 12 knots is 25 hours",
+        "source": "brief 6.16 (worked example)"
+      },
+      {
+        "fact": "Give the distance to go and the speed over the ground; add the departure in UTC to get the ETA",
+        "source": "guide eta, step 1"
+      },
+      {
+        "fact": "Or type the hours you have: the answer also has the speed you need; the steaming time stands in the dark field",
+        "source": "guide eta, step 2"
+      },
+      {
+        "fact": "Each calculator has the formula and a worked example",
+        "source": "brief 2 (services list), brief 6.16"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "e-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "DISTANCE TO GO",
+      "motif": "chart",
+      "heading": "300 miles at 12 knots: how long?",
+      "narration": "Three hundred miles to go at twelve knots. How many hours to arrival?",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "dim",
+            "x": 150,
+            "y": 720,
+            "to": [
+              850,
+              720
+            ],
+            "text": "300 NM",
+            "on": "three"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                150,
+                640
+              ],
+              [
+                500,
+                480
+              ],
+              [
+                850,
+                330
+              ]
+            ],
+            "mover": "ship",
+            "on": "miles"
+          },
+          {
+            "type": "badge",
+            "x": 760,
+            "y": 180,
+            "text": "12 KNOTS",
+            "color": "#C2410C",
+            "on": "twelve"
+          },
+          {
+            "type": "clock",
+            "x": 220,
+            "y": 220,
+            "value": 0.33,
+            "on": "hours"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e-sum",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "THE SUM",
+      "motif": "clock",
+      "heading": "Time = distance / speed",
+      "narration": "Time is distance divided by speed. Three hundred miles, divided by twelve knots, is twenty five hours at sea. Add the departure time in U T C, and you have the ETA.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 150,
+            "text": "Time = distance / speed",
+            "on": "time"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 260,
+            "text": "300 nm / 12 kn",
+            "on": "three"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 370,
+            "text": "= 25 h",
+            "variant": "result",
+            "color": "#C2410C",
+            "on": "twenty"
+          },
+          {
+            "type": "ship",
+            "x": 420,
+            "y": 700,
+            "variant": "container",
+            "len": 380,
+            "view": "side",
+            "on": "sea"
+          },
+          {
+            "type": "clock",
+            "x": 840,
+            "y": 560,
+            "value": 0.33,
+            "on": "departure"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e-calc",
+      "kind": "screen",
+      "beat": "example",
+      "label": "THE CALCULATOR",
+      "motif": "bridge",
+      "heading": "Your distance, your speed",
+      "narration": "On HeyMariner's ETA calculator, type the distance and your speed. Or type the hours you have, and it gives the speed you need. The steaming time stands in the dark field, with the formula below.",
+      "screen": {
+        "src": "kit/screens/eta-2.webp",
+        "style": "phone",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 380,
+          "zoom": 1.15,
+          "on": "steaming"
+        },
+        "marks": [
+          {
+            "on": "hours",
+            "x": 52,
+            "y": 150,
+            "w": 482,
+            "h": 82,
+            "label": "Hours you have",
+            "step": 1
+          },
+          {
+            "on": "steaming",
+            "x": 26,
+            "y": 258,
+            "w": 532,
+            "h": 232,
+            "label": "Steaming time",
+            "step": 2
+          },
+          {
+            "on": "formula",
+            "x": 24,
+            "y": 618,
+            "w": 538,
+            "h": 74,
+            "label": "The formula",
+            "step": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "e-take",
+      "kind": "diagram",
+      "beat": "takeaway",
+      "label": "CHECK YOURSELF",
+      "motif": "voyage",
+      "heading": "Formula and worked example",
+      "narration": "Every calculator on the site shows its formula and a worked example. Do the sum yourself, then let it check you.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 260,
+            "y": 200,
+            "text": "FORMULA",
+            "on": "formula"
+          },
+          {
+            "type": "doc",
+            "x": 720,
+            "y": 200,
+            "text": "WORKED EXAMPLE",
+            "on": "worked"
+          },
+          {
+            "type": "ship",
+            "x": 480,
+            "y": 600,
+            "variant": "container",
+            "len": 380,
+            "view": "side"
+          },
+          {
+            "type": "tick",
+            "x": 500,
+            "y": 380,
+            "color": "#047857",
+            "on": "check"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Speed, distance and ETA. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: speed, time and ETA",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/eta"
+    },
+    {
+      "title": "HeyMariner video brief",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/video-brief.md"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-29",
+    "notes": "Brief 6.16 worked example (300 miles at 12 knots = 25 hours), guide eta steps 1-2. No live figures; the figures on the screenshot are not read out."
+  },
+  "meta": {
+    "description": "Time is distance divided by speed: 300 miles at 12 knots is 25 hours. Do the sum once, then let HeyMariner's ETA calculator give the steaming time, or the speed you need for a fixed arrival.",
+    "keywords": [
+      "ETA calculator",
+      "speed distance time",
+      "steaming time",
+      "passage planning",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#ETA",
+      "#Navigation",
+      "#DeckOfficer"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-eta-sum"
+  }
+}

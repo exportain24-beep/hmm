@@ -1,0 +1,376 @@
+{
+  "id": "ad-2026-12-30-route-check-steps",
+  "template": "site-walkthrough",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "OOW",
+    "Second Officer",
+    "Master",
+    "Deck Cadet"
+  ],
+  "title": "Route check in three steps: warnings, weather and ports along your own track",
+  "thumbnailText": "WHAT LIES ALONG IT?",
+  "aspect": "9:16",
+  "mood": "hopeful",
+  "promo": {
+    "service": "Route check",
+    "guide": "route-check",
+    "page": "https://heymariner.com/navigational-warnings/route-check",
+    "guideUrl": "https://heymariner.com/guide/route-check",
+    "style": "walkthrough",
+    "hook": "Departure tomorrow. Your route is in the ECDIS. What lies along it?",
+    "safety": "For planning, not for navigation. Your GMDSS receiver comes first.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-29.c1156ab6",
+    "facts": [
+      {
+        "fact": "Before sailing, an officer looks for warnings, weather, ports and areas in many places and plots them by hand",
+        "source": "brief 6.1 (the need)"
+      },
+      {
+        "fact": "Press 'Choose a file' and take the route; RTZ, GPX, KML or CSV",
+        "source": "guide route-check, step 2; brief 6.1"
+      },
+      {
+        "fact": "Type the speed and the departure in UTC; 'Warnings within' sets how far from the track to look",
+        "source": "guide route-check, step 3"
+      },
+      {
+        "fact": "Press 'Check my route'; the result opens under the form",
+        "source": "guide route-check, step 4"
+      },
+      {
+        "fact": "The links Warnings, Weather, Ports and tides, Lights and Waypoints jump to each part of the report",
+        "source": "guide route-check, step 5"
+      },
+      {
+        "fact": "One report with warnings, weather, storms, ports, tides and lights along your track",
+        "source": "guide route-check, result"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "r-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "BEFORE DEPARTURE",
+      "motif": "chart",
+      "heading": "What lies along your track?",
+      "narration": "Departure tomorrow. Your route is in the ECDIS. What lies along it?",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "clock",
+            "x": 840,
+            "y": 150,
+            "value": 0.33,
+            "on": "departure"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                120,
+                700
+              ],
+              [
+                400,
+                520
+              ],
+              [
+                700,
+                440
+              ],
+              [
+                880,
+                330
+              ]
+            ],
+            "mover": "ship",
+            "on": "route"
+          },
+          {
+            "type": "ecdis",
+            "x": 220,
+            "y": 200,
+            "on": "ecdis"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                520,
+                380
+              ],
+              [
+                690,
+                380
+              ],
+              [
+                690,
+                520
+              ],
+              [
+                520,
+                520
+              ]
+            ],
+            "color": "#B3126E",
+            "on": "lies"
+          },
+          {
+            "type": "badge",
+            "x": 600,
+            "y": 600,
+            "text": "WARNING AREA",
+            "color": "#C2410C",
+            "on": "along"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r-hand",
+      "kind": "diagram",
+      "beat": "context",
+      "label": "BY HAND",
+      "motif": "inspection",
+      "heading": "Many places, plotted by hand",
+      "narration": "By hand, you look for warnings in one place, weather in another, then ports and tides, and plot it all on the chart yourself.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 200,
+            "y": 200,
+            "text": "WARNINGS",
+            "on": "warnings"
+          },
+          {
+            "type": "doc",
+            "x": 500,
+            "y": 200,
+            "text": "WEATHER",
+            "on": "weather"
+          },
+          {
+            "type": "doc",
+            "x": 800,
+            "y": 200,
+            "text": "PORTS AND TIDES",
+            "on": "ports"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                150,
+                650
+              ],
+              [
+                450,
+                520
+              ],
+              [
+                850,
+                560
+              ]
+            ],
+            "on": "plot"
+          },
+          {
+            "type": "cross",
+            "x": 820,
+            "y": 440,
+            "color": "#C2410C",
+            "on": "yourself"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r-s1",
+      "kind": "screen",
+      "beat": "explain",
+      "label": "STEP 1",
+      "motif": "bridge",
+      "heading": "Choose your route file",
+      "narration": "On HeyMariner, open Route check. Step one: press Choose a file and take your route, as RTZ, GPX, KML or CSV.",
+      "screen": {
+        "src": "kit/screens/route-check-2.webp",
+        "style": "phone",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 305,
+          "zoom": 1.3,
+          "on": "choose"
+        },
+        "marks": [
+          {
+            "on": "choose",
+            "x": 48,
+            "y": 262,
+            "w": 490,
+            "h": 86,
+            "label": "Choose a file",
+            "step": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "r-s2",
+      "kind": "screen",
+      "beat": "explain",
+      "label": "STEP 2",
+      "motif": "clock",
+      "heading": "Speed, departure, distance",
+      "narration": "Step two: type your speed and the departure in U T C, set how far from the track to look, and press Check my route.",
+      "screen": {
+        "src": "kit/screens/route-check-4.webp",
+        "style": "tilt",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 440,
+          "zoom": 1.15,
+          "on": "far"
+        },
+        "marks": [
+          {
+            "on": "speed",
+            "x": 52,
+            "y": 210,
+            "w": 480,
+            "h": 74,
+            "label": "Speed, knots",
+            "step": 2
+          },
+          {
+            "on": "far",
+            "x": 52,
+            "y": 516,
+            "w": 480,
+            "h": 74,
+            "label": "Warnings within",
+            "step": 3
+          },
+          {
+            "on": "check",
+            "x": 46,
+            "y": 606,
+            "w": 254,
+            "h": 86,
+            "label": "Check my route",
+            "step": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "r-s3",
+      "kind": "screen",
+      "beat": "takeaway",
+      "label": "STEP 3",
+      "motif": "weather",
+      "heading": "One report along your track",
+      "narration": "Step three: read the report. Warnings, Weather, Ports and tides: each link jumps to its part, all along your own track.",
+      "screen": {
+        "src": "kit/screens/route-check-5.webp",
+        "style": "float",
+        "tone": "light",
+        "focus": {
+          "x": 300,
+          "y": 420,
+          "zoom": 1.2,
+          "on": "warnings"
+        },
+        "marks": [
+          {
+            "on": "warnings",
+            "x": 18,
+            "y": 382,
+            "w": 194,
+            "h": 78,
+            "label": "Warnings",
+            "step": 5
+          },
+          {
+            "on": "weather",
+            "x": 212,
+            "y": 384,
+            "w": 150,
+            "h": 72,
+            "label": "Weather",
+            "step": 6
+          },
+          {
+            "on": "ports",
+            "x": 370,
+            "y": 384,
+            "w": 214,
+            "h": 72,
+            "label": "Ports and tides",
+            "step": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "r-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Route check. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: check your route file",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/route-check"
+    },
+    {
+      "title": "HeyMariner video brief",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/video-brief.md"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-29",
+    "notes": "Brief 6.1, guide route-check steps 2-5 and result. No live figures. The route name, warnings count and figures on the screenshots are not read out; route-check-6 (named route) not used."
+  },
+  "meta": {
+    "description": "Give HeyMariner your route file, set speed, departure and how far from the track to look, and press Check my route. One report shows the warnings, weather, ports and tides along your own track.",
+    "keywords": [
+      "route check",
+      "passage planning",
+      "RTZ",
+      "navigational warnings",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#PassagePlanning",
+      "#ECDIS",
+      "#Navigation"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-route-check-steps"
+  }
+}
