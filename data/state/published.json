@@ -2080,5 +2080,38 @@
         "at": "2026-12-29T20:02:26.177Z"
       }
     }
+  },
+  "ad-2026-12-30-which-convention": {
+    "title": "SOLAS, MARPOL, STCW: what does each one cover?",
+    "fingerprint": "ad-which-convention",
+    "producedAt": "2026-12-29T20:33:14.621Z",
+    "platforms": {
+      "youtube": {
+        "id": "eOBCeWGZlZs",
+        "url": "https://www.youtube.com/watch?v=eOBCeWGZlZs",
+        "at": "2026-12-29T22:00:19.531Z"
+      },
+      "facebook": {
+        "id": "1542028011448630",
+        "url": "https://www.facebook.com/reel/1542028011448630",
+        "at": "2026-12-29T22:00:39.758Z"
+      },
+      "instagram": {
+        "id": "17987040288132004",
+        "at": "2026-12-29T22:01:25.948Z"
+      },
+      "tiktok": {
+        "id": "6b342db7929979eff776ce4c",
+        "at": "2026-12-29T22:01:37.409Z"
+      },
+      "linkedin": {
+        "id": "6b342dc283506ddaddf2eb4f",
+        "at": "2026-12-29T22:01:48.739Z"
+      },
+      "x": {
+        "id": "6b342dcd131484acae30eb86",
+        "at": "2026-12-29T22:01:54.900Z"
+      }
+    }
   }
 }
