@@ -13,3 +13,6 @@ date,service,guide,hook,format,main picture,file
 2026-12-29,Sanctions check,sanctions-check,The name on the bow can change. The IMO number does not.,teaser,sanctions-check-1,2026-12-29-4-ad-name-changes-imo-stays.json
 2026-12-29,Noon report,noon-report,"Noon. Position, miles, rpm, fuel. The same sums every day.",walkthrough,noon-report-2,2026-12-29-5-ad-noon-report-steps.json
 2026-12-29,User guide,first-steps,Where is the button you need?,comparison,first-steps-6,2026-12-29-6-ad-guide-every-page.json
+2026-12-29,Separation schemes,tss,"New on HeyMariner. Two lanes, one zone between them. Which way does your lane go?",new-feature,tss-1,2026-12-29-7-ad-tss-lanes-on-chart.json
+2026-12-29,NAVTEX and coast radio (United Kingdom),coast-radio,"Night watch. The next coastguard broadcast: when is it, and on which channel?",problem-solution,coast-radio-2,2026-12-30-1-ad-coastguard-next-broadcast.json
+2026-12-29,IMO regulations,regulations,"SOLAS, MARPOL, STCW. You hear them every week. Do you know what each one covers?",teaser,regulations-1,2026-12-30-2-ad-which-convention.json

@@ -1,0 +1,162 @@
+{
+  "id": "ad-2026-12-30-which-convention",
+  "template": "site-teaser",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "Deck Cadet",
+    "Engine Cadet",
+    "OOW",
+    "Chief Officer"
+  ],
+  "title": "SOLAS, MARPOL, STCW: what does each one cover?",
+  "thumbnailText": "WHAT DOES EACH COVER?",
+  "aspect": "9:16",
+  "mood": "upbeat",
+  "promo": {
+    "service": "IMO regulations",
+    "guide": "regulations",
+    "page": "https://heymariner.com/regulations",
+    "guideUrl": "https://heymariner.com/guide/regulations",
+    "style": "teaser",
+    "hook": "SOLAS, MARPOL, STCW. You hear them every week. Do you know what each one covers?",
+    "safety": "A short view in plain English. The full text is in the current IMO publication on board.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-29.bffe2a16",
+    "facts": [
+      {
+        "fact": "Service of the day: IMO regulations",
+        "source": "live feed, read 29 Dec 2026 07:36 UTC"
+      },
+      {
+        "fact": "SOLAS, MARPOL, STCW and the COLREGs explained in plain English",
+        "source": "brief 6.20; live feed services"
+      },
+      {
+        "fact": "Each convention has its short name and what it covers",
+        "source": "guide regulations, step 1"
+      },
+      {
+        "fact": "Under \"Free services for this topic\" are the ECA map, the CII calculator, the sanctions check and more",
+        "source": "guide regulations, step 2"
+      },
+      {
+        "fact": "The page is a short view; the full text is in the current IMO publication on board",
+        "source": "guide regulations, When it does not work"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "reg-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "IMO REGULATIONS",
+      "motif": "globe",
+      "heading": "What does each one cover?",
+      "narration": "SOLAS, MARPOL, STCW. You hear them every week. Do you know what each one covers?",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "lifeboat",
+            "x": 220,
+            "y": 420,
+            "on": "SOLAS"
+          },
+          {
+            "type": "smoke",
+            "x": 500,
+            "y": 380,
+            "on": "MARPOL"
+          },
+          {
+            "type": "person",
+            "x": 780,
+            "y": 420,
+            "on": "STCW"
+          },
+          {
+            "type": "ring",
+            "x": 500,
+            "y": 420,
+            "r2": 380,
+            "color": "#C2410C",
+            "on": "covers"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reg-page",
+      "kind": "screen",
+      "beat": "example",
+      "label": "IN PLAIN ENGLISH",
+      "motif": "inspection",
+      "heading": "Short name, what it covers",
+      "narration": "Open IMO regulations on HeyMariner. Each convention has its short name and what it covers, in plain English, with the free services that go with it.",
+      "screen": {
+        "src": "kit/screens/regulations-1.webp",
+        "style": "tilt",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 520,
+          "zoom": 1.25,
+          "on": "short"
+        },
+        "marks": [
+          {
+            "on": "short",
+            "x": 18,
+            "y": 422,
+            "w": 548,
+            "h": 198,
+            "label": "Short name, what it covers",
+            "step": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "reg-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "IMO regulations in plain English. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: IMO regulations",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/regulations"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-29",
+    "notes": "Service of the day from the live feed (read 29 Dec 2026 07:36 UTC), brief 6.20, guide regulations steps 1-2 and its note. No rule numbers, no live figures."
+  },
+  "meta": {
+    "description": "SOLAS, MARPOL, STCW: what does each one cover? HeyMariner's IMO regulations page gives each convention its short name and what it covers, in plain English.",
+    "keywords": [
+      "IMO regulations",
+      "SOLAS",
+      "MARPOL",
+      "STCW",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#SOLAS",
+      "#MARPOL",
+      "#STCW"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-which-convention"
+  }
+}

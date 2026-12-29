@@ -1,0 +1,371 @@
+{
+  "id": "ad-2026-12-29-tss-lanes-on-chart",
+  "template": "site-new",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "OOW",
+    "Chief Officer",
+    "Master",
+    "Deck Cadet"
+  ],
+  "title": "New on HeyMariner: traffic separation schemes on the chart",
+  "thumbnailText": "WHICH WAY IS YOUR LANE?",
+  "aspect": "9:16",
+  "mood": "upbeat",
+  "promo": {
+    "service": "Separation schemes",
+    "guide": "tss",
+    "page": "https://heymariner.com/traffic-separation-schemes",
+    "guideUrl": "https://heymariner.com/guide/tss",
+    "style": "new-feature",
+    "hook": "New on HeyMariner. Two lanes, one zone between them. Which way does your lane go?",
+    "safety": "For planning and learning. The corrected chart on board comes first.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-29.bffe2a16",
+    "facts": [
+      {
+        "fact": "New on the site: traffic separation schemes of the world on the chart, with arrows for the direction of traffic, separation zones and names; a list by sea area",
+        "source": "live feed, read 29 Dec 2026 07:36 UTC, news of 2026-12-28"
+      },
+      {
+        "fact": "A scheme separates opposite streams with one-way lanes and a zone or line between them",
+        "source": "brief 6.22"
+      },
+      {
+        "fact": "The chart starts in the Dover Strait; come closer with the plus button; arrows show the direction of traffic",
+        "source": "guide tss, step 1"
+      },
+      {
+        "fact": "Touch a lane or a name: a card tells the name, who adopted the scheme, and what its positions were compared with",
+        "source": "guide tss, step 2"
+      },
+      {
+        "fact": "Or choose it from the list under the chart, by sea area",
+        "source": "guide tss, step 3"
+      },
+      {
+        "fact": "Cross on a heading as near as practicable to a right angle; a lane gives no right of way",
+        "source": "brief 6.22"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "tss-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "NEW ON HEYMARINER",
+      "motif": "chart",
+      "heading": "Which way does your lane go?",
+      "narration": "New on HeyMariner. Two lanes, one zone between them. Which way does your lane go?",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "arrow",
+            "x": 330,
+            "y": 680,
+            "to": [
+              330,
+              160
+            ],
+            "color": "#0B7482",
+            "on": "lanes"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                440,
+                120
+              ],
+              [
+                560,
+                120
+              ],
+              [
+                560,
+                720
+              ],
+              [
+                440,
+                720
+              ]
+            ],
+            "color": "#B3126E",
+            "on": "zone"
+          },
+          {
+            "type": "arrow",
+            "x": 670,
+            "y": 160,
+            "to": [
+              670,
+              680
+            ],
+            "color": "#0B7482",
+            "on": "between"
+          },
+          {
+            "type": "ship",
+            "x": 330,
+            "y": 560,
+            "view": "top",
+            "variant": "container",
+            "len": 150,
+            "r": -90,
+            "on": "way"
+          },
+          {
+            "type": "ship",
+            "x": 670,
+            "y": 300,
+            "view": "top",
+            "variant": "tanker",
+            "len": 150,
+            "r": 90,
+            "on": "lane"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tss-chart",
+      "kind": "screen",
+      "beat": "explain",
+      "label": "SEPARATION SCHEMES",
+      "motif": "chart",
+      "heading": "Lanes and zones on the chart",
+      "narration": "Open Separation schemes. The chart starts in the Dover Strait. Come closer with the plus button, and arrows show the direction of traffic in each lane.",
+      "screen": {
+        "src": "kit/screens/tss-1.webp",
+        "style": "tilt",
+        "tone": "light",
+        "focus": {
+          "x": 330,
+          "y": 450,
+          "zoom": 1.2,
+          "on": "plus"
+        },
+        "marks": [
+          {
+            "on": "plus",
+            "x": 316,
+            "y": 226,
+            "w": 84,
+            "h": 78,
+            "label": "Plus button",
+            "step": 1
+          },
+          {
+            "on": "lane",
+            "x": 236,
+            "y": 440,
+            "w": 206,
+            "h": 200,
+            "label": "Lanes and zones",
+            "step": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "tss-card",
+      "kind": "screen",
+      "beat": "example",
+      "label": "TOUCH A LANE",
+      "motif": "globe",
+      "heading": "Who adopted it, what it was checked with",
+      "narration": "Touch a lane or a name. A card tells you the name of the scheme, who adopted it, and what its positions were compared with.",
+      "screen": {
+        "src": "kit/screens/tss-2.webp",
+        "style": "float",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 520,
+          "zoom": 1.15,
+          "on": "card"
+        },
+        "marks": [
+          {
+            "on": "card",
+            "x": 42,
+            "y": 270,
+            "w": 262,
+            "h": 60,
+            "label": "Separation scheme",
+            "step": 1
+          },
+          {
+            "on": "adopted",
+            "x": 52,
+            "y": 384,
+            "w": 486,
+            "h": 212,
+            "label": "Name and who adopted it",
+            "step": 2
+          },
+          {
+            "on": "compared",
+            "x": 52,
+            "y": 598,
+            "w": 486,
+            "h": 190,
+            "label": "What it was compared with",
+            "step": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "tss-rule",
+      "kind": "diagram",
+      "beat": "takeaway",
+      "label": "WHAT YOU HAVE NOW",
+      "motif": "lighthouse",
+      "heading": "Every scheme, by sea area",
+      "narration": "Or choose a scheme from the list by sea area. And remember: cross a lane on a heading as near as you can to a right angle. A lane gives no right of way.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 170,
+            "y": 150,
+            "text": "BY SEA AREA",
+            "on": "list"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                330,
+                360
+              ],
+              [
+                960,
+                360
+              ],
+              [
+                960,
+                440
+              ],
+              [
+                330,
+                440
+              ]
+            ],
+            "color": "#B3126E"
+          },
+          {
+            "type": "arrow",
+            "x": 360,
+            "y": 310,
+            "to": [
+              930,
+              310
+            ],
+            "color": "#0B7482"
+          },
+          {
+            "type": "arrow",
+            "x": 930,
+            "y": 490,
+            "to": [
+              360,
+              490
+            ],
+            "color": "#0B7482"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                640,
+                720
+              ],
+              [
+                640,
+                120
+              ]
+            ],
+            "mover": "ship",
+            "on": "cross"
+          },
+          {
+            "type": "label",
+            "x": 820,
+            "y": 640,
+            "text": "RIGHT ANGLE",
+            "to": [
+              650,
+              560
+            ],
+            "color": "#C2410C",
+            "on": "angle"
+          },
+          {
+            "type": "badge",
+            "x": 330,
+            "y": 640,
+            "text": "NO RIGHT OF WAY",
+            "on": "gives"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tss-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Separation schemes. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: traffic separation schemes",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/tss"
+    },
+    {
+      "title": "HeyMariner video brief 6.22",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/video-brief.md"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-29",
+    "notes": "Live feed news of 28 Dec 2026 (read 29 Dec 07:36 UTC), brief 6.22, guide tss steps 1-3. No live figures. Positions, dates and texts on the screenshots are not read out."
+  },
+  "meta": {
+    "description": "New on HeyMariner: the traffic separation schemes of the world on the chart. See which way each lane runs, touch a lane for who adopted it, or pick a scheme from the list by sea area.",
+    "keywords": [
+      "traffic separation scheme",
+      "TSS",
+      "COLREGs Rule 10",
+      "passage planning",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#COLREGs",
+      "#Navigation",
+      "#DeckOfficer"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-tss-lanes-on-chart"
+  }
+}

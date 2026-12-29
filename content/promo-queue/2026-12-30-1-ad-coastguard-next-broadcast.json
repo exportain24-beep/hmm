@@ -1,0 +1,278 @@
+{
+  "id": "ad-2026-12-30-coastguard-next-broadcast",
+  "template": "site-problem",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "OOW",
+    "Master",
+    "Deck Cadet",
+    "GMDSS operator"
+  ],
+  "title": "When is the next coast radio broadcast? Station, times and countdown",
+  "thumbnailText": "NEXT BROADCAST WHEN?",
+  "aspect": "9:16",
+  "mood": "curious",
+  "promo": {
+    "service": "NAVTEX and coast radio",
+    "guide": "coast-radio",
+    "page": "https://heymariner.com/navigational-warnings/coast-radio",
+    "guideUrl": "https://heymariner.com/guide/coast-radio",
+    "style": "problem-solution",
+    "hook": "Night watch. The next coastguard broadcast: when is it, and on which channel?",
+    "safety": "The corrected list of radio signals on board comes first.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-29.bffe2a16",
+    "facts": [
+      {
+        "fact": "New: the United Kingdom, with NAVTEX letters on 518 and 490 kHz and their times, the VHF broadcasts of ten coastguard stations with the time left to the next one, and the channel of 85 masts",
+        "source": "live feed, read 29 Dec 2026 07:36 UTC, news of 2026-12-28"
+      },
+      {
+        "fact": "Times are in UTC unless the table says otherwise; some VHF times are in UTC, others in local time (EST)",
+        "source": "guide coast-radio, steps 2 and 4"
+      },
+      {
+        "fact": "Find the station: the large letter is the one you choose on your receiver",
+        "source": "guide coast-radio, step 1"
+      },
+      {
+        "fact": "The coloured line counts down to the next broadcast",
+        "source": "guide coast-radio, step 2"
+      },
+      {
+        "fact": "The United Kingdom, New Zealand and Australia stand further down, each with its times",
+        "source": "guide coast-radio, steps 1 and 5"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "cr-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "COAST RADIO",
+      "motif": "bridge",
+      "heading": "When is the next broadcast?",
+      "narration": "Night watch. The next coastguard broadcast: when is it, and on which channel?",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 300,
+            "y": 560,
+            "view": "top",
+            "variant": "general",
+            "len": 200,
+            "on": "watch"
+          },
+          {
+            "type": "light",
+            "x": 780,
+            "y": 260,
+            "color": "#EAF5FA"
+          },
+          {
+            "type": "ring",
+            "x": 780,
+            "y": 260,
+            "r2": 140,
+            "color": "#0B7482",
+            "on": "broadcast"
+          },
+          {
+            "type": "clock",
+            "x": 520,
+            "y": 230,
+            "s": 1.0,
+            "value": 0.08,
+            "on": "when"
+          },
+          {
+            "type": "ring",
+            "x": 780,
+            "y": 260,
+            "r2": 260,
+            "color": "#C2410C",
+            "on": "channel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr-old",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "THE OLD WAY",
+      "motif": "clock",
+      "heading": "A table per station, and a sum",
+      "narration": "Every station has its own table. Some times are in UTC, some in local time. Then you do the sum in your head: next time, minus the time now.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 200,
+            "y": 250,
+            "text": "STATION A",
+            "on": "table"
+          },
+          {
+            "type": "doc",
+            "x": 420,
+            "y": 250,
+            "text": "STATION B"
+          },
+          {
+            "type": "clock",
+            "x": 700,
+            "y": 240,
+            "s": 0.9,
+            "value": 0.25,
+            "on": "UTC"
+          },
+          {
+            "type": "badge",
+            "x": 700,
+            "y": 420,
+            "text": "LOCAL TIME?",
+            "on": "local"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 600,
+            "text": "Next time - time now = wait",
+            "on": "sum"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr-count",
+      "kind": "screen",
+      "beat": "example",
+      "label": "ON HEYMARINER",
+      "motif": "clock",
+      "heading": "The wait is counted for you",
+      "narration": "On HeyMariner's coast radio page, find the station by its letter. Its times stand beside it, and a coloured line counts down to the next broadcast.",
+      "screen": {
+        "src": "kit/screens/coast-radio-2.webp",
+        "style": "phone",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 230,
+          "zoom": 1.3,
+          "on": "letter"
+        },
+        "marks": [
+          {
+            "on": "letter",
+            "x": 18,
+            "y": 138,
+            "w": 56,
+            "h": 56,
+            "label": "Station letter",
+            "step": 1
+          },
+          {
+            "on": "times",
+            "x": 298,
+            "y": 138,
+            "w": 232,
+            "h": 104,
+            "label": "Its times",
+            "step": 2
+          },
+          {
+            "on": "counts",
+            "x": 298,
+            "y": 244,
+            "w": 250,
+            "h": 62,
+            "label": "Countdown to the next",
+            "step": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr-more",
+      "kind": "screen",
+      "beat": "takeaway",
+      "label": "MORE COUNTRIES",
+      "motif": "globe",
+      "heading": "Now with the United Kingdom",
+      "narration": "Further down are the other countries, each with its own times. New: the United Kingdom, with ten coastguard stations, the channel of each mast, and NAVTEX on 518 and 490 kilohertz.",
+      "screen": {
+        "src": "kit/screens/coast-radio-5.webp",
+        "style": "float",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 380,
+          "zoom": 1.1,
+          "on": "further"
+        },
+        "marks": [
+          {
+            "on": "own",
+            "x": 18,
+            "y": 162,
+            "w": 550,
+            "h": 424,
+            "label": "Each with its own times",
+            "step": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "NAVTEX and coast radio. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: NAVTEX stations and coast radio",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/coast-radio"
+    },
+    {
+      "title": "HeyMariner video kit feed, news 2026-12-28",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/video-kit.json"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-29",
+    "notes": "Live feed news of 28 Dec 2026 (United Kingdom NAVTEX and coastguard broadcasts; read 29 Dec 07:36 UTC), brief 6.9b, guide coast-radio steps 1, 2, 4, 5. No live figures. Times and countdowns on the screenshots are not read out; the screenshots show US and New Zealand tables and are not called British."
+  },
+  "meta": {
+    "description": "Coastguard broadcast times in UTC or local time, a table for every station, and a sum in your head. HeyMariner's coast radio page shows each station's times and counts down to the next broadcast. Now with the United Kingdom.",
+    "keywords": [
+      "NAVTEX",
+      "coast radio",
+      "coastguard broadcast",
+      "VHF",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#NAVTEX",
+      "#GMDSS",
+      "#Watchkeeping"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-coastguard-next-broadcast"
+  }
+}
