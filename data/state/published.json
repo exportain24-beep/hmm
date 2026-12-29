@@ -1755,5 +1755,37 @@
         "at": "2026-12-29T06:01:42.362Z"
       }
     }
+  },
+  "2026-12-29-constrained-by-draught-three-red-lights": {
+    "title": "Three red lights in a vertical line: constrained by draught, COLREG Rule 28",
+    "producedAt": "2026-12-29T05:51:58.120Z",
+    "platforms": {
+      "youtube": {
+        "id": "dyeY045-oq0",
+        "url": "https://www.youtube.com/watch?v=dyeY045-oq0",
+        "at": "2026-12-29T07:00:21.240Z"
+      },
+      "facebook": {
+        "id": "1160201496779159",
+        "url": "https://www.facebook.com/reel/1160201496779159",
+        "at": "2026-12-29T07:00:32.155Z"
+      },
+      "instagram": {
+        "id": "18096406436245725",
+        "at": "2026-12-29T07:02:17.128Z"
+      },
+      "tiktok": {
+        "id": "6b335afa7cf40506c8821bab",
+        "at": "2026-12-29T07:02:28.559Z"
+      },
+      "linkedin": {
+        "id": "6b335b0513c76ae062277dee",
+        "at": "2026-12-29T07:02:39.517Z"
+      },
+      "x": {
+        "id": "6b335b1013c76ae062277e98",
+        "at": "2026-12-29T07:02:46.501Z"
+      }
+    }
   }
 }
