@@ -1917,5 +1917,38 @@
         "at": "2026-12-29T13:02:59.857Z"
       }
     }
+  },
+  "ad-2026-12-29-guide-every-page": {
+    "title": "Not sure how a page works? Every service has its own step by step guide",
+    "fingerprint": "ad-guide-every-page",
+    "producedAt": "2026-12-29T13:37:56.167Z",
+    "platforms": {
+      "youtube": {
+        "id": "e4lWVVnEB6s",
+        "url": "https://www.youtube.com/watch?v=e4lWVVnEB6s",
+        "at": "2026-12-29T13:38:07.483Z"
+      },
+      "facebook": {
+        "id": "4595978897293471",
+        "url": "https://www.facebook.com/reel/4595978897293471",
+        "at": "2026-12-29T13:38:26.636Z"
+      },
+      "instagram": {
+        "id": "18141148087660978",
+        "at": "2026-12-29T13:39:13.280Z"
+      },
+      "tiktok": {
+        "id": "6b33b8028c7ad6599fc3e536",
+        "at": "2026-12-29T13:39:24.525Z"
+      },
+      "linkedin": {
+        "id": "6b33b80d83506ddaddbea6ec",
+        "at": "2026-12-29T13:39:35.705Z"
+      },
+      "x": {
+        "id": "6b33b818131484acaefb325f",
+        "at": "2026-12-29T13:39:42.019Z"
+      }
+    }
   }
 }
