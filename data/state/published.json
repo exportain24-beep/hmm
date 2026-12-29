@@ -1983,5 +1983,37 @@
         "at": "2026-12-29T16:02:22.116Z"
       }
     }
+  },
+  "2026-12-29-imsbc-shipper-declaration-before-loading-bulk": {
+    "title": "IMSBC shipper's declaration: the certificates to check before loading bulk cargo",
+    "producedAt": "2026-12-29T16:00:59.624Z",
+    "platforms": {
+      "youtube": {
+        "id": "xTs3y-bWKNM",
+        "url": "https://www.youtube.com/watch?v=xTs3y-bWKNM",
+        "at": "2026-12-29T17:00:10.519Z"
+      },
+      "facebook": {
+        "id": "2163932984483063",
+        "url": "https://www.facebook.com/reel/2163932984483063",
+        "at": "2026-12-29T17:00:23.240Z"
+      },
+      "instagram": {
+        "id": "18519959137100266",
+        "at": "2026-12-29T17:02:24.163Z"
+      },
+      "tiktok": {
+        "id": "6b33e7a1ee76f8b08e0af60e",
+        "at": "2026-12-29T17:02:36.189Z"
+      },
+      "linkedin": {
+        "id": "6b33e7acee76f8b08e0af9cc",
+        "at": "2026-12-29T17:02:47.126Z"
+      },
+      "x": {
+        "id": "6b33e7b8f825697b22551b67",
+        "at": "2026-12-29T17:02:56.456Z"
+      }
+    }
   }
 }
