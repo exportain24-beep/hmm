@@ -1,0 +1,296 @@
+{
+  "id": "ad-2026-12-30-raft-floats-free",
+  "template": "site-new",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "Deck Cadet",
+    "OOW",
+    "Chief Officer",
+    "Master",
+    "Rating"
+  ],
+  "title": "New on HeyMariner: lifeboat, liferaft and immersion suit, with diagrams",
+  "thumbnailText": "WHY DOES THE RAFT FLOAT?",
+  "aspect": "9:16",
+  "mood": "curious",
+  "promo": {
+    "service": "Life-saving appliances",
+    "guide": "life-saving-appliances",
+    "page": "https://heymariner.com/life-saving-appliances",
+    "guideUrl": "https://heymariner.com/guide/life-saving-appliances",
+    "style": "new-feature",
+    "hook": "The ship is gone. The raft is not. Do you know why?",
+    "safety": "For learning and drills. Your ship's own procedures come first.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-30.0f7738ee",
+    "facts": [
+      {
+        "fact": "New on the site: pages on lifeboat, liferaft and immersion suit, with HeyMariner's own diagrams",
+        "source": "live feed news 2026-12-29 (feed read 30 Dec 2026, 07:05 UTC); brief 6.19e"
+      },
+      {
+        "fact": "Hook line: The ship is gone. The raft is not. Do you know why? / Two minutes. Can you put on the suit?",
+        "source": "brief 6.19e, spoken lines"
+      },
+      {
+        "fact": "A hydrostatic release lets the raft go at 4 metres at the latest",
+        "source": "brief 6.19e"
+      },
+      {
+        "fact": "Under \"How many does your ship carry?\" give length, persons on board and kind of lifeboat; the list under it changes at once",
+        "source": "guide life-saving-appliances, step 1"
+      },
+      {
+        "fact": "Open Liferaft, enter the height of the raft above the light waterline; the page gives the shortest painter",
+        "source": "guide life-saving-appliances, step 4"
+      },
+      {
+        "fact": "An immersion suit must be on in two minutes without help; follow the steps with a suit on deck",
+        "source": "brief 6.19e; guide life-saving-appliances, step 5"
+      },
+      {
+        "fact": "Safety line: HeyMariner does not replace the ship's own procedures (6.19e gives no own line)",
+        "source": "brief section 3"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "l-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "NEW ON HEYMARINER",
+      "motif": "lifeboat",
+      "heading": "The ship is gone. The raft is not.",
+      "narration": "The ship is gone. The raft is not. Do you know why? Its hydrostatic release lets it go at four metres at the latest, and the raft floats free. New on HeyMariner: the lifeboat, the liferaft and the immersion suit.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "seabed",
+            "x": 0,
+            "y": 740,
+            "h": 30,
+            "on": "gone"
+          },
+          {
+            "type": "liferaft",
+            "x": 520,
+            "y": 500,
+            "on": "raft"
+          },
+          {
+            "type": "arrow",
+            "x": 520,
+            "y": 700,
+            "to": [
+              520,
+              560
+            ],
+            "color": "#0B7482",
+            "on": "release"
+          },
+          {
+            "type": "ring",
+            "x": 520,
+            "y": 500,
+            "r2": 170,
+            "color": "#C2410C",
+            "on": "floats"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-carry",
+      "kind": "screen",
+      "beat": "explain",
+      "label": "WHAT SHE CARRIES",
+      "motif": "inspection",
+      "heading": "How many does your ship carry?",
+      "narration": "Enter your ship: the length, the persons on board, and the kind of lifeboat. The list under it changes at once.",
+      "screen": {
+        "src": "kit/screens/life-saving-appliances-1.webp",
+        "style": "phone",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 360,
+          "zoom": 1.15,
+          "on": "length"
+        },
+        "marks": [
+          {
+            "on": "length",
+            "x": 46,
+            "y": 112,
+            "w": 494,
+            "h": 78,
+            "label": "Length of the ship, m",
+            "step": 1
+          },
+          {
+            "on": "persons",
+            "x": 46,
+            "y": 248,
+            "w": 494,
+            "h": 76,
+            "label": "Persons on board",
+            "step": 2
+          },
+          {
+            "on": "lifeboat",
+            "x": 46,
+            "y": 383,
+            "w": 494,
+            "h": 76,
+            "label": "Lifeboats",
+            "step": 3
+          },
+          {
+            "on": "list",
+            "x": 46,
+            "y": 640,
+            "w": 494,
+            "h": 110,
+            "label": "The list",
+            "step": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-painter",
+      "kind": "screen",
+      "beat": "example",
+      "label": "LIFERAFT",
+      "motif": "lifeboat",
+      "heading": "How long must the painter be?",
+      "narration": "Open Liferaft and type the height of the raft above the light waterline. The page gives the shortest painter.",
+      "screen": {
+        "src": "kit/screens/life-saving-appliances-4.webp",
+        "style": "tilt",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 360,
+          "zoom": 1.3,
+          "on": "height"
+        },
+        "marks": [
+          {
+            "on": "height",
+            "x": 42,
+            "y": 303,
+            "w": 502,
+            "h": 84,
+            "label": "Height above waterline",
+            "step": 5
+          },
+          {
+            "on": "shortest",
+            "x": 42,
+            "y": 405,
+            "w": 430,
+            "h": 46,
+            "label": "Shortest painter",
+            "step": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-suit",
+      "kind": "diagram",
+      "beat": "takeaway",
+      "label": "IMMERSION SUIT",
+      "motif": "lifeboat",
+      "heading": "On in two minutes",
+      "narration": "And the immersion suit must be on in two minutes, without help. Follow the steps with a suit on deck, and beat the time.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "person",
+            "x": 300,
+            "y": 420,
+            "s": 1.3,
+            "on": "suit"
+          },
+          {
+            "type": "clock",
+            "x": 680,
+            "y": 300,
+            "s": 1.0,
+            "value": 0.08,
+            "on": "two"
+          },
+          {
+            "type": "badge",
+            "x": 680,
+            "y": 500,
+            "text": "2 MINUTES",
+            "color": "#C2410C",
+            "on": "minutes"
+          },
+          {
+            "type": "doc",
+            "x": 300,
+            "y": 680,
+            "text": "THE STEPS",
+            "on": "steps"
+          },
+          {
+            "type": "tick",
+            "x": 680,
+            "y": 660,
+            "color": "#047857",
+            "on": "beat"
+          }
+        ]
+      }
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Life-saving appliances. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner life-saving appliances guide",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/life-saving-appliances"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-30",
+    "notes": "Live feed news of 29 Dec 2026 (read 30 Dec 07:05 UTC), brief 6.19e and section 3, guide life-saving-appliances steps 1, 4, 5. No live figures. The length, persons and painter length on the screenshots are not read out."
+  },
+  "meta": {
+    "description": "New on HeyMariner: the lifeboat, the liferaft and the immersion suit, with diagrams. See what a cargo ship of your size carries, work out the shortest raft painter, and practise the suit against the clock.",
+    "keywords": [
+      "life-saving appliances",
+      "liferaft",
+      "lifeboat",
+      "immersion suit",
+      "hydrostatic release",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#Liferaft",
+      "#SafetyAtSea",
+      "#DeckCadet"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-raft-floats-free"
+  }
+}

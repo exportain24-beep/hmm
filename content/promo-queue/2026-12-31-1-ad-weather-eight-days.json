@@ -1,0 +1,361 @@
+{
+  "id": "ad-2026-12-31-weather-eight-days",
+  "template": "site-walkthrough",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "OOW",
+    "Second Officer",
+    "Master",
+    "Deck Cadet"
+  ],
+  "title": "Marine weather in three steps: layer, hour, place",
+  "thumbnailText": "8 DAYS OF SEA",
+  "aspect": "9:16",
+  "mood": "hopeful",
+  "promo": {
+    "service": "Marine weather",
+    "guide": "weather",
+    "page": "https://heymariner.com/weather",
+    "guideUrl": "https://heymariner.com/guide/weather",
+    "style": "walkthrough",
+    "hook": "Eight days of sea, on one globe. What will it be like where you are going?",
+    "safety": "A model forecast. Your METAREA bulletin is the official one.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-30.0f7738ee",
+    "facts": [
+      {
+        "fact": "Hook line: Eight days of sea, on one globe.",
+        "source": "brief 6.10, spoken lines"
+      },
+      {
+        "fact": "Wind, waves and more on a turning 3D globe, hour by hour for eight days",
+        "source": "brief 6.10"
+      },
+      {
+        "fact": "Data of the GFS and GFS-Wave models of the US National Weather Service, four new runs a day",
+        "source": "brief 6.10"
+      },
+      {
+        "fact": "Press the first button on the chart, named after the layer on show, and choose waves, swell, pressure, visibility and more",
+        "source": "guide weather, step 1"
+      },
+      {
+        "fact": "Press play, or pull the slider under the chart; the date and hour are in UTC",
+        "source": "guide weather, step 2"
+      },
+      {
+        "fact": "Touch a place: the forecast for that place as a table: wind, gusts, sea, swell, rain and visibility",
+        "source": "guide weather, step 3"
+      },
+      {
+        "fact": "Result: wind, waves and swell where you are going, for the next eight days",
+        "source": "guide weather, result"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "w-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "BEFORE DEPARTURE",
+      "motif": "weather",
+      "heading": "Eight days of sea, on one globe",
+      "narration": "Eight days of sea, on one globe. What will it be like where you are going?",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 300,
+            "y": 560,
+            "view": "top",
+            "variant": "container",
+            "len": 220,
+            "on": "sea"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                300,
+                560
+              ],
+              [
+                560,
+                440
+              ],
+              [
+                860,
+                300
+              ]
+            ],
+            "on": "globe"
+          },
+          {
+            "type": "ring",
+            "x": 860,
+            "y": 300,
+            "r2": 150,
+            "color": "#C2410C",
+            "on": "where"
+          },
+          {
+            "type": "arrow",
+            "x": 700,
+            "y": 160,
+            "to": [
+              860,
+              240
+            ],
+            "color": "#0B7482",
+            "on": "going"
+          }
+        ]
+      }
+    },
+    {
+      "id": "w-hand",
+      "kind": "diagram",
+      "beat": "context",
+      "label": "THE OLD WAY",
+      "motif": "weather",
+      "heading": "Wind here, waves there",
+      "narration": "Wind on one page, waves on another, and the hour of each chart to work out yourself. HeyMariner puts the model data of the US National Weather Service on one map, with four new runs a day.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 200,
+            "y": 220,
+            "text": "WIND",
+            "on": "wind"
+          },
+          {
+            "type": "doc",
+            "x": 500,
+            "y": 220,
+            "text": "WAVES",
+            "on": "waves"
+          },
+          {
+            "type": "clock",
+            "x": 800,
+            "y": 220,
+            "s": 0.9,
+            "value": 0.5,
+            "on": "hour"
+          },
+          {
+            "type": "cross",
+            "x": 800,
+            "y": 380,
+            "color": "#B3126E",
+            "on": "yourself"
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 560,
+            "text": "ONE MAP",
+            "color": "#047857",
+            "on": "map"
+          },
+          {
+            "type": "value",
+            "x": 500,
+            "y": 690,
+            "from": 0,
+            "to2": 4,
+            "unit": "runs a day",
+            "decimals": 0,
+            "color": "#C2410C",
+            "on": "four"
+          }
+        ]
+      }
+    },
+    {
+      "id": "w-s1",
+      "kind": "screen",
+      "beat": "explain",
+      "label": "STEP 1",
+      "motif": "weather",
+      "heading": "Choose what to see",
+      "narration": "Step one: press the first button on the chart and choose what to see: waves, swell, pressure, visibility and more.",
+      "screen": {
+        "src": "kit/screens/weather-1.webp",
+        "style": "float",
+        "tone": "dark",
+        "focus": {
+          "x": 200,
+          "y": 380,
+          "zoom": 1.3,
+          "on": "first"
+        },
+        "marks": [
+          {
+            "on": "first",
+            "x": 40,
+            "y": 160,
+            "w": 146,
+            "h": 64,
+            "label": "First button: Wind",
+            "step": 1
+          },
+          {
+            "on": "waves",
+            "x": 194,
+            "y": 346,
+            "w": 168,
+            "h": 70,
+            "label": "Waves",
+            "step": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "w-s2",
+      "kind": "screen",
+      "beat": "explain",
+      "label": "STEP 2",
+      "motif": "clock",
+      "heading": "Move through time",
+      "narration": "Step two: press play, or pull the slider under the chart. The date and the hour are in U T C.",
+      "screen": {
+        "src": "kit/screens/weather-2.webp",
+        "style": "phone",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 620,
+          "zoom": 1.4,
+          "on": "play"
+        },
+        "marks": [
+          {
+            "on": "play",
+            "x": 40,
+            "y": 618,
+            "w": 70,
+            "h": 70,
+            "label": "Play",
+            "step": 3
+          },
+          {
+            "on": "slider",
+            "x": 112,
+            "y": 612,
+            "w": 246,
+            "h": 80,
+            "label": "Time slider",
+            "step": 4
+          },
+          {
+            "on": "date",
+            "x": 404,
+            "y": 618,
+            "w": 140,
+            "h": 70,
+            "label": "Date and hour, UTC",
+            "step": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "w-s3",
+      "kind": "screen",
+      "beat": "takeaway",
+      "label": "STEP 3",
+      "motif": "weather",
+      "heading": "Touch a place",
+      "narration": "Step three: touch a place. You get its forecast as a table: wind, gusts, sea, swell, rain and visibility, for the next eight days.",
+      "screen": {
+        "src": "kit/screens/weather-3.webp",
+        "style": "tilt",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 500,
+          "zoom": 1.2,
+          "on": "touch"
+        },
+        "marks": [
+          {
+            "on": "touch",
+            "x": 30,
+            "y": 270,
+            "w": 184,
+            "h": 60,
+            "label": "Weather here",
+            "step": 6
+          },
+          {
+            "on": "table",
+            "x": 16,
+            "y": 716,
+            "w": 556,
+            "h": 124,
+            "label": "Hour by hour, UTC",
+            "step": 7
+          },
+          {
+            "on": "wind",
+            "x": 30,
+            "y": 420,
+            "w": 530,
+            "h": 190,
+            "label": "Wind, gusts, waves, swell",
+            "step": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Marine weather. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner marine weather guide",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/weather"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-30",
+    "notes": "Brief 6.10, guide weather steps 1-3 and result. No live figures. Pressures, wind, waves, date and position on the screenshots are not read out."
+  },
+  "meta": {
+    "description": "Wind, waves, swell and more, hour by hour for eight days. Choose a layer, move the time, and touch any place for its forecast table on HeyMariner's marine weather map.",
+    "keywords": [
+      "marine weather",
+      "wave forecast",
+      "wind forecast",
+      "GFS",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#MarineWeather",
+      "#Navigation",
+      "#Watchkeeping"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-weather-eight-days"
+  }
+}
