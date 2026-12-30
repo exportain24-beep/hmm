@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:24:45.374Z",
+  "updatedAt": "2026-12-30T21:26:51.947Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -48,7 +48,7 @@
       "publishedAt": "2026-12-30T18:59:23.000Z",
       "score": 65,
       "scores": {
-        "recency": 0.95,
+        "recency": 0.94,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -288,7 +288,7 @@
       "publishedAt": "2026-12-30T19:54:00.000Z",
       "score": 54,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -372,30 +372,6 @@
       }
     },
     {
-      "fingerprint": "dbbcb82d2fccb3b05591807004f6ba925e0b8178",
-      "storyKey": "0cfe0e86c436981f0540d692bde57c1b2ac9004d",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Seatrium breaks into FLNG newbuild market with $2.3bn Mexican deal",
-      "url": "https://splash247.com/seatrium-breaks-into-flng-newbuild-market-with-2-3bn-mexican-deal/",
-      "summary": "Singapore’s Seatrium has secured its first floating LNG newbuilding contract, landing a deal worth more than S$3bn ($2.3bn) to build a pair of processing barges for Mexico’s Amigo LNG export project. The Singapore-listed yard group has been brought in by compatriot developer LNG Alliance through its subsidiary Amigo LNG Holdings to take over the engineering,",
-      "publishedAt": "2026-12-30T10:08:00.000Z",
-      "score": 51,
-      "scores": {
-        "recency": 0.77,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 1,
-        "visualPotential": 0.5,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "038b7f6a4aa7c2891ad8f4ec4c0d9efdea5896cc",
       "storyKey": "9e527e44db8f0ce85f52272302b67ef601ebdf6f",
       "sourceId": "splash247",
@@ -437,6 +413,30 @@
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "dbbcb82d2fccb3b05591807004f6ba925e0b8178",
+      "storyKey": "0cfe0e86c436981f0540d692bde57c1b2ac9004d",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Seatrium breaks into FLNG newbuild market with $2.3bn Mexican deal",
+      "url": "https://splash247.com/seatrium-breaks-into-flng-newbuild-market-with-2-3bn-mexican-deal/",
+      "summary": "Singapore’s Seatrium has secured its first floating LNG newbuilding contract, landing a deal worth more than S$3bn ($2.3bn) to build a pair of processing barges for Mexico’s Amigo LNG export project. The Singapore-listed yard group has been brought in by compatriot developer LNG Alliance through its subsidiary Amigo LNG Holdings to take over the engineering,",
+      "publishedAt": "2026-12-30T10:08:00.000Z",
+      "score": 50,
+      "scores": {
+        "recency": 0.77,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0.5,
         "shareability": 1,
         "visualPotential": 0.5,
         "regulatoryImportance": 0,
@@ -504,7 +504,7 @@
       "publishedAt": "2026-12-30T19:52:36.000Z",
       "score": 49,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
