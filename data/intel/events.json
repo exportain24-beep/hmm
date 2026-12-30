@@ -1272,7 +1272,7 @@
    },
    "status": "queued",
    "published": false,
-   "last_updated": "2026-12-30T04:20Z",
+   "last_updated": "2026-12-30T07:20Z",
    "versions": [
     {
      "card": "tankers-collide-off-jindo-oil-spill",
@@ -1286,7 +1286,7 @@
      "update": true
     }
    ],
-   "notes": "26 Dec 18:48 desk run: quota 1 (20:22 slot). Selected over Gulf/Oman tanker attacks (24 Dec, older, needs casualty confirmation) and Viking Queen rudder jam near-miss (single source). UPDATE card only if spill impact or investigation findings change materially. 28 Dec: Baird (28 Dec, citing KCG) names DL Amber (product) and New Challenge (chemical); tar balls recovered on Donggeochado and thin sheen off Chuja Island 27 Dec; NW 452/26 caution 2 nm around 34-11N 125-56E to 8 Jan 2027. Single new source; held as candidate UPDATE, not carded this run (back-to-back Korea cards). 28 Dec 12:48 desk run: UPDATE card (spill drifted to waters near Jeju, 13 km from Jeju Port; response scaled to 25 vessels/7 aircraft). Next update only on shoreline impact on Jeju, final spill volume or investigation findings."
+   "notes": "26 Dec 18:48 desk run: quota 1 (20:22 slot). Selected over Gulf/Oman tanker attacks (24 Dec, older, needs casualty confirmation) and Viking Queen rudder jam near-miss (single source). UPDATE card only if spill impact or investigation findings change materially. 28 Dec: Baird (28 Dec, citing KCG) names DL Amber (product) and New Challenge (chemical); tar balls recovered on Donggeochado and thin sheen off Chuja Island 27 Dec; NW 452/26 caution 2 nm around 34-11N 125-56E to 8 Jan 2027. Single new source; held as candidate UPDATE, not carded this run (back-to-back Korea cards). 28 Dec 12:48 desk run: UPDATE card (spill drifted to waters near Jeju, 13 km from Jeju Port; response scaled to 25 vessels/7 aircraft). Next update only on shoreline impact on Jeju, final spill volume or investigation findings. 30 Dec 06:48 desk run: MarEx (29 Dec) headline reports arrests of New Challenge master and third mate; Korean sources still report bookings only; kept unverified, no UPDATE card."
   },
   "HM-2026-122602": {
    "eventId": "HM-2026-122602",
@@ -3180,6 +3180,67 @@
      "at": "2026-12-30T04:20Z"
     }
    ]
+  },
+  "HM-2026-123002": {
+   "eventId": "HM-2026-123002",
+   "slug": "electric-supply-boat-hydromover-002-sinks",
+   "type": "incident",
+   "title": "Electric Supply Boat Sinks in Singapore",
+   "location": "SINGAPORE HARBOUR",
+   "eventDate": "2026-12-28",
+   "sources": [
+    {
+     "title": "Video: Electric Supply Boat Sinks off Singapore",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/video-electric-supply-boat-sinks-off-singapore",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Electric supply boat sinks in Singapore harbour; all on board evacuated",
+     "publisher": "Baird Maritime",
+     "url": "https://www.bairdmaritime.com/security/incidents/accidents/hydromover-002-sinks-singapore-harbour",
+     "date": "2026-12-30"
+    }
+   ],
+   "verifiedFacts": [
+    "Hydromover 002, electric harbour delivery vessel of marinEV (Yinson GreenTech division), sank in Singapore harbour 28 Dec 2026 (owner statement via MarEx; Baird)",
+    "Owner cites 'an incident with a bunker barge' (MarEx; Baird)",
+    "All crew evacuated, no injuries reported; MPA Singapore notified, emergency procedures activated (MarEx; Baird)",
+    "Sank stern-first per video (MarEx)",
+    "Aluminium catamaran, 23.4 m LOA, 25 t deck cargo, two electric motors with azimuth thrusters (Baird)"
+   ],
+   "unverifiedClaims": [
+    "Cause/sequence: catamaran drifted alongside bunker vessel or bunker vessel backed down (MarEx reading of footage)",
+    "Number of crew",
+    "Pollution or battery damage",
+    "Salvage plans"
+   ],
+   "conflicts": [
+    "Builder: Marinteknik (Baird) vs not named (MarEx; photo credited Incat Crowther handout) - not used"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 60,
+   "scoreBreakdown": {
+    "recency": 18,
+    "safety": 12,
+    "operational": 9,
+    "regulatory": 3,
+    "human": 3,
+    "industry": 8,
+    "source": 7
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-30T07:20Z",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-30T0922-electric-supply-boat-hydromover-002-sinks.json",
+     "publishAtUtc": "2026-12-30T09:22:00Z",
+     "at": "2026-12-30T07:20Z"
+    }
+   ],
+   "notes": "30 Dec 06:48 desk run: quota 1 (09:22 slot). Selected over Korea arrests update to HM-2026-122601 (MarEx 'arrests' not confirmed by Korean sources, which report bookings; third Korea card held), Indian seafarer drone death in Hormuz (already HM-2026-122903), LNG carriers diverting from Florida Straits (tracking inference, no safety outcome). UPDATE only on MPA statement, cause findings or pollution."
   }
  }
 }

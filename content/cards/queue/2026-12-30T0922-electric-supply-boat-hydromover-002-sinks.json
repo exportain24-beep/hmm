@@ -1,0 +1,67 @@
+{
+  "id": "electric-supply-boat-hydromover-002-sinks",
+  "type": "incident",
+  "headline": "Electric Supply Boat Sinks in Singapore",
+  "headlineAccent": "Sinks in Singapore",
+  "subheadline": "Crew evacuated after incident with bunker barge",
+  "location": "SINGAPORE HARBOUR",
+  "dateLabel": "28 DEC 2026",
+  "insight": "Battery-electric catamaran Hydromover 002 sank stern-first after an incident with a bunker barge. All crew were evacuated with no injuries; the cause is under review.",
+  "publishAtUtc": "2026-12-30T09:22:00Z",
+  "eventId": "HM-2026-123002",
+  "priorityScore": 60,
+  "pillar": "safety",
+  "audience": [
+    "Harbour Craft Crew",
+    "Bunker Barge Crew",
+    "Master",
+    "DPA",
+    "Port Operations"
+  ],
+  "sources": [
+    {
+      "title": "Video: Electric Supply Boat Sinks off Singapore",
+      "publisher": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/video-electric-supply-boat-sinks-off-singapore",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Electric supply boat sinks in Singapore harbour; all on board evacuated",
+      "publisher": "Baird Maritime",
+      "url": "https://www.bairdmaritime.com/security/incidents/accidents/hydromover-002-sinks-singapore-harbour",
+      "date": "2026-12-30"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-30T07:20:00Z",
+    "notes": "CORROBORATED (owner statement by marinEV, a division of Yinson GreenTech, quoted by The Maritime Executive 29 Dec 2026 and Baird Maritime 30 Dec 2026): electric harbour delivery vessel Hydromover 002 sank in Singapore harbour on 28 Dec 2026 after 'an incident with a bunker barge'; all crew evacuated, no injuries; MPA Singapore notified and emergency procedures activated. Video shows the catamaran sinking stern-first. Baird: aluminium catamaran, 23.4 m LOA, 25 t deck cargo, two electric motors driving azimuth thrusters. UNCONFIRMED: exact cause and sequence (MarEx reading of footage only), crew number, pollution, salvage; no MPA statement found. CONFLICT: builder (Baird says Marinteknik; MarEx does not name one) - not used. Photo: representative public-domain US Navy photo of a Singaporean harbour tug at Sembawang, not Hydromover 002."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7581866/2000w_q95.jpg",
+    "credit": "U.S. Navy photo by Tom Tonthat / DVIDS",
+    "license": "Public domain (U.S. government work)",
+    "representative": true
+  },
+  "meta": {
+    "description": "The battery-electric harbour delivery vessel Hydromover 002, operated by marinEV, a division of Malaysia's Yinson GreenTech, sank in Singapore harbour on 28 December 2026 after what the company called an incident with a bunker barge. All crew were evacuated with no injuries reported, and the Maritime and Port Authority of Singapore was notified. Video of the sinking shows the aluminium catamaran going down stern-first; the cause has not been confirmed and the company says it is working with the relevant parties to establish it.",
+    "keywords": [
+      "Hydromover 002",
+      "electric harbour craft",
+      "Singapore harbour",
+      "bunker barge",
+      "vessel sinking",
+      "marinEV"
+    ],
+    "hashtags": [
+      "#MaritimeSafety",
+      "#Singapore",
+      "#HarbourCraft",
+      "#ElectricShips",
+      "#Bunkering"
+    ],
+    "question": "When a small craft works close to a bunker barge, what hazards do you brief your crew on first?",
+    "altText": "Representative photo of a Singaporean harbour tug alongside a ship at Sembawang, with HeyMariner text: electric supply boat Hydromover 002 sinks in Singapore harbour after an incident with a bunker barge, crew evacuated."
+  }
+}
