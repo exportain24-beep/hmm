@@ -2178,5 +2178,38 @@
         "at": "2026-12-30T04:02:32.469Z"
       }
     }
+  },
+  "ad-2026-12-30-route-check-steps": {
+    "title": "Route check in three steps: warnings, weather and ports along your own track",
+    "fingerprint": "ad-route-check-steps",
+    "producedAt": "2026-12-30T04:54:02.312Z",
+    "platforms": {
+      "youtube": {
+        "id": "hfLtg063Mks",
+        "url": "https://www.youtube.com/watch?v=hfLtg063Mks",
+        "at": "2026-12-30T06:00:20.852Z"
+      },
+      "facebook": {
+        "id": "1151522194321544",
+        "url": "https://www.facebook.com/reel/1151522194321544",
+        "at": "2026-12-30T06:00:36.440Z"
+      },
+      "instagram": {
+        "id": "18489500035117915",
+        "at": "2026-12-30T06:01:56.911Z"
+      },
+      "tiktok": {
+        "id": "6b349e55131484acae5972b1",
+        "at": "2026-12-30T06:02:08.165Z"
+      },
+      "linkedin": {
+        "id": "6b349e6183506ddadd1ce4fe",
+        "at": "2026-12-30T06:02:19.223Z"
+      },
+      "x": {
+        "id": "6b349e6b816c717eb77e259e",
+        "at": "2026-12-30T06:02:26.059Z"
+      }
+    }
   }
 }
