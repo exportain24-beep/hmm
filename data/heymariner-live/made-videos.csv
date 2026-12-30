@@ -24,8 +24,8 @@ date,service,guide,hook,format,main picture,file
 2026-12-30,Life-saving appliances,life-saving-appliances,The ship is gone. The raft is not. Do you know why?,new-feature,life-saving-appliances-1,2026-12-30-8-ad-raft-floats-free.json
 2026-12-30,Marine weather,weather,"Eight days of sea, on one globe. What will it be like where you are going?",walkthrough,weather-1,2026-12-31-1-ad-weather-eight-days.json
 2026-12-30,ECA map,eca,You enter the area at noon. When did you have to start?,problem-solution,eca-3,2026-12-31-2-ad-eca-start-time.json
-2026-12-31,Lights and positions on the chart (lights of the United States),chart-position,"New on HeyMariner. Over twenty three thousand lights of the United States, on the chart.",new-feature,chart-position-7,2026-12-31-3-ad-us-lights-on-chart.json
-2026-12-31,Notice to Mariners,notices,One missed notice. One wrong chart.,lesson-to-tool,notices-2,2026-12-31-4-ad-notice-missed-chart.json
-2026-12-31,NAVTEX and coast radio (Singapore),coast-radio,Bound for Singapore. When is the next warning on channel nine?,teaser,coast-radio-5,2026-12-31-5-ad-singapore-channel-nine.json
-2026-12-31,Ship calculators (Metacentric height GM),gm,Slack tanks after bunkering. What is your GM now?,calculator,gm-2,2027-01-01-1-ad-gm-is-not-enough.json
-2026-12-31,Learning Path,learn,"Your next rank. A pile of books, notes on your phone, and no order. Or one path?",comparison,learn-2,2027-01-01-2-ad-next-rank-one-path.json
+2026-12-30,Lights and positions on the chart (lights of the United States),chart-position,"New on HeyMariner. Over twenty three thousand lights of the United States, on the chart.",new-feature,chart-position-7,2026-12-31-3-ad-us-lights-on-chart.json
+2026-12-30,Notice to Mariners,notices,One missed notice. One wrong chart.,lesson-to-tool,notices-2,2026-12-31-4-ad-notice-missed-chart.json
+2026-12-30,NAVTEX and coast radio (Singapore),coast-radio,Bound for Singapore. When is the next warning on channel nine?,teaser,coast-radio-5,2026-12-31-5-ad-singapore-channel-nine.json
+2026-12-30,Ship calculators (Metacentric height GM),gm,Slack tanks after bunkering. What is your GM now?,calculator,gm-2,2026-12-31-6-ad-gm-is-not-enough.json
+2026-12-30,Learning Path,learn,"Your next rank. A pile of books, notes on your phone, and no order. Or one path?",comparison,learn-2,2026-12-31-7-ad-next-rank-one-path.json
