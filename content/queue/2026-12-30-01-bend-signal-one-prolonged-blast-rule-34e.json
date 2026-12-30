@@ -1,0 +1,822 @@
+{
+  "template": "colreg-scenario",
+  "pillar": "colreg",
+  "series": "COLREG Sound Signals",
+  "level": "L2",
+  "audience": [
+    "OOW",
+    "Deck Cadet",
+    "Second Officer",
+    "Master"
+  ],
+  "title": "Approaching a blind bend: one prolonged blast, COLREG Rules 9(f) and 34(e)",
+  "thumbnailText": "BLIND BEND: WHAT DO YOU SOUND?",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "bend-hook",
+      "kind": "hook",
+      "label": "NARROW CHANNEL",
+      "heading": "A ship hidden behind the bend: what do you sound?",
+      "motif": "chart",
+      "beat": "hook",
+      "narration": "A ship could be just behind that headland. You cannot see her, and she cannot see you. What do you sound?",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                400,
+                760
+              ],
+              [
+                400,
+                340
+              ],
+              [
+                480,
+                300
+              ],
+              [
+                960,
+                300
+              ],
+              [
+                960,
+                760
+              ]
+            ],
+            "color": "#65A30D"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                40,
+                760
+              ],
+              [
+                40,
+                40
+              ],
+              [
+                960,
+                40
+              ],
+              [
+                960,
+                110
+              ],
+              [
+                130,
+                110
+              ],
+              [
+                130,
+                760
+              ]
+            ],
+            "color": "#65A30D"
+          },
+          {
+            "type": "ship",
+            "x": 250,
+            "y": 560,
+            "view": "top",
+            "len": 240,
+            "r": -90
+          },
+          {
+            "type": "ship",
+            "x": 720,
+            "y": 200,
+            "view": "top",
+            "len": 240,
+            "r": 180
+          }
+        ]
+      }
+    },
+    {
+      "id": "bend-ctx",
+      "kind": "diagram",
+      "label": "THE SITUATION",
+      "heading": "A sharp bend, high ground, a hidden reach",
+      "motif": "bridge",
+      "beat": "context",
+      "narration": "You are the OOW in a river channel, approaching a sharp bend. High ground on the inside of the bend hides the reach beyond it.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                400,
+                760
+              ],
+              [
+                400,
+                340
+              ],
+              [
+                480,
+                300
+              ],
+              [
+                960,
+                300
+              ],
+              [
+                960,
+                760
+              ]
+            ],
+            "color": "#65A30D"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                40,
+                760
+              ],
+              [
+                40,
+                40
+              ],
+              [
+                960,
+                40
+              ],
+              [
+                960,
+                110
+              ],
+              [
+                130,
+                110
+              ],
+              [
+                130,
+                760
+              ]
+            ],
+            "color": "#65A30D"
+          },
+          {
+            "type": "ship",
+            "x": 250,
+            "y": 600,
+            "view": "top",
+            "len": 220,
+            "r": -90
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                260,
+                470
+              ],
+              [
+                260,
+                260
+              ],
+              [
+                420,
+                190
+              ],
+              [
+                900,
+                190
+              ]
+            ],
+            "on": "bend"
+          },
+          {
+            "type": "ring",
+            "x": 330,
+            "y": 230,
+            "r2": 80,
+            "on": "sharp"
+          },
+          {
+            "type": "label",
+            "x": 680,
+            "y": 520,
+            "text": "HIGH GROUND",
+            "on": "high"
+          },
+          {
+            "type": "label",
+            "x": 700,
+            "y": 250,
+            "text": "HIDDEN REACH",
+            "to": [
+              860,
+              190
+            ],
+            "on": "hides"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bend-rule9",
+      "kind": "diagram",
+      "label": "RULE 9(f)",
+      "heading": "Particular alertness and caution",
+      "motif": "lighthouse",
+      "beat": "explain",
+      "narration": "Rule 9(f): nearing a bend where other vessels may be obscured, navigate with particular alertness and caution, and sound the signal of Rule 34(e).",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                400,
+                760
+              ],
+              [
+                400,
+                340
+              ],
+              [
+                480,
+                300
+              ],
+              [
+                960,
+                300
+              ],
+              [
+                960,
+                760
+              ]
+            ],
+            "color": "#65A30D"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                40,
+                760
+              ],
+              [
+                40,
+                40
+              ],
+              [
+                960,
+                40
+              ],
+              [
+                960,
+                110
+              ],
+              [
+                130,
+                110
+              ],
+              [
+                130,
+                760
+              ]
+            ],
+            "color": "#65A30D"
+          },
+          {
+            "type": "ship",
+            "x": 250,
+            "y": 520,
+            "view": "top",
+            "len": 220,
+            "r": -90
+          },
+          {
+            "type": "sector",
+            "x": 250,
+            "y": 410,
+            "from": -10,
+            "to": 40,
+            "r2": 300,
+            "color": "#FDE047",
+            "on": "nearing"
+          },
+          {
+            "type": "ship",
+            "x": 740,
+            "y": 190,
+            "view": "top",
+            "len": 200,
+            "r": 180,
+            "on": "obscured"
+          },
+          {
+            "type": "label",
+            "x": 680,
+            "y": 470,
+            "text": "ALERTNESS + CAUTION",
+            "on": "alertness"
+          },
+          {
+            "type": "label",
+            "x": 680,
+            "y": 620,
+            "text": "SOUND RULE 34(e)",
+            "on": "sound"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bend-rule34",
+      "kind": "diagram",
+      "label": "RULE 34(e)",
+      "heading": "One prolonged blast, answered by one",
+      "motif": "radar",
+      "beat": "explain",
+      "narration": "The signal: one prolonged blast, four to six seconds. Any approaching vessel within hearing around the bend answers with one prolonged blast.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                400,
+                760
+              ],
+              [
+                400,
+                340
+              ],
+              [
+                480,
+                300
+              ],
+              [
+                960,
+                300
+              ],
+              [
+                960,
+                760
+              ]
+            ],
+            "color": "#65A30D"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                40,
+                760
+              ],
+              [
+                40,
+                40
+              ],
+              [
+                960,
+                40
+              ],
+              [
+                960,
+                110
+              ],
+              [
+                130,
+                110
+              ],
+              [
+                130,
+                760
+              ]
+            ],
+            "color": "#65A30D"
+          },
+          {
+            "type": "ship",
+            "x": 250,
+            "y": 560,
+            "view": "top",
+            "len": 220,
+            "r": -90
+          },
+          {
+            "type": "ring",
+            "x": 250,
+            "y": 470,
+            "r2": 110,
+            "color": "#FDE047",
+            "pulse": true,
+            "on": "prolonged"
+          },
+          {
+            "type": "label",
+            "x": 680,
+            "y": 420,
+            "text": "4 TO 6 SECONDS",
+            "on": "four"
+          },
+          {
+            "type": "ship",
+            "x": 740,
+            "y": 190,
+            "view": "top",
+            "len": 200,
+            "r": 180,
+            "on": "approaching"
+          },
+          {
+            "type": "ring",
+            "x": 740,
+            "y": 190,
+            "r2": 110,
+            "color": "#22C55E",
+            "pulse": true,
+            "on": "answers"
+          },
+          {
+            "type": "label",
+            "x": 680,
+            "y": 600,
+            "text": "ANSWER: 1 PROLONGED",
+            "on": "prolonged"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bend-example",
+      "kind": "diagram",
+      "label": "YOUR ACTION",
+      "heading": "Answer heard: slow down, keep to starboard",
+      "motif": "voyage",
+      "beat": "example",
+      "narration": "You sound it, and a prolonged blast answers from behind the headland. A vessel is coming: you slow down and keep near the starboard side of the channel.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                400,
+                760
+              ],
+              [
+                400,
+                340
+              ],
+              [
+                480,
+                300
+              ],
+              [
+                960,
+                300
+              ],
+              [
+                960,
+                760
+              ]
+            ],
+            "color": "#65A30D"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                40,
+                760
+              ],
+              [
+                40,
+                40
+              ],
+              [
+                960,
+                40
+              ],
+              [
+                960,
+                110
+              ],
+              [
+                130,
+                110
+              ],
+              [
+                130,
+                760
+              ]
+            ],
+            "color": "#65A30D"
+          },
+          {
+            "type": "ship",
+            "x": 240,
+            "y": 620,
+            "view": "top",
+            "len": 200,
+            "r": -90,
+            "move": {
+              "to": [
+                345,
+                470
+              ],
+              "on": "keep"
+            }
+          },
+          {
+            "type": "ring",
+            "x": 820,
+            "y": 190,
+            "r2": 70,
+            "color": "#22C55E",
+            "on": "answers"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                900,
+                170
+              ],
+              [
+                560,
+                160
+              ],
+              [
+                250,
+                200
+              ],
+              [
+                180,
+                330
+              ]
+            ],
+            "mover": "ship",
+            "on": "coming"
+          },
+          {
+            "type": "label",
+            "x": 680,
+            "y": 470,
+            "text": "SLOW DOWN",
+            "on": "slow"
+          },
+          {
+            "type": "label",
+            "x": 680,
+            "y": 620,
+            "text": "KEEP TO STARBOARD",
+            "to": [
+              360,
+              520
+            ],
+            "on": "starboard"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bend-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "No answer does not mean a clear reach",
+      "motif": "inspection",
+      "beat": "mistake",
+      "narration": "The common mistake: no answer, so the reach is clear. A small craft may not hear you or reply. Keep to starboard, ready to stop.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                400,
+                760
+              ],
+              [
+                400,
+                340
+              ],
+              [
+                480,
+                300
+              ],
+              [
+                960,
+                300
+              ],
+              [
+                960,
+                760
+              ]
+            ],
+            "color": "#65A30D"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                40,
+                760
+              ],
+              [
+                40,
+                40
+              ],
+              [
+                960,
+                40
+              ],
+              [
+                960,
+                110
+              ],
+              [
+                130,
+                110
+              ],
+              [
+                130,
+                760
+              ]
+            ],
+            "color": "#65A30D"
+          },
+          {
+            "type": "ship",
+            "x": 320,
+            "y": 600,
+            "view": "top",
+            "len": 200,
+            "r": -90
+          },
+          {
+            "type": "label",
+            "x": 680,
+            "y": 450,
+            "text": "NO ANSWER",
+            "on": "answer"
+          },
+          {
+            "type": "cross",
+            "x": 680,
+            "y": 540,
+            "on": "clear"
+          },
+          {
+            "type": "ship",
+            "x": 560,
+            "y": 180,
+            "view": "top",
+            "len": 90,
+            "r": 180,
+            "on": "small"
+          },
+          {
+            "type": "label",
+            "x": 680,
+            "y": 650,
+            "text": "READY TO STOP",
+            "on": "stop"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bend-take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "Blind bend: one prolonged blast, then listen",
+      "motif": "lighthouse",
+      "beat": "takeaway",
+      "narration": "Blind bend ahead: one prolonged blast, then listen, and keep to starboard."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "COLREG Rule 34: Manoeuvring and warning signals (paragraph (e))",
+      "publisher": "Legal Information Institute, Cornell (33 CFR 83.34, Inland text identical to International Rule 34(e))",
+      "url": "https://www.law.cornell.edu/cfr/text/33/83.34"
+    },
+    {
+      "title": "COLREG Rule 9: Narrow channels",
+      "publisher": "Cult of Sea",
+      "url": "https://www.cultofsea.com/colregs/part-b-steering-and-sailing-rules-4-19/rule-9-narrow-channels/"
+    },
+    {
+      "title": "COLREG Rule 32: Definitions (short and prolonged blast)",
+      "publisher": "IALA COLREG",
+      "url": "https://ialacolreg.com/en/colreg/rule-32"
+    },
+    {
+      "title": "Convention on the International Regulations for Preventing Collisions at Sea, 1972 (COLREGs)",
+      "publisher": "IMO",
+      "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-30",
+    "notes": "Rule 9(f): a vessel nearing a bend or an area of a narrow channel or fairway where other vessels may be obscured by an intervening obstruction shall navigate with particular alertness and caution and shall sound the appropriate signal prescribed in Rule 34(e). Rule 34(e): such a vessel shall sound one prolonged blast; the signal shall be answered with a prolonged blast by any approaching vessel that may be within hearing around the bend or behind the intervening obstruction. Rule 32(c): prolonged blast = four to six seconds. Rule 9(a)(i): keep as near to the outer limit of the channel on the starboard side as is safe and practicable. Reducing speed on hearing an answer is general good seamanship (Rules 6 and 8), not a prescribed action. The mistake beat (no answer is not proof of a clear reach) follows from Rule 9(f) particular alertness and caution; small craft may lack or not use a whistle. Chart picture is schematic."
+  },
+  "meta": {
+    "description": "What sound signal do you give when approaching a bend in a narrow channel? COLREG Rule 9(f) and Rule 34(e): one prolonged blast of four to six seconds, answered by one prolonged blast from any vessel within hearing behind the bend. Then keep to starboard, slow down and never treat silence as a clear reach.",
+    "keywords": [
+      "COLREG Rule 34(e)",
+      "bend in narrow channel sound signal",
+      "one prolonged blast",
+      "COLREG Rule 9(f)",
+      "narrow channel rules",
+      "prolonged blast 4 to 6 seconds",
+      "OOW sound signals",
+      "COLREG sound signals"
+    ],
+    "hashtags": [
+      "#COLREG",
+      "#SoundSignals",
+      "#OOW",
+      "#DeckOfficer",
+      "#Seafarers"
+    ],
+    "question": "Have you ever heard an answer to your bend signal? What did you do next?"
+  },
+  "concept": {
+    "domain": "Navigation",
+    "category": "COLREG",
+    "subcategory": "Sound signals",
+    "concept": "Bend signal in a narrow channel",
+    "microConcept": "One prolonged blast nearing a bend or obstruction (Rule 9(f), 34(e)), answered by one prolonged blast; silence is not proof of a clear reach",
+    "contentType": "Watchkeeping Scenario",
+    "audience": "Cadet / OOW",
+    "department": "deck",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "COLREG Rules 9(a), 9(f), 32(c), 34(e)",
+    "equipment": "Whistle",
+    "operationalStage": "River and narrow channel navigation",
+    "safetyCriticality": "high",
+    "series": "COLREG Sound Signals",
+    "episode": 1,
+    "keyTakeaway": "Blind bend ahead: one prolonged blast, then listen, and keep to starboard.",
+    "commonMistake": "Taking no answer to the bend signal as proof that the reach beyond is clear.",
+    "relatedTopics": [
+      "Overtaking in a narrow channel: two prolonged and one short (Rule 34(c))",
+      "Doubt signal: at least five short and rapid blasts (Rule 34(d))",
+      "Manoeuvring light signals that go with whistle signals (Rule 34(b))",
+      "Restricted visibility sound signals for a vessel making way (Rule 35(a))"
+    ]
+  },
+  "id": "2026-12-30-bend-signal-one-prolonged-blast-rule-34e",
+  "aspect": "9:16",
+  "origin": {
+    "type": "queue"
+  }
+}

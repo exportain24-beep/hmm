@@ -1,0 +1,690 @@
+{
+  "template": "educational-explainer",
+  "pillar": "engine",
+  "series": "Fixed Fire-Fighting Systems",
+  "level": "L3",
+  "audience": [
+    "Junior Engineer",
+    "Second Engineer",
+    "Chief Engineer",
+    "Engine Cadet"
+  ],
+  "title": "CO2 room leak: why one leaking cylinder valve can discharge the whole CO2 bank",
+  "thumbnailText": "NOBODY PULLED THE RELEASE",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "co2-hook",
+      "kind": "hook",
+      "label": "ACCIDENT LESSON",
+      "heading": "Nobody touched the release. The CO2 room filled anyway.",
+      "motif": "fire",
+      "beat": "hook",
+      "narration": "Nobody touched the CO2 release, yet the CO2 room filled with gas. How?",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 150,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 240,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 330,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 420,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 510,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "smoke",
+            "x": 420,
+            "y": 380
+          }
+        ]
+      }
+    },
+    {
+      "id": "co2-ctx",
+      "kind": "diagram",
+      "label": "WHAT HAPPENED",
+      "heading": "Two UK ships: CO2 leaked into the CO2 room",
+      "motif": "tank",
+      "beat": "context",
+      "narration": "The MCA warned of two near-fatal cases on UK ships: CO2 leaked from the manifold into the CO2 room, release untouched. Alarms saved the crew.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 150,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 240,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 330,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 420,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 510,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "pipe",
+            "x": 140,
+            "y": 380,
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                600,
+                0
+              ],
+              [
+                600,
+                -160
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "smoke",
+            "x": 430,
+            "y": 380,
+            "on": "leaked"
+          },
+          {
+            "type": "label",
+            "x": 430,
+            "y": 200,
+            "text": "LEAK AT MANIFOLD",
+            "to": [
+              430,
+              370
+            ],
+            "on": "manifold"
+          },
+          {
+            "type": "valve",
+            "x": 860,
+            "y": 600,
+            "on": "release"
+          },
+          {
+            "type": "tick",
+            "x": 860,
+            "y": 480,
+            "on": "untouched"
+          },
+          {
+            "type": "detector",
+            "x": 860,
+            "y": 260,
+            "text": "CO2",
+            "color": "#EF4444",
+            "on": "alarms"
+          }
+        ]
+      }
+    },
+    {
+      "id": "co2-why",
+      "kind": "diagram",
+      "label": "WHY IT HAPPENS",
+      "heading": "One valve can empty the whole bank",
+      "motif": "pump",
+      "beat": "explain",
+      "narration": "On many systems, one leaking cylinder valve can discharge the entire bank. Weak points: valves and flexible hoses past their service life.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 150,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 240,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 330,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 420,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 510,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "pipe",
+            "x": 140,
+            "y": 380,
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                600,
+                0
+              ],
+              [
+                600,
+                -160
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "ring",
+            "x": 362,
+            "y": 400,
+            "r2": 50,
+            "on": "one"
+          },
+          {
+            "type": "arrow",
+            "x": 400,
+            "y": 330,
+            "to": [
+              720,
+              330
+            ],
+            "color": "#EF4444",
+            "on": "entire"
+          },
+          {
+            "type": "label",
+            "x": 330,
+            "y": 200,
+            "text": "CYLINDER VALVE",
+            "to": [
+              362,
+              395
+            ],
+            "on": "valves"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 520,
+            "text": "FLEXIBLE HOSES",
+            "to": [
+              610,
+              400
+            ],
+            "on": "hoses"
+          }
+        ]
+      }
+    },
+    {
+      "id": "co2-gas",
+      "kind": "diagram",
+      "label": "THE HAZARD",
+      "heading": "Colourless, odourless, fast",
+      "motif": "tank",
+      "beat": "explain",
+      "narration": "You cannot see or smell it. Nine percent causes unconsciousness within minutes; seventeen percent can kill within a couple of minutes.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 150,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 240,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 330,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "zone",
+            "x": 560,
+            "y": 450,
+            "r2": 150,
+            "color": "#94A3B8",
+            "on": "see"
+          },
+          {
+            "type": "value",
+            "x": 760,
+            "y": 220,
+            "from": 0,
+            "to2": 9,
+            "unit": "%",
+            "on": "nine"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 320,
+            "text": "UNCONSCIOUS",
+            "on": "unconsciousness"
+          },
+          {
+            "type": "value",
+            "x": 760,
+            "y": 500,
+            "from": 0,
+            "to2": 17,
+            "unit": "%",
+            "color": "#EF4444",
+            "on": "seventeen"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 600,
+            "text": "CAN KILL",
+            "color": "#EF4444",
+            "on": "kill"
+          }
+        ]
+      }
+    },
+    {
+      "id": "co2-example",
+      "kind": "diagram",
+      "label": "PMS CHECK",
+      "heading": "Valves, hoses, alarms: all in the PMS",
+      "motif": "inspection",
+      "beat": "example",
+      "narration": "The Chief Engineer asks you to check the PMS: cylinder valves serviced as the maker requires, flexible hoses renewed at the maker's interval or ten years, whichever is sooner, and alarms tested.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 150,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 240,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 330,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 420,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 510,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "pipe",
+            "x": 140,
+            "y": 380,
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                600,
+                0
+              ],
+              [
+                600,
+                -160
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "doc",
+            "x": 860,
+            "y": 220,
+            "text": "PMS",
+            "s": 0.9,
+            "on": "pms"
+          },
+          {
+            "type": "tick",
+            "x": 362,
+            "y": 330,
+            "on": "valves"
+          },
+          {
+            "type": "tick",
+            "x": 740,
+            "y": 300,
+            "on": "hoses"
+          },
+          {
+            "type": "value",
+            "x": 860,
+            "y": 470,
+            "from": 0,
+            "to2": 10,
+            "unit": " yr",
+            "on": "ten"
+          },
+          {
+            "type": "detector",
+            "x": 860,
+            "y": 620,
+            "text": "TEST",
+            "on": "alarms"
+          }
+        ]
+      }
+    },
+    {
+      "id": "co2-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "Never walk in to find the leak",
+      "motif": "fire",
+      "beat": "mistake",
+      "narration": "The common mistake: walking in to find the leak. Keep out, report it, and enter only with breathing apparatus after ventilating and testing.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 150,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 240,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 330,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 420,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "tank",
+            "x": 510,
+            "y": 400,
+            "w": 64,
+            "h": 300,
+            "level": 1,
+            "color": "#DC2626"
+          },
+          {
+            "type": "smoke",
+            "x": 430,
+            "y": 380
+          },
+          {
+            "type": "person",
+            "x": 820,
+            "y": 640,
+            "on": "walking"
+          },
+          {
+            "type": "cross",
+            "x": 820,
+            "y": 500,
+            "on": "leak"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 260,
+            "text": "KEEP OUT",
+            "on": "out"
+          },
+          {
+            "type": "detector",
+            "x": 620,
+            "y": 600,
+            "text": "O2 CO2",
+            "on": "testing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "co2-take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "CO2 room alarm: treat it as a release",
+      "motif": "generator",
+      "beat": "takeaway",
+      "narration": "CO2 room alarm: treat it as a release. Stay out, ventilate, test."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Safety Bulletin 12: Accidental CO2 releases onboard 2 UK merchant vessels",
+      "publisher": "Maritime and Coastguard Agency",
+      "date": "2018-09-12",
+      "url": "https://gov.uk/government/publications/safety-bulletin-12-accidental-carbon-dioxide-releases-onboard-uk-merchant-vessels/safety-bulletin-12-accidental-co2-releases-onboard-2-uk-merchant-vessels"
+    },
+    {
+      "title": "Unintentional release of carbon dioxide from fixed fire-extinguishing systems on ro-ro vessels Eddystone and Red Eagle",
+      "publisher": "MAIB",
+      "url": "https://gov.uk/maib-reports/unintentional-release-of-carbon-dioxide-from-fixed-fire-extinguishing-systems-on-ro-ro-vessels-eddystone-and-red-eagle"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-30",
+    "notes": "MCA Safety Bulletin 12 (Sept 2018): two serious, potentially near-fatal accidental CO2 releases on UK ships; in both CO2 leaked from the manifold into the CO2 room; the remote release valves were untouched and the CO2 alarms operated, alerting the crew. MAIB finding quoted by MCA: many systems are designed such that a single leaking valve can discharge the entire system; lack of clarity on life/service intervals of cylinder valves. 9% CO2 causes unconsciousness within minutes; 17% can cause death within a couple of minutes; CO2 colourless and odourless. Recommendations: service/replace cylinder valves at least as often as the manufacturer recommends; replace flexible pipework at manufacturer interval or 10-year anniversary, whichever sooner; test pressure switches and alarms. Response in the mistake beat (keep out, report, BA entry after ventilation and atmosphere test) is standard enclosed-space practice; detailed actions follow the company SMS and the system maker's manual."
+  },
+  "meta": {
+    "description": "How can a fixed CO2 system release gas when nobody operated it? The MCA reported two near-fatal leaks into CO2 rooms on UK ships: on many systems one leaking cylinder valve can discharge the whole bank. What engineers check in the PMS, and why nobody walks into a CO2 room to find a leak.",
+    "keywords": [
+      "CO2 accidental release",
+      "fixed CO2 system",
+      "CO2 room leak",
+      "CO2 cylinder valve maintenance",
+      "MCA safety bulletin 12",
+      "marine engineering safety",
+      "CO2 flexible hoses 10 years",
+      "engine room fire fighting system"
+    ],
+    "hashtags": [
+      "#MarineEngineering",
+      "#CO2System",
+      "#EngineRoom",
+      "#MaritimeSafety",
+      "#Seafarers"
+    ],
+    "question": "When was the CO2 room alarm on your ship last tested, and who tested it?"
+  },
+  "concept": {
+    "domain": "Engineering",
+    "category": "Fire safety systems",
+    "subcategory": "Fixed CO2 system",
+    "concept": "Accidental release of CO2 into the CO2 room",
+    "microConcept": "A single leaking cylinder valve can discharge the whole bank; valves, flexible hoses and alarms in the PMS; never enter to look for the leak",
+    "contentType": "Accident Lesson",
+    "audience": "Engineer / Engine cadet",
+    "department": "engine",
+    "knowledgeLevel": "Intermediate",
+    "shipType": "All",
+    "regulation": "SOLAS II-2/10, FSS Code ch. 5; MCA Safety Bulletin 12",
+    "equipment": "Fixed high-pressure CO2 system",
+    "operationalStage": "Maintenance and watchkeeping",
+    "safetyCriticality": "high",
+    "series": "Fixed Fire-Fighting Systems",
+    "episode": 2,
+    "keyTakeaway": "CO2 room alarm: treat it as a release. Stay out, ventilate, test.",
+    "commonMistake": "Walking into the CO2 room to find the leak without breathing apparatus and an atmosphere test.",
+    "relatedTopics": [
+      "CO2 release sequence: two separate controls",
+      "Hydrostatic testing of CO2 cylinders at 10 and 20 years",
+      "Blocked CO2 pilot hoses (MAIB safety warning)",
+      "Ultrasonic level checks of CO2 cylinders"
+    ]
+  },
+  "id": "2026-12-30-co2-room-leak-single-cylinder-valve",
+  "aspect": "9:16",
+  "origin": {
+    "type": "queue"
+  }
+}
