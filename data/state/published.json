@@ -2536,5 +2536,38 @@
         "at": "2026-12-30T20:03:02.236Z"
       }
     }
+  },
+  "ad-2026-12-31-eca-start-time": {
+    "title": "Entering an ECA at noon? When to start the fuel change-over",
+    "fingerprint": "ad-eca-start-time",
+    "producedAt": "2026-12-30T20:39:15.453Z",
+    "platforms": {
+      "youtube": {
+        "id": "miy87gxbxhM",
+        "url": "https://www.youtube.com/watch?v=miy87gxbxhM",
+        "at": "2026-12-30T22:00:07.341Z"
+      },
+      "facebook": {
+        "id": "1035987132913945",
+        "url": "https://www.facebook.com/reel/1035987132913945",
+        "at": "2026-12-30T22:00:24.224Z"
+      },
+      "instagram": {
+        "id": "18095617880448530",
+        "at": "2026-12-30T22:01:14.051Z"
+      },
+      "tiktok": {
+        "id": "6b357f396fcef7f14c338cf1",
+        "at": "2026-12-30T22:01:39.566Z"
+      },
+      "linkedin": {
+        "id": "6b357f440ddb17bb3e18928d",
+        "at": "2026-12-30T22:01:50.955Z"
+      },
+      "x": {
+        "id": "6b357f4f1ce30ac4b7236411",
+        "at": "2026-12-30T22:02:02.039Z"
+      }
+    }
   }
 }
