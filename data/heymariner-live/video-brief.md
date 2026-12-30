@@ -1,7 +1,7 @@
 # HeyMariner: complete brief for video making
 
 Newest version, with the live figures of this minute: https://heymariner.com/video-brief.md
-This copy was made on 30 Dec 2026, 06:24 UTC.
+This copy was made on 30 Dec 2026, 07:05 UTC.
 
 ## 0. How to use this file (read first)
 
@@ -37,9 +37,9 @@ You make explaining videos with graphics for HeyMariner, a free website for seaf
 
 ## 2. Live figures
 
-Read at 30 Dec 2026, 06:24 UTC. These figures change all day. Write the time on the picture when you use one.
+Read at 30 Dec 2026, 07:05 UTC. These figures change all day. Write the time on the picture when you use one.
 
-- Navigational warnings in force: 1,512, new in 24 hours: 177
+- Navigational warnings in force: 1,532, new in 24 hours: 189
 - Tropical storms now: none
 - Highest sea in our 14 seas (model): 5.6 m, Off California
 - Bulletins: storm warnings in METAREA I, IV, X, XI, XII, XVII, XVIII; gale warnings in METAREA II, III, V, VI, VII, XIV, XIX, XX
@@ -93,6 +93,7 @@ Read at 30 Dec 2026, 06:24 UTC. These figures change all day. Write the time on 
 
 **Newest articles**, for a video about the subject:
 
+- [MARPOL Annex V: Garbage Discharge Rules Made Simple](https://heymariner.com/articles/marpol-annex-v-garbage-discharge-rules)
 - [Man Overboard: Williamson, Anderson and Scharnow Turns](https://heymariner.com/articles/man-overboard-williamson-anderson-scharnow-turns)
 - [Draft Survey Step by Step for Deck Officers](https://heymariner.com/articles/draft-survey-step-by-step-guide)
 - [Hours of Rest at Sea: STCW and MLC Rules Explained](https://heymariner.com/articles/hours-of-rest-stcw-mlc-explained)
@@ -100,7 +101,6 @@ Read at 30 Dec 2026, 06:24 UTC. These figures change all day. Write the time on 
 - [SOLAS and ISM Code Audit Readiness: Key Operational Controls Ahead of Port State Inspections](https://heymariner.com/articles/solas-ism-code-port-state-inspection-readiness)
 - [MARPOL Annex VI, CII Ratings and EU ETS: Managing Fleet Carbon Compliance in Daily Voyages](https://heymariner.com/articles/marpol-annex-vi-cii-ratings-eu-ets-compliance)
 - [IMO Emission Rules Explained: EEXI, CII and Net-Zero](https://heymariner.com/articles/imo-approves-new-emission-rules-global-shipping)
-- [Understanding SOLAS: Key Safety Requirements for Ships](https://heymariner.com/articles/understanding-solas-key-safety-requirements-ships)
 
 ## 3. Rules that every video must keep
 
