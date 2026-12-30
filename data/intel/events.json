@@ -3408,6 +3408,110 @@
    "last_updated": "2026-12-30T13:20Z",
    "versions": [],
    "notes": "30 Dec 12:48 desk run: quota 1 (15:22 slot). Re-scored after sinking confirmed (09:48 run rejected the grounding stage as <55): small non-commercial historic sailing vessel, no injuries, no pollution so far -> 54, still below 55, no card. Candidate representative photo noted if salvage/pollution escalates: USCG Station Rockland 47-ft MLB (DVIDS 2705271, public domain). Other rejections this run: Korea Jindo collision 'arrests' (MarEx headline) still only bookings in Korean sources - no UPDATE card for HM-2026-122601; Bu Samra Nakilat statement (Marine Insight 30 Dec) = no material change to HM-2026-122906; Houthi threats to Saudi Red Sea ports (ongoing since Nov, no new incident); Florida Straits LNG diversions (tracking-based, no safety outcome); EU Russian LNG ban already queued (HM-2026-122803); Villa Vie Odyssey (7 Dec, old); Seahorse off Lebanon (Oct, old)."
+  },
+  "HM-2026-123005": {
+   "eventId": "HM-2026-123005",
+   "slug": "vehicle-carrier-ablaze-off-fujairah",
+   "type": "incident",
+   "title": "Vehicle Carrier Ablaze After Strike Off Fujairah",
+   "location": "OFF FUJAIRAH, UAE",
+   "eventDate": "2026-12-30",
+   "reportDate": "2026-12-30",
+   "sources": [
+    {
+     "title": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says",
+     "publisher": "Reuters via MarineLink",
+     "url": "https://www.marinelink.com/news/vehicle-carrier-hit-projectile-gulf-oman-545399",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Vessel ablaze after being struck off the United Arab Emirates' coast",
+     "publisher": "Associated Press via KRMG",
+     "url": "https://krmg.com/2026/12/30/vessel-ablaze-after-being-struck-off-the-united-arab-emirates-coast-and-other-mideast-news/",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Vehicle Carrier Ablaze After Attack Off UAE Coast",
+     "publisher": "gCaptain",
+     "url": "https://gcaptain.com/vehicle-carrier-ablaze-after-attack-off-uae-coast/",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Vehicle carrier hit by projectile off Fujairah, UKMTO says",
+     "publisher": "Al Arabiya",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/30/vehicle-carrier-hit-by-projectile-off-fujairah-ukmto-says",
+     "date": "2026-12-30"
+    }
+   ],
+   "verifiedFacts": [
+    "UKMTO, citing a third-party report, said an unknown projectile struck a vehicle carrier ~5 nm east of Fujairah, Gulf of Oman, on 30 Dec 2026 (Reuters/MarineLink; AP; gCaptain; Al Arabiya)",
+    "The strike caused a fire on board; footage showed thick smoke with vehicles visible on the exposed deck (UKMTO via Reuters, AP; gCaptain)"
+   ],
+   "unverifiedClaims": [
+    "Vessel identity: reportedly YT Victory, ex-Grande Italia (gCaptain only; UKMTO has not named the ship)",
+    "Responsibility: some outlets attribute to Iranian drone; no party confirmed"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 72,
+   "scoreBreakdown": {
+    "recency": 19,
+    "safety": 16,
+    "operational": 13,
+    "regulatory": 3,
+    "human": 5,
+    "industry": 8,
+    "source": 8
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-30T19:10Z",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-30T2022-vehicle-carrier-ablaze-off-fujairah.json",
+     "publishAtUtc": "2026-12-30T20:22:00Z",
+     "at": "2026-12-30T19:10Z"
+    }
+   ],
+   "notes": "30 Dec 18:48 desk run: quota 1 (20:22 slot). Crew status, damage and vessel name to be confirmed; an UPDATE card only if materially new (casualties, abandonment, official identification)."
+  },
+  "HM-2026-123006": {
+   "eventId": "HM-2026-123006",
+   "slug": "irgc-claims-two-tankers-hit-mines-hormuz",
+   "type": "security",
+   "title": "IRGC Claims Two Tankers Hit Mines in Hormuz",
+   "location": "STRAIT OF HORMUZ",
+   "eventDate": "2026-12-30",
+   "reportDate": "2026-12-30",
+   "sources": [
+    {
+     "title": "Two oil tankers hit naval mines in Strait of Hormuz, IRGC says",
+     "publisher": "Hellenic Shipping News",
+     "url": "https://www.hellenicshippingnews.com/two-oil-tankers-hit-naval-mines-in-strait-of-hormuz-irgc-says/",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "IRGC navy claims two oil tankers struck naval mines in Strait of Hormuz",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/202612214620",
+     "date": "2026-12-30"
+    }
+   ],
+   "verifiedFacts": [],
+   "unverifiedClaims": [
+    "IRGC Navy says two oil tankers on 'unauthorized routes' struck naval mines overnight with explosions and fires; no vessel names, no UKMTO/JMIC or flag-state confirmation"
+   ],
+   "conflicts": [
+    "Similar IRGC mine claims on 19 and 26 Dec; U.S. officials have previously dismissed a Hormuz mine threat"
+   ],
+   "verificationStatus": "UNCONFIRMED",
+   "priorityScore": 48,
+   "status": "rejected",
+   "published": false,
+   "last_updated": "2026-12-30T19:10Z",
+   "versions": [],
+   "notes": "Rejected 30 Dec 18:48 run: single-party claim, no independent confirmation. Revisit if UKMTO/JMIC or owners confirm."
   }
  }
 }

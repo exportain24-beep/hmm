@@ -1,0 +1,40 @@
+{
+  "id": "vehicle-carrier-ablaze-off-fujairah",
+  "type": "incident",
+  "headline": "Vehicle Carrier Ablaze After Strike Off Fujairah",
+  "headlineAccent": "Off Fujairah",
+  "subheadline": "UKMTO: projectile hit ship 5 nm east of Fujairah",
+  "location": "OFF FUJAIRAH, UAE",
+  "dateLabel": "30 DEC 2026",
+  "insight": "UKMTO says an unknown projectile struck a vehicle carrier about 5 nm east of Fujairah, UAE, on 30 Dec, starting a fire on board. Crew status not yet reported.",
+  "publishAtUtc": "2026-12-30T20:22:00Z",
+  "eventId": "HM-2026-123005",
+  "priorityScore": 72,
+  "pillar": "safety",
+  "audience": ["Master", "Chief Officer", "OOW", "CSO", "DPA", "Ship Manager"],
+  "sources": [
+    {"title": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says", "publisher": "Reuters via MarineLink", "url": "https://www.marinelink.com/news/vehicle-carrier-hit-projectile-gulf-oman-545399", "date": "2026-12-30"},
+    {"title": "Vessel ablaze after being struck off the United Arab Emirates' coast", "publisher": "Associated Press via KRMG", "url": "https://krmg.com/2026/12/30/vessel-ablaze-after-being-struck-off-the-united-arab-emirates-coast-and-other-mideast-news/", "date": "2026-12-30"},
+    {"title": "Vehicle Carrier Ablaze After Attack Off UAE Coast", "publisher": "gCaptain", "url": "https://gcaptain.com/vehicle-carrier-ablaze-after-attack-off-uae-coast/", "date": "2026-12-30"},
+    {"title": "Vehicle carrier hit by projectile off Fujairah, UKMTO says", "publisher": "Al Arabiya", "url": "https://english.alarabiya.net/News/middle-east/2026/12/30/vehicle-carrier-hit-by-projectile-off-fujairah-ukmto-says", "date": "2026-12-30"}
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-30T19:10:00Z",
+    "notes": "New event HM-2026-123005. CORROBORATED: UKMTO (UK military maritime authority) report, citing a third party, carried by Reuters (MarineLink), AP (KRMG) and gCaptain on 30 Dec 2026: unknown projectile struck a vehicle carrier about 5 nm east of Fujairah, Gulf of Oman, on Wednesday 30 Dec, causing a fire on board. Event date = report date = 30 Dec. UNCONFIRMED, not used: vessel identity (gCaptain: 'reportedly YT Victory, ex-Grande Italia'; UKMTO has not named the ship), responsibility (no party confirmed), crew status and damage (not reported). Photo: representative public-domain USCG photo of the 2020 Hoegh Xiamen vehicle-carrier fire at Jacksonville (DVIDS 6231366), not this ship."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2006/6231366/2000w_q95.jpg",
+    "credit": "U.S. Coast Guard photo by PO2 Jessica Maldonado Gonzalez / DVIDS",
+    "license": "Public domain (U.S. government work)",
+    "representative": true
+  },
+  "meta": {
+    "description": "The UK Maritime Trade Operations (UKMTO) centre says it received a third-party report that an unknown projectile struck a vehicle carrier about 5 nautical miles east of Fujairah, UAE, in the Gulf of Oman on 30 December 2026, causing a fire on board. The ship has not been officially named, no party has been confirmed responsible, and crew status and damage have not yet been reported. Vessels in the Gulf of Oman and Strait of Hormuz approaches are advised to follow UKMTO and JMIC guidance and report incidents to UKMTO.",
+    "keywords": ["vehicle carrier", "Fujairah", "UKMTO", "Gulf of Oman", "ship fire", "maritime security"],
+    "hashtags": ["#MaritimeSecurity", "#GulfOfOman", "#ShipFire", "#UKMTO", "#Shipping"],
+    "question": "Vehicle decks burn fast and hot: is your ro-ro fire plan ready for an external hit, not just a cargo fire?",
+    "altText": "Representative public-domain U.S. Coast Guard photo of smoke rising from the vehicle carrier Hoegh Xiamen during a 2020 fire in Jacksonville, Florida, with HeyMariner card text: a vehicle carrier is ablaze after a projectile strike off Fujairah, UAE, on 30 December 2026."
+  }
+}
