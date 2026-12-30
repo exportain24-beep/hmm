@@ -2373,5 +2373,38 @@
         "at": "2026-12-30T13:03:04.727Z"
       }
     }
+  },
+  "ad-2026-12-30-call-sign-flags": {
+    "title": "Your call sign in flags: type it and see the hoist",
+    "fingerprint": "ad-call-sign-flags",
+    "producedAt": "2026-12-30T13:35:21.408Z",
+    "platforms": {
+      "youtube": {
+        "id": "TQcyn3aHNDU",
+        "url": "https://www.youtube.com/watch?v=TQcyn3aHNDU",
+        "at": "2026-12-30T13:35:30.198Z"
+      },
+      "facebook": {
+        "id": "1194385659620383",
+        "url": "https://www.facebook.com/reel/1194385659620383",
+        "at": "2026-12-30T13:35:47.944Z"
+      },
+      "instagram": {
+        "id": "17974812843229268",
+        "at": "2026-12-30T13:36:32.996Z"
+      },
+      "tiktok": {
+        "id": "6b3508e12d966fc1e3a02854",
+        "at": "2026-12-30T13:36:44.031Z"
+      },
+      "linkedin": {
+        "id": "6b3508ecbb0f54f22d4e6b62",
+        "at": "2026-12-30T13:36:55.197Z"
+      },
+      "x": {
+        "id": "6b3508f72d966fc1e3a03424",
+        "at": "2026-12-30T13:37:02.960Z"
+      }
+    }
   }
 }
