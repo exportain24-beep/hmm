@@ -1,7 +1,7 @@
 # HeyMariner: complete brief for video making
 
 Newest version, with the live figures of this minute: https://heymariner.com/video-brief.md
-This copy was made on 30 Dec 2026, 00:25 UTC.
+This copy was made on 30 Dec 2026, 06:24 UTC.
 
 ## 0. How to use this file (read first)
 
@@ -37,11 +37,11 @@ You make explaining videos with graphics for HeyMariner, a free website for seaf
 
 ## 2. Live figures
 
-Read at 30 Dec 2026, 00:25 UTC. These figures change all day. Write the time on the picture when you use one.
+Read at 30 Dec 2026, 06:24 UTC. These figures change all day. Write the time on the picture when you use one.
 
-- Navigational warnings in force: 1,466, new in 24 hours: 154
+- Navigational warnings in force: 1,512, new in 24 hours: 177
 - Tropical storms now: none
-- Highest sea in our 14 seas (model): 5.9 m, Off California
+- Highest sea in our 14 seas (model): 5.6 m, Off California
 - Bulletins: storm warnings in METAREA I, IV, X, XI, XII, XVII, XVIII; gale warnings in METAREA II, III, V, VI, VII, XIV, XIX, XX
 - **Service of the day for a video:** Flags and signals (https://heymariner.com/tools/nautical-flags)
 
@@ -75,6 +75,7 @@ Read at 30 Dec 2026, 00:25 UTC. These figures change all day. Write the time on 
 
 **New on the site**, newest first:
 
+- 2026-12-30: [Buoys and lights that blink as at sea](https://heymariner.com/buoys). All marks of the IALA system by day and by night: say what you see and get the name and the side to pass, compare region A and B in the same channel, learn the four cardinal marks with a quiz, and type any light from the chart to watch it flash.
 - 2026-12-29: [Safety broadcasts of Singapore](https://heymariner.com/navigational-warnings/coast-radio). The NAVTEX letter of Singapore with its six times, the VHF warnings on channel 9 every two hours with the time left to the next one, the MMSI and the telephone of the control centre, and the rescue centre of Hong Kong.
 - 2026-12-29: [Life-saving appliances: lifeboat, liferaft and immersion suit](https://heymariner.com/life-saving-appliances). Four pages with our own diagrams: where the life-saving appliances stand on a ship, a list of how many your ship carries, the launching steps of lifeboats and liferafts, how a raft floats free, and an immersion suit from head to boot.
 - 2026-12-28: [NAVTEX and coastguard broadcasts of the United Kingdom](https://heymariner.com/navigational-warnings/coast-radio). The British NAVTEX letters on 518 and 490 kHz with their times, the VHF broadcasts of ten coastguard stations with the time left to the next one, the channel of 85 masts and six MF frequencies.

@@ -1,6 +1,6 @@
 {
- "version": "2026-12-29.a6173b58",
- "readAt": "30 Dec 2026, 00:25 UTC",
+ "version": "2026-12-30.0f7738ee",
+ "readAt": "30 Dec 2026, 06:24 UTC",
  "screens": [
   {
    "src": "kit/screens/account-1.webp",
@@ -82,6 +82,51 @@
    "step": 2,
    "title": "Go to the lessons behind it",
    "text": "The button under a short lesson opens all lessons of the rank it belongs to."
+  },
+  {
+   "src": null,
+   "guide": "buoys",
+   "service": null,
+   "page": "https://heymariner.com/buoys",
+   "step": 1,
+   "title": "Choose your region",
+   "text": "Region B is for the Americas, Japan, Korea and the Philippines. Region A is for all other waters."
+  },
+  {
+   "src": null,
+   "guide": "buoys",
+   "service": null,
+   "page": "https://heymariner.com/buoys",
+   "step": 2,
+   "title": "Say what you see",
+   "text": "Choose the colours, the top mark or the light. One of them is enough. The mark appears under it, with the side to pass."
+  },
+  {
+   "src": null,
+   "guide": "buoys",
+   "service": null,
+   "page": "https://heymariner.com/buoys",
+   "step": 3,
+   "title": "Look at the mark by day and by night",
+   "text": "Scroll down to all marks. The lamps blink in their real time. “Stop the blinking” holds them still."
+  },
+  {
+   "src": null,
+   "guide": "buoys",
+   "service": null,
+   "page": "https://heymariner.com/buoys",
+   "step": 4,
+   "title": "Play the light of your chart",
+   "text": "Open Light characteristics and type the light as the chart writes it, for example Fl(3) R 10s."
+  },
+  {
+   "src": null,
+   "guide": "buoys",
+   "service": null,
+   "page": "https://heymariner.com/buoys",
+   "step": 5,
+   "title": "Test yourself",
+   "text": "Open Cardinal marks and go to the quiz. Count the flashes and choose the mark."
   },
   {
    "src": "kit/screens/calculators-1.webp",
