@@ -200,5 +200,12 @@
     "error": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n",
     "at": "2026-12-28T16:02:28.916Z",
     "run": "52314689790"
+  },
+  {
+    "id": "2026-12-30-tidal-window-bar-crossing-calculation",
+    "stage": "publish:tiktok",
+    "error": "createPost refused: Failed to create post",
+    "at": "2026-12-30T17:02:18.044Z",
+    "run": "52780231748"
   }
 ]
