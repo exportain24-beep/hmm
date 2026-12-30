@@ -1,0 +1,74 @@
+{
+  "id": "bulgaria-salvage-grounded-tanker-kairos",
+  "type": "incident",
+  "headline": "Bulgaria to Salvage Grounded Tanker Kairos",
+  "headlineAccent": "Tanker Kairos",
+  "subheadline": "Owner missed deadline; state hires tug firm to tow it",
+  "location": "OFF SOZOPOL, BULGARIA",
+  "dateLabel": "30 DEC 2026",
+  "insight": "The owner missed Bulgaria's 30-day removal deadline, so the Maritime Administration has hired BMF Tag Service (€1.66m) to tow the holed 150,000 dwt tanker off the rocks.",
+  "publishAtUtc": "2026-12-30T22:22:00Z",
+  "eventId": "HM-2026-123007",
+  "priorityScore": 63,
+  "pillar": "environment",
+  "audience": [
+    "Master",
+    "Chief Officer",
+    "DPA",
+    "Ship Manager",
+    "Salvor",
+    "P&I"
+  ],
+  "sources": [
+    {
+      "title": "Bulgaria's Maritime Administration Agency begins emergency rescue operation to tow stranded tanker Kairos",
+      "publisher": "The Sofia Globe (citing Bulgarian Transport Ministry)",
+      "url": "https://sofiaglobe.com/2026/12/30/bulgarias-maritime-administration-agency-begins-emergency-rescue-operation-to-tow-stranded-tanker-kairos/",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "Bulgaria Will Remove Derelict Tanker After Chinese Owner Fails to Act",
+      "publisher": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/bulgaria-will-remove-derelict-tanker-after-chinese-owner-fails-to-act",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "Bulgaria to remove grounded sanctioned tanker if owner misses 30-day deadline",
+      "publisher": "PortNews",
+      "url": "https://en.portnews.ru/news/400259/",
+      "date": "2026-12"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-30T22:05:00Z",
+    "notes": "New event HM-2026-123007. CORROBORATED (Bulgarian Transport Ministry via The Sofia Globe; The Maritime Executive, both 30 Dec 2026): Kairos (150,000 dwt, 274 m) grounded on rocks at Cape Kolokita near Sozopol on 28 Nov 2026 after dragging anchor in Bourgas Bay; owner Alafia Trading Ltd (Hong Kong) missed the 7-day plan and 30-day voluntary removal deadlines and has appealed in court; Maritime Administration Agency proceeding under urgency procurement, contract signed with BMF Tag Service Ltd, est. EUR 1.66m excl. VAT; survey found hull-seabed contact and holes in starboard ballast tanks; pumps, generators and plugging equipment delivered; plan to tow to anchorage No. 5, Bourgas Bay; no pollution detected so far; owner then has 14 days to take delivery and pay, else open auction. Event date of action = report date = 30 Dec. Timing differs: Sofia Globe says operation begins, MarEx says phased work starts next week with removal expected in January; card says 'to salvage'. UNCONFIRMED, not used: Ukrainian attribution of the earlier drone/attack damage; 'shadow fleet' label. Photo: representative public-domain USCG photo of the tanker SN Federica aground off Galveston in 2015 (DVIDS 1850727), not this ship."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1504/1850727/2000w_q95.jpg",
+    "credit": "U.S. Coast Guard photo by PO3 Dustin R. Williams / DVIDS",
+    "license": "Public domain (U.S. government work)",
+    "representative": true
+  },
+  "meta": {
+    "description": "Bulgaria's Maritime Administration Agency is moving to remove the 150,000 dwt tanker Kairos, aground on rocks at Cape Kolokita near Sozopol since 28 November 2026, after its Hong Kong-registered owner Alafia Trading missed the 30-day deadline for voluntary removal on 30 December and appealed in court. The state has contracted BMF Tag Service under urgency rules for an estimated EUR 1.66 million; surveys found holes in the starboard ballast tanks, and no pollution has been detected so far. If towed clear to anchorage No. 5 in Bourgas Bay, the owner has 14 days to take delivery and repay the costs, or the ship will be sold at open auction.",
+    "keywords": [
+      "Kairos",
+      "tanker grounding",
+      "Bulgaria",
+      "Sozopol",
+      "salvage",
+      "wreck removal"
+    ],
+    "hashtags": [
+      "#Salvage",
+      "#TankerGrounding",
+      "#BlackSea",
+      "#WreckRemoval",
+      "#Shipping"
+    ],
+    "question": "When an owner walks away from a stranded ship, who should carry the salvage bill?",
+    "altText": "Representative public-domain U.S. Coast Guard photo of the tanker SN Federica aground off Galveston, Texas, in 2015, with HeyMariner card text: Bulgaria to salvage the grounded tanker Kairos off Sozopol after the owner missed the removal deadline."
+  }
+}

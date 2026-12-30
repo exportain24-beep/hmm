@@ -2042,17 +2042,37 @@
      "publisher": "Saudi Gazette",
      "url": "https://saudigazette.com.sa/article/667092/saudi-arabia/coalition-targets-vital-houthi-resources-at-ras-isa-port-takes-action-against-three-vessels",
      "date": "2026-12-19"
+    },
+    {
+     "title": "Indian Crew Refuses to Rejoin Sanctioned Tanker in Yemen After Saudi Attack",
+     "publisher": "The Maritime Executive (citing Forward Seamen's Union of India)",
+     "url": "https://maritime-executive.com/article/indian-crew-refuses-to-rejoin-sanctioned-tanker-in-yemen-after-saudi-attack",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "18 Seafarers Abandon Burning MT Voyager Haven After Saudi Strike at Ras Isa",
+     "publisher": "Tilt",
+     "url": "https://tilt.now/news/story/2026-12-29-18-seafarers-abandon-burning-mt-voyager-haven-after-saudi-d97f16hzyvoihrmo83ixfbe87",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "MT Voyager Haven crew seeks return home after Yemen strike",
+     "publisher": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/world/mt-voyager-haven-crew-seeks-return-home-after-yemen-strike/tldr",
+     "date": "2026-12-29"
     }
    ],
    "verifiedFacts": [
     "Coalition spokesperson Turki Al-Maliki (X, 26 Dec 2026): action taken against four vessels accused of smuggling supplies to Houthis via Ras Isa, violating UNVIM and entering Yemeni waters without authorisation",
     "JMIC advisory 27 Dec: the four vessels reportedly struck; southern Red Sea/BAM threat level 'substantial'",
-    "Earlier 19 Dec operation targeted three vessels at Ras Isa; seven in total"
+    "Earlier 19 Dec operation targeted three vessels at Ras Isa; seven in total",
+    "Crew status (FSUI 29 Dec via MarEx 30 Dec): Voyager Haven (IMO 9271896) set on fire at Ras Isa anchorage 26 Dec; 18 crew (11 Indian) evacuated uninjured, ashore in Al Hudaydah, refusing to rejoin and demanding repatriation"
    ],
    "unverifiedClaims": [
     "Vessel names Atlantis MZ, Albarraq Z, Voyager Haven (MarEx/Windward only)",
     "Houthi claim: two seafarers killed, others injured",
-    "Nature of action and damage not specified by coalition"
+    "Nature of action and damage not specified by coalition",
+    "Voyager Haven flag: claims Mali, Equasis lists as false; damage extent unclear"
    ],
    "conflicts": [],
    "verificationStatus": "CORROBORATED",
@@ -2068,15 +2088,24 @@
    },
    "status": "queued",
    "published": false,
-   "last_updated": "2026-12-27T22:00Z",
+   "last_updated": "2026-12-30T22:05Z",
    "versions": [
     {
      "card": "coalition-targets-four-tankers-ras-isa",
      "publishAtUtc": "2026-12-27T22:22:00Z",
      "at": "2026-12-27T22:00Z"
+    },
+    {
+     "version": 2,
+     "card": "2026-12-31T0022-voyager-haven-crew-refuse-rejoin-tanker.json",
+     "publishAtUtc": "2026-12-31T00:22:00Z",
+     "at": "2026-12-30T22:05Z",
+     "update": true,
+     "priorityScore": 61,
+     "headline": "Voyager Haven Crew Refuse to Return Aboard"
     }
    ],
-   "notes": "Card for 22:22 slot. UPDATE only if casualties confirmed, ships named by authority, or strikes extend to other ports/shipping lanes."
+   "notes": "Card for 22:22 slot. UPDATE only if casualties confirmed, ships named by authority, or strikes extend to other ports/shipping lanes. | 30 Dec 21:48 run: UPDATE card (crew refuse to rejoin, repatriation demand), score 61 (recency 16, safety 12, operational 6, regulatory 5, human 9, industry 6, source 7)."
   },
   "HM-2026-122712": {
    "eventId": "HM-2026-122712",
@@ -3441,6 +3470,12 @@
      "publisher": "Al Arabiya",
      "url": "https://english.alarabiya.net/News/middle-east/2026/12/30/vehicle-carrier-hit-by-projectile-off-fujairah-ukmto-says",
      "date": "2026-12-30"
+    },
+    {
+     "title": "Chinese Car Carrier Hit and Damaged Off Fujairah",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/chinese-car-carrier-hit-and-damaged-off-fujairah",
+     "date": "2026-12-30"
     }
    ],
    "verifiedFacts": [
@@ -3449,7 +3484,9 @@
    ],
    "unverifiedClaims": [
     "Vessel identity: reportedly YT Victory, ex-Grande Italia (gCaptain only; UKMTO has not named the ship)",
-    "Responsibility: some outlets attribute to Iranian drone; no party confirmed"
+    "Responsibility: some outlets attribute to Iranian drone; no party confirmed",
+    "Vessel identified by analysts as PCTC YT Victory (IMO 9227912, Panama, ex-Grande Italia), hit at anchor ~0700 GMT, large hole port side (MarEx; UKMTO report 281-26 confirms strike, not name)",
+    "Early reports: crew evacuated, helicopter used (MarEx)"
    ],
    "conflicts": [],
    "verificationStatus": "CORROBORATED",
@@ -3465,7 +3502,7 @@
    },
    "status": "queued",
    "published": false,
-   "last_updated": "2026-12-30T19:10Z",
+   "last_updated": "2026-12-30T22:05Z",
    "versions": [
     {
      "version": 1,
@@ -3474,7 +3511,7 @@
      "at": "2026-12-30T19:10Z"
     }
    ],
-   "notes": "30 Dec 18:48 desk run: quota 1 (20:22 slot). Crew status, damage and vessel name to be confirmed; an UPDATE card only if materially new (casualties, abandonment, official identification)."
+   "notes": "30 Dec 18:48 desk run: quota 1 (20:22 slot). Crew status, damage and vessel name to be confirmed; an UPDATE card only if materially new (casualties, abandonment, official identification). | 30 Dec 21:48 run: added MarEx detail; no UPDATE card yet - name and crew evacuation not confirmed by UKMTO/owner/flag."
   },
   "HM-2026-123006": {
    "eventId": "HM-2026-123006",
@@ -3511,7 +3548,73 @@
    "published": false,
    "last_updated": "2026-12-30T19:10Z",
    "versions": [],
-   "notes": "Rejected 30 Dec 18:48 run: single-party claim, no independent confirmation. Revisit if UKMTO/JMIC or owners confirm."
+   "notes": "Rejected 30 Dec 18:48 run: single-party claim, no independent confirmation. Revisit if UKMTO/JMIC or owners confirm. | 30 Dec 21:48 run: still no UKMTO/JMIC confirmation; remains rejected."
+  },
+  "HM-2026-123007": {
+   "eventId": "HM-2026-123007",
+   "slug": "bulgaria-salvage-grounded-tanker-kairos",
+   "type": "casualty",
+   "title": "Bulgaria to Salvage Grounded Tanker Kairos",
+   "location": "CAPE KOLOKITA, SOZOPOL, BULGARIA",
+   "eventDate": "2026-11-28 (grounding); 2026-12-30 (deadline expired, state removal under way)",
+   "reportDate": "2026-12-30",
+   "sources": [
+    {
+     "title": "Bulgaria's Maritime Administration Agency begins emergency rescue operation to tow stranded tanker Kairos",
+     "publisher": "The Sofia Globe (citing Bulgarian Transport Ministry)",
+     "url": "https://sofiaglobe.com/2026/12/30/bulgarias-maritime-administration-agency-begins-emergency-rescue-operation-to-tow-stranded-tanker-kairos/",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Bulgaria Will Remove Derelict Tanker After Chinese Owner Fails to Act",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/bulgaria-will-remove-derelict-tanker-after-chinese-owner-fails-to-act",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Bulgaria to remove grounded sanctioned tanker if owner misses 30-day deadline",
+     "publisher": "PortNews",
+     "url": "https://en.portnews.ru/news/400259/",
+     "date": "2026-12"
+    }
+   ],
+   "verifiedFacts": [
+    "Kairos (150,000 dwt, 274 m) aground on rocks at Cape Kolokita near Sozopol since 28 Nov 2026 after dragging anchor in Bourgas Bay",
+    "Owner Alafia Trading Ltd (Hong Kong) missed 7-day plan and 30-day voluntary removal deadlines (expired 30 Dec); appealed in court",
+    "Maritime Administration Agency contracted BMF Tag Service Ltd under urgency rules, est. EUR 1.66m excl. VAT",
+    "Survey: hull-seabed contact, holes in starboard ballast tanks; pumps/generators/plugging gear delivered; no pollution detected so far",
+    "Plan: tow to anchorage No. 5 Bourgas Bay; owner 14 days to take delivery and pay, else open auction"
+   ],
+   "unverifiedClaims": [
+    "Earlier attack damage attributed to Ukraine (MarEx)",
+    "'Shadow fleet' / sanctioned status label"
+   ],
+   "conflicts": [
+    "Timing: Sofia Globe says operation begins 30 Dec; MarEx says phased work starts next week, removal expected January"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 63,
+   "scoreBreakdown": {
+    "recency": 18,
+    "safety": 10,
+    "operational": 9,
+    "regulatory": 10,
+    "human": 2,
+    "industry": 6,
+    "source": 8
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-30T22:05Z",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-30T2222-bulgaria-salvage-grounded-tanker-kairos.json",
+     "publishAtUtc": "2026-12-30T22:22:00Z",
+     "at": "2026-12-30T22:05Z"
+    }
+   ],
+   "notes": "30 Dec 21:48 desk run, quota 2 (22:22, 00:22). UPDATE only on refloat/tow completion, pollution, or court ruling."
   }
  }
 }

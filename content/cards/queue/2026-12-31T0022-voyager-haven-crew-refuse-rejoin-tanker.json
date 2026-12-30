@@ -1,0 +1,74 @@
+{
+  "id": "voyager-haven-crew-refuse-rejoin-tanker",
+  "type": "seafarer",
+  "update": true,
+  "headline": "Voyager Haven Crew Refuse to Return Aboard",
+  "headlineAccent": "Return Aboard",
+  "subheadline": "Union: 18 seafarers ashore in Yemen seek repatriation",
+  "location": "AL HUDAYDAH, YEMEN",
+  "dateLabel": "29 DEC 2026",
+  "insight": "Union FSUI says the 18 crew (11 Indian) of tanker Voyager Haven, set ablaze in a strike at Ras Isa on 26 Dec, are ashore in Al Hudaydah and demand immediate repatriation.",
+  "publishAtUtc": "2026-12-31T00:22:00Z",
+  "eventId": "HM-2026-122711",
+  "priorityScore": 61,
+  "pillar": "career",
+  "audience": [
+    "Master",
+    "Seafarer",
+    "Crew Manager",
+    "DPA",
+    "Ship Manager"
+  ],
+  "sources": [
+    {
+      "title": "Indian Crew Refuses to Rejoin Sanctioned Tanker in Yemen After Saudi Attack",
+      "publisher": "The Maritime Executive (citing Forward Seamen's Union of India)",
+      "url": "https://maritime-executive.com/article/indian-crew-refuses-to-rejoin-sanctioned-tanker-in-yemen-after-saudi-attack",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "18 Seafarers Abandon Burning MT Voyager Haven After Saudi Strike at Ras Isa",
+      "publisher": "Tilt",
+      "url": "https://tilt.now/news/story/2026-12-29-18-seafarers-abandon-burning-mt-voyager-haven-after-saudi-d97f16hzyvoihrmo83ixfbe87",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "MT Voyager Haven crew seeks return home after Yemen strike",
+      "publisher": "NewsBytes",
+      "url": "https://www.newsbytesapp.com/news/world/mt-voyager-haven-crew-seeks-return-home-after-yemen-strike/tldr",
+      "date": "2026-12-29"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-30T22:05:00Z",
+    "notes": "UPDATE to HM-2026-122711 (coalition action against four tankers at Ras Isa, card 27 Dec 22:22). Materially new: crew status. CORROBORATED (attributed): Forward Seamen's Union of India X post of 29 Dec, reported by The Maritime Executive (30 Dec) and Indian outlets (29 Dec): Voyager Haven (IMO 9271896, product tanker, 17,592 dwt) caught fire after an air/drone strike at Ras Isa anchorage on 26 Dec; 18 crew, 11 of them Indian, evacuated without reported injuries, staying in Al Hudaydah, refusing to rejoin and demanding sign-off and repatriation. Strike date 26 Dec vs report 29-30 Dec: card dated 29 Dec (union statement). UNCONFIRMED, not used: extent of damage; cargo; Indian government response (none yet per MarEx). Flag in dispute (claims Mali; Equasis lists as false), so not stated. Photo: representative public-domain U.S. Navy photo of mariners from a Houthi-struck merchant ship being assisted aboard USS Dwight D. Eisenhower in the Red Sea, June 2024 (DVIDS 8479216), not this crew."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2406/8479216/2000w_q95.jpg",
+    "credit": "U.S. Navy photo by Seaman Caroline Pontier / DVIDS",
+    "license": "Public domain (U.S. government work)",
+    "representative": true
+  },
+  "meta": {
+    "description": "The Forward Seamen's Union of India says the 18 crew of the sanctioned product tanker Voyager Haven (IMO 9271896), 11 of them Indian, are refusing to return to the ship and are demanding immediate sign-off and safe repatriation. The tanker caught fire after an air or drone strike at the Ras Isa anchorage in Yemen on 26 December 2026, during the Saudi-led coalition's action against tankers serving Houthi-held ports; the crew evacuated without reported injuries and are staying in Al Hudaydah. The union has called on the Indian government, the owner and the flag state to act.",
+    "keywords": [
+      "Voyager Haven",
+      "Ras Isa",
+      "seafarer repatriation",
+      "Indian seafarers",
+      "Red Sea security",
+      "crew welfare"
+    ],
+    "hashtags": [
+      "#Seafarers",
+      "#CrewWelfare",
+      "#RedSea",
+      "#MaritimeSecurity",
+      "#Shipping"
+    ],
+    "question": "After a strike on your ship, who should get you home: owner, flag state or your own government?",
+    "altText": "Representative public-domain U.S. Navy photo of flight deck crew escorting merchant mariners from a helicopter aboard USS Dwight D. Eisenhower in the Red Sea in 2024, with HeyMariner card text: Voyager Haven crew refuse to rejoin the struck tanker and seek repatriation from Al Hudaydah, Yemen."
+  }
+}
