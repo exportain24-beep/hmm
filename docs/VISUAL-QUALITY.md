@@ -33,3 +33,8 @@ The diagram renderer draws light, metal, water, glass, bloom and spring motion b
   stays plumb while she heels on her `heelOn` word. Give rings, badges, ticks and leader points where they
   belong on the upright ship, they go over with her; arrows and `dim` lines do not. A calculation always has its object in the picture, never a board of `eq` lines alone.
 - Numbers from 0 up to 12 now appear finished on their word (no more "2 h" while the voice says ten); larger ones count up quickly.
+- **The chart has real land and water (31 Dec 2026).** On 30 Dec two ships sailed over land and green boxes stood for the shore. Give every `chart`
+  diagram its `coast` (list in `prompts/script.md`): river bend = `bend`, narrow channel = `channel`, port entry = `harbour`, bar = `bar`, open sea or TSS =
+  `open`. Never draw land with `zone`; labels like HIGH GROUND go on the land. `validate` refuses a ship, track or buoy on land. Same coast in every
+  scene of one situation, and give one ship a `move` or a `path` with `mover`, so the chart is not a still.
+- **Never fake equipment with a `tank` (31 Dec 2026).** Gas bottles = `cylinder`, watertight door = `wtdoor` (shuts on its word, water comes through with `flow`).

@@ -5,6 +5,8 @@ import {AbsoluteFill} from 'remotion';
 import type {ContentSpec, DiagramEl, DiagramSpec, SceneSpec, SceneTiming} from '../../shared/types';
 import {Carried, Title, useScene, type SceneProps} from '../components/SceneShell';
 import {C, clamp01, FONT_BODY, FONT_HEAD} from '../theme';
+import {ChartGround} from './chart';
+import {Cylinders, WatertightDoor} from './equipment';
 import {viewAt, viewKeys} from './framing';
 import {sectionSize, ShipSection} from './section';
 import {glowId, Lamp, RealismDefs, SeaScape, Shadow, smoother, springy, sway, Waterline} from './realism';
@@ -55,19 +57,9 @@ const wordTime = (word: string | undefined, timing: SceneTiming, after = 0): num
 };
 
 // ---------- backgrounds ----------
-const Backdrop: React.FC<{bg: string; t: number}> = ({bg, t}) => {
+const Backdrop: React.FC<{bg: string; t: number; coast?: string; elements: DiagramEl[]}> = ({bg, t, coast, elements}) => {
   if (bg === 'sea' || bg === 'night') return <SeaScape night={bg === 'night'} t={t} />;
-  if (bg === 'chart') return (
-    <g>
-      <rect x={-40} y={-40} width={VW + 80} height={VH + 80} fill="#EEF3EE" />
-      <defs><linearGradient id="dchart" x1="0" y1="0" x2="1" y2="0"><stop offset="0.25" stopColor="#A9D3E8" /><stop offset="0.6" stopColor="#D9ECF3" /><stop offset="1" stopColor="#F7FBFC" /></linearGradient></defs>
-      <rect x={-40} y={-40} width={VW + 80} height={VH + 80} fill="url(#dchart)" />
-      {Array.from({length: 11}, (_, i) => <g key={`g${i}`} stroke="#5B7F99" strokeOpacity={0.18} strokeWidth={1.5}><line x1={i * 100} x2={i * 100} y1={-40} y2={840} /><line y1={i * 100} y2={i * 100} x1={-40} x2={1040} /></g>)}
-      <path d="M0 0 L 380 0 C 330 120 420 250 330 380 C 260 470 300 620 220 800 L 0 800 Z" fill="#F0DFA6" stroke="#7A6A3C" strokeWidth={3} />
-      {[60, 120, 190].map((d, i) => <path key={i} d={`M ${380 + d} 0 C ${330 + d} 120 ${420 + d} 250 ${330 + d} 380 C ${260 + d} 470 ${300 + d} 620 ${220 + d} 800`} fill="none" stroke="#5B8DB8" strokeWidth={2} strokeDasharray={i === 1 ? '10 6' : undefined} opacity={0.7} />)}
-      {Array.from({length: 18}, (_, i) => <text key={i} x={470 + ((i * 97) % 500)} y={60 + ((i * 173) % 700)} fontFamily={FONT_BODY} fontSize={20} fill="#5B6B7A" opacity={0.7}>{(i * 7) % 30 + 4}</text>)}
-    </g>
-  );
+  if (bg === 'chart') return <ChartGround coast={coast} elements={elements} />;
   if (bg === 'engine') return (
     <g>
       <defs>
@@ -214,6 +206,8 @@ const lightPreset = (status: string | undefined, makingWay: boolean): Partial<Di
 
 const SHAPES: Record<string, Draw> = {
   ship: (e, _k, t) => (e.view === 'top' ? shipTop(e.len ?? 300, e.color ?? '#20324F') : shipSide(e.variant ?? 'general', e.len ?? 520, e.color ?? '#20324F', t, e._bg)),
+  wtdoor: (e, _k, t) => <WatertightDoor e={e} open={e._heel ?? 0} t={t} />,
+  cylinder: (e, _k, t) => <Cylinders e={e} t={t} />,
   section: (e, k, t) => <ShipSection e={e} k={k} t={t} heel={e._heel ?? 0} />,
   hull: (e) => {
     const w = e.w ?? 260;
@@ -599,6 +593,12 @@ const heelAt = (e: DiagramEl, at: number, timing: SceneTiming, t: number): numbe
   const ht = e.heelOn ? wordTime(e.heelOn, timing, 0) ?? at + 1.5 : -9;
   return t < ht ? 0 : e.heel * springy((t - ht) * 0.55, 1.1, 0.5);
 };
+/** How far a watertight door is open at scene time t: `value` at first, shut from its `shutOn` word on (a power door takes a few seconds). */
+const openAt = (e: DiagramEl, at: number, timing: SceneTiming, t: number): number => {
+  const v = clamp01(e.value ?? 0);
+  const w = e.shutOn ? wordTime(e.shutOn, timing, 0) ?? at + 1.5 : null;
+  return w == null ? v : v * (1 - smoother((t - w) / 1.8));
+};
 const MARKS = ['ring', 'badge', 'tick', 'cross'];
 /** Where a point of the upright ship is after she has heeled (about the middle of her waterline). Points away from her stay. */
 export const carry = (sec: DiagramEl, heel: number, x: number, y: number): [number, number] => {
@@ -627,7 +627,7 @@ const Element: React.FC<{e: DiagramEl; t: number; at: number; timing: SceneTimin
     x = x + (e.move.to[0] - x) * mk;
     y = y + (e.move.to[1] - y) * mk;
   }
-  const heel = e.type === 'section' ? heelAt(e, at, timing, t) : 0;
+  const heel = e.type === 'section' ? heelAt(e, at, timing, t) : e.type === 'wtdoor' ? openAt(e, at, timing, t) : 0;
   // marks on the ship (positions given for her upright) go over with her
   if (carrier && MARKS.includes(e.type)) [x, y] = carry(carrier.e, heelAt(carrier.e, carrier.at, timing, t), x, y);
   if (carrier && e.type === 'label' && e.to) e = {...e, to: carry(carrier.e, heelAt(carrier.e, carrier.at, timing, t), e.to[0], e.to[1])};
@@ -694,6 +694,7 @@ const StandArt: React.FC<{s: Stand}> = ({s}) => {
   );
 };
 
+const WHOLE = {cx: VW / 2, cy: VH / 2, zoom: 1};
 const NO_WORDS: SceneTiming = {id: 'still', start: 0, end: 6, cueTimes: [], words: []};
 /** The finished picture of a diagram: everything drawn and moved to its last place, nothing that had left the frame. */
 const settle = (els: DiagramEl[]): DiagramEl[] => els.filter((e) => !e.off).map((e) => (e.move ? {...e, x: e.move.to[0], y: e.move.to[1], move: undefined} : e));
@@ -707,12 +708,12 @@ export const ownPicture = (spec: ContentSpec, scene: SceneSpec): DiagramSpec | n
   if (scene.kind === 'hook') {
     const d = all[0]?.diagram;
     const els = d ? settle(d.elements).filter(isObject).map((e) => ({...e, on: undefined})) : [];
-    return d && els.length ? {bg: d.bg, elements: els} : null;
+    return d && els.length ? {bg: d.bg, coast: d.coast, elements: els} : null;
   }
   // the right way, not the fault: a picture that ends on a red cross is only used when there is no other
   const order = [...all.filter((x) => x.beat === 'example').reverse(), ...all.filter((x) => x.beat !== 'mistake' && x.beat !== 'example').reverse(), ...all];
   const d = (order.find((x) => !settle(x.diagram!.elements).some((e) => e.type === 'cross')) ?? order[0])?.diagram;
-  return d ? {bg: d.bg, elements: settle(d.elements)} : null;
+  return d ? {bg: d.bg, coast: d.coast, elements: settle(d.elements)} : null;
 };
 
 /** The picture of a hook (melting into the background) or a takeaway (framed, below the card). */
@@ -738,21 +739,22 @@ export const placeTanks = (els: DiagramEl[]): DiagramEl[] =>
     : els;
 
 /** The diagram picture itself (also used for previews). */
-export const DiagramSvg: React.FC<{d: {bg?: string; elements: DiagramEl[]}; t: number; timing: SceneTiming; accent: string; width: number; height: number; settled?: boolean}> = ({d: raw, t, timing, accent, width, height, settled}) => {
+export const DiagramSvg: React.FC<{d: {bg?: string; coast?: string; elements: DiagramEl[]}; t: number; timing: SceneTiming; accent: string; width: number; height: number; settled?: boolean}> = ({d: raw, t, timing, accent, width, height, settled}) => {
   const d = {...raw, elements: placeTanks(raw.elements)};
   // a scene that is pushed in brings its picture along: what waits for no word stands there already, it does not pop up on the way
   const carried = useContext(Carried).in;
   const times = settled ? d.elements.map(() => -9) : diagramTimes(d.elements, timing).map((at, i) => (carried && (at <= 0.2 || (at < 1 && !d.elements[i].on)) ? -0.4 : at));
   const bg = d.bg ?? 'blueprint';
   const sections = d.elements.flatMap((e, i) => (e.type === 'section' && e.heel ? [i] : []));
-  const view = viewAt(viewKeys(d.elements, times), t);
+  // a named coast is part of the lesson (the bend, the entrance): then the whole chart stays in view
+  const view = bg === 'chart' && d.coast && d.coast !== 'open' ? WHOLE : viewAt(viewKeys(d.elements, times), t);
   const cam = 1.004 + 0.026 * smoother(t / Math.max(1, timing.end - timing.start));
   return (
     <svg width={width} height={height} viewBox={`0 0 ${VW} ${VH}`} preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
       <RealismDefs />
       {/* the voice leads the camera (framing.ts); on top of it a slow push-in with a breath of hand-held drift: the frame is never dead, and never shakes */}
       <g transform={`translate(${VW / 2 + 2.2 * sway(t * 0.6, 1)} ${VH / 2 + 1.6 * sway(t * 0.5, 4)}) scale(${cam * view.zoom}) translate(${-view.cx} ${-view.cy})`}>
-        <Backdrop bg={bg} t={t} />
+        <Backdrop bg={bg} t={t} coast={d.coast} elements={raw.elements} />
         {bg === 'engine' ? standsFor(d.elements, times).map((s, i) => <g key={`s${i}`} opacity={smoother((t - s.at) / 0.36)}><StandArt s={s} /></g>) : null}
         {d.elements.map((e, i) => <Element key={i} e={e} t={t} at={times[i]} timing={timing} accent={accent} bg={bg} carrier={sections.map((q) => ({e: d.elements[q], at: times[q]})).sort((a, b) => Math.abs(a.e.x - (e.to?.[0] ?? e.x)) - Math.abs(b.e.x - (e.to?.[0] ?? e.x)))[0]} />)}
       </g>

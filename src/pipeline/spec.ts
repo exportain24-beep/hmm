@@ -4,6 +4,7 @@ import type {ContentSpec, SceneSpec} from '../shared/types.ts';
 import {MOTIFS} from '../shared/types.ts';
 import {BUDGET, SCENE_KINDS, TEMPLATES} from '../shared/templates.ts';
 import {config, p} from './lib.ts';
+import {aground, COASTS} from '../video/scenes/coast.ts';
 
 const NEEDS_ITEMS = new Set(['bullets', 'checklist', 'compare', 'timeline']);
 const VISUAL_FOR: Record<string, string> = {colreg3d: 'colreg', contour3d: 'safety-contour', zoc3d: 'zoc', radar: 'radar', ukc: 'ukc'};
@@ -53,11 +54,17 @@ export const validateSpec = (s: ContentSpec): string[] => {
     if (x.diagram && !['diagram', 'hook', 'takeaway'].includes(x.kind)) e.push(`${at}: "diagram" belongs to a diagram, hook or takeaway scene`);
     if (x.kind === 'diagram' || (x.diagram && ['hook', 'takeaway'].includes(x.kind))) {
       const full = x.kind === 'diagram';
-      const TYPES = ['ship', 'section', 'hull', 'quay', 'seabed', 'ladder', 'person', 'lifeboat', 'davit', 'liferaft', 'lifebuoy', 'anchor', 'bollard', 'winch', 'engine', 'pump', 'valve', 'pipe', 'tank', 'gauge', 'detector', 'extinguisher', 'fire', 'smoke', 'buoy', 'light', 'sector', 'compass', 'radar', 'clock', 'doc', 'container', 'hatch', 'ecdis', 'nightvessel', 'dayshape', 'eq', 'arrow', 'dim', 'label', 'text', 'zone', 'ring', 'tick', 'cross', 'badge', 'value', 'path'];
+      const TYPES = ['ship', 'section', 'wtdoor', 'cylinder', 'hull', 'quay', 'seabed', 'ladder', 'person', 'lifeboat', 'davit', 'liferaft', 'lifebuoy', 'anchor', 'bollard', 'winch', 'engine', 'pump', 'valve', 'pipe', 'tank', 'gauge', 'detector', 'extinguisher', 'fire', 'smoke', 'buoy', 'light', 'sector', 'compass', 'radar', 'clock', 'doc', 'container', 'hatch', 'ecdis', 'nightvessel', 'dayshape', 'eq', 'arrow', 'dim', 'label', 'text', 'zone', 'ring', 'tick', 'cross', 'badge', 'value', 'path'];
       const els = x.diagram?.elements ?? [];
       if (els.length < (full ? 4 : 1)) e.push(`${at}: diagram needs at least ${full ? 4 : 1} elements (a real picture, not a title)`);
       if (els.length > 30) e.push(`${at}: diagram has more than 30 elements`);
       if (x.diagram?.bg && !['sea', 'night', 'deck', 'engine', 'chart', 'blueprint'].includes(x.diagram.bg)) e.push(`${at}: diagram bg "${x.diagram.bg}"`);
+      if (x.diagram?.coast) {
+        const c = COASTS.find((q) => q === x.diagram?.coast);
+        if (!c) e.push(`${at}: diagram coast "${x.diagram.coast}" (use ${COASTS.join(', ')})`);
+        else if (x.diagram.bg !== 'chart') e.push(`${at}: "coast" belongs to bg "chart"`);
+        else if (aground(c, els) >= 0) e.push(`${at}: diagram element ${aground(c, els)} (${els[aground(c, els)].type}) lies on land with coast "${c}"; move it to the water or choose another coast`);
+      }
       const words = n.toLowerCase().replace(/[^a-z0-9' ]/g, ' ').split(/\s+/);
       let wpos = 0;
       els.forEach((el, j) => {
@@ -80,6 +87,7 @@ export const validateSpec = (s: ContentSpec): string[] => {
           if (el.heel != null && !(Math.abs(el.heel) <= 40)) e.push(`${at}: section heel must be -40 to 40 degrees`);
           if (el.heelOn && !words.includes(el.heelOn.toLowerCase().replace(/[^a-z0-9']/g, ''))) e.push(`${at}: section heelOn "${el.heelOn}" is not in the narration`);
         }
+        if (el.type === 'wtdoor' && el.shutOn && !words.includes(el.shutOn.toLowerCase().replace(/[^a-z0-9']/g, ''))) e.push(`${at}: wtdoor shutOn "${el.shutOn}" is not in the narration`);
         if (el.type === 'dayshape' && !(el.shapes ?? []).every((x) => ['ball', 'cone-up', 'cone-down', 'cylinder', 'diamond'].includes(x))) e.push(`${at}: dayshape shapes must be ball, cone-up, cone-down, cylinder, diamond`);
       });
       if (full && els.filter((el) => el.on).length < 3) e.push(`${at}: diagram needs at least 3 elements timed to spoken words ("on")`);

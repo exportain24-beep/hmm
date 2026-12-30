@@ -160,6 +160,9 @@ export type DiagramEl = {
   crane?: boolean;
   ballast?: number;
   cells?: number;
+  /** wtdoor: value = how far open 0-1, shuts on this word; cylinder: manifold with hoses over the bank */
+  shutOn?: string;
+  pipe?: boolean;
   /** nightvessel: observer's relative bearing from the vessel's head (0 ahead, 90 her starboard beam, 180 astern) */
   bearing?: number;
   masthead?: 0 | 1 | 2;
@@ -176,7 +179,10 @@ export type DiagramEl = {
   /** dayshape: ball | cone-up | cone-down | cylinder | diamond, top to bottom */
   shapes?: string[];
 };
-export type DiagramSpec = {bg?: 'sea' | 'night' | 'deck' | 'engine' | 'chart' | 'blueprint'; elements: DiagramEl[]};
+export type DiagramSpec = {bg?: 'sea' | 'night' | 'deck' | 'engine' | 'chart' | 'blueprint';
+  /** bg "chart": where the land is (src/video/scenes/coast.ts); left out = west, or open when something would lie on land */
+  coast?: 'west' | 'east' | 'north' | 'south' | 'open' | 'channel' | 'river' | 'bend' | 'harbour' | 'bar';
+  elements: DiagramEl[]};
 
 export type ToonSet = 'deck' | 'bridge' | 'engineroom' | 'quay' | 'lifeboat' | 'office';
 export type ToonRole = 'master' | 'officer' | 'cadet' | 'engineer' | 'rating' | 'pilot' | 'inspector';

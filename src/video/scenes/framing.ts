@@ -54,6 +54,8 @@ const local = (e: DiagramEl): Box | null => {
     case 'fire': { const s = e.size ?? 100; return [-s * 0.8, -s * 1.7, s * 0.8, 10]; }
     case 'tank': return [-10, -30, w + 10, (e.h ?? 320) + 10];
     case 'section': { const b = w0(e); const q = e.h ?? b * 0.62; return [-b * 0.62, -q * (e.crane ? 1.9 : e.variant === 'container' ? 1.75 : 1.2), e.crane ? b * 0.98 : b * 0.62, q * 0.16]; }
+    case 'wtdoor': { const b = e.w ?? 200; return [-b * 1.04, -b * 1.98, b * 1.72, b * 0.08]; }
+    case 'cylinder': { const q = e.h ?? 300; const b = (Math.max(1, Math.min(8, e.cells ?? 1)) * q * 0.279) / 2 + 20; return [-b, -q * (e.pipe ? 1.42 : 1.12), b, 16]; }
     case 'dayshape': return [-40, -20, 40, (e.shapes?.length ?? 1) * 70 + 20];
     case 'ship': {
       const L = e.len ?? (e.view === 'top' ? 300 : 520);

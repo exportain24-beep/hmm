@@ -1,5 +1,20 @@
 # Graphics log (daily graphics engineer, newest first)
 
+## 2026-12-31 The chart has land and water; real watertight door and gas cylinders
+- Safety check: all videos and adverts of 30 Dec rendered, passed QC and posted; the one cancelled run was replaced by the next. `section` is used (DRI video).
+- Research: chart colours and symbols (buff land, green drying foreshore, blue shallows, white deep water, soundings, magenta rose), NOAA Chart No. 1,
+  nauticalcharts.noaa.gov/publications/docs/us-chart-1/ChartNo1.pdf
+- Weakness (seen in the published 30 Dec videos): the chart ground always had the same coast on the left, so in the blind-bend and the stand-on video ships
+  sailed over land and green boxes stood for the shore; the watertight door was a grey column, compartments and CO2 bottles were liquid tanks.
+- Change: 1) new chart ground with ten waters (`coast`: west east north south open channel river bend harbour bar), depth areas, soundings that follow the depth,
+  hills, border and rose; `validate` refuses ships, tracks and buoys on land; old specs without `coast` get open sea when something would lie on land. A named coast
+  stays fully in view. 2) elements `wtdoor` (shuts on its word, water comes through) and `cylinder` (bank with hoses, leaking valve).
+- Files: src/video/scenes/coast.ts, chart.tsx, equipment.tsx (new), illustration.tsx, framing.ts, src/shared/types.ts, src/pipeline/spec.ts, prompts/script.md,
+  docs/VISUAL-QUALITY.md, tests/picture.test.ts
+- Test: typecheck, tests, validate; stills of all ten coasts, 6 old chart specs, the queued Rule 34(d) video before/after, door and CO2 scenes; 22 s of video 110 s -> 115 s.
+- Result: kept. Watch: does the desk set `coast` and use the two new elements? Revert commit: none.
+- Next idea: the ship cut open lengthwise (compartments that flood one by one, trim) instead of a row of tanks; `doc` with readable fields; the empty dark band below the captions.
+
 ## 2026-12-30 The ship cut open: `section` element
 - Safety check: all videos and adverts since the scene push rendered, passed QC and posted; the one cancelled run was replaced by the next.
 - Research: hold and tank geometry per ship type (topside tank 30 deg, hopper 45 deg, hatch 80 % of the breadth on container ships),

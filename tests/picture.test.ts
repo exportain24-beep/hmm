@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import type {ContentSpec, DiagramEl, SceneTiming} from '../src/shared/types';
 import {handover} from '../src/video/scenes/handover';
+import {aground, COASTS, coastFor, offShore} from '../src/video/scenes/coast';
 import {elementBox} from '../src/video/scenes/framing';
 import {carry, DIAGRAM_TYPES, diagramTimes, isObject, ownPicture, placeTanks, standsFor} from '../src/video/scenes/illustration';
 
@@ -56,4 +57,21 @@ test('marks on a section go over with her, things on the quay stay', () => {
   assert.ok(x > 744 && y > 234 && Math.abs(Math.hypot(x - 400, y - 534) - Math.hypot(344, 300)) < 1);
   assert.deepEqual(carry(sec, 10, 900, 600), [900, 600]);
   assert.deepEqual(carry(sec, 0, 744, 234), [744, 234]);
+});
+test('a ship on the chart is afloat: the coast is chosen for her, and one on land is found', () => {
+  const ship = (x: number, y: number, r = 0) => ({type: 'ship', view: 'top', x, y, r, len: 260}) as DiagramEl;
+  assert.equal(coastFor(undefined, [ship(700, 400)]), 'west'); // old specs keep their coast
+  const old = [ship(250, 560, -90), ship(720, 200, 180)]; // the bend video of 30 Dec: she lay on the land
+  assert.ok(aground('west', old) >= 0);
+  assert.ok(aground(coastFor(undefined, old), old) < 0);
+  assert.equal(aground('bend', old), -1);
+  assert.equal(aground('bend', [ship(700, 560)]), 0);
+  assert.equal(offShore('open', 1, 1), 9999);
+  assert.ok(COASTS.every((c) => coastFor(c, old) === c));
+});
+test('door and cylinders are drawn objects with their own room', () => {
+  for (const e of [{type: 'wtdoor', x: 480, y: 738, w: 250}, {type: 'cylinder', x: 400, y: 738, cells: 6, h: 360, pipe: true}] as DiagramEl[]) {
+    const [x0, y0, x1, y1] = elementBox(e);
+    assert.ok(DIAGRAM_TYPES.includes(e.type) && isObject(e) && x0 > 0 && x1 < 1000 && y0 > 0 && y1 < 800, e.type);
+  }
 });
