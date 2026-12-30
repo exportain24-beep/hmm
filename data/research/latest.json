@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:24:57.809Z",
+  "updatedAt": "2026-12-30T06:37:45.711Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -24,7 +24,7 @@
       "publishedAt": "2026-12-29T11:34:34.000Z",
       "score": 61,
       "scores": {
-        "recency": 0.65,
+        "recency": 0.64,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -48,7 +48,7 @@
       "publishedAt": "2026-12-29T18:25:08.000Z",
       "score": 60,
       "scores": {
-        "recency": 0.76,
+        "recency": 0.75,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -72,7 +72,7 @@
       "publishedAt": "2026-12-29T20:36:10.000Z",
       "score": 59,
       "scores": {
-        "recency": 0.8,
+        "recency": 0.79,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -168,7 +168,7 @@
       "publishedAt": "2026-12-29T20:33:51.000Z",
       "score": 52,
       "scores": {
-        "recency": 0.8,
+        "recency": 0.79,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -216,7 +216,7 @@
       "publishedAt": "2026-12-29T16:35:35.000Z",
       "score": 50,
       "scores": {
-        "recency": 0.73,
+        "recency": 0.72,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -336,37 +336,13 @@
       "publishedAt": "2026-12-29T16:40:28.000Z",
       "score": 49,
       "scores": {
-        "recency": 0.73,
+        "recency": 0.72,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "1adcabce3ad5a627541f85414f3801ef927cd14b",
-      "storyKey": "13e9cb7ceeabe2998372d2b25528efc7cd6cd2db",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Croatian Fast Ferry's First Mate Faces Charges After Deadly Collision",
-      "url": "https://maritime-executive.com/article/croatian-fast-ferry-s-first-mate-faces-charges-after-deadly-collision",
-      "summary": "The first officer of a Croatian ferry faces serious charges in connection with a collision that killed four people on a sailboat earlier this year. On...",
-      "publishedAt": "2026-12-30T01:55:00.000Z",
-      "score": 48,
-      "scores": {
-        "recency": 0.9,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 1,
-        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -439,6 +415,30 @@
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "1adcabce3ad5a627541f85414f3801ef927cd14b",
+      "storyKey": "13e9cb7ceeabe2998372d2b25528efc7cd6cd2db",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Croatian Fast Ferry's First Mate Faces Charges After Deadly Collision",
+      "url": "https://maritime-executive.com/article/croatian-fast-ferry-s-first-mate-faces-charges-after-deadly-collision",
+      "summary": "The first officer of a Croatian ferry faces serious charges in connection with a collision that killed four people on a sailboat earlier this year. On...",
+      "publishedAt": "2026-12-30T01:55:00.000Z",
+      "score": 47,
+      "scores": {
+        "recency": 0.9,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0.5,
+        "shareability": 1,
+        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -576,7 +576,7 @@
       "publishedAt": "2026-12-29T16:32:44.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.73,
+        "recency": 0.72,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -816,7 +816,7 @@
       "publishedAt": "2026-12-29T12:09:28.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.66,
+        "recency": 0.65,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -864,7 +864,7 @@
       "publishedAt": "2026-12-30T01:41:52.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.89,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -888,7 +888,7 @@
       "publishedAt": "2026-12-29T02:32:00.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -910,7 +910,7 @@
       "url": "https://maritime-executive.com/article/iran-continues-harassing-tanker-traffic-with-three-more-strikes",
       "summary": "Over the course of Sunday evening and Monday morning, Iran kept up the pace of its routine drone attacks on GCC-aligned shipping interests in the Stra...",
       "publishedAt": "2026-12-29T01:32:00.000Z",
-      "score": 41,
+      "score": 40,
       "scores": {
         "recency": 0.51,
         "reliability": 0.85,
@@ -1128,7 +1128,7 @@
       "publishedAt": "2026-12-29T16:39:26.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.73,
+        "recency": 0.72,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1200,7 +1200,7 @@
       "publishedAt": "2026-12-29T11:37:15.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.65,
+        "recency": 0.64,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1368,7 +1368,7 @@
       "publishedAt": "2026-12-29T02:34:00.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1392,35 +1392,11 @@
       "publishedAt": "2026-12-29T02:33:00.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
         "seafarerValue": 0.5,
-        "shareability": 0,
-        "visualPotential": 0.5,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "8db3b98d91388536f63bc6b75831b04dda000ec4",
-      "storyKey": "af0ca8232012c459afe96bb3fcbcb8c300402045",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat",
-      "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
-      "summary": "U.S. forces destroyed another suspected Iranian mine-laying drone in the Strait of Hormuz on Monday, just four days after Treasury Secretary Scott Bessent dismissed Iranian claims of naval mine strikes...",
-      "publishedAt": "2026-12-28T23:51:59.000Z",
-      "score": 34,
-      "scores": {
-        "recency": 0.49,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0.5,
         "regulatoryImportance": 0,
@@ -1464,7 +1440,7 @@
       "publishedAt": "2026-12-29T16:30:11.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.73,
+        "recency": 0.72,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1524,30 +1500,6 @@
       }
     },
     {
-      "fingerprint": "148ca023e0f304c69ee15c71719d802510307732",
-      "storyKey": "6636ee25b03719990ab04d82cfca04892b9f5816",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Seagems builds on Brazilian contract haul",
-      "url": "https://splash247.com/seagems-builds-on-brazilian-contract-haul/",
-      "summary": "Brazilian subsea contractor Seagems has lined up additional work for its pipelay support vessel Jade ahead of the vessel’s four-year charter with Petrobras. The joint venture between Oslo-listed Paratus Energy Services and Malaysia’s Vantris Energy has received a conditional award worth around $30m from an unnamed international energy company. The subsea installation campaign offshore Brazil",
-      "publishedAt": "2026-12-28T16:53:59.000Z",
-      "score": 34,
-      "scores": {
-        "recency": 0.42,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "6b144a2488223fe7a4c71f6024655db96cf09744",
       "storyKey": "0a8b48009c21d54dbea4a55c11f0dd81d42d9b66",
       "sourceId": "marex",
@@ -1563,6 +1515,54 @@
         "recency": 0.76,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "8db3b98d91388536f63bc6b75831b04dda000ec4",
+      "storyKey": "af0ca8232012c459afe96bb3fcbcb8c300402045",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat",
+      "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
+      "summary": "U.S. forces destroyed another suspected Iranian mine-laying drone in the Strait of Hormuz on Monday, just four days after Treasury Secretary Scott Bessent dismissed Iranian claims of naval mine strikes...",
+      "publishedAt": "2026-12-28T23:51:59.000Z",
+      "score": 33,
+      "scores": {
+        "recency": 0.49,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "148ca023e0f304c69ee15c71719d802510307732",
+      "storyKey": "6636ee25b03719990ab04d82cfca04892b9f5816",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Seagems builds on Brazilian contract haul",
+      "url": "https://splash247.com/seagems-builds-on-brazilian-contract-haul/",
+      "summary": "Brazilian subsea contractor Seagems has lined up additional work for its pipelay support vessel Jade ahead of the vessel’s four-year charter with Petrobras. The joint venture between Oslo-listed Paratus Energy Services and Malaysia’s Vantris Energy has received a conditional award worth around $30m from an unnamed international energy company. The subsea installation campaign offshore Brazil",
+      "publishedAt": "2026-12-28T16:53:59.000Z",
+      "score": 33,
+      "scores": {
+        "recency": 0.42,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -1704,7 +1704,7 @@
       "publishedAt": "2026-12-30T01:09:54.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.89,
+        "recency": 0.88,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1728,7 +1728,7 @@
       "publishedAt": "2026-12-29T23:48:00.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.86,
+        "recency": 0.85,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1750,7 +1750,7 @@
       "url": "https://maritime-executive.com/article/chinese-naval-tactics-around-taiwan-mature",
       "summary": "Lianhe Zaobao, the respected Singaporean Chinese-language daily newspaper, has conducted an in-depth analysis of Chinese military activity around Taiw...",
       "publishedAt": "2026-12-29T23:07:00.000Z",
-      "score": 31,
+      "score": 30,
       "scores": {
         "recency": 0.84,
         "reliability": 0.85,
