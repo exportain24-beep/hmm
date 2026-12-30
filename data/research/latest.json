@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:37:45.711Z",
+  "updatedAt": "2026-12-30T07:25:00.792Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -24,7 +24,7 @@
       "publishedAt": "2026-12-29T11:34:34.000Z",
       "score": 61,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.63,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -48,7 +48,7 @@
       "publishedAt": "2026-12-29T18:25:08.000Z",
       "score": 60,
       "scores": {
-        "recency": 0.75,
+        "recency": 0.74,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -70,9 +70,9 @@
       "url": "https://gcaptain.com/two-lng-tankers-divert-away-from-florida-straits-after-u-s-strikes-on-cuba/",
       "summary": "Two LNG tankers have changed course away from the Florida Straits and towards the Yucatan Channel, ship tracking data showed on Tuesday, in a possible sign of rising concerns about maritime security in the region after US forces struck military facilities in Cuba early on Monday.",
       "publishedAt": "2026-12-29T20:36:10.000Z",
-      "score": 59,
+      "score": 58,
       "scores": {
-        "recency": 0.79,
+        "recency": 0.78,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -94,9 +94,9 @@
       "url": "https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz/",
       "summary": "A drone attack on an Antigua and Barbuda-flagged commercial vessel in the Strait of Hormuz killed an Indian seafarer, India said on Tuesday, as tensions continue to escalate in the Middle East.",
       "publishedAt": "2026-12-29T20:23:25.000Z",
-      "score": 56,
+      "score": 55,
       "scores": {
-        "recency": 0.79,
+        "recency": 0.78,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -120,7 +120,7 @@
       "publishedAt": "2026-12-29T22:00:59.000Z",
       "score": 55,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.8,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -144,7 +144,7 @@
       "publishedAt": "2026-12-29T22:00:57.000Z",
       "score": 54,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.8,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -168,7 +168,7 @@
       "publishedAt": "2026-12-29T20:33:51.000Z",
       "score": 52,
       "scores": {
-        "recency": 0.79,
+        "recency": 0.78,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -192,7 +192,7 @@
       "publishedAt": "2026-12-29T22:00:41.000Z",
       "score": 51,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.8,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -216,7 +216,7 @@
       "publishedAt": "2026-12-29T16:35:35.000Z",
       "score": 50,
       "scores": {
-        "recency": 0.72,
+        "recency": 0.71,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -240,7 +240,7 @@
       "publishedAt": "2026-12-29T22:00:59.000Z",
       "score": 50,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.8,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -264,7 +264,7 @@
       "publishedAt": "2026-12-29T22:00:53.000Z",
       "score": 50,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.8,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -288,7 +288,7 @@
       "publishedAt": "2026-12-29T22:00:49.000Z",
       "score": 50,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.8,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -312,7 +312,7 @@
       "publishedAt": "2026-12-29T16:19:50.000Z",
       "score": 49,
       "scores": {
-        "recency": 0.72,
+        "recency": 0.71,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -336,7 +336,7 @@
       "publishedAt": "2026-12-29T16:40:28.000Z",
       "score": 49,
       "scores": {
-        "recency": 0.72,
+        "recency": 0.71,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -360,7 +360,7 @@
       "publishedAt": "2026-12-29T22:00:58.000Z",
       "score": 48,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.8,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -384,37 +384,13 @@
       "publishedAt": "2026-12-29T22:00:55.000Z",
       "score": 48,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.8,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0.5,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "c2c5bc02223e23c2542d8437c8d369217c3ff39e",
-      "storyKey": "9a49d37e5463467bb6e18f3c285276d727aea395",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Trump Administration Increasingly Invokes Shipping Security to Justify Cuba Strikes, but Where Was the Threat?",
-      "url": "https://gcaptain.com/trump-administration-increasingly-invokes-shipping-security-to-justify-cuba-strikes-but-where-was-the-threat/",
-      "summary": "The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually...",
-      "publishedAt": "2026-12-29T23:55:41.000Z",
-      "score": 47,
-      "scores": {
-        "recency": 0.86,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -432,13 +408,37 @@
       "publishedAt": "2026-12-30T01:55:00.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.88,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
         "seafarerValue": 0.5,
         "shareability": 1,
         "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "c2c5bc02223e23c2542d8437c8d369217c3ff39e",
+      "storyKey": "9a49d37e5463467bb6e18f3c285276d727aea395",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Trump Administration Increasingly Invokes Shipping Security to Justify Cuba Strikes, but Where Was the Threat?",
+      "url": "https://gcaptain.com/trump-administration-increasingly-invokes-shipping-security-to-justify-cuba-strikes-but-where-was-the-threat/",
+      "summary": "The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually...",
+      "publishedAt": "2026-12-29T23:55:41.000Z",
+      "score": 46,
+      "scores": {
+        "recency": 0.84,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -454,9 +454,9 @@
       "url": "https://maritime-executive.com/article/china-merchants-deploys-methanol-fueled-car-carrier-with-wind-sails",
       "summary": "China Merchants Energy Shipping’s newest vessel is on its maiden voyage crossing the Indian Ocean bound for Brazil. The new car carrier, CM Shang Hai,...",
       "publishedAt": "2026-12-29T23:33:01.000Z",
-      "score": 47,
+      "score": 46,
       "scores": {
-        "recency": 0.85,
+        "recency": 0.83,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -478,63 +478,15 @@
       "url": "https://gcaptain.com/singapores-seatrium-bags-over-2-3-billion-contract-for-mexico-lng-project/",
       "summary": "Seatrium said on Tuesday it had secured a contract worth more than S$3 billion ($2.31 billion) from LNG Alliance for engineering, procurement, construction, installation and commissioning (EPCIC) work on the Amigo LNG project in Mexico. Seatrium will carry out the EPCIC work for two newbuild process barges, which will form the core LNG production facility of the project in the Mexican state of Sonora. The offshore engineering firm expects work to start in the first quarter of 2027 and targets delivery in the fourth quarter of 2029. The order marks Seatrium's first large-capacity newbuild project and its first-ever contract with Singapore-based LNG Alliance, which develops LNG infrastructure.",
       "publishedAt": "2026-12-29T20:28:29.000Z",
-      "score": 46,
+      "score": 45,
       "scores": {
-        "recency": 0.79,
+        "recency": 0.78,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
         "seafarerValue": 0.5,
         "shareability": 1,
         "visualPotential": 0.5,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "b519787477bf651f97f336dd36782d3b7013d741",
-      "storyKey": "244c88c736c6bead150f8af71d0c4cd147ff147f",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "COSCO Shareholders Approve Massive 36-Supertanker Fleet Expansion",
-      "url": "https://gcaptain.com/cosco-shareholders-approve-massive-36-supertanker-fleet-expansion/",
-      "summary": "China’s COSCO Shipping Energy Transportation has secured shareholder approval for a major fleet expansion involving 36 new very large crude carriers (VLCCs), strengthening its position among the world’s largest oil...",
-      "publishedAt": "2026-12-28T15:40:13.000Z",
-      "score": 45,
-      "scores": {
-        "recency": 0.41,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "ef9ca77b8e27c7f3d374c21fad40829153c034fa",
-      "storyKey": "e5d70a121335813e128623c1c67b23632231e766",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Steerprop Brings Ice Capability to Polish Search and Rescue Vessel",
-      "url": "https://maritime-executive.com/article/steerprop-brings-ice-capability-to-polish-search-and-rescue-vessel",
-      "summary": "Finnish marine propulsion specialist Steerprop has signed a contract with Remontowa Shipbuilding to supply the propulsion package for a new multi-purp...",
-      "publishedAt": "2026-12-29T15:11:00.000Z",
-      "score": 45,
-      "scores": {
-        "recency": 0.7,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -552,7 +504,7 @@
       "publishedAt": "2026-12-29T22:00:47.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.8,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -560,6 +512,30 @@
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0.5,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "b519787477bf651f97f336dd36782d3b7013d741",
+      "storyKey": "244c88c736c6bead150f8af71d0c4cd147ff147f",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "COSCO Shareholders Approve Massive 36-Supertanker Fleet Expansion",
+      "url": "https://gcaptain.com/cosco-shareholders-approve-massive-36-supertanker-fleet-expansion/",
+      "summary": "China’s COSCO Shipping Energy Transportation has secured shareholder approval for a major fleet expansion involving 36 new very large crude carriers (VLCCs), strengthening its position among the world’s largest oil...",
+      "publishedAt": "2026-12-28T15:40:13.000Z",
+      "score": 44,
+      "scores": {
+        "recency": 0.4,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
     },
@@ -576,7 +552,7 @@
       "publishedAt": "2026-12-29T16:32:44.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.72,
+        "recency": 0.71,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -600,12 +576,36 @@
       "publishedAt": "2026-12-29T15:11:00.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.7,
+        "recency": 0.69,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "ef9ca77b8e27c7f3d374c21fad40829153c034fa",
+      "storyKey": "e5d70a121335813e128623c1c67b23632231e766",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Steerprop Brings Ice Capability to Polish Search and Rescue Vessel",
+      "url": "https://maritime-executive.com/article/steerprop-brings-ice-capability-to-polish-search-and-rescue-vessel",
+      "summary": "Finnish marine propulsion specialist Steerprop has signed a contract with Remontowa Shipbuilding to supply the propulsion package for a new multi-purp...",
+      "publishedAt": "2026-12-29T15:11:00.000Z",
+      "score": 44,
+      "scores": {
+        "recency": 0.69,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -624,7 +624,7 @@
       "publishedAt": "2026-12-29T22:00:51.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.8,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -648,7 +648,7 @@
       "publishedAt": "2026-12-29T22:00:45.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.8,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -672,7 +672,7 @@
       "publishedAt": "2026-12-29T22:00:35.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.8,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -696,7 +696,7 @@
       "publishedAt": "2026-12-29T22:00:31.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.8,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -720,36 +720,12 @@
       "publishedAt": "2026-12-29T09:07:05.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.61,
+        "recency": 0.6,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "8e1fef61b3ff47ee376a6bde2d410c0cec092e60",
-      "storyKey": "c42ef8d5d21e931dda1e54a3ee75b8d3378cea0b",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "56 Vessels Reportedly Stranded In Argentina After Barge Hits Bridge Pier On Paraná River",
-      "url": "https://www.marineinsight.com/vessels-stranded-argentina-barge-hits-bridge-pier/?utm_source=rss utm_medium=rss utm_campaign=vessels-stranded-argentina-barge-hits-bridge-pier",
-      "summary": "Up to 56 vessels are reportedly stranded in Argentina after a barge hit a pier of the General Manuel Belgrano Bridge on the Paraná River, halting traffic.",
-      "publishedAt": "2026-12-29T11:54:07.000Z",
-      "score": 43,
-      "scores": {
-        "recency": 0.65,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0.5,
-        "seafarerValue": 0,
-        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -768,7 +744,7 @@
       "publishedAt": "2026-12-29T11:44:40.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.65,
+        "recency": 0.63,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -792,7 +768,7 @@
       "publishedAt": "2026-12-29T08:56:22.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.61,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -816,13 +792,37 @@
       "publishedAt": "2026-12-29T12:09:28.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.65,
+        "recency": 0.64,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "8e1fef61b3ff47ee376a6bde2d410c0cec092e60",
+      "storyKey": "c42ef8d5d21e931dda1e54a3ee75b8d3378cea0b",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "56 Vessels Reportedly Stranded In Argentina After Barge Hits Bridge Pier On Paraná River",
+      "url": "https://www.marineinsight.com/vessels-stranded-argentina-barge-hits-bridge-pier/?utm_source=rss utm_medium=rss utm_campaign=vessels-stranded-argentina-barge-hits-bridge-pier",
+      "summary": "Up to 56 vessels are reportedly stranded in Argentina after a barge hit a pier of the General Manuel Belgrano Bridge on the Paraná River, halting traffic.",
+      "publishedAt": "2026-12-29T11:54:07.000Z",
+      "score": 42,
+      "scores": {
+        "recency": 0.64,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -840,7 +840,7 @@
       "publishedAt": "2026-12-29T11:51:12.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.65,
+        "recency": 0.64,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -864,7 +864,7 @@
       "publishedAt": "2026-12-30T01:41:52.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.89,
+        "recency": 0.88,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -888,7 +888,7 @@
       "publishedAt": "2026-12-29T02:32:00.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.52,
+        "recency": 0.51,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -912,7 +912,7 @@
       "publishedAt": "2026-12-29T01:32:00.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -936,83 +936,11 @@
       "publishedAt": "2026-12-29T01:30:53.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
         "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "5d658b32a0a87cddd32385a86beec9b73cc29bd7",
-      "storyKey": "97aaa6ecbe67d1af6f496d7a143d1e57bbd67cea",
-      "sourceId": "hellenic",
-      "sourceName": "Hellenic Shipping News",
-      "tier": "press",
-      "reliability": 0.75,
-      "title": "Coal Prices Edge Higher as Supply Concerns Support Market",
-      "url": "https://www.hellenicshippingnews.com/coal-prices-edge-higher-as-supply-concerns-support-market/",
-      "summary": "Coal prices edged higher to around USD 158 per tonne, holding near its highest level in over three years amid supply concerns and sustained demand across Asia. China's raw coal production fell 4.2% year-on-year to 4.22 billion tonnes in the first 11 months of 2026, while output in major producing region Shanxi declined 16.4%, highlighting ...",
-      "publishedAt": "2026-12-29T22:00:37.000Z",
-      "score": 40,
-      "scores": {
-        "recency": 0.82,
-        "reliability": 0.75,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "0abb00d5649cb618a6d320056eb729af31f7fbac",
-      "storyKey": "64442c35be8a7d0bed85195a701d4dfa17f5e9b2",
-      "sourceId": "hellenic",
-      "sourceName": "Hellenic Shipping News",
-      "tier": "press",
-      "reliability": 0.75,
-      "title": "India turns to sugar imports as global prices fall and crop outlook dims",
-      "url": "https://www.hellenicshippingnews.com/india-turns-to-sugar-imports-as-global-prices-fall-and-crop-outlook-dims/",
-      "summary": "Indian sugar millers and refiners are stepping up purchases of imported sugar, drawn by lower global prices and a weaker domestic crop outlook. Traders in India, the world’s largest sugar consumer, have bought between 700,000 and 800,000 tons of raw sugar under a duty-free quota that runs through March, according to Prakash Naiknavare, managing director ...",
-      "publishedAt": "2026-12-29T22:00:33.000Z",
-      "score": 40,
-      "scores": {
-        "recency": 0.82,
-        "reliability": 0.75,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "b849c14941f3ecb58103bb0c1a8a3253fb6df6a1",
-      "storyKey": "1774b7936609ba8d6c2a2ae1c84261d497dd93f2",
-      "sourceId": "hellenic",
-      "sourceName": "Hellenic Shipping News",
-      "tier": "press",
-      "reliability": 0.75,
-      "title": "The average profit of imported ore narrowed from 1.29 yuan/mt to 0.62 yuan/mt - Shanghai Metals Market (SMM)",
-      "url": "https://www.hellenicshippingnews.com/the-average-profit-of-imported-ore-narrowed-from-1-29-yuan-mt-to-0-62-yuan-mt-shanghai-metals-market-smm/",
-      "summary": "The average profit of imported ore narrowed from 1.29 yuan/mt to 0.62 yuan/mt this period, mainly dragged down by rising ocean freight rates. Cost side, with more mine suspensions and production cuts after coal mines completed annual tasks at year-end, coupled with stricter safety supervision following the Lingshi coal mine accident, some coking coal mines ...",
-      "publishedAt": "2026-12-29T22:00:27.000Z",
-      "score": 40,
-      "scores": {
-        "recency": 0.82,
-        "reliability": 0.75,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
@@ -1032,7 +960,7 @@
       "publishedAt": "2026-12-29T16:08:35.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.72,
+        "recency": 0.7,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1056,7 +984,7 @@
       "publishedAt": "2026-12-28T20:09:24.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.45,
+        "recency": 0.44,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -1080,7 +1008,7 @@
       "publishedAt": "2026-12-28T17:57:07.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.43,
+        "recency": 0.42,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -1104,7 +1032,7 @@
       "publishedAt": "2026-12-28T17:05:27.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.42,
+        "recency": 0.41,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -1128,7 +1056,7 @@
       "publishedAt": "2026-12-29T16:39:26.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.72,
+        "recency": 0.71,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1152,11 +1080,83 @@
       "publishedAt": "2026-12-29T22:00:57.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.8,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "5d658b32a0a87cddd32385a86beec9b73cc29bd7",
+      "storyKey": "97aaa6ecbe67d1af6f496d7a143d1e57bbd67cea",
+      "sourceId": "hellenic",
+      "sourceName": "Hellenic Shipping News",
+      "tier": "press",
+      "reliability": 0.75,
+      "title": "Coal Prices Edge Higher as Supply Concerns Support Market",
+      "url": "https://www.hellenicshippingnews.com/coal-prices-edge-higher-as-supply-concerns-support-market/",
+      "summary": "Coal prices edged higher to around USD 158 per tonne, holding near its highest level in over three years amid supply concerns and sustained demand across Asia. China's raw coal production fell 4.2% year-on-year to 4.22 billion tonnes in the first 11 months of 2026, while output in major producing region Shanxi declined 16.4%, highlighting ...",
+      "publishedAt": "2026-12-29T22:00:37.000Z",
+      "score": 39,
+      "scores": {
+        "recency": 0.8,
+        "reliability": 0.75,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "0abb00d5649cb618a6d320056eb729af31f7fbac",
+      "storyKey": "64442c35be8a7d0bed85195a701d4dfa17f5e9b2",
+      "sourceId": "hellenic",
+      "sourceName": "Hellenic Shipping News",
+      "tier": "press",
+      "reliability": 0.75,
+      "title": "India turns to sugar imports as global prices fall and crop outlook dims",
+      "url": "https://www.hellenicshippingnews.com/india-turns-to-sugar-imports-as-global-prices-fall-and-crop-outlook-dims/",
+      "summary": "Indian sugar millers and refiners are stepping up purchases of imported sugar, drawn by lower global prices and a weaker domestic crop outlook. Traders in India, the world’s largest sugar consumer, have bought between 700,000 and 800,000 tons of raw sugar under a duty-free quota that runs through March, according to Prakash Naiknavare, managing director ...",
+      "publishedAt": "2026-12-29T22:00:33.000Z",
+      "score": 39,
+      "scores": {
+        "recency": 0.8,
+        "reliability": 0.75,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "b849c14941f3ecb58103bb0c1a8a3253fb6df6a1",
+      "storyKey": "1774b7936609ba8d6c2a2ae1c84261d497dd93f2",
+      "sourceId": "hellenic",
+      "sourceName": "Hellenic Shipping News",
+      "tier": "press",
+      "reliability": 0.75,
+      "title": "The average profit of imported ore narrowed from 1.29 yuan/mt to 0.62 yuan/mt - Shanghai Metals Market (SMM)",
+      "url": "https://www.hellenicshippingnews.com/the-average-profit-of-imported-ore-narrowed-from-1-29-yuan-mt-to-0-62-yuan-mt-shanghai-metals-market-smm/",
+      "summary": "The average profit of imported ore narrowed from 1.29 yuan/mt to 0.62 yuan/mt this period, mainly dragged down by rising ocean freight rates. Cost side, with more mine suspensions and production cuts after coal mines completed annual tasks at year-end, coupled with stricter safety supervision following the Lingshi coal mine accident, some coking coal mines ...",
+      "publishedAt": "2026-12-29T22:00:27.000Z",
+      "score": 39,
+      "scores": {
+        "recency": 0.8,
+        "reliability": 0.75,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0.5,
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
@@ -1176,7 +1176,7 @@
       "publishedAt": "2026-12-29T12:02:05.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.65,
+        "recency": 0.64,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1200,7 +1200,7 @@
       "publishedAt": "2026-12-29T11:37:15.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.63,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1208,30 +1208,6 @@
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0.5,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "d9dc9ad40117426638623646a9984469bf1094c8",
-      "storyKey": "d7a180adf1790e5c23548d079c4c19f30c510b4e",
-      "sourceId": "hellenic",
-      "sourceName": "Hellenic Shipping News",
-      "tier": "press",
-      "reliability": 0.75,
-      "title": "South Korea’s bunker sales total 678,000 mt in November",
-      "url": "https://www.hellenicshippingnews.com/south-koreas-bunker-sales-total-678000-mt-in-november/",
-      "summary": "South Korea’s bunker sales to foreign- and Korean-flag ships on international voyages totalled 678,000 mt in November, according to provisional data from the Korea National Oil Corporation (KNOC). KNOC began counting Korean-flag sales in January 2026, so there is no combined total for November 2025 to compare with. The tonnages are approximate, converted by ENGINE ...",
-      "publishedAt": "2026-12-29T22:00:43.000Z",
-      "score": 38,
-      "scores": {
-        "recency": 0.82,
-        "reliability": 0.75,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0.5,
-        "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
     },
@@ -1260,6 +1236,30 @@
       }
     },
     {
+      "fingerprint": "d9dc9ad40117426638623646a9984469bf1094c8",
+      "storyKey": "d7a180adf1790e5c23548d079c4c19f30c510b4e",
+      "sourceId": "hellenic",
+      "sourceName": "Hellenic Shipping News",
+      "tier": "press",
+      "reliability": 0.75,
+      "title": "South Korea’s bunker sales total 678,000 mt in November",
+      "url": "https://www.hellenicshippingnews.com/south-koreas-bunker-sales-total-678000-mt-in-november/",
+      "summary": "South Korea’s bunker sales to foreign- and Korean-flag ships on international voyages totalled 678,000 mt in November, according to provisional data from the Korea National Oil Corporation (KNOC). KNOC began counting Korean-flag sales in January 2026, so there is no combined total for November 2025 to compare with. The tonnages are approximate, converted by ENGINE ...",
+      "publishedAt": "2026-12-29T22:00:43.000Z",
+      "score": 37,
+      "scores": {
+        "recency": 0.8,
+        "reliability": 0.75,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "fcccd3fa2faea08096e6ba370e685c7ca8dce85b",
       "storyKey": "8c9b5611dd2856e390aaf322e79be78217e2f8d3",
       "sourceId": "marex",
@@ -1272,7 +1272,7 @@
       "publishedAt": "2026-12-29T02:19:00.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.52,
+        "recency": 0.51,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1296,7 +1296,7 @@
       "publishedAt": "2026-12-29T12:03:05.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.65,
+        "recency": 0.64,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1320,7 +1320,7 @@
       "publishedAt": "2026-12-29T22:03:42.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.81,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0.5,
@@ -1344,7 +1344,7 @@
       "publishedAt": "2026-12-29T20:16:00.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.79,
+        "recency": 0.77,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1368,7 +1368,7 @@
       "publishedAt": "2026-12-29T02:34:00.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.52,
+        "recency": 0.51,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1392,7 +1392,7 @@
       "publishedAt": "2026-12-29T02:33:00.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.52,
+        "recency": 0.51,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1416,7 +1416,7 @@
       "publishedAt": "2026-12-28T15:42:46.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.41,
+        "recency": 0.4,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1440,60 +1440,12 @@
       "publishedAt": "2026-12-29T16:30:11.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.72,
+        "recency": 0.71,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "baba25fcb9719052fa5fd8eaa9c70c4aaa062b3c",
-      "storyKey": "72111ac05127fceba2196c8182a3cc9af389ca7c",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Top Ships cashes in on sole suezmax",
-      "url": "https://splash247.com/top-ships-cashes-in-on-sole-suezmax/",
-      "summary": "Evangelos Pistiolis-led Top Ships is set to pocket around $31m from the sale of its sole suezmax tanker in a $70m related-party transaction. The US-listed Greek owner revealed on Monday that Central Tankers Chartering had exercised its purchase option on the 2022-built, 157,000 dwt Eco Oceano CA. The Hyundai Samho-built tanker is scheduled to change",
-      "publishedAt": "2026-12-28T17:15:12.000Z",
-      "score": 34,
-      "scores": {
-        "recency": 0.42,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "2f143926c83eb22b429cfacfb56626847d22de2c",
-      "storyKey": "15e5be24aadfe62cc2d35c5c8878b5baa58c1c99",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Cadeler lines up two vessels for European foundation job",
-      "url": "https://splash247.com/cadeler-lines-up-two-vessels-for-european-foundation-job/",
-      "summary": "BW Group and Scorpio-backed offshore wind vessel heavyweight Cadeler has secured a contract worth between €200m and €300m ($214m and $321m) to transport and install foundations at an undisclosed European wind farm. The Oslo- and New York-listed contractor will deploy two vessels, including one of its newbuild A-class units, for the installation of large monopiles",
-      "publishedAt": "2026-12-28T16:56:51.000Z",
-      "score": 34,
-      "scores": {
-        "recency": 0.42,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -1512,7 +1464,7 @@
       "publishedAt": "2026-12-29T18:33:00.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.76,
+        "recency": 0.74,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1536,13 +1488,61 @@
       "publishedAt": "2026-12-28T23:51:59.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.49,
+        "recency": 0.48,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "baba25fcb9719052fa5fd8eaa9c70c4aaa062b3c",
+      "storyKey": "72111ac05127fceba2196c8182a3cc9af389ca7c",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Top Ships cashes in on sole suezmax",
+      "url": "https://splash247.com/top-ships-cashes-in-on-sole-suezmax/",
+      "summary": "Evangelos Pistiolis-led Top Ships is set to pocket around $31m from the sale of its sole suezmax tanker in a $70m related-party transaction. The US-listed Greek owner revealed on Monday that Central Tankers Chartering had exercised its purchase option on the 2022-built, 157,000 dwt Eco Oceano CA. The Hyundai Samho-built tanker is scheduled to change",
+      "publishedAt": "2026-12-28T17:15:12.000Z",
+      "score": 33,
+      "scores": {
+        "recency": 0.41,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "2f143926c83eb22b429cfacfb56626847d22de2c",
+      "storyKey": "15e5be24aadfe62cc2d35c5c8878b5baa58c1c99",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Cadeler lines up two vessels for European foundation job",
+      "url": "https://splash247.com/cadeler-lines-up-two-vessels-for-european-foundation-job/",
+      "summary": "BW Group and Scorpio-backed offshore wind vessel heavyweight Cadeler has secured a contract worth between €200m and €300m ($214m and $321m) to transport and install foundations at an undisclosed European wind farm. The Oslo- and New York-listed contractor will deploy two vessels, including one of its newbuild A-class units, for the installation of large monopiles",
+      "publishedAt": "2026-12-28T16:56:51.000Z",
+      "score": 33,
+      "scores": {
+        "recency": 0.41,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -1560,7 +1560,7 @@
       "publishedAt": "2026-12-28T16:53:59.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.42,
+        "recency": 0.41,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1584,7 +1584,7 @@
       "publishedAt": "2026-12-29T15:10:00.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.7,
+        "recency": 0.69,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1608,7 +1608,7 @@
       "publishedAt": "2026-12-30T03:19:00.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.93,
+        "recency": 0.91,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1632,7 +1632,7 @@
       "publishedAt": "2026-12-29T12:05:55.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.65,
+        "recency": 0.64,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1656,9 +1656,33 @@
       "publishedAt": "2026-12-29T11:50:10.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.65,
+        "recency": 0.64,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "088c3f49703ebd59a1a759869bc345f4aa50ff66",
+      "storyKey": "313d371a8252cb4a96e1ebe2f800989f99113b51",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Mexican Navy Seizes Cocaine Found Floating in the Pacific on Christmas Day",
+      "url": "https://maritime-executive.com/article/mexican-navy-seizes-cocaine-found-floating-in-the-pacific-on-christmas-day",
+      "summary": "The Mexican Navy believes it disrupted a cocaine smuggling operation, recovering approximately 1.2 tons of packaged cocaine found floating in the Paci...",
+      "publishedAt": "2026-12-30T01:09:54.000Z",
+      "score": 31,
+      "scores": {
+        "recency": 0.87,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -1678,7 +1702,7 @@
       "url": "https://www.marineinsight.com/oil-spill-jeju-tanker-collision-south-korea/?utm_source=rss utm_medium=rss utm_campaign=oil-spill-jeju-tanker-collision-south-korea",
       "summary": "Oil spill from the DL Amber and New Challenge tanker collision off South Korea has reached Jeju waters, with about 422,000 litres of fuel oil leaked.",
       "publishedAt": "2026-12-28T12:59:07.000Z",
-      "score": 32,
+      "score": 31,
       "scores": {
         "recency": 0.38,
         "reliability": 0.85,
@@ -1687,30 +1711,6 @@
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0.5,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "088c3f49703ebd59a1a759869bc345f4aa50ff66",
-      "storyKey": "313d371a8252cb4a96e1ebe2f800989f99113b51",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Mexican Navy Seizes Cocaine Found Floating in the Pacific on Christmas Day",
-      "url": "https://maritime-executive.com/article/mexican-navy-seizes-cocaine-found-floating-in-the-pacific-on-christmas-day",
-      "summary": "The Mexican Navy believes it disrupted a cocaine smuggling operation, recovering approximately 1.2 tons of packaged cocaine found floating in the Paci...",
-      "publishedAt": "2026-12-30T01:09:54.000Z",
-      "score": 31,
-      "scores": {
-        "recency": 0.88,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -1726,9 +1726,9 @@
       "url": "https://maritime-executive.com/article/south-korea-approves-small-upgrade-for-mideast-naval-mission-angering-iran",
       "summary": "The South Korean parliament has approved a government motion to slightly expand the mandate of its forward-deployed naval operation in the Middle East...",
       "publishedAt": "2026-12-29T23:48:00.000Z",
-      "score": 31,
+      "score": 30,
       "scores": {
-        "recency": 0.85,
+        "recency": 0.84,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1752,7 +1752,7 @@
       "publishedAt": "2026-12-29T23:07:00.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.84,
+        "recency": 0.83,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1776,7 +1776,7 @@
       "publishedAt": "2026-12-29T21:32:00.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.81,
+        "recency": 0.8,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1800,7 +1800,7 @@
       "publishedAt": "2026-12-29T01:30:08.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1824,33 +1824,9 @@
       "publishedAt": "2026-12-29T15:10:00.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.7,
+        "recency": 0.69,
         "reliability": 0.85,
         "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "39bb961b07b5dc1c41c7269772a4d99872631af9",
-      "storyKey": "30db35b8b1de80a05dd42fc62b985b4d0d2c39a7",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "2 Russia-Linked Shadow Fleet Tankers Spotted Circling Over Undersea Cable Linking UK And Faroe Islands",
-      "url": "https://www.marineinsight.com/shadow-fleet-tankers-shefa-2-cable-faroe/?utm_source=rss utm_medium=rss utm_campaign=shadow-fleet-tankers-shefa-2-cable-faroe",
-      "summary": "Shadow fleet tankers Listiga and Prisma, sanctioned by the UK and EU, were seen circling over the SHEFA-2 undersea cable near the Faroe Islands.",
-      "publishedAt": "2026-12-28T12:59:10.000Z",
-      "score": 28,
-      "scores": {
-        "recency": 0.38,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -1872,7 +1848,7 @@
       "publishedAt": "2026-12-29T22:00:39.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.8,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1896,7 +1872,7 @@
       "publishedAt": "2026-12-29T22:00:29.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.8,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1920,7 +1896,7 @@
       "publishedAt": "2026-12-29T11:53:15.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.65,
+        "recency": 0.64,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1944,9 +1920,33 @@
       "publishedAt": "2026-12-29T11:40:15.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.65,
+        "recency": 0.63,
         "reliability": 0.85,
         "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "39bb961b07b5dc1c41c7269772a4d99872631af9",
+      "storyKey": "30db35b8b1de80a05dd42fc62b985b4d0d2c39a7",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "2 Russia-Linked Shadow Fleet Tankers Spotted Circling Over Undersea Cable Linking UK And Faroe Islands",
+      "url": "https://www.marineinsight.com/shadow-fleet-tankers-shefa-2-cable-faroe/?utm_source=rss utm_medium=rss utm_campaign=shadow-fleet-tankers-shefa-2-cable-faroe",
+      "summary": "Shadow fleet tankers Listiga and Prisma, sanctioned by the UK and EU, were seen circling over the SHEFA-2 undersea cable near the Faroe Islands.",
+      "publishedAt": "2026-12-28T12:59:10.000Z",
+      "score": 27,
+      "scores": {
+        "recency": 0.38,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
