@@ -2243,5 +2243,38 @@
         "at": "2026-12-30T07:02:27.748Z"
       }
     }
+  },
+  "ad-2026-12-30-metarea-one-page": {
+    "title": "21 METAREAs, many weather services: the bulletins of your area on one page",
+    "fingerprint": "ad-metarea-one-page",
+    "producedAt": "2026-12-30T07:36:19.433Z",
+    "platforms": {
+      "youtube": {
+        "id": "NyaIn3xLeEY",
+        "url": "https://www.youtube.com/watch?v=NyaIn3xLeEY",
+        "at": "2026-12-30T07:36:27.577Z"
+      },
+      "facebook": {
+        "id": "1724559532391831",
+        "url": "https://www.facebook.com/reel/1724559532391831",
+        "at": "2026-12-30T07:36:43.423Z"
+      },
+      "instagram": {
+        "id": "18149819503740486",
+        "at": "2026-12-30T07:37:53.128Z"
+      },
+      "tiktok": {
+        "id": "6b34b4d157756705bfa786e2",
+        "at": "2026-12-30T07:38:04.179Z"
+      },
+      "linkedin": {
+        "id": "6b34b4dcea7c68aecb022a8f",
+        "at": "2026-12-30T07:38:15.124Z"
+      },
+      "x": {
+        "id": "6b34b4e757756705bfa7925c",
+        "at": "2026-12-30T07:38:22.027Z"
+      }
+    }
   }
 }
