@@ -2500,5 +2500,37 @@
         "at": "2026-12-30T17:52:45.286Z"
       }
     }
+  },
+  "2026-12-30-dri-a-briquettes-certificate-limits-imsbc-08-25": {
+    "title": "DRI (A) briquettes: four certificate limits from 1 January 2027 (IMSBC 08-25)",
+    "producedAt": "2026-12-30T18:50:47.228Z",
+    "platforms": {
+      "youtube": {
+        "id": "IOBE_75DAJg",
+        "url": "https://www.youtube.com/watch?v=IOBE_75DAJg",
+        "at": "2026-12-30T20:00:09.975Z"
+      },
+      "facebook": {
+        "id": "1683170380162705",
+        "url": "https://www.facebook.com/reel/1683170380162705",
+        "at": "2026-12-30T20:00:24.881Z"
+      },
+      "instagram": {
+        "id": "18446635594196158",
+        "at": "2026-12-30T20:02:29.801Z"
+      },
+      "tiktok": {
+        "id": "6b3563566fcef7f14c26db6d",
+        "at": "2026-12-30T20:02:41.229Z"
+      },
+      "linkedin": {
+        "id": "6b3563622d966fc1e3cc7186",
+        "at": "2026-12-30T20:02:52.725Z"
+      },
+      "x": {
+        "id": "6b35636d1ce30ac4b7170570",
+        "at": "2026-12-30T20:03:02.236Z"
+      }
+    }
   }
 }
