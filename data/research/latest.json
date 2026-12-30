@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:43:08.724Z",
+  "updatedAt": "2026-12-30T00:25:06.471Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -24,7 +24,7 @@
       "publishedAt": "2026-12-29T11:34:34.000Z",
       "score": 63,
       "scores": {
-        "recency": 0.76,
+        "recency": 0.74,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -48,7 +48,7 @@
       "publishedAt": "2026-12-29T18:25:08.000Z",
       "score": 62,
       "scores": {
-        "recency": 0.88,
+        "recency": 0.87,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -72,7 +72,7 @@
       "publishedAt": "2026-12-29T20:36:10.000Z",
       "score": 61,
       "scores": {
-        "recency": 0.93,
+        "recency": 0.92,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -96,7 +96,7 @@
       "publishedAt": "2026-12-29T20:23:25.000Z",
       "score": 58,
       "scores": {
-        "recency": 0.93,
+        "recency": 0.91,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -120,7 +120,7 @@
       "publishedAt": "2026-12-29T22:00:59.000Z",
       "score": 58,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.95,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -144,7 +144,7 @@
       "publishedAt": "2026-12-29T22:00:57.000Z",
       "score": 57,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.95,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -166,9 +166,9 @@
       "url": "https://maritime-executive.com/article/india-orders-auction-of-abandoned-tanker-after-rescue-months-ago",
       "summary": "Three months after the Indian Coast Guard responded to a distress call from a tanker and assisted it in entering India’s Paradip port, officials are n...",
       "publishedAt": "2026-12-29T20:33:51.000Z",
-      "score": 55,
+      "score": 54,
       "scores": {
-        "recency": 0.93,
+        "recency": 0.91,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -192,35 +192,11 @@
       "publishedAt": "2026-12-29T00:35:00.000Z",
       "score": 54,
       "scores": {
-        "recency": 0.59,
+        "recency": 0.58,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 0.5,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "baeda6125a4280db4c74f3f74f8b53e98d256bce",
-      "storyKey": "52f09fbbe480add03552a75dadd1916a937d7eae",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Samudera extends newbuild push with Japanese boxship deal",
-      "url": "https://splash247.com/samudera-extends-newbuild-push-with-japanese-boxship-deal/",
-      "summary": "Singapore-listed Samudera Shipping Line has returned to Japanese shipbuilding, ordering two containerships less than two months after contracting a similar-sized pair in China. The Indonesian-controlled carrier has signed contracts with Naikai Zosen for two 2,900 teu vessels, with the first scheduled for completion by the end of 2029 and the second in 2030. No price",
-      "publishedAt": "2026-12-29T16:35:35.000Z",
-      "score": 53,
-      "scores": {
-        "recency": 0.85,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
         "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
@@ -240,7 +216,7 @@
       "publishedAt": "2026-12-29T22:00:59.000Z",
       "score": 53,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.95,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -264,7 +240,7 @@
       "publishedAt": "2026-12-29T22:00:49.000Z",
       "score": 53,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.95,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -288,7 +264,7 @@
       "publishedAt": "2026-12-29T22:00:41.000Z",
       "score": 53,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.95,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -300,24 +276,24 @@
       }
     },
     {
-      "fingerprint": "f1dd1327c460e64a82b426d3eb1ad581a3e9ac6f",
-      "storyKey": "16e698a68dac45dd0fa7c1940bcb02fd97c31f4f",
+      "fingerprint": "baeda6125a4280db4c74f3f74f8b53e98d256bce",
+      "storyKey": "52f09fbbe480add03552a75dadd1916a937d7eae",
       "sourceId": "splash247",
       "sourceName": "Splash247",
       "tier": "press",
       "reliability": 0.85,
-      "title": "PIL adds to Hudong-Zhonghua newbuild series",
-      "url": "https://splash247.com/pil-adds-to-hudong-zhonghua-newbuild-series/",
-      "summary": "Singapore's Pacific International Lines (PIL) has reportedly extended its newbuilding drive in China with an order for two more 13,000 teu LNG dual-fuel containerships at Hudong-Zhonghua Shipbuilding. Chinese shipbuilding sources identified this week's agreement involving the Shanghai yard and China Shipbuilding Trading, adding to four sister vessels contracted in January. No price or delivery schedule",
-      "publishedAt": "2026-12-29T16:40:28.000Z",
+      "title": "Samudera extends newbuild push with Japanese boxship deal",
+      "url": "https://splash247.com/samudera-extends-newbuild-push-with-japanese-boxship-deal/",
+      "summary": "Singapore-listed Samudera Shipping Line has returned to Japanese shipbuilding, ordering two containerships less than two months after contracting a similar-sized pair in China. The Indonesian-controlled carrier has signed contracts with Naikai Zosen for two 2,900 teu vessels, with the first scheduled for completion by the end of 2029 and the second in 2030. No price",
+      "publishedAt": "2026-12-29T16:35:35.000Z",
       "score": 52,
       "scores": {
-        "recency": 0.85,
+        "recency": 0.83,
         "reliability": 0.85,
         "maritimeRelevance": 1,
-        "educationalValue": 0.5,
+        "educationalValue": 0,
         "seafarerValue": 0,
-        "shareability": 0,
+        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -336,7 +312,7 @@
       "publishedAt": "2026-12-29T22:00:53.000Z",
       "score": 52,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.95,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -358,6 +334,30 @@
       "url": "https://gcaptain.com/fmc-launches-investigation-into-317-million-a-year-southern-california-port-fee-program/",
       "summary": "The Federal Maritime Commission (FMC) has launched an investigation into the fees and truck congestion mitigation policies established by container terminal operators at the ports of Los Angeles and Long...",
       "publishedAt": "2026-12-29T16:19:50.000Z",
+      "score": 51,
+      "scores": {
+        "recency": 0.83,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "f1dd1327c460e64a82b426d3eb1ad581a3e9ac6f",
+      "storyKey": "16e698a68dac45dd0fa7c1940bcb02fd97c31f4f",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "PIL adds to Hudong-Zhonghua newbuild series",
+      "url": "https://splash247.com/pil-adds-to-hudong-zhonghua-newbuild-series/",
+      "summary": "Singapore's Pacific International Lines (PIL) has reportedly extended its newbuilding drive in China with an order for two more 13,000 teu LNG dual-fuel containerships at Hudong-Zhonghua Shipbuilding. Chinese shipbuilding sources identified this week's agreement involving the Shanghai yard and China Shipbuilding Trading, adding to four sister vessels contracted in January. No price or delivery schedule",
+      "publishedAt": "2026-12-29T16:40:28.000Z",
       "score": 51,
       "scores": {
         "recency": 0.84,
@@ -384,7 +384,7 @@
       "publishedAt": "2026-12-29T22:00:58.000Z",
       "score": 51,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.95,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -408,13 +408,37 @@
       "publishedAt": "2026-12-29T22:00:55.000Z",
       "score": 51,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.95,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "e645355dacec8efa736f8aa9e06c122559260354",
+      "storyKey": "df48c3ca5a360dfc855d3e61a4e26c43f30ce494",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "China Merchants Deploys Methanol-Fueled Car Carrier with Wind Sails",
+      "url": "https://maritime-executive.com/article/china-merchants-deploys-methanol-fueled-car-carrier-with-wind-sails",
+      "summary": "China Merchants Energy Shipping’s newest vessel is on its maiden voyage crossing the Indian Ocean bound for Brazil. The new car carrier, CM Shang Hai,...",
+      "publishedAt": "2026-12-29T23:33:01.000Z",
+      "score": 49,
+      "scores": {
+        "recency": 0.98,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -432,7 +456,7 @@
       "publishedAt": "2026-12-29T20:28:29.000Z",
       "score": 48,
       "scores": {
-        "recency": 0.93,
+        "recency": 0.91,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -456,37 +480,13 @@
       "publishedAt": "2026-12-29T00:17:45.000Z",
       "score": 48,
       "scores": {
-        "recency": 0.58,
+        "recency": 0.57,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 1,
         "shareability": 0,
         "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "b0f0aae33e85c023d468116f1d4e08cb1034f56e",
-      "storyKey": "0903cbfa5c13581da35117d38375a67ed623bc96",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Aker Solutions scores Equinor platform revamp work",
-      "url": "https://splash247.com/aker-solutions-scores-equinor-platform-revamp-work/",
-      "summary": "Norwegian offshore engineering contractor Aker Solutions has secured work from Equinor to prepare the Åsgard B platform for production from two gas discoveries in the Norwegian Sea. The front-end engineering and design (FEED) contract covers modifications to the platform’s processing facilities to handle production from the Linnorm and Mistral Sør subsea developments at Haltenbanken. The",
-      "publishedAt": "2026-12-29T16:32:44.000Z",
-      "score": 47,
-      "scores": {
-        "recency": 0.85,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 1,
-        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -504,7 +504,7 @@
       "publishedAt": "2026-12-29T15:11:00.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.81,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -528,7 +528,7 @@
       "publishedAt": "2026-12-29T00:15:28.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.58,
+        "recency": 0.57,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -552,7 +552,7 @@
       "publishedAt": "2026-12-29T22:00:51.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.95,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -576,7 +576,7 @@
       "publishedAt": "2026-12-29T22:00:47.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.95,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -600,7 +600,7 @@
       "publishedAt": "2026-12-29T22:00:45.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.95,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -624,7 +624,7 @@
       "publishedAt": "2026-12-29T22:00:35.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.95,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -648,7 +648,7 @@
       "publishedAt": "2026-12-29T22:00:31.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.95,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -672,13 +672,37 @@
       "publishedAt": "2026-12-28T15:40:13.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.48,
+        "recency": 0.47,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
         "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "b0f0aae33e85c023d468116f1d4e08cb1034f56e",
+      "storyKey": "0903cbfa5c13581da35117d38375a67ed623bc96",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Aker Solutions scores Equinor platform revamp work",
+      "url": "https://splash247.com/aker-solutions-scores-equinor-platform-revamp-work/",
+      "summary": "Norwegian offshore engineering contractor Aker Solutions has secured work from Equinor to prepare the Åsgard B platform for production from two gas discoveries in the Norwegian Sea. The front-end engineering and design (FEED) contract covers modifications to the platform’s processing facilities to handle production from the Linnorm and Mistral Sør subsea developments at Haltenbanken. The",
+      "publishedAt": "2026-12-29T16:32:44.000Z",
+      "score": 46,
+      "scores": {
+        "recency": 0.83,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0.5,
+        "shareability": 1,
+        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -696,7 +720,7 @@
       "publishedAt": "2026-12-29T15:11:00.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.81,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -720,36 +744,12 @@
       "publishedAt": "2026-12-29T09:07:05.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.71,
+        "recency": 0.7,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "8e1fef61b3ff47ee376a6bde2d410c0cec092e60",
-      "storyKey": "c42ef8d5d21e931dda1e54a3ee75b8d3378cea0b",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "56 Vessels Reportedly Stranded In Argentina After Barge Hits Bridge Pier On Paraná River",
-      "url": "https://www.marineinsight.com/vessels-stranded-argentina-barge-hits-bridge-pier/?utm_source=rss utm_medium=rss utm_campaign=vessels-stranded-argentina-barge-hits-bridge-pier",
-      "summary": "Up to 56 vessels are reportedly stranded in Argentina after a barge hit a pier of the General Manuel Belgrano Bridge on the Paraná River, halting traffic.",
-      "publishedAt": "2026-12-29T11:54:07.000Z",
-      "score": 45,
-      "scores": {
-        "recency": 0.76,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0.5,
-        "seafarerValue": 0,
-        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -768,7 +768,7 @@
       "publishedAt": "2026-12-29T11:44:40.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.76,
+        "recency": 0.75,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -792,7 +792,7 @@
       "publishedAt": "2026-12-29T08:56:22.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.71,
+        "recency": 0.7,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -816,13 +816,37 @@
       "publishedAt": "2026-12-29T12:09:28.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.75,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "8e1fef61b3ff47ee376a6bde2d410c0cec092e60",
+      "storyKey": "c42ef8d5d21e931dda1e54a3ee75b8d3378cea0b",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "56 Vessels Reportedly Stranded In Argentina After Barge Hits Bridge Pier On Paraná River",
+      "url": "https://www.marineinsight.com/vessels-stranded-argentina-barge-hits-bridge-pier/?utm_source=rss utm_medium=rss utm_campaign=vessels-stranded-argentina-barge-hits-bridge-pier",
+      "summary": "Up to 56 vessels are reportedly stranded in Argentina after a barge hit a pier of the General Manuel Belgrano Bridge on the Paraná River, halting traffic.",
+      "publishedAt": "2026-12-29T11:54:07.000Z",
+      "score": 44,
+      "scores": {
+        "recency": 0.75,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -840,7 +864,7 @@
       "publishedAt": "2026-12-29T11:51:12.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.76,
+        "recency": 0.75,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -864,7 +888,7 @@
       "publishedAt": "2026-12-29T02:32:00.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.61,
+        "recency": 0.6,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -888,7 +912,7 @@
       "publishedAt": "2026-12-29T01:32:00.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -912,7 +936,7 @@
       "publishedAt": "2026-12-29T01:30:53.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -936,7 +960,7 @@
       "publishedAt": "2026-12-29T22:00:37.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.95,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -960,7 +984,7 @@
       "publishedAt": "2026-12-29T22:00:33.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.95,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -984,7 +1008,7 @@
       "publishedAt": "2026-12-29T22:00:27.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.95,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1008,7 +1032,7 @@
       "publishedAt": "2026-12-29T16:08:35.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.84,
+        "recency": 0.83,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1032,7 +1056,7 @@
       "publishedAt": "2026-12-28T20:09:24.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -1056,7 +1080,7 @@
       "publishedAt": "2026-12-29T16:39:26.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.85,
+        "recency": 0.84,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1080,7 +1104,7 @@
       "publishedAt": "2026-12-29T22:00:57.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.95,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1104,7 +1128,7 @@
       "publishedAt": "2026-12-28T17:57:07.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.5,
+        "recency": 0.49,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -1128,7 +1152,7 @@
       "publishedAt": "2026-12-28T17:05:27.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.49,
+        "recency": 0.48,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -1152,7 +1176,7 @@
       "publishedAt": "2026-12-29T12:02:05.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.76,
+        "recency": 0.75,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1176,7 +1200,7 @@
       "publishedAt": "2026-12-29T11:37:15.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.76,
+        "recency": 0.74,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1200,7 +1224,7 @@
       "publishedAt": "2026-12-29T22:00:43.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.95,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1222,7 +1246,7 @@
       "url": "https://splash247.com/south-korea-sweetens-newbuild-financing-for-smaller-shipowners/",
       "summary": "South Korea is stepping up financial incentives for smaller domestic shipowners to order vessels at home, offering preferential borrowing terms alongside an expansion of state-backed shipbuilding guarantees. The Korea Ocean Business Corporation (KOBC) unveiled measures on Monday under which smaller shipping companies contracting vessels at domestic small and midsized yards could qualify for loan-to-value ratios",
       "publishedAt": "2026-12-28T08:14:41.000Z",
-      "score": 39,
+      "score": 38,
       "scores": {
         "recency": 0.4,
         "reliability": 0.85,
@@ -1230,54 +1254,6 @@
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "c25e96d6b8413f73b695391c1516f953ff82271d",
-      "storyKey": "043efc40760b227d2933d25ad6aff4861a801886",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Shanghai Shows 25MW Offshore Wind Turbine as China Passes 50GW Installed",
-      "url": "https://maritime-executive.com/article/shanghai-shows-25mw-offshore-wind-turbine-as-china-passes-50gw-installed",
-      "summary": "China continues to push forward as the leader in offshore wind energy production, while the government continues to have lofty goals for the industry....",
-      "publishedAt": "2026-12-29T22:03:42.000Z",
-      "score": 38,
-      "scores": {
-        "recency": 0.96,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0.5,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "fcccd3fa2faea08096e6ba370e685c7ca8dce85b",
-      "storyKey": "8c9b5611dd2856e390aaf322e79be78217e2f8d3",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "China Coast Guard Rescues Malaysian Yacht and Finds Cocaine Cargo on Board",
-      "url": "https://maritime-executive.com/article/china-coast-guard-rescues-malaysian-yacht-and-finds-cocaine-cargo-on-board",
-      "summary": "Chinese and Malaysian law enforcement agents are working together to investigate a gang of smugglers who attempted to move a small quantity of cocaine...",
-      "publishedAt": "2026-12-29T02:19:00.000Z",
-      "score": 38,
-      "scores": {
-        "recency": 0.61,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -1296,7 +1272,7 @@
       "publishedAt": "2026-12-29T12:03:05.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.76,
+        "recency": 0.75,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1308,24 +1284,24 @@
       }
     },
     {
-      "fingerprint": "aa88456f791c1f31e71b1bd294d6657aa1967208",
-      "storyKey": "e7f0ca3521266a92920392a84fd19394a4a3cb03",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
+      "fingerprint": "c25e96d6b8413f73b695391c1516f953ff82271d",
+      "storyKey": "043efc40760b227d2933d25ad6aff4861a801886",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
       "tier": "press",
       "reliability": 0.85,
-      "title": "TGS bags fresh West African seismic work",
-      "url": "https://splash247.com/tgs-bags-fresh-west-african-seismic-work/",
-      "summary": "Norwegian seismic specialist TGS has secured another contract offshore West Africa, adding nearly four months of deepwater survey work to its 2027 programme. The Oslo-listed company has been contracted by an unnamed independent oil and gas producer to carry out an ocean bottom node (OBN) survey starting in the first quarter of next year. The",
-      "publishedAt": "2026-12-29T16:30:11.000Z",
+      "title": "Shanghai Shows 25MW Offshore Wind Turbine as China Passes 50GW Installed",
+      "url": "https://maritime-executive.com/article/shanghai-shows-25mw-offshore-wind-turbine-as-china-passes-50gw-installed",
+      "summary": "China continues to push forward as the leader in offshore wind energy production, while the government continues to have lofty goals for the industry....",
+      "publishedAt": "2026-12-29T22:03:42.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.85,
+        "recency": 0.95,
         "reliability": 0.85,
         "maritimeRelevance": 0,
-        "educationalValue": 0,
+        "educationalValue": 0.5,
         "seafarerValue": 0,
-        "shareability": 1,
+        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -1344,31 +1320,7 @@
       "publishedAt": "2026-12-29T20:16:00.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.92,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "6b144a2488223fe7a4c71f6024655db96cf09744",
-      "storyKey": "0a8b48009c21d54dbea4a55c11f0dd81d42d9b66",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Indian Shipbuilding: 2026 in Review and Expectations for 2027",
-      "url": "https://maritime-executive.com/article/indian-shipbuilding-2026-in-review-and-expectations-for-2027",
-      "summary": "In 2026, India's shipbuilding sector moved from policy intent to decisive on-ground action. The rollout of financial assistance brought parity for Ind...",
-      "publishedAt": "2026-12-29T18:33:00.000Z",
-      "score": 37,
-      "scores": {
-        "recency": 0.89,
+        "recency": 0.91,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1392,9 +1344,81 @@
       "publishedAt": "2026-12-29T02:34:00.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.61,
+        "recency": 0.6,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "fcccd3fa2faea08096e6ba370e685c7ca8dce85b",
+      "storyKey": "8c9b5611dd2856e390aaf322e79be78217e2f8d3",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "China Coast Guard Rescues Malaysian Yacht and Finds Cocaine Cargo on Board",
+      "url": "https://maritime-executive.com/article/china-coast-guard-rescues-malaysian-yacht-and-finds-cocaine-cargo-on-board",
+      "summary": "Chinese and Malaysian law enforcement agents are working together to investigate a gang of smugglers who attempted to move a small quantity of cocaine...",
+      "publishedAt": "2026-12-29T02:19:00.000Z",
+      "score": 37,
+      "scores": {
+        "recency": 0.6,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "aa88456f791c1f31e71b1bd294d6657aa1967208",
+      "storyKey": "e7f0ca3521266a92920392a84fd19394a4a3cb03",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "TGS bags fresh West African seismic work",
+      "url": "https://splash247.com/tgs-bags-fresh-west-african-seismic-work/",
+      "summary": "Norwegian seismic specialist TGS has secured another contract offshore West Africa, adding nearly four months of deepwater survey work to its 2027 programme. The Oslo-listed company has been contracted by an unnamed independent oil and gas producer to carry out an ocean bottom node (OBN) survey starting in the first quarter of next year. The",
+      "publishedAt": "2026-12-29T16:30:11.000Z",
+      "score": 36,
+      "scores": {
+        "recency": 0.83,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "6b144a2488223fe7a4c71f6024655db96cf09744",
+      "storyKey": "0a8b48009c21d54dbea4a55c11f0dd81d42d9b66",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Indian Shipbuilding: 2026 in Review and Expectations for 2027",
+      "url": "https://maritime-executive.com/article/indian-shipbuilding-2026-in-review-and-expectations-for-2027",
+      "summary": "In 2026, India's shipbuilding sector moved from policy intent to decisive on-ground action. The rollout of financial assistance brought parity for Ind...",
+      "publishedAt": "2026-12-29T18:33:00.000Z",
+      "score": 36,
+      "scores": {
+        "recency": 0.87,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -1416,7 +1440,7 @@
       "publishedAt": "2026-12-29T02:33:00.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.61,
+        "recency": 0.6,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1440,7 +1464,7 @@
       "publishedAt": "2026-12-28T23:51:59.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.58,
+        "recency": 0.57,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1464,7 +1488,7 @@
       "publishedAt": "2026-12-28T15:42:46.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.48,
+        "recency": 0.47,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1512,7 +1536,7 @@
       "publishedAt": "2026-12-28T16:56:51.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.49,
+        "recency": 0.48,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1536,7 +1560,7 @@
       "publishedAt": "2026-12-28T16:53:59.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.49,
+        "recency": 0.48,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1560,7 +1584,7 @@
       "publishedAt": "2026-12-29T15:10:00.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.81,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1584,7 +1608,7 @@
       "publishedAt": "2026-12-29T12:05:55.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.76,
+        "recency": 0.75,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1608,9 +1632,33 @@
       "publishedAt": "2026-12-29T11:50:10.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.76,
+        "recency": 0.75,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "f02bcbaa5afe68339788490162811092d5eefe4e",
+      "storyKey": "e499b9cd5b58c120de94bd7765680ccf78a791b5",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "South Korea Approves Small Upgrade for Mideast Naval Mission, Angering Iran",
+      "url": "https://maritime-executive.com/article/south-korea-approves-small-upgrade-for-mideast-naval-mission-angering-iran",
+      "summary": "The South Korean parliament has approved a government motion to slightly expand the mandate of its forward-deployed naval operation in the Middle East...",
+      "publishedAt": "2026-12-29T23:48:00.000Z",
+      "score": 33,
+      "scores": {
+        "recency": 0.99,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -1632,7 +1680,7 @@
       "publishedAt": "2026-12-29T23:07:00.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.99,
+        "recency": 0.97,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1656,7 +1704,7 @@
       "publishedAt": "2026-12-28T12:59:07.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.45,
+        "recency": 0.44,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1680,7 +1728,7 @@
       "publishedAt": "2026-12-29T21:32:00.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.95,
+        "recency": 0.94,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1704,7 +1752,7 @@
       "publishedAt": "2026-12-29T00:31:00.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.59,
+        "recency": 0.58,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1728,55 +1776,7 @@
       "publishedAt": "2026-12-29T01:30:08.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.6,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "d85479ea6d522fe545abbb22d94b757fa16ab216",
-      "storyKey": "50d0c171129be13acad467c3b98f89e2e990b340",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Japan Targets Orders for Four LNG Carriers This Year After Seven Years",
-      "url": "https://maritime-executive.com/article/japan-targets-orders-for-four-lng-carriers-this-year-after-seven-years",
-      "summary": "The Japanese government is pushing forward with a plan for the country’s shipbuilders to reenter the market for building LNG carriers after an absence...",
-      "publishedAt": "2026-12-28T23:37:02.000Z",
-      "score": 31,
-      "scores": {
-        "recency": 0.57,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "ecef227a1d5ce94d1902193fae7b4ea431dc5a33",
-      "storyKey": "402ae4f03db0a071779ccca01337d0791194db05",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Shadowy Tug Seized After Leaving West Africa with 1.5 Tonnes of Cocaine",
-      "url": "https://maritime-executive.com/article/shadowy-tug-seized-after-leaving-west-africa-with-1-5-tonnes-of-cocaine",
-      "summary": "The Spanish authorities and officials in the West African nation of Ghana are working to unravel the mysteries of a tugboat apprehended transporting 1...",
-      "publishedAt": "2026-12-28T22:49:06.000Z",
-      "score": 31,
-      "scores": {
-        "recency": 0.56,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1800,7 +1800,7 @@
       "publishedAt": "2026-12-29T22:00:39.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.95,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1824,7 +1824,7 @@
       "publishedAt": "2026-12-29T22:00:29.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.95,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1848,7 +1848,7 @@
       "publishedAt": "2026-12-29T15:10:00.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.81,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1872,7 +1872,7 @@
       "publishedAt": "2026-12-29T11:53:15.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.76,
+        "recency": 0.75,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1896,7 +1896,7 @@
       "publishedAt": "2026-12-29T11:40:15.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.76,
+        "recency": 0.74,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1920,7 +1920,7 @@
       "publishedAt": "2026-12-28T12:59:10.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.45,
+        "recency": 0.44,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1968,7 +1968,7 @@
       "publishedAt": "2026-12-28T12:59:14.000Z",
       "score": 23,
       "scores": {
-        "recency": 0.45,
+        "recency": 0.44,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
