@@ -2406,5 +2406,38 @@
         "at": "2026-12-30T13:37:02.960Z"
       }
     }
+  },
+  "ad-2026-12-30-raft-floats-free": {
+    "title": "New on HeyMariner: lifeboat, liferaft and immersion suit, with diagrams",
+    "fingerprint": "ad-raft-floats-free",
+    "producedAt": "2026-12-30T14:49:28.700Z",
+    "platforms": {
+      "youtube": {
+        "id": "hssYf0B9mg4",
+        "url": "https://www.youtube.com/watch?v=hssYf0B9mg4",
+        "at": "2026-12-30T16:00:14.809Z"
+      },
+      "facebook": {
+        "id": "2379848066136891",
+        "url": "https://www.facebook.com/reel/2379848066136891",
+        "at": "2026-12-30T16:00:33.921Z"
+      },
+      "instagram": {
+        "id": "18408694876202345",
+        "at": "2026-12-30T16:02:13.052Z"
+      },
+      "tiktok": {
+        "id": "6b352b06efeef029ca20881f",
+        "at": "2026-12-30T16:02:24.578Z"
+      },
+      "linkedin": {
+        "id": "6b352b110ddb17bb3ef0b247",
+        "at": "2026-12-30T16:02:36.534Z"
+      },
+      "x": {
+        "id": "6b352b1d0ddb17bb3ef0ba12",
+        "at": "2026-12-30T16:02:43.484Z"
+      }
+    }
   }
 }
