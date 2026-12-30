@@ -1,0 +1,41 @@
+{
+  "id": "jindo-spill-oil-washes-ashore-jeju",
+  "type": "incident",
+  "headline": "Jindo Tanker Spill Oil Washes Ashore on Jeju",
+  "headlineAccent": "Ashore on Jeju",
+  "subheadline": "Update: oil from 25 Dec collision hits east Jeju",
+  "location": "GUJWA-EUP, JEJU, S. KOREA",
+  "dateLabel": "29 DEC 2026",
+  "insight": "Bunker C oil from the 25 Dec DL Amber and New Challenge collision came ashore at Woljeong-ri and Haengwon on Jeju on 29 Dec. 56 vessels and 10 aircraft respond.",
+  "publishAtUtc": "2026-12-30T18:22:00Z",
+  "eventId": "HM-2026-122601",
+  "update": true,
+  "priorityScore": 69,
+  "pillar": "safety",
+  "audience": ["Master", "Chief Officer", "OOW", "DPA", "Ship Manager", "Marine Superintendent"],
+  "sources": [
+    {"title": "Jeju oil spill reaches Woljeong-ri coast after tanker collision off Jindo", "publisher": "Korea JoongAng Daily", "url": "https://www.koreajoongangdaily.com/korea/oil-covers-jejus-basalt-shores-worrying-coast-guard-and-residents-alike/13046632", "date": "2026-12-30"},
+    {"title": "Oil spill reaches Jeju's shores", "publisher": "The Korea Herald", "url": "https://www.koreaherald.com/article/10983959", "date": "2026-12-30"},
+    {"title": "Bunker Fuel Oil From Jindo Collision Coats Jeju Coastline", "publisher": "Seoul Economic Daily", "url": "https://en.sedaily.com/society/2026/12/30/bunker-fuel-oil-from-jindo-collision-coats-jeju-coastline", "date": "2026-12-30"},
+    {"title": "Oil From South Korean Tanker Collision Washes Ashore On Jeju Island Four Days After The Accident", "publisher": "Marine Insight", "url": "https://www.marineinsight.com/jeju-oil-spill-washes-ashore-tanker-collision/", "date": "2026-12-30"}
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-30T16:20:00Z",
+    "notes": "UPDATE to HM-2026-122601 (cards 26 Dec and 28 Dec). The 28 Dec card said no oil was ashore on Jeju's main island; shoreline impact is the materially new fact named as the update trigger. CORROBORATED by four outlets (30 Dec), citing Jeju Province and Jeju Regional Coast Guard: oil spotted ~3 km off Sehwa Port ~09:30 local 29 Dec, came ashore that afternoon at Woljeong-ri/Woljeong Beach and Haengwon-ri, Gujwa-eup, east Jeju (JoongAng, Korea Herald, SEDaily, Marine Insight); 56 vessels (30 Coast Guard, 10 government, 16 civilian), 10 aircraft and 6 drones; ~220 people on shore incl. Marine Corps 9th Brigade on 29 Dec (JoongAng, Marine Insight); Jeju City planned ~720 people on 30 Dec (Korea Herald, Marine Insight); estimated spill 422,000 L bunker C, exact amount still being determined. Not used: waste-oil recovered figures conflict (135,070 L JoongAng vs 42.57 kL SEDaily); fault attribution and which officers were booked differ between outlets; MOF 'serious' pollution alert reported by SEDaily only. Photo: representative public-domain USCG photo of shoreline crews at Huntington Beach, California, 2021 (DVIDS 6872650), not Jeju."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2110/6872650/2000w_q95.jpg",
+    "credit": "U.S. Coast Guard photo by PO1 Richard Brahm / DVIDS",
+    "license": "Public domain (U.S. government work)",
+    "representative": true
+  },
+  "meta": {
+    "description": "Bunker C fuel oil from the 25 December collision between the product tanker DL Amber and the chemical tanker New Challenge off Jindo, South Korea, has reached Jeju Island about 100 km away. Oil spotted about 3 km off Sehwa Port on the morning of 29 December came ashore that afternoon at Woljeong-ri, Woljeong Beach and Haengwon-ri in Gujwa-eup, on Jeju's east coast, entering village fishing grounds used by haenyeo divers. The Korea Coast Guard has 56 vessels, 10 aircraft and 6 drones on the spill, with hundreds of officials, marines and residents cleaning the shore; the estimated 422,000 litres spilled is still being confirmed.",
+    "keywords": ["oil spill", "Jeju", "Jindo", "tanker collision", "shoreline cleanup", "bunker C"],
+    "hashtags": ["#OilSpill", "#MaritimeSafety", "#SouthKorea", "#Tankers", "#MarinePollution"],
+    "question": "Heavy bunker oil can travel 100 km and still reach a coast days later: what does that mean for your collision-avoidance and SOPEP priorities?",
+    "altText": "Representative public-domain U.S. Coast Guard photo of shoreline crews cleaning oil from a beach in California in 2021, with HeyMariner update card text: oil from the Jindo tanker collision washed ashore on Jeju on 29 December 2026."
+  }
+}

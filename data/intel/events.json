@@ -1233,6 +1233,30 @@
      "publisher": "Marine Insight (citing Yonhap, News1)",
      "url": "https://www.marineinsight.com/south-korea-third-officer-booked-oil-spill/",
      "date": "2026-12-29"
+    },
+    {
+     "title": "Jeju oil spill reaches Woljeong-ri coast after tanker collision off Jindo",
+     "publisher": "Korea JoongAng Daily",
+     "url": "https://www.koreajoongangdaily.com/korea/oil-covers-jejus-basalt-shores-worrying-coast-guard-and-residents-alike/13046632",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Oil spill reaches Jeju's shores",
+     "publisher": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10983959",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Bunker Fuel Oil From Jindo Collision Coats Jeju Coastline",
+     "publisher": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/society/2026/12/30/bunker-fuel-oil-from-jindo-collision-coats-jeju-coastline",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Oil From South Korean Tanker Collision Washes Ashore On Jeju Island Four Days After The Accident",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/jeju-oil-spill-washes-ashore-tanker-collision/",
+     "date": "2026-12-30"
     }
    ],
    "verifiedFacts": [
@@ -1247,32 +1271,38 @@
     "Jeju Coast Guard regional response HQ from 09:00 27 Dec; patches found west of Hwado 27 Dec (Kukmin; SBS)",
     "Oil clumps ~13 km NE of Jeju Port ~11:46 local 28 Dec (SBS, Jeju CG data); Ministry of Interior and Safety confirms oil reached waters near Jeju (SAFETY4SEA)",
     "As of 16:00 28 Dec: 25 vessels, 7 aircraft, ~2,280 kg waste incl. oil collected (SBS)",
-    "Mokpo Coast Guard on 27 Dec booked the Filipino third officer of New Challenge, on watch at the time, under the Marine Environment Management Act; New Challenge reportedly turned suddenly to port before striking DL Amber (Marine Insight citing Yonhap/News1, 29 Dec)"
+    "Mokpo Coast Guard on 27 Dec booked the Filipino third officer of New Challenge, on watch at the time, under the Marine Environment Management Act; New Challenge reportedly turned suddenly to port before striking DL Amber (Marine Insight citing Yonhap/News1, 29 Dec)",
+    "Oil seen ~3 km off Sehwa Port ~09:30 local 29 Dec came ashore that afternoon at Woljeong-ri/Woljeong Beach and Haengwon-ri, Gujwa-eup, east Jeju, entering village fishing grounds (JoongAng; Korea Herald; SEDaily; Marine Insight, citing Jeju Province/Jeju Regional CG)",
+    "Response 29 Dec: 56 vessels (30 CG, 10 government, 16 civilian), 10 aircraft, 6 drones; ~220 shore personnel incl. Marine Corps 9th Brigade; Jeju City planned ~720 people 30 Dec (JoongAng; Marine Insight; Korea Herald)"
    ],
    "unverifiedClaims": [
     "Level 3 response (single source)",
     "22 vessels and 3 aircraft deployed (Yonhap via JoongAng only)",
     "Both vessels at fault (preliminary Coast Guard view)",
     "Oil ashore on Jeju main island (not reported as of 28 Dec)",
-    "Arrests/warrants of seafarers (MarEx headline 29 Dec says 'arrests'; Korean sources report bookings only)"
+    "Arrests/warrants of seafarers (MarEx headline 29 Dec says 'arrests'; Korean sources report bookings only)",
+    "MOF raised marine pollution alert to 'serious' (highest) and activated central HQ (SEDaily only)",
+    "Coast Guard concluded both vessels at fault for not keeping safe distance (SEDaily only)"
    ],
    "conflicts": [
-    "Distance of 27 Dec patches from Jeju Port: 27.5 km (Kukmin) vs 32 km (SBS); not used"
+    "Distance of 27 Dec patches from Jeju Port: 27.5 km (Kukmin) vs 32 km (SBS); not used",
+    "Waste oil recovered: 135,070 L (JoongAng, as of 29 Dec) vs 42.57 kL (SEDaily, afternoon 29 Dec) - not used",
+    "Booked officers: SEDaily says chemical-carrier master and oil-carrier third officer; earlier reports say New Challenge master and third officer - not used"
    ],
    "verificationStatus": "CORROBORATED",
-   "priorityScore": 73,
+   "priorityScore": 69,
    "scoreBreakdown": {
-    "recency": 19,
-    "safety": 14,
-    "operational": 12,
-    "regulatory": 6,
-    "human": 5,
-    "industry": 8,
+    "recency": 18,
+    "safety": 12,
+    "operational": 10,
+    "regulatory": 8,
+    "human": 6,
+    "industry": 6,
     "source": 9
    },
    "status": "queued",
    "published": false,
-   "last_updated": "2026-12-30T07:20Z",
+   "last_updated": "2026-12-30T16:20Z",
    "versions": [
     {
      "card": "tankers-collide-off-jindo-oil-spill",
@@ -1284,9 +1314,15 @@
      "publishAtUtc": "2026-12-28T15:22:00Z",
      "at": "2026-12-28T13:30Z",
      "update": true
+    },
+    {
+     "card": "jindo-spill-oil-washes-ashore-jeju",
+     "publishAtUtc": "2026-12-30T18:22:00Z",
+     "at": "2026-12-30T16:20Z",
+     "update": true
     }
    ],
-   "notes": "26 Dec 18:48 desk run: quota 1 (20:22 slot). Selected over Gulf/Oman tanker attacks (24 Dec, older, needs casualty confirmation) and Viking Queen rudder jam near-miss (single source). UPDATE card only if spill impact or investigation findings change materially. 28 Dec: Baird (28 Dec, citing KCG) names DL Amber (product) and New Challenge (chemical); tar balls recovered on Donggeochado and thin sheen off Chuja Island 27 Dec; NW 452/26 caution 2 nm around 34-11N 125-56E to 8 Jan 2027. Single new source; held as candidate UPDATE, not carded this run (back-to-back Korea cards). 28 Dec 12:48 desk run: UPDATE card (spill drifted to waters near Jeju, 13 km from Jeju Port; response scaled to 25 vessels/7 aircraft). Next update only on shoreline impact on Jeju, final spill volume or investigation findings. 30 Dec 06:48 desk run: MarEx (29 Dec) headline reports arrests of New Challenge master and third mate; Korean sources still report bookings only; kept unverified, no UPDATE card."
+   "notes": "26 Dec 18:48 desk run: quota 1 (20:22 slot). Selected over Gulf/Oman tanker attacks (24 Dec, older, needs casualty confirmation) and Viking Queen rudder jam near-miss (single source). UPDATE card only if spill impact or investigation findings change materially. 28 Dec: Baird (28 Dec, citing KCG) names DL Amber (product) and New Challenge (chemical); tar balls recovered on Donggeochado and thin sheen off Chuja Island 27 Dec; NW 452/26 caution 2 nm around 34-11N 125-56E to 8 Jan 2027. Single new source; held as candidate UPDATE, not carded this run (back-to-back Korea cards). 28 Dec 12:48 desk run: UPDATE card (spill drifted to waters near Jeju, 13 km from Jeju Port; response scaled to 25 vessels/7 aircraft). Next update only on shoreline impact on Jeju, final spill volume or investigation findings. 30 Dec 06:48 desk run: MarEx (29 Dec) headline reports arrests of New Challenge master and third mate; Korean sources still report bookings only; kept unverified, no UPDATE card. 30 Dec 15:48 desk run: quota 1 (18:22). UPDATE card #3: oil ashore on Jeju main island (Gujwa-eup) 29 Dec, corroborated by 4 outlets. Next update only on investigation findings/charges confirmed by KCG, final spill volume, or fisheries closures. Rejections this run: Ocean Freedom fatality (already carded HM-2026-122903), Bu Samra (no change), Russian LNG tankers off Norway (<55), Seatrium FLNG deal (<55), US Navy 3D printing (naval, <55)."
   },
   "HM-2026-122602": {
    "eventId": "HM-2026-122602",
