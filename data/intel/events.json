@@ -3241,6 +3241,74 @@
     }
    ],
    "notes": "30 Dec 06:48 desk run: quota 1 (09:22 slot). Selected over Korea arrests update to HM-2026-122601 (MarEx 'arrests' not confirmed by Korean sources, which report bookings; third Korea card held), Indian seafarer drone death in Hormuz (already HM-2026-122903), LNG carriers diverting from Florida Straits (tracking inference, no safety outcome). UPDATE only on MPA statement, cause findings or pollution."
+  },
+  "HM-2026-123003": {
+   "eventId": "HM-2026-123003",
+   "slug": "maib-baltic-klipper-early-unlashing",
+   "type": "investigation",
+   "title": "MAIB: Early Unlashing Sent 16 Boxes Overboard",
+   "location": "NAB TOWER, SOLENT, UK",
+   "eventDate": "2025-12-06",
+   "reportDate": "2026-12-03",
+   "sources": [
+    {
+     "title": "Baltic Klipper report published",
+     "publisher": "Marine Accident Investigation Branch (GOV.UK)",
+     "url": "https://www.gov.uk/government/news/baltic-klipper-report-published",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Loss of 16 containers from the refrigerated cargo ship Baltic Klipper",
+     "publisher": "Marine Accident Investigation Branch (GOV.UK)",
+     "url": "https://www.gov.uk/maib-reports/loss-of-16-containers-from-the-refrigerated-cargo-ship-baltic-klipper",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "UK investigators link loss of 16 containers from cargo ship off Portsmouth to early unlashing",
+     "publisher": "Baird Maritime",
+     "url": "https://www.bairdmaritime.com/security/incidents/accidents/baltic-klipper-container-loss-unlashing",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "UK MAIB Investigation: Premature unlashing leads to loss of 16 containers overboard",
+     "publisher": "SAFETY4SEA",
+     "url": "https://safety4sea.com/uk-maib-investigation-premature-unlashing-leads-to-loss-of-16-containers-overboard/",
+     "date": "2026-12-03"
+    }
+   ],
+   "verifiedFacts": [
+    "Baltic Klipper, Liberia-flagged reefer ship managed by Seatrade Groningen, lost 16 containers near Nab Tower, Solent, ~1804 on 6 Dec 2025 while manoeuvring to embark Portsmouth pilot (MAIB; Baird; SAFETY4SEA)",
+    "Deck crew removed lashing rods/turnbuckles and released accessible twistlocks before pilot boarding; course change for pilot lee brought swell near beam; heavy rolling collapsed stacks, 13 lost to port then 3 to starboard (MAIB via Baird; SAFETY4SEA)",
+    "13 containers washed ashore in West Sussex, 3 never found; no injuries (MAIB via SAFETY4SEA, MaritimeCyprus)",
+    "MAIB: early unlashing had become routine; company procedure allowed early release without criteria, conflicting with cargo securing manual (MAIB)",
+    "Recommendation to Seatrade Groningen: SMS onboard supervision and periodic checks of securing gear underway; Portsmouth harbour master requires cargo secured until alongside and master's declaration (MAIB)",
+    "Report 23/2026 published 3 Dec 2026 (GOV.UK)"
+   ],
+   "unverifiedClaims": [],
+   "conflicts": [],
+   "verificationStatus": "VERIFIED",
+   "priorityScore": 63,
+   "scoreBreakdown": {
+    "recency": 6,
+    "safety": 16,
+    "operational": 14,
+    "regulatory": 9,
+    "human": 2,
+    "industry": 6,
+    "source": 10
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-30T10:15Z",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-30T1222-maib-baltic-klipper-early-unlashing.json",
+     "publishAtUtc": "2026-12-30T12:22:00Z",
+     "at": "2026-12-30T10:15Z"
+    }
+   ],
+   "notes": "30 Dec 09:48 desk run: quota 1 (12:22 slot). No fresh verified incident found (Straits brief 30 Dec: only IRGC claims, unconfirmed; Korea third officer booking = minor update to HM-2026-122601, held). Selected MAIB investigation findings (spec 3D, Tier 1) - not previously carded; dated as report 3 Dec 2026, incident Dec 2025. Rejected: Cape Don lift (<55, already rejected), Russian Arctic LNG voyage (no safety outcome), Mexican Navy cocaine (<55), Rockland schooner grounding (small craft, <55)."
   }
  }
 }
