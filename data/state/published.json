@@ -2467,5 +2467,38 @@
         "at": "2026-12-30T17:02:44.147Z"
       }
     }
+  },
+  "ad-2026-12-31-weather-eight-days": {
+    "title": "Marine weather in three steps: layer, hour, place",
+    "fingerprint": "ad-weather-eight-days",
+    "producedAt": "2026-12-30T17:50:00.092Z",
+    "platforms": {
+      "youtube": {
+        "id": "oCxPki-tT74",
+        "url": "https://www.youtube.com/watch?v=oCxPki-tT74",
+        "at": "2026-12-30T17:50:27.093Z"
+      },
+      "facebook": {
+        "id": "1208310268372030",
+        "url": "https://www.facebook.com/reel/1208310268372030",
+        "at": "2026-12-30T17:50:47.030Z"
+      },
+      "instagram": {
+        "id": "18347044705273606",
+        "at": "2026-12-30T17:52:15.986Z"
+      },
+      "tiktok": {
+        "id": "6b3544d0efeef029ca2d74c8",
+        "at": "2026-12-30T17:52:26.983Z"
+      },
+      "linkedin": {
+        "id": "6b3544db897ea29066a19ed5",
+        "at": "2026-12-30T17:52:38.112Z"
+      },
+      "x": {
+        "id": "6b3544e62d966fc1e3bdbc5a",
+        "at": "2026-12-30T17:52:45.286Z"
+      }
+    }
   }
 }
