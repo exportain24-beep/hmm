@@ -1,6 +1,6 @@
 {
- "version": "2026-12-29.c1156ab6",
- "readAt": "29 Dec 2026, 20:23 UTC",
+ "version": "2026-12-29.a6173b58",
+ "readAt": "30 Dec 2026, 00:25 UTC",
  "screens": [
   {
    "src": "kit/screens/account-1.webp",
@@ -676,6 +676,51 @@
    "step": 3,
    "title": "Read the full guides",
    "text": "The links at the end lead to the longer study guides, and to the next rank."
+  },
+  {
+   "src": "kit/screens/life-saving-appliances-1.webp",
+   "guide": "life-saving-appliances",
+   "service": null,
+   "page": "https://heymariner.com/life-saving-appliances",
+   "step": 1,
+   "title": "Enter your ship",
+   "text": "Go to “How many does your ship carry?”. Give the length, the persons on board and the kind of lifeboat. The list under it changes at once."
+  },
+  {
+   "src": "kit/screens/life-saving-appliances-2.webp",
+   "guide": "life-saving-appliances",
+   "service": null,
+   "page": "https://heymariner.com/life-saving-appliances",
+   "step": 2,
+   "title": "Open the page of one appliance",
+   "text": "Lifeboat, liferaft and immersion suit have their own page. The links stand at the top."
+  },
+  {
+   "src": "kit/screens/life-saving-appliances-3.webp",
+   "guide": "life-saving-appliances",
+   "service": null,
+   "page": "https://heymariner.com/life-saving-appliances",
+   "step": 3,
+   "title": "Learn the parts of the lifeboat",
+   "text": "Each number on the drawing stands in the list under it, with the name and the use of the part."
+  },
+  {
+   "src": "kit/screens/life-saving-appliances-4.webp",
+   "guide": "life-saving-appliances",
+   "service": null,
+   "page": "https://heymariner.com/life-saving-appliances",
+   "step": 4,
+   "title": "Work out the painter of a liferaft",
+   "text": "Open Liferaft and enter the height of the raft above the light waterline. The page gives the shortest painter."
+  },
+  {
+   "src": "kit/screens/life-saving-appliances-5.webp",
+   "guide": "life-saving-appliances",
+   "service": null,
+   "page": "https://heymariner.com/life-saving-appliances",
+   "step": 5,
+   "title": "Practise the immersion suit",
+   "text": "Open Immersion suit and follow the steps with a suit on deck. Two minutes is the time to beat."
   },
   {
    "src": "kit/screens/live-ships-1.webp",
