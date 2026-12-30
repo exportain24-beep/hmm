@@ -1,0 +1,73 @@
+{
+  "id": "krilo-eclipse-first-officer-indicted-split",
+  "type": "investigation",
+  "headline": "Krilo Eclipse Mate Indicted Over Four Deaths",
+  "headlineAccent": "Over Four Deaths",
+  "subheadline": "Prosecutors allege radar off and faulty gyrocompass",
+  "location": "SPLIT GATE, CROATIA",
+  "dateLabel": "29 DEC 2026",
+  "insight": "Split prosecutors say the fast ferry's first officer sailed with radar and alarms off, a faulty gyro and no continuous lookout before hitting a yacht that sank.",
+  "publishAtUtc": "2026-12-30T06:22:00Z",
+  "eventId": "HM-2026-123001",
+  "priorityScore": 76,
+  "pillar": "safety",
+  "audience": [
+    "OOW",
+    "Master",
+    "HSC Crew",
+    "Yacht Skipper",
+    "DPA"
+  ],
+  "sources": [
+    {
+      "title": "Podignuta optužnica protiv prvog časnika \"Krila Eclipse\"",
+      "publisher": "HRT (Croatian Radiotelevision)",
+      "url": "https://vijesti.hrt.hr/hrvatska/podignuta-optuznica-protiv-prvog-casnika-krila-eclipse--13085379",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "DORH podigao optužnicu zbog smrti četvero Čeha kod Splitskih vrata",
+      "publisher": "Morski.hr",
+      "url": "https://www.morski.hr/dorh-podigao-optuznicu-zbog-smrti-cetvero-ceha-kod-splitskih-vrata-prvi-casnik-plovio-bez-ukljucenog-radara-i-s-neispravnim-zirokompasom/",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Croatian Fast Ferry's First Mate Faces Charges After Deadly Collision",
+      "publisher": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/croatian-fast-ferry-s-first-mate-faces-charges-after-deadly-collision",
+      "date": "2026-12-29"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-30T04:20:00Z",
+    "notes": "VERIFIED (HRT public broadcaster; Morski.hr; Maritime Executive, all 29 Dec 2026): Split County State Attorney's Office filed an indictment at Split County Court against the first officer of passenger catamaran Krilo Eclipse for endangering special types of traffic (Criminal Code Art. 225(4) with 225(1)). Collision 14 Jun 2026 about 11:30, ~0.78 nm north of Splitska vrata, Split-Hvar route; 118 passengers and 7 crew aboard the catamaran; sailing yacht under sail from Trogir to Hvar with 8 Czech nationals sank; 4 killed, 3 injured. Alleged: radar surveillance and alarm system not switched on, gyrocompass faulty (expert report), no continuous lookout, speed not adapted to traffic density, yacht approaching from starboard not seen in time. CORROBORATED: 32 knots (MarEx; Dalmacija Danas). CONFLICT: defendant age 30 (HRT) vs born 1993 (Morski.hr) / 33 (MarEx) - age not used. Presumed innocent until final judgment. Event date June 2026; the news is the indictment reported 29 Dec. Photo: representative bridge navigation equipment (not Krilo Eclipse); Commons unreachable this run, file reused from 29 Dec card with licence verified then."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Navigation_system_on_a_merchant_ship.jpg?width=1600",
+    "credit": "Hervé Cozanet / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "representative": true
+  },
+  "meta": {
+    "description": "The Split County State Attorney's Office has indicted the first officer of the Croatian passenger catamaran Krilo Eclipse over the 14 June 2026 collision near the Split Gate, in which a French-flagged sailing yacht with eight Czech nationals aboard sank; four died and three were injured. Prosecutors allege he operated the catamaran, carrying 118 passengers and 7 crew at about 32 knots, without radar surveillance and the alarm system switched on and with a faulty gyrocompass, did not keep a continuous lookout or adapt speed to traffic density, and did not see the yacht approaching from starboard in time. He is charged with endangering special types of traffic and is presumed innocent until a final judgment.",
+    "keywords": [
+      "Krilo Eclipse",
+      "fast ferry collision",
+      "sailing yacht",
+      "lookout",
+      "radar",
+      "Split Croatia"
+    ],
+    "hashtags": [
+      "#MaritimeSafety",
+      "#Collision",
+      "#COLREG",
+      "#Croatia",
+      "#Lookout"
+    ],
+    "question": "On a fast craft at over 30 knots, what radar and lookout routine would you insist on?",
+    "altText": "Representative photo of a ship's bridge with radar and navigation displays, with HeyMariner text: Krilo Eclipse first officer indicted over four deaths in the June 2026 yacht collision near Split, Croatia."
+  }
+}

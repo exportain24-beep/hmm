@@ -1227,6 +1227,12 @@
      "publisher": "SAFETY4SEA",
      "url": "https://safety4sea.com/oil-spill-from-tanker-collision-off-south-korea-reaches-jeju-waters/",
      "date": "2026-12-28"
+    },
+    {
+     "title": "Third Officer Booked Over 422,000-Litre Oil Spill After Tanker Collision In South Korea",
+     "publisher": "Marine Insight (citing Yonhap, News1)",
+     "url": "https://www.marineinsight.com/south-korea-third-officer-booked-oil-spill/",
+     "date": "2026-12-29"
     }
    ],
    "verifiedFacts": [
@@ -1240,13 +1246,15 @@
     "Thin sheens at Chuja Island 26 Dec dissipated; fist-sized clumps SW of Chuja collected 26 Dec (SBS; Kukmin)",
     "Jeju Coast Guard regional response HQ from 09:00 27 Dec; patches found west of Hwado 27 Dec (Kukmin; SBS)",
     "Oil clumps ~13 km NE of Jeju Port ~11:46 local 28 Dec (SBS, Jeju CG data); Ministry of Interior and Safety confirms oil reached waters near Jeju (SAFETY4SEA)",
-    "As of 16:00 28 Dec: 25 vessels, 7 aircraft, ~2,280 kg waste incl. oil collected (SBS)"
+    "As of 16:00 28 Dec: 25 vessels, 7 aircraft, ~2,280 kg waste incl. oil collected (SBS)",
+    "Mokpo Coast Guard on 27 Dec booked the Filipino third officer of New Challenge, on watch at the time, under the Marine Environment Management Act; New Challenge reportedly turned suddenly to port before striking DL Amber (Marine Insight citing Yonhap/News1, 29 Dec)"
    ],
    "unverifiedClaims": [
     "Level 3 response (single source)",
     "22 vessels and 3 aircraft deployed (Yonhap via JoongAng only)",
     "Both vessels at fault (preliminary Coast Guard view)",
-    "Oil ashore on Jeju main island (not reported as of 28 Dec)"
+    "Oil ashore on Jeju main island (not reported as of 28 Dec)",
+    "Arrests/warrants of seafarers (MarEx headline 29 Dec says 'arrests'; Korean sources report bookings only)"
    ],
    "conflicts": [
     "Distance of 27 Dec patches from Jeju Port: 27.5 km (Kukmin) vs 32 km (SBS); not used"
@@ -1264,7 +1272,7 @@
    },
    "status": "queued",
    "published": false,
-   "last_updated": "2026-12-28T13:30Z",
+   "last_updated": "2026-12-30T04:20Z",
    "versions": [
     {
      "card": "tankers-collide-off-jindo-oil-spill",
@@ -3100,6 +3108,76 @@
      "version": 1,
      "card": "2026-12-30T0022-sea-gull-9-abandoned-tanker-auction.json",
      "at": "2026-12-29T22:00Z"
+    }
+   ]
+  },
+  "HM-2026-123001": {
+   "eventId": "HM-2026-123001",
+   "slug": "krilo-eclipse-first-officer-indicted-split",
+   "type": "investigation",
+   "title": "Krilo Eclipse Mate Indicted Over Four Deaths",
+   "location": "SPLIT GATE, CROATIA",
+   "eventDate": "2026-06-14 (collision); indictment reported 2026-12-29",
+   "sources": [
+    {
+     "title": "Podignuta optužnica protiv prvog časnika \"Krila Eclipse\"",
+     "publisher": "HRT (Croatian Radiotelevision)",
+     "url": "https://vijesti.hrt.hr/hrvatska/podignuta-optuznica-protiv-prvog-casnika-krila-eclipse--13085379",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "DORH podigao optužnicu zbog smrti četvero Čeha kod Splitskih vrata",
+     "publisher": "Morski.hr",
+     "url": "https://www.morski.hr/dorh-podigao-optuznicu-zbog-smrti-cetvero-ceha-kod-splitskih-vrata-prvi-casnik-plovio-bez-ukljucenog-radara-i-s-neispravnim-zirokompasom/",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Croatian Fast Ferry's First Mate Faces Charges After Deadly Collision",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/croatian-fast-ferry-s-first-mate-faces-charges-after-deadly-collision",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Podignuta optužnica zbog tragedije u Splitskim vratima! Katamaran brzinom od 32 čvora udario u jedrilicu",
+     "publisher": "Dalmacija Danas",
+     "url": "https://www.dalmacijadanas.hr/podignuta-optuznica-zbog-tragedije-u-splitskim-vratima-katamaran-brzinom-od-32-cvora-udario-u-jedrilicu-i-usmrtio-cetvero-ceha/",
+     "date": "2026-12-29"
+    }
+   ],
+   "verifiedFacts": [
+    "Split County State Attorney's Office indicted Krilo Eclipse first officer at Split County Court for endangering special types of traffic, Art. 225(4) with 225(1) Criminal Code (HRT; Morski.hr; MarEx, 29 Dec 2026)",
+    "Collision 14 Jun 2026 ~11:30, ~0.78 nm north of Splitska vrata, Split-Hvar route; catamaran had 118 passengers, 7 crew (Morski.hr)",
+    "Sailing yacht under sail Trogir-Hvar, 8 Czech nationals; sank; 4 killed, 3 injured (Morski.hr; MarEx)",
+    "Alleged: radar surveillance and alarm system off, gyrocompass faulty, no continuous lookout, speed not adapted to traffic density, yacht from starboard not seen in time (indictment via Morski.hr; HRT; MarEx)",
+    "Catamaran speed about 32 knots (MarEx; Dalmacija Danas)"
+   ],
+   "unverifiedClaims": [
+    "Current custody status of the first officer",
+    "Trial date"
+   ],
+   "conflicts": [
+    "Defendant age: 30 (HRT) vs born 1993 (Morski.hr) / 33 (MarEx)"
+   ],
+   "verificationStatus": "VERIFIED",
+   "priorityScore": 76,
+   "scoreBreakdown": {
+    "recency": 14,
+    "safety": 17,
+    "operational": 12,
+    "regulatory": 9,
+    "human": 9,
+    "industry": 6,
+    "source": 9
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-30T04:20Z",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-30T0622-krilo-eclipse-first-officer-indicted-split.json",
+     "publishAtUtc": "2026-12-30T06:22:00Z",
+     "at": "2026-12-30T04:20Z"
     }
    ]
   }
