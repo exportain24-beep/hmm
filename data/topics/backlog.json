@@ -1046,9 +1046,11 @@
     "https://www.law.cornell.edu/cfr/text/33/83.34"
    ],
    "origin": "chained from 2026-12-30-bend-signal-one-prolonged-blast-rule-34e",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-12-30",
-   "addedBy": "daily-video-desk"
+   "addedBy": "daily-video-desk",
+   "usedBy": "2026-12-30-doubt-signal-five-short-blasts-rule-34d",
+   "usedAt": "2026-12-30"
   },
   {
    "id": "restricted-visibility-sound-signals-for-a-vessel-making-way-rule-35-a",
@@ -1066,6 +1068,26 @@
     "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
    ],
    "origin": "chained from 2026-12-30-bend-signal-one-prolonged-blast-rule-34e",
+   "status": "open",
+   "addedAt": "2026-12-30",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "rule-17-c-why-the-stand-on-vessel-avoids-turning-to-port",
+   "title": "Rule 17(c): why the stand-on vessel avoids turning to port",
+   "stream": "deck",
+   "pillar": "B COLREG",
+   "level": "L2",
+   "priority": 76,
+   "tags": [
+    "exam",
+    "colreg",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.law.cornell.edu/cfr/text/33/83.17"
+   ],
+   "origin": "chained from 2026-12-30-doubt-signal-five-short-blasts-rule-34d",
    "status": "open",
    "addedAt": "2026-12-30",
    "addedBy": "daily-video-desk"

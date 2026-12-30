@@ -1,0 +1,517 @@
+{
+  "id": "2026-12-30-doubt-signal-five-short-blasts-rule-34d",
+  "template": "colreg-scenario",
+  "pillar": "colreg",
+  "series": "COLREG Sound Signals",
+  "level": "L1",
+  "audience": [
+    "OOW",
+    "Deck Cadet",
+    "Second Officer",
+    "Master"
+  ],
+  "title": "Doubt signal: five short and rapid blasts, COLREG Rule 34(d) and Rule 17",
+  "thumbnailText": "IN DOUBT? FIVE SHORT BLASTS",
+  "aspect": "9:16",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "doubt-hook",
+      "kind": "hook",
+      "label": "CROSSING AT NIGHT",
+      "heading": "Green light closing, steady bearing. What do you do?",
+      "motif": "lighthouse",
+      "beat": "hook",
+      "narration": "Her green light is closing, the bearing is steady, and she is not turning. What do you do?",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 500,
+            "y": 430,
+            "bearing": 50,
+            "status": "power",
+            "makingWay": true,
+            "len": 620
+          }
+        ]
+      }
+    },
+    {
+      "id": "doubt-ctx",
+      "kind": "diagram",
+      "label": "THE SITUATION",
+      "heading": "You stand on. She should give way.",
+      "motif": "bridge",
+      "beat": "context",
+      "narration": "You are the OOW, stand-on in a crossing situation. The give-way ship on your port bow should have altered by now.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 600,
+            "y": 620,
+            "view": "top",
+            "len": 200,
+            "r": -90
+          },
+          {
+            "type": "ship",
+            "x": 230,
+            "y": 330,
+            "view": "top",
+            "len": 200,
+            "r": 0
+          },
+          {
+            "type": "label",
+            "x": 820,
+            "y": 700,
+            "text": "STAND-ON",
+            "to": [
+              650,
+              640
+            ],
+            "on": "stand-on"
+          },
+          {
+            "type": "label",
+            "x": 230,
+            "y": 200,
+            "text": "GIVE-WAY",
+            "to": [
+              230,
+              300
+            ],
+            "on": "give-way"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                600,
+                500
+              ],
+              [
+                330,
+                330
+              ]
+            ],
+            "color": "#FDE047",
+            "on": "port"
+          },
+          {
+            "type": "label",
+            "x": 300,
+            "y": 520,
+            "text": "BEARING STEADY",
+            "to": [
+              460,
+              410
+            ],
+            "on": "bow"
+          },
+          {
+            "type": "arrow",
+            "x": 350,
+            "y": 330,
+            "to": [
+              560,
+              330
+            ],
+            "color": "#EF4444",
+            "on": "altered"
+          }
+        ]
+      }
+    },
+    {
+      "id": "doubt-rule",
+      "kind": "diagram",
+      "label": "RULE 34(d)",
+      "heading": "In doubt: at least five short and rapid blasts",
+      "motif": "radar",
+      "beat": "explain",
+      "narration": "Rule 34(d): vessels in sight, approaching. If you do not understand her intentions, or doubt she is doing enough, sound at least five short and rapid blasts. Immediately.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 600,
+            "y": 620,
+            "view": "top",
+            "len": 200,
+            "r": -90
+          },
+          {
+            "type": "ship",
+            "x": 230,
+            "y": 330,
+            "view": "top",
+            "len": 200,
+            "r": 0
+          },
+          {
+            "type": "badge",
+            "x": 820,
+            "y": 160,
+            "text": "IN SIGHT",
+            "on": "sight"
+          },
+          {
+            "type": "label",
+            "x": 230,
+            "y": 200,
+            "text": "INTENTIONS?",
+            "to": [
+              230,
+              300
+            ],
+            "on": "intentions"
+          },
+          {
+            "type": "ring",
+            "x": 600,
+            "y": 560,
+            "r2": 110,
+            "color": "#FDE047",
+            "pulse": true,
+            "on": "five"
+          },
+          {
+            "type": "value",
+            "x": 820,
+            "y": 440,
+            "from": 0,
+            "to2": 5,
+            "unit": "BLASTS",
+            "decimals": 0,
+            "on": "short"
+          },
+          {
+            "type": "badge",
+            "x": 820,
+            "y": 330,
+            "text": "NOW",
+            "on": "Immediately"
+          }
+        ]
+      }
+    },
+    {
+      "id": "doubt-light",
+      "kind": "diagram",
+      "label": "BLASTS AND FLASHES",
+      "heading": "About one second each, lamp optional",
+      "motif": "lighthouse",
+      "beat": "explain",
+      "narration": "A short blast lasts about one second. You may add at least five short and rapid flashes of light. It is for ships in sight, not radar targets in fog.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 330,
+            "y": 470,
+            "bearing": 50,
+            "status": "power",
+            "makingWay": true,
+            "len": 420
+          },
+          {
+            "type": "dim",
+            "x": 620,
+            "y": 250,
+            "to": [
+              720,
+              250
+            ],
+            "text": "ABOUT 1 s",
+            "on": "second"
+          },
+          {
+            "type": "light",
+            "x": 800,
+            "y": 420,
+            "color": "#FFFFFF",
+            "pulse": true,
+            "on": "flashes"
+          },
+          {
+            "type": "label",
+            "x": 800,
+            "y": 560,
+            "text": "5+ FLASHES",
+            "to": [
+              800,
+              440
+            ],
+            "on": "light"
+          },
+          {
+            "type": "cross",
+            "x": 800,
+            "y": 680,
+            "on": "fog"
+          }
+        ]
+      }
+    },
+    {
+      "id": "doubt-example",
+      "kind": "diagram",
+      "label": "STILL NO ACTION",
+      "heading": "Rule 17: now you may act alone",
+      "motif": "voyage",
+      "beat": "example",
+      "narration": "You sound five blasts. She holds on. Rule 17 now lets you act alone, for example a bold turn to starboard. Never alter to port for a vessel on your port side.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 600,
+            "y": 620,
+            "view": "top",
+            "len": 200,
+            "r": -90,
+            "move": {
+              "to": [
+                800,
+                470
+              ],
+              "on": "starboard"
+            }
+          },
+          {
+            "type": "ship",
+            "x": 230,
+            "y": 330,
+            "view": "top",
+            "len": 200,
+            "r": 0
+          },
+          {
+            "type": "ring",
+            "x": 600,
+            "y": 560,
+            "r2": 110,
+            "color": "#FDE047",
+            "on": "five"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                600,
+                620
+              ],
+              [
+                640,
+                520
+              ],
+              [
+                760,
+                470
+              ],
+              [
+                900,
+                460
+              ]
+            ],
+            "color": "#22C55E",
+            "on": "bold"
+          },
+          {
+            "type": "label",
+            "x": 830,
+            "y": 700,
+            "text": "RULE 17(c)",
+            "on": "Never"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                600,
+                620
+              ],
+              [
+                560,
+                520
+              ],
+              [
+                440,
+                450
+              ]
+            ],
+            "color": "#EF4444",
+            "on": "port"
+          },
+          {
+            "type": "cross",
+            "x": 470,
+            "y": 520,
+            "on": "side"
+          }
+        ]
+      }
+    },
+    {
+      "id": "doubt-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "Five blasts are a warning, not a manoeuvre",
+      "motif": "clock",
+      "beat": "mistake",
+      "narration": "The common mistake: sounding the signal, then waiting. Once her action alone cannot avoid collision, Rule 17(b) says you must act.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 600,
+            "y": 560,
+            "view": "top",
+            "len": 200,
+            "r": -90
+          },
+          {
+            "type": "ship",
+            "x": 380,
+            "y": 380,
+            "view": "top",
+            "len": 200,
+            "r": 0
+          },
+          {
+            "type": "clock",
+            "x": 830,
+            "y": 200,
+            "value": 0.2,
+            "on": "waiting"
+          },
+          {
+            "type": "zone",
+            "x": 480,
+            "y": 470,
+            "r2": 150,
+            "color": "#EF4444",
+            "on": "cannot"
+          },
+          {
+            "type": "badge",
+            "x": 820,
+            "y": 660,
+            "text": "RULE 17(b): ACT",
+            "on": "must"
+          }
+        ]
+      }
+    },
+    {
+      "id": "doubt-take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "In doubt? Five short blasts, then be ready to act",
+      "motif": "bridge",
+      "beat": "takeaway",
+      "narration": "In doubt? Five short blasts, and be ready to act yourself."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "motif": "inspection",
+      "narration": "Follow HeyMariner for practical maritime knowledge."
+    }
+  ],
+  "concept": {
+    "domain": "Navigation",
+    "category": "COLREG",
+    "subcategory": "Sound signals",
+    "concept": "Doubt signal in a crossing situation",
+    "microConcept": "Stand-on vessel in doubt sounds at least five short and rapid blasts (Rule 34(d)), may add five flashes, then may act alone under Rule 17(a)(ii) and must act under 17(b); no port turn for a vessel on own port side (17(c))",
+    "contentType": "What Would You Do?",
+    "audience": "Cadet / OOW",
+    "department": "deck",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "COLREG Rules 17, 32(b), 34(d)",
+    "equipment": "Whistle, signalling lamp",
+    "operationalStage": "Navigation watch at sea",
+    "safetyCriticality": "high",
+    "series": "COLREG Sound Signals",
+    "episode": 2,
+    "keyTakeaway": "In doubt? Five short blasts, and be ready to act yourself.",
+    "commonMistake": "Sounding the doubt signal and then waiting for the give-way vessel instead of acting under Rule 17.",
+    "relatedTopics": [
+      "Stand-on vessel: when you may act and when you must (Rule 17(a)(ii) and 17(b))",
+      "Rule 17(c): why the stand-on vessel avoids turning to port",
+      "Manoeuvring light signals that go with whistle signals (Rule 34(b))",
+      "Restricted visibility sound signals for a vessel making way (Rule 35(a))",
+      "Overtaking in a narrow channel: two prolonged and one short (Rule 34(c))"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Collision Regulations, Part D: Rules 32 and 34 (International Regulations as given effect in the UK)",
+      "publisher": "legislation.gov.uk (SI 1989/1798, Schedule 1)",
+      "url": "https://www.legislation.gov.uk/cy/uksi/1989/1798/schedule/part/D./made/data.xht"
+    },
+    {
+      "title": "COLREG Rule 17: Action by stand-on vessel (33 CFR 83.17, text identical to International Rule 17)",
+      "publisher": "Legal Information Institute, Cornell",
+      "url": "https://www.law.cornell.edu/cfr/text/33/83.17"
+    },
+    {
+      "title": "Action by the stand-on vessel (MARS report 200115)",
+      "publisher": "The Nautical Institute",
+      "url": "https://www.nautinst.org/resources-page/200115-action-by-the-stand-on-vessel.html"
+    },
+    {
+      "title": "Convention on the International Regulations for Preventing Collisions at Sea, 1972 (COLREGs)",
+      "publisher": "IMO",
+      "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-30",
+    "notes": "Rule 34(d): vessels in sight of one another approaching; a vessel that fails to understand the other's intentions or actions, or is in doubt whether sufficient action is being taken to avoid collision, shall immediately indicate doubt by at least five short and rapid blasts; may be supplemented by a light signal of at least five short and rapid flashes. Rule 32(b): short blast about one second. Rule 34 applies to vessels in sight; restricted visibility out of sight is Rule 19/35. Rule 17(a)(ii) stand-on may act by her manoeuvre alone once apparent give-way is not taking appropriate action; 17(b) must take action that best aids when collision cannot be avoided by give-way alone; 17(c) power-driven vessel acting under (a)(ii) in a crossing shall, if circumstances admit, not alter to port for a vessel on her own port side. 'Bold turn to starboard' is given as an example, not a prescribed manoeuvre; 'at night' lamp use is illustrative (rule allows the light signal at any time). Chart and lights pictures are schematic."
+  },
+  "meta": {
+    "description": "What is the doubt signal in COLREG? Under Rule 34(d), vessels in sight of one another sound at least five short and rapid blasts when they do not understand the other's intentions or doubt she is doing enough to avoid collision. As stand-on vessel, the signal is a warning, not a manoeuvre: Rule 17 lets you act alone and, at close quarters, requires you to.",
+    "keywords": [
+      "COLREG Rule 34(d)",
+      "doubt signal",
+      "five short blasts",
+      "what does five short blasts mean",
+      "stand-on vessel Rule 17",
+      "crossing situation COLREG",
+      "COLREG sound signals",
+      "OOW watchkeeping"
+    ],
+    "hashtags": [
+      "#COLREG",
+      "#SoundSignals",
+      "#OOW",
+      "#DeckOfficer",
+      "#Seafarers"
+    ],
+    "question": "Have you ever had to sound five short blasts? Did the other ship react?"
+  },
+  "origin": {
+    "type": "queue"
+  }
+}
