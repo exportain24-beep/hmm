@@ -2308,5 +2308,38 @@
         "at": "2026-12-30T10:02:32.657Z"
       }
     }
+  },
+  "ad-2026-12-30-storm-dangerous-half": {
+    "title": "Tropical storm ahead: the dangerous half, the 1-2-3 rule, and the courses that keep clear",
+    "fingerprint": "ad-storm-dangerous-half",
+    "producedAt": "2026-12-30T10:45:57.918Z",
+    "platforms": {
+      "youtube": {
+        "id": "j_uipKQmttE",
+        "url": "https://www.youtube.com/watch?v=j_uipKQmttE",
+        "at": "2026-12-30T12:00:10.258Z"
+      },
+      "facebook": {
+        "id": "1126450597120150",
+        "url": "https://www.facebook.com/reel/1126450597120150",
+        "at": "2026-12-30T12:00:31.675Z"
+      },
+      "instagram": {
+        "id": "18124359377517348",
+        "at": "2026-12-30T12:01:49.353Z"
+      },
+      "tiktok": {
+        "id": "6b34f2ae98eccc947cae7d1d",
+        "at": "2026-12-30T12:02:00.753Z"
+      },
+      "linkedin": {
+        "id": "6b34f2ba066df54c8278013a",
+        "at": "2026-12-30T12:02:12.891Z"
+      },
+      "x": {
+        "id": "6b34f2c56fcef7f14cf0b100",
+        "at": "2026-12-30T12:02:19.992Z"
+      }
+    }
   }
 }
