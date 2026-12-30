@@ -2276,5 +2276,37 @@
         "at": "2026-12-30T07:38:22.027Z"
       }
     }
+  },
+  "2026-12-30-co2-room-leak-single-cylinder-valve": {
+    "title": "CO2 room leak: why one leaking cylinder valve can discharge the whole CO2 bank",
+    "producedAt": "2026-12-30T09:09:34.178Z",
+    "platforms": {
+      "youtube": {
+        "id": "Eu_sFOCbT8U",
+        "url": "https://www.youtube.com/watch?v=Eu_sFOCbT8U",
+        "at": "2026-12-30T10:00:11.969Z"
+      },
+      "facebook": {
+        "id": "1969282551148407",
+        "url": "https://www.facebook.com/reel/1969282551148407",
+        "at": "2026-12-30T10:00:23.740Z"
+      },
+      "instagram": {
+        "id": "18490268638118138",
+        "at": "2026-12-30T10:02:03.616Z"
+      },
+      "tiktok": {
+        "id": "6b34d69c131484acae70dc49",
+        "at": "2026-12-30T10:02:14.801Z"
+      },
+      "linkedin": {
+        "id": "6b34d6a7f4fbbd13cc3ea5e0",
+        "at": "2026-12-30T10:02:25.625Z"
+      },
+      "x": {
+        "id": "6b34d6b2131484acae70e55c",
+        "at": "2026-12-30T10:02:32.657Z"
+      }
+    }
   }
 }
