@@ -1,0 +1,508 @@
+{
+  "template": "safety-alert",
+  "pillar": "safety",
+  "series": "Watertight Integrity",
+  "level": "L2",
+  "audience": [
+    "Engine Rating",
+    "Deck Rating",
+    "Junior Engineer",
+    "OOW",
+    "Engine Cadet"
+  ],
+  "title": "Watertight doors at sea: why one open door floods two compartments (SOLAS II-1/22)",
+  "thumbnailText": "ONE OPEN DOOR, TWO FLOODED",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "wtd-hook",
+      "kind": "hook",
+      "label": "WATERTIGHT INTEGRITY",
+      "heading": "One door propped open: one hole floods two compartments",
+      "motif": "weather",
+      "beat": "hook",
+      "narration": "It is hot in the engine room, so someone props the watertight door open. Now one hole in the hull can flood two compartments.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 60,
+            "y": 300,
+            "w": 210,
+            "h": 300,
+            "level": 0.02,
+            "color": "#2563EB"
+          },
+          {
+            "type": "tank",
+            "x": 280,
+            "y": 300,
+            "w": 210,
+            "h": 300,
+            "level": 0.02,
+            "color": "#2563EB"
+          },
+          {
+            "type": "tank",
+            "x": 500,
+            "y": 300,
+            "w": 210,
+            "h": 300,
+            "level": 0.02,
+            "color": "#2563EB"
+          },
+          {
+            "type": "tank",
+            "x": 720,
+            "y": 300,
+            "w": 210,
+            "h": 300,
+            "level": 0.02,
+            "color": "#2563EB"
+          },
+          {
+            "type": "tank",
+            "x": 280,
+            "y": 300,
+            "w": 430,
+            "h": 300,
+            "level": 0.6,
+            "color": "#2563EB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wtd-ctx",
+      "kind": "diagram",
+      "label": "ON YOUR ROUNDS",
+      "heading": "Door hooked open for cooling air",
+      "motif": "engine",
+      "beat": "context",
+      "narration": "You are on rounds at sea. The watertight door between the engine room and the next compartment is hooked open for cooling air.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 330,
+            "y": 700
+          },
+          {
+            "type": "hull",
+            "x": 640,
+            "y": 120,
+            "w": 60,
+            "h": 580,
+            "color": "#64748B"
+          },
+          {
+            "type": "hatch",
+            "x": 750,
+            "y": 560,
+            "r": -70,
+            "on": "door"
+          },
+          {
+            "type": "label",
+            "x": 780,
+            "y": 220,
+            "text": "DOOR HOOKED OPEN",
+            "to": [
+              740,
+              520
+            ],
+            "on": "hooked"
+          },
+          {
+            "type": "arrow",
+            "x": 900,
+            "y": 420,
+            "to": [
+              560,
+              420
+            ],
+            "color": "#38BDF8",
+            "on": "cooling"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wtd-sub",
+      "kind": "diagram",
+      "label": "SUBDIVISION",
+      "heading": "Damage stability assumes the doors are shut",
+      "motif": "voyage",
+      "beat": "explain",
+      "narration": "Subdivision works only when every watertight compartment is sealed. Damage stability assumes the doors are shut, so a breach floods one compartment, not two.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 60,
+            "y": 300,
+            "w": 210,
+            "h": 300,
+            "level": 0.02,
+            "color": "#2563EB"
+          },
+          {
+            "type": "tank",
+            "x": 280,
+            "y": 300,
+            "w": 210,
+            "h": 300,
+            "level": 0.02,
+            "color": "#2563EB"
+          },
+          {
+            "type": "tank",
+            "x": 500,
+            "y": 300,
+            "w": 210,
+            "h": 300,
+            "level": 0.02,
+            "color": "#2563EB"
+          },
+          {
+            "type": "tank",
+            "x": 720,
+            "y": 300,
+            "w": 210,
+            "h": 300,
+            "level": 0.02,
+            "color": "#2563EB"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 160,
+            "text": "WATERTIGHT BULKHEAD",
+            "to": [
+              500,
+              300
+            ],
+            "on": "watertight"
+          },
+          {
+            "type": "tick",
+            "x": 500,
+            "y": 660,
+            "on": "sealed"
+          },
+          {
+            "type": "tank",
+            "x": 500,
+            "y": 300,
+            "w": 210,
+            "h": 300,
+            "level": 0.6,
+            "color": "#2563EB",
+            "on": "breach"
+          },
+          {
+            "type": "label",
+            "x": 605,
+            "y": 720,
+            "text": "ONE COMPARTMENT",
+            "on": "one"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wtd-rule",
+      "kind": "diagram",
+      "label": "SOLAS II-1/22",
+      "heading": "Closed at sea, opened only to pass",
+      "motif": "inspection",
+      "beat": "explain",
+      "narration": "SOLAS Chapter II-1, regulation 22: watertight doors are kept closed during navigation. One may be opened to pass through, and is closed immediately after.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "hull",
+            "x": 470,
+            "y": 120,
+            "w": 60,
+            "h": 580,
+            "color": "#64748B"
+          },
+          {
+            "type": "doc",
+            "x": 220,
+            "y": 300,
+            "text": "SOLAS II-1/22",
+            "on": "solas"
+          },
+          {
+            "type": "label",
+            "x": 780,
+            "y": 220,
+            "text": "CLOSED AT SEA",
+            "on": "closed"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                300,
+                620
+              ],
+              [
+                700,
+                620
+              ]
+            ],
+            "mover": "dot",
+            "on": "pass"
+          },
+          {
+            "type": "tick",
+            "x": 780,
+            "y": 480,
+            "on": "immediately"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wtd-example",
+      "kind": "diagram",
+      "label": "WHAT YOU DO",
+      "heading": "Close it, check it, report it",
+      "motif": "engine",
+      "beat": "example",
+      "narration": "So you close it, check that it seals, and report it, so the heat is solved with ventilation, not an open door.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 330,
+            "y": 700
+          },
+          {
+            "type": "hull",
+            "x": 640,
+            "y": 120,
+            "w": 60,
+            "h": 580,
+            "color": "#64748B"
+          },
+          {
+            "type": "hatch",
+            "x": 750,
+            "y": 560,
+            "r": -70,
+            "off": "close"
+          },
+          {
+            "type": "tick",
+            "x": 670,
+            "y": 420,
+            "on": "seals"
+          },
+          {
+            "type": "doc",
+            "x": 860,
+            "y": 250,
+            "text": "REPORT",
+            "s": 0.8,
+            "on": "report"
+          },
+          {
+            "type": "arrow",
+            "x": 560,
+            "y": 160,
+            "to": [
+              300,
+              160
+            ],
+            "color": "#38BDF8",
+            "on": "ventilation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wtd-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "A safety barrier, not a comfort fitting",
+      "motif": "weather",
+      "beat": "mistake",
+      "narration": "The common mistake: treating it as a comfort fitting. Propped open as routine, it joins two compartments into one, the flooding her damage stability did not assume.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "tank",
+            "x": 60,
+            "y": 300,
+            "w": 210,
+            "h": 300,
+            "level": 0.02,
+            "color": "#2563EB"
+          },
+          {
+            "type": "tank",
+            "x": 280,
+            "y": 300,
+            "w": 210,
+            "h": 300,
+            "level": 0.02,
+            "color": "#2563EB"
+          },
+          {
+            "type": "tank",
+            "x": 500,
+            "y": 300,
+            "w": 210,
+            "h": 300,
+            "level": 0.02,
+            "color": "#2563EB"
+          },
+          {
+            "type": "tank",
+            "x": 720,
+            "y": 300,
+            "w": 210,
+            "h": 300,
+            "level": 0.02,
+            "color": "#2563EB"
+          },
+          {
+            "type": "cross",
+            "x": 500,
+            "y": 200,
+            "on": "comfort"
+          },
+          {
+            "type": "ring",
+            "x": 500,
+            "y": 540,
+            "r2": 60,
+            "color": "#EF4444",
+            "on": "propped"
+          },
+          {
+            "type": "tank",
+            "x": 280,
+            "y": 300,
+            "w": 430,
+            "h": 300,
+            "level": 0.6,
+            "color": "#2563EB",
+            "on": "joins"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 690,
+            "text": "TWO FLOODED",
+            "color": "#EF4444",
+            "on": "flooding"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wtd-take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "A watertight door is only watertight when shut",
+      "motif": "lifeboat",
+      "beat": "takeaway",
+      "narration": "A watertight door is only watertight when it is shut."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Marine Notice 78: Passenger ship watertight doors (SOLAS II-1/22)",
+      "publisher": "The Bahamas Maritime Authority",
+      "url": "https://www.bahamasmaritime.com/wp-content/uploads/2022/03/MN078-Passenger-Ship-Watertight-Doors-v1.0.pdf"
+    },
+    {
+      "title": "Safety flash: watertight door and emergency hatch found open at sea",
+      "publisher": "IMCA",
+      "date": "2025",
+      "url": "https://www.imca-int.com/resources/safety/safety-flashes/2025-watertight-door-and-emergency-hatch-found-open-at-sea/?pdf"
+    },
+    {
+      "title": "MSC.1/Circ.1380: Guidance for watertight doors on passenger ships which may be opened during navigation",
+      "publisher": "IMO (via Deutsche Flagge)",
+      "url": "https://www.deutsche-flagge.de/de/redaktion/dokumente/interpretationen/solas/ii-1/msc-1-circ-1380-guidance-for-watertight-doors-on-passenger-ships-which-may-be-opened-during-navigation-secretariat.pdf"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-30",
+    "notes": "SOLAS II-1/22 (as cited by BMA MN078 and the IMCA safety flash): watertight doors shall be kept closed during navigation except as specified; a watertight door may be opened during navigation to permit passage and must be immediately closed when transit is complete. IMCA 2025 flash: watertight doors and an emergency hatch found open in an engine room at sea, likely propped open for heat/ventilation and as routine; lesson: barriers not comfort measures, solve heat with proper ventilation. Exceptions (e.g. passenger-ship doors permitted open by the Administration, MSC.1/Circ.1380) and door classes depend on ship type, flag and the ship's approved documentation; narration states only the general rule. 'Damage stability assumes the doors are shut' is the subdivision principle: watertight doors form part of the watertight boundary of each compartment. Compartment drawing is schematic."
+  },
+  "meta": {
+    "description": "Why must watertight doors stay closed at sea? SOLAS II-1 regulation 22 keeps them shut during navigation, opened only to pass and closed immediately after, because subdivision and damage stability assume every compartment is sealed. A door propped open for cooling air turns one flooded compartment into two.",
+    "keywords": [
+      "watertight doors",
+      "SOLAS II-1 regulation 22",
+      "watertight door closed at sea",
+      "subdivision and damage stability",
+      "watertight integrity",
+      "engine room watertight door",
+      "ship stability",
+      "PSC watertight doors"
+    ],
+    "hashtags": [
+      "#MaritimeSafety",
+      "#SOLAS",
+      "#ShipStability",
+      "#EngineRoom",
+      "#Seafarers"
+    ],
+    "question": "Have you ever found a watertight door hooked open at sea? What did you do?"
+  },
+  "concept": {
+    "domain": "Safety",
+    "category": "Watertight integrity",
+    "subcategory": "Watertight doors",
+    "concept": "Why watertight doors stay closed during navigation",
+    "microConcept": "An open door joins two compartments, beyond what damage stability assumed; SOLAS II-1/22 closed at sea, open only to pass",
+    "contentType": "Common Mistake",
+    "audience": "Ratings / Engineers / OOW",
+    "department": "both",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "SOLAS II-1/22",
+    "equipment": "Watertight doors",
+    "operationalStage": "At sea, rounds and watchkeeping",
+    "safetyCriticality": "high",
+    "series": "Watertight Integrity",
+    "episode": 1,
+    "keyTakeaway": "A watertight door is only watertight when it is shut.",
+    "commonMistake": "Propping a watertight door open for cooling air or convenience as a routine.",
+    "relatedTopics": [
+      "Watertight door indicators on the bridge",
+      "Damage stability: what a flooded compartment does to GM",
+      "Passenger ship watertight door drills",
+      "Weathertight versus watertight closures"
+    ]
+  },
+  "id": "2026-12-30-watertight-doors-closed-at-sea-solas-ii-1-22",
+  "aspect": "9:16",
+  "origin": {
+    "type": "queue"
+  }
+}

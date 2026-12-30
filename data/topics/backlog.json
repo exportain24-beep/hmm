@@ -309,9 +309,11 @@
     "https://www.ukpandi.com/news-and-resources/news/article/imo-regulatory-update-2026/"
    ],
    "origin": "Ships must carry and apply the 2025 edition from 1 January 2027",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-12-27",
-   "addedBy": "weekly-discovery"
+   "addedBy": "weekly-discovery",
+   "usedBy": "2026-12-30-dri-a-briquettes-certificate-limits-imsbc-08-25",
+   "usedAt": "2026-12-30"
   },
   {
    "id": "ecdis-route-check-how-to-run-it-properly",
@@ -694,9 +696,11 @@
     "https://www.ntsb.gov/news/press-releases/Pages/NR20260915.aspx"
    ],
    "origin": "NTSB lesson: maintain watertight integrity",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-11-15",
-   "addedBy": "weekly-scout"
+   "addedBy": "weekly-scout",
+   "usedBy": "2026-12-30-watertight-doors-closed-at-sea-solas-ii-1-22",
+   "usedAt": "2026-12-30"
   },
   {
    "id": "bauxite-dynamic-separation",
@@ -753,7 +757,9 @@
     "https://gov.uk/government/publications/safety-bulletin-12-accidental-carbon-dioxide-releases-onboard-uk-merchant-vessels/safety-bulletin-12-accidental-co2-releases-onboard-2-uk-merchant-vessels"
    ],
    "origin": "chained from 2026-12-27-co2-cylinder-weighing-90-percent-charge",
-   "status": "open"
+   "status": "used",
+   "usedBy": "2026-12-30-co2-room-leak-single-cylinder-valve",
+   "usedAt": "2026-12-30"
   },
   {
    "id": "dri-apparent-density-and-self-heating",
@@ -779,9 +785,11 @@
     "https://www.westpandi.com/News-and-Resources/News/October-2025/SOLAS-Amendments-to-the-IMSBC-Code-(Amendment-08-2/"
    ],
    "origin": "DRI fires and explosions have destroyed bulk carriers",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-12-27",
-   "addedBy": "weekly-discovery"
+   "addedBy": "weekly-discovery",
+   "usedBy": "2026-12-30-dri-a-briquettes-certificate-limits-imsbc-08-25",
+   "usedAt": "2026-12-30"
   },
   {
    "id": "not-all-encs-include-t-and-p-notices",
@@ -972,9 +980,11 @@
     "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
    ],
    "origin": "Deep-draught groundings happen when the window is assumed, not calculated",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-12-27",
-   "addedBy": "weekly-discovery"
+   "addedBy": "weekly-discovery",
+   "usedBy": "2026-12-30-tidal-window-bar-crossing-calculation",
+   "usedAt": "2026-12-30"
   },
   {
    "id": "narrow-channel-rule-9-do-not-impede-a-vessel-that-can-only-navigate-wi",
@@ -1014,8 +1024,50 @@
     "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf"
    ],
    "origin": "chained from 2026-12-29-narrow-channel-rule-9-sailing-yacht-not-impede",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk",
+   "usedBy": "2026-12-30-bend-signal-one-prolonged-blast-rule-34e",
+   "usedAt": "2026-12-30"
+  },
+  {
+   "id": "doubt-signal-at-least-five-short-and-rapid-blasts-rule-34-d",
+   "title": "Doubt signal: at least five short and rapid blasts (Rule 34(d))",
+   "stream": "deck",
+   "pillar": "B COLREG",
+   "level": "L1",
+   "priority": 76,
+   "tags": [
+    "exam",
+    "colreg",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.law.cornell.edu/cfr/text/33/83.34"
+   ],
+   "origin": "chained from 2026-12-30-bend-signal-one-prolonged-blast-rule-34e",
+   "status": "open",
+   "addedAt": "2026-12-30",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "restricted-visibility-sound-signals-for-a-vessel-making-way-rule-35-a",
+   "title": "Restricted visibility sound signals for a vessel making way (Rule 35(a))",
+   "stream": "deck",
+   "pillar": "B COLREG",
+   "level": "L2",
+   "priority": 76,
+   "tags": [
+    "exam",
+    "colreg",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+   ],
+   "origin": "chained from 2026-12-30-bend-signal-one-prolonged-blast-rule-34e",
+   "status": "open",
+   "addedAt": "2026-12-30",
    "addedBy": "daily-video-desk"
   },
   {
@@ -1153,6 +1205,26 @@
    "origin": "chained from 2026-12-29-gmdss-reserve-source-of-energy-batteries",
    "status": "open",
    "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "air-draught-under-a-bridge-at-high-water",
+   "title": "Air draught under a bridge at high water",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L3",
+   "priority": 74,
+   "tags": [
+    "calc",
+    "critical",
+    "accident"
+   ],
+   "startFrom": [
+    "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-tide-tables"
+   ],
+   "origin": "chained from 2026-12-30-tidal-window-bar-crossing-calculation",
+   "status": "open",
+   "addedAt": "2026-12-30",
    "addedBy": "daily-video-desk"
   },
   {
@@ -2932,6 +3004,64 @@
    "addedBy": "daily-video-desk"
   },
   {
+   "id": "manoeuvring-light-signals-that-go-with-whistle-signals-rule-34-b",
+   "title": "Manoeuvring light signals that go with whistle signals (Rule 34(b))",
+   "stream": "deck",
+   "pillar": "B COLREG",
+   "level": "L2",
+   "priority": 64,
+   "tags": [
+    "exam",
+    "colreg",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.law.cornell.edu/cfr/text/33/83.34"
+   ],
+   "origin": "chained from 2026-12-30-bend-signal-one-prolonged-blast-rule-34e",
+   "status": "open",
+   "addedAt": "2026-12-30",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "stabilized-fish-meal-class-9-or-group-c",
+   "title": "Stabilized fish meal: Class 9 or Group C",
+   "stream": "deck",
+   "pillar": "H Cargo",
+   "level": "L3",
+   "priority": 64,
+   "tags": [
+    "new",
+    "psc"
+   ],
+   "startFrom": [
+    "https://ww2.eagle.org/content/dam/eagle/regulatory-news/2026/regulatory-news-imsbc-code.pdf"
+   ],
+   "origin": "chained from 2026-12-30-dri-a-briquettes-certificate-limits-imsbc-08-25",
+   "status": "open",
+   "addedAt": "2026-12-30",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "imsbc-certificate-of-fitness-re-issue-for-new-cargoes",
+   "title": "IMSBC certificate of fitness re-issue for new cargoes",
+   "stream": "deck",
+   "pillar": "H Cargo",
+   "level": "L3",
+   "priority": 64,
+   "tags": [
+    "new",
+    "psc"
+   ],
+   "startFrom": [
+    "https://ww2.eagle.org/content/dam/eagle/regulatory-news/2026/regulatory-news-imsbc-code.pdf"
+   ],
+   "origin": "chained from 2026-12-30-dri-a-briquettes-certificate-limits-imsbc-08-25",
+   "status": "open",
+   "addedAt": "2026-12-30",
+   "addedBy": "daily-video-desk"
+  },
+  {
    "id": "gnss-jamming-and-spoofing-what-to-watch-for",
    "title": "GNSS jamming and spoofing: what to watch for",
    "stream": "deck",
@@ -3434,6 +3564,44 @@
    "origin": "chained from 2026-12-29-imsbc-shipper-declaration-before-loading-bulk",
    "status": "open",
    "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "co2-release-sequence-two-separate-controls",
+   "title": "CO2 release sequence: two separate controls",
+   "stream": "engine",
+   "pillar": "F Engineering",
+   "level": "L3",
+   "priority": 62,
+   "tags": [
+    "psc",
+    "critical"
+   ],
+   "startFrom": [
+    "https://gov.uk/maib-reports/unintentional-release-of-carbon-dioxide-from-fixed-fire-extinguishing-systems-on-ro-ro-vessels-eddystone-and-red-eagle"
+   ],
+   "origin": "chained from 2026-12-30-co2-room-leak-single-cylinder-valve",
+   "status": "open",
+   "addedAt": "2026-12-30",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "iron-ore-briquettes-tank-top-load-from-very-dense-cargo",
+   "title": "Iron ore briquettes: tank-top load from very dense cargo",
+   "stream": "deck",
+   "pillar": "H Cargo",
+   "level": "L3",
+   "priority": 62,
+   "tags": [
+    "new",
+    "critical"
+   ],
+   "startFrom": [
+    "https://ww2.eagle.org/content/dam/eagle/regulatory-news/2026/regulatory-news-imsbc-code.pdf"
+   ],
+   "origin": "chained from 2026-12-30-dri-a-briquettes-certificate-limits-imsbc-08-25",
+   "status": "open",
+   "addedAt": "2026-12-30",
    "addedBy": "daily-video-desk"
   },
   {
@@ -4047,6 +4215,25 @@
    "addedBy": "daily-video-desk"
   },
   {
+   "id": "hydrostatic-testing-of-co2-cylinders-at-10-and-20-years",
+   "title": "Hydrostatic testing of CO2 cylinders at 10 and 20 years",
+   "stream": "engine",
+   "pillar": "F Engineering",
+   "level": "L3",
+   "priority": 60,
+   "tags": [
+    "psc",
+    "exam"
+   ],
+   "startFrom": [
+    "https://gov.uk/government/publications/safety-bulletin-12-accidental-carbon-dioxide-releases-onboard-uk-merchant-vessels/safety-bulletin-12-accidental-co2-releases-onboard-2-uk-merchant-vessels"
+   ],
+   "origin": "chained from 2026-12-30-co2-room-leak-single-cylinder-valve",
+   "status": "open",
+   "addedAt": "2026-12-30",
+   "addedBy": "daily-video-desk"
+  },
+  {
    "id": "mooring-winch-brakes-and-brake-rendering",
    "title": "Mooring winch brakes and brake rendering",
    "stream": "deck",
@@ -4415,6 +4602,25 @@
    "origin": "chained from 2026-12-29-heavy-lift-list-suspended-weight-calculation",
    "status": "open",
    "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "damage-stability-what-a-flooded-compartment-does-to-gm",
+   "title": "Damage stability: what a flooded compartment does to GM",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L4",
+   "priority": 58,
+   "tags": [
+    "exam",
+    "critical"
+   ],
+   "startFrom": [
+    "https://assets.publishing.service.gov.uk/media/69e78c96d36883a64473b7ce/MIN_653_Deck_Oral_Exam_Syllabus_-_Amendment_1__April_2026_.pdf"
+   ],
+   "origin": "chained from 2026-12-30-watertight-doors-closed-at-sea-solas-ii-1-22",
+   "status": "open",
+   "addedAt": "2026-12-30",
    "addedBy": "daily-video-desk"
   },
   {
@@ -5623,6 +5829,120 @@
    "addedBy": "daily-video-desk"
   },
   {
+   "id": "overtaking-in-a-narrow-channel-two-prolonged-and-one-short-rule-34-c",
+   "title": "Overtaking in a narrow channel: two prolonged and one short (Rule 34(c))",
+   "stream": "deck",
+   "pillar": "B COLREG",
+   "level": "L2",
+   "priority": 56,
+   "tags": [
+    "exam",
+    "colreg"
+   ],
+   "startFrom": [
+    "https://www.law.cornell.edu/cfr/text/33/83.34"
+   ],
+   "origin": "chained from 2026-12-30-bend-signal-one-prolonged-blast-rule-34e",
+   "status": "open",
+   "addedAt": "2026-12-30",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "blocked-co2-pilot-hoses-maib-safety-warning",
+   "title": "Blocked CO2 pilot hoses (MAIB safety warning)",
+   "stream": "engine",
+   "pillar": "F Engineering",
+   "level": "L3",
+   "priority": 56,
+   "tags": [
+    "accident",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.gov.uk/maib-reports/safety-warning-issued-after-discovery-of-blocked-fixed-co2-fire-extinquishing-system-pilot-hoses"
+   ],
+   "origin": "chained from 2026-12-30-co2-room-leak-single-cylinder-valve",
+   "status": "open",
+   "addedAt": "2026-12-30",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "rule-of-twelfths-height-of-tide-at-a-given-time",
+   "title": "Rule of twelfths: height of tide at a given time",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L2",
+   "priority": 56,
+   "tags": [
+    "exam",
+    "calc"
+   ],
+   "startFrom": [
+    "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-tide-tables"
+   ],
+   "origin": "chained from 2026-12-30-tidal-window-bar-crossing-calculation",
+   "status": "open",
+   "addedAt": "2026-12-30",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "secondary-port-tidal-corrections",
+   "title": "Secondary port tidal corrections",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L3",
+   "priority": 56,
+   "tags": [
+    "exam",
+    "calc"
+   ],
+   "startFrom": [
+    "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-tide-tables"
+   ],
+   "origin": "chained from 2026-12-30-tidal-window-bar-crossing-calculation",
+   "status": "open",
+   "addedAt": "2026-12-30",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "barometric-pressure-correction-to-predicted-tide",
+   "title": "Barometric pressure correction to predicted tide",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L3",
+   "priority": 56,
+   "tags": [
+    "calc",
+    "exam"
+   ],
+   "startFrom": [
+    "https://www.linz.govt.nz/guidance/marine-information/tides/meteorological-effects-tides"
+   ],
+   "origin": "chained from 2026-12-30-tidal-window-bar-crossing-calculation",
+   "status": "open",
+   "addedAt": "2026-12-30",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "dri-b-inerting-the-hold-with-nitrogen",
+   "title": "DRI (B): inerting the hold with nitrogen",
+   "stream": "deck",
+   "pillar": "H Cargo",
+   "level": "L4",
+   "priority": 56,
+   "tags": [
+    "critical",
+    "accident"
+   ],
+   "startFrom": [
+    "https://ww2.eagle.org/content/dam/eagle/regulatory-news/2026/regulatory-news-imsbc-code.pdf"
+   ],
+   "origin": "chained from 2026-12-30-dri-a-briquettes-certificate-limits-imsbc-08-25",
+   "status": "open",
+   "addedAt": "2026-12-30",
+   "addedBy": "daily-video-desk"
+  },
+  {
    "id": "pfos-foam-ban-what-crews-must-do",
    "title": "PFOS foam ban: what crews must do with old foam",
    "stream": "safety",
@@ -6183,6 +6503,25 @@
    "addedBy": "daily-video-desk"
   },
   {
+   "id": "weathertight-versus-watertight-closures",
+   "title": "Weathertight versus watertight closures",
+   "stream": "deck",
+   "pillar": "C Deck Operations",
+   "level": "L1",
+   "priority": 52,
+   "tags": [
+    "exam",
+    "faq"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+   ],
+   "origin": "chained from 2026-12-30-watertight-doors-closed-at-sea-solas-ii-1-22",
+   "status": "open",
+   "addedAt": "2026-12-30",
+   "addedBy": "daily-video-desk"
+  },
+  {
    "id": "hatch-cover-weathertightness-checks",
    "title": "Hatch cover weathertightness checks",
    "stream": "deck",
@@ -6345,6 +6684,44 @@
    ],
    "origin": "chained from 2026-12-27-co2-cylinder-weighing-90-percent-charge",
    "status": "open"
+  },
+  {
+   "id": "ultrasonic-level-checks-of-co2-cylinders",
+   "title": "Ultrasonic level checks of CO2 cylinders",
+   "stream": "engine",
+   "pillar": "F Engineering",
+   "level": "L2",
+   "priority": 50,
+   "tags": [
+    "psc",
+    "visual"
+   ],
+   "startFrom": [
+    "https://gov.uk/government/publications/safety-bulletin-12-accidental-carbon-dioxide-releases-onboard-uk-merchant-vessels/safety-bulletin-12-accidental-co2-releases-onboard-2-uk-merchant-vessels"
+   ],
+   "origin": "chained from 2026-12-30-co2-room-leak-single-cylinder-valve",
+   "status": "open",
+   "addedAt": "2026-12-30",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "watertight-door-indicators-on-the-bridge",
+   "title": "Watertight door indicators on the bridge",
+   "stream": "safety",
+   "pillar": "I Safety & Emergency",
+   "level": "L2",
+   "priority": 50,
+   "tags": [
+    "psc",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.bahamasmaritime.com/wp-content/uploads/2022/03/MN078-Passenger-Ship-Watertight-Doors-v1.0.pdf"
+   ],
+   "origin": "chained from 2026-12-30-watertight-doors-closed-at-sea-solas-ii-1-22",
+   "status": "open",
+   "addedAt": "2026-12-30",
+   "addedBy": "daily-video-desk"
   },
   {
    "id": "enc-isolated-danger-symbol-and-why-it-matters",
@@ -7550,6 +7927,24 @@
    "origin": "chained from 2026-12-28-enc-t-and-p-notices-admiralty-information-overlay",
    "status": "open",
    "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "passenger-ship-watertight-door-drills",
+   "title": "Passenger ship watertight door drills",
+   "stream": "safety",
+   "pillar": "I Safety & Emergency",
+   "level": "L2",
+   "priority": 42,
+   "tags": [
+    "psc"
+   ],
+   "startFrom": [
+    "https://www.bahamasmaritime.com/wp-content/uploads/2022/03/MN078-Passenger-Ship-Watertight-Doors-v1.0.pdf"
+   ],
+   "origin": "chained from 2026-12-30-watertight-doors-closed-at-sea-solas-ii-1-22",
+   "status": "open",
+   "addedAt": "2026-12-30",
    "addedBy": "daily-video-desk"
   },
   {

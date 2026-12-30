@@ -1,0 +1,468 @@
+{
+  "template": "educational-explainer",
+  "pillar": "deck",
+  "series": "Cargo Hazards",
+  "level": "L3",
+  "audience": [
+    "Chief Officer",
+    "Master",
+    "Second Officer",
+    "Deck Cadet"
+  ],
+  "title": "DRI (A) briquettes: four certificate limits from 1 January 2027 (IMSBC 08-25)",
+  "thumbnailText": "DRI: FOUR NUMBERS OR NO LOAD",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "dri-hook",
+      "kind": "hook",
+      "label": "CARGO HAZARD",
+      "heading": "Hot-moulded DRI briquettes: four numbers decide",
+      "motif": "cargo",
+      "beat": "hook",
+      "narration": "From 2027, hot-moulded DRI briquettes come with four numbers. One out, and the cargo stays ashore.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "section",
+            "x": 330,
+            "y": 700,
+            "w": 400,
+            "variant": "bulk",
+            "level": 0.55,
+            "value": 0.6
+          },
+          {
+            "type": "doc",
+            "x": 800,
+            "y": 360,
+            "text": "CERTIFICATE"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dri-ctx",
+      "kind": "diagram",
+      "label": "BEFORE LOADING",
+      "heading": "IMSBC Amendment 08-25 is mandatory",
+      "motif": "inspection",
+      "beat": "context",
+      "narration": "You are Chief Officer, loading DRI (A) briquettes. IMSBC Amendment 08-25 is mandatory from 1 January 2027.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "section",
+            "x": 330,
+            "y": 700,
+            "w": 400,
+            "variant": "bulk",
+            "level": 0.55,
+            "value": 0.6
+          },
+          {
+            "type": "ring",
+            "x": 330,
+            "y": 560,
+            "r2": 120,
+            "on": "loading"
+          },
+          {
+            "type": "label",
+            "x": 330,
+            "y": 300,
+            "text": "DRI (A) BRIQUETTES",
+            "to": [
+              330,
+              540
+            ],
+            "on": "briquettes"
+          },
+          {
+            "type": "doc",
+            "x": 800,
+            "y": 300,
+            "text": "IMSBC 08-25",
+            "on": "imsbc"
+          },
+          {
+            "type": "label",
+            "x": 800,
+            "y": 520,
+            "text": "MANDATORY 2027",
+            "on": "mandatory"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dri-why",
+      "kind": "diagram",
+      "label": "WHY IT CHANGED",
+      "heading": "Fines raise the self-heating hazard",
+      "motif": "fire",
+      "beat": "explain",
+      "narration": "Why? Poor briquettes break into tiny particles; fines increase self-heating. So the schedule adds apparent density.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "section",
+            "x": 330,
+            "y": 700,
+            "w": 400,
+            "variant": "bulk",
+            "level": 0.55,
+            "value": 0.6
+          },
+          {
+            "type": "ring",
+            "x": 330,
+            "y": 560,
+            "r2": 110,
+            "color": "#F97316",
+            "on": "break"
+          },
+          {
+            "type": "label",
+            "x": 330,
+            "y": 300,
+            "text": "FINES",
+            "to": [
+              330,
+              540
+            ],
+            "on": "fines"
+          },
+          {
+            "type": "zone",
+            "x": 330,
+            "y": 590,
+            "r2": 90,
+            "color": "#EF4444",
+            "on": "self"
+          },
+          {
+            "type": "label",
+            "x": 790,
+            "y": 400,
+            "text": "APPARENT DENSITY",
+            "on": "apparent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dri-limits1",
+      "kind": "diagram",
+      "label": "THE CERTIFICATE",
+      "heading": "Density above 5,000; fines max 5%",
+      "motif": "chart",
+      "beat": "explain",
+      "narration": "The shipper's certificate, by a competent person the port State recognises, shows apparent density above 5,000 kilograms per cubic metre, and fines under 6.35 millimetres at most 5 percent.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "section",
+            "x": 330,
+            "y": 700,
+            "w": 400,
+            "variant": "bulk",
+            "level": 0.55,
+            "value": 0.6
+          },
+          {
+            "type": "doc",
+            "x": 800,
+            "y": 200,
+            "text": "CERTIFICATE",
+            "s": 0.8,
+            "on": "certificate"
+          },
+          {
+            "type": "value",
+            "x": 800,
+            "y": 430,
+            "from": 4000,
+            "to2": 5000,
+            "unit": " kg/m3",
+            "size": 64,
+            "on": "5"
+          },
+          {
+            "type": "label",
+            "x": 800,
+            "y": 510,
+            "text": "DENSITY ABOVE",
+            "on": "kilograms"
+          },
+          {
+            "type": "value",
+            "x": 800,
+            "y": 640,
+            "from": 0,
+            "to2": 5,
+            "unit": "% fines",
+            "size": 64,
+            "on": "fines"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dri-limits2",
+      "kind": "diagram",
+      "label": "THE CERTIFICATE",
+      "heading": "Moisture max 1.0%, temperature max 65 C",
+      "motif": "tank",
+      "beat": "explain",
+      "narration": "Moisture at most 1.0 percent, and temperature at most 65 degrees Celsius.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "section",
+            "x": 330,
+            "y": 700,
+            "w": 400,
+            "variant": "bulk",
+            "level": 0.55,
+            "value": 0.6
+          },
+          {
+            "type": "doc",
+            "x": 800,
+            "y": 200,
+            "text": "CERTIFICATE",
+            "s": 0.8
+          },
+          {
+            "type": "value",
+            "x": 800,
+            "y": 430,
+            "from": 0,
+            "to2": 1.0,
+            "decimals": 1,
+            "unit": "% water",
+            "size": 64,
+            "on": "moisture"
+          },
+          {
+            "type": "gauge",
+            "x": 800,
+            "y": 600,
+            "value": 0.65,
+            "text": "65 C",
+            "on": "temperature"
+          },
+          {
+            "type": "tick",
+            "x": 900,
+            "y": 200,
+            "on": "celsius"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dri-example",
+      "kind": "diagram",
+      "label": "REAL CASE",
+      "heading": "One limit out: the cargo shall not be loaded",
+      "motif": "cargo",
+      "beat": "example",
+      "narration": "The certificate shows 1.3 percent moisture. One limit out: the cargo shall not be loaded. Stop, and tell the Master and the shipper.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "section",
+            "x": 330,
+            "y": 700,
+            "w": 400,
+            "variant": "bulk",
+            "level": 0,
+            "value": 0.4
+          },
+          {
+            "type": "doc",
+            "x": 800,
+            "y": 220,
+            "text": "CERTIFICATE",
+            "s": 0.8
+          },
+          {
+            "type": "value",
+            "x": 800,
+            "y": 430,
+            "from": 0,
+            "to2": 1.3,
+            "decimals": 1,
+            "unit": "% water",
+            "size": 64,
+            "color": "#EF4444",
+            "on": "moisture"
+          },
+          {
+            "type": "cross",
+            "x": 330,
+            "y": 560,
+            "on": "loaded"
+          },
+          {
+            "type": "label",
+            "x": 800,
+            "y": 620,
+            "text": "INFORM MASTER",
+            "on": "tell"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dri-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "Whole briquettes only: no added fines",
+      "motif": "inspection",
+      "beat": "mistake",
+      "narration": "The common mistake: accepting fines, dust or loose pellets mixed in. The cargo must be essentially whole, intact briquettes.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "section",
+            "x": 330,
+            "y": 700,
+            "w": 400,
+            "variant": "bulk",
+            "level": 0.55,
+            "value": 0.6
+          },
+          {
+            "type": "zone",
+            "x": 330,
+            "y": 600,
+            "r2": 80,
+            "color": "#EF4444",
+            "on": "fines"
+          },
+          {
+            "type": "cross",
+            "x": 560,
+            "y": 400,
+            "on": "dust"
+          },
+          {
+            "type": "tick",
+            "x": 330,
+            "y": 400,
+            "on": "whole"
+          },
+          {
+            "type": "label",
+            "x": 800,
+            "y": 300,
+            "text": "WHOLE BRIQUETTES",
+            "on": "intact"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dri-take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "DRI (A): four limits inside, or no loading",
+      "motif": "globe",
+      "beat": "takeaway",
+      "narration": "DRI (A): four limits, all inside, or no loading."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Regulatory news: IMSBC Code Amendment 08-25",
+      "publisher": "ABS",
+      "date": "2026",
+      "url": "https://ww2.eagle.org/content/dam/eagle/regulatory-news/2026/regulatory-news-imsbc-code.pdf"
+    },
+    {
+      "title": "MIN 730 (M) Carriage of cargoes: amendments to mandatory international instruments 2026",
+      "publisher": "Maritime and Coastguard Agency",
+      "url": "https://www.gov.uk/government/publications/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026"
+    },
+    {
+      "title": "SOLAS: Amendments to the IMSBC Code (Amendment 08-25)",
+      "publisher": "West P&I",
+      "date": "2025-10",
+      "url": "https://www.westpandi.com/News-and-Resources/News/October-2025/SOLAS-Amendments-to-the-IMSBC-Code-(Amendment-08-2/"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-30",
+    "notes": "Amendment 08-25 (MSC.575(110)) voluntary from 1 January 2026, mandatory 1 January 2027 (West P&I, ABS, MCA MIN 730). MIN 730: DRI (A) and (B) schedules add apparent density to avoid poor-quality briquettes that readily break into very small particles, which can increase the self-heating hazard. ABS summary of the amended DRI (A) schedule: before loading the shipper provides a certificate from a competent person recognized by the port State authority confirming apparent density above 5,000 kg/m3 (ISO 15968:2016), fines under 6.35 mm not exceeding 5% by weight, moisture not exceeding 1.0%, temperature not exceeding 65 C; cargo outside any of these limits shall not be loaded; cargo must consist essentially of whole, intact briquettes and adding fines, dust or loose pellets is prohibited. The 1.3% moisture case is illustrative. The full schedule (stowage, ventilation, hold condition) must be read in the Code itself."
+  },
+  "meta": {
+    "description": "What changes for Direct Reduced Iron (A), hot-moulded briquettes, when IMSBC Amendment 08-25 becomes mandatory on 1 January 2027? The shipper's certificate must show apparent density above 5,000 kg/m3, fines under 6.35 mm max 5%, moisture max 1.0% and temperature max 65 C. Any value outside, and the cargo is not loaded.",
+    "keywords": [
+      "IMSBC Amendment 08-25",
+      "direct reduced iron DRI (A)",
+      "DRI hot-moulded briquettes",
+      "IMSBC Code 2027",
+      "apparent density DRI",
+      "self-heating cargo",
+      "bulk carrier chief officer",
+      "solid bulk cargo hazards"
+    ],
+    "hashtags": [
+      "#IMSBC",
+      "#BulkCarrier",
+      "#CargoSafety",
+      "#ChiefOfficer",
+      "#Seafarers"
+    ],
+    "question": "Has your ship carried DRI? Which document did you check first before loading?"
+  },
+  "concept": {
+    "domain": "Cargo",
+    "category": "Solid bulk cargoes",
+    "subcategory": "IMSBC Code individual schedules",
+    "concept": "DRI (A) acceptance limits under IMSBC Amendment 08-25",
+    "microConcept": "Certificate limits for hot-moulded DRI briquettes: apparent density > 5,000 kg/m3, fines <= 5%, moisture <= 1.0%, temperature <= 65 C; any one out = not loaded",
+    "contentType": "Regulation Explained",
+    "audience": "Chief Officer / Master",
+    "department": "deck",
+    "knowledgeLevel": "Intermediate",
+    "shipType": "Bulk carriers",
+    "regulation": "SOLAS VI and VII, IMSBC Code Amendment 08-25 (MSC.575(110))",
+    "equipment": "Shipper's certificate, cargo documentation",
+    "operationalStage": "Before loading",
+    "safetyCriticality": "high",
+    "series": "Cargo Hazards",
+    "episode": 4,
+    "keyTakeaway": "DRI (A): four limits, all inside, or no loading.",
+    "commonMistake": "Accepting DRI (A) with fines, dust or loose pellets added, or without checking every certificate limit.",
+    "relatedTopics": [
+      "DRI (B): inerting the hold with nitrogen",
+      "Iron ore briquettes: tank-top load from very dense cargo",
+      "Stabilized fish meal: Class 9 or Group C",
+      "IMSBC certificate of fitness re-issue for new cargoes"
+    ]
+  },
+  "id": "2026-12-30-dri-a-briquettes-certificate-limits-imsbc-08-25",
+  "aspect": "9:16",
+  "origin": {
+    "type": "queue"
+  }
+}

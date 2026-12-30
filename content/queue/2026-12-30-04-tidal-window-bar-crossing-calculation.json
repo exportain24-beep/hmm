@@ -1,0 +1,724 @@
+{
+  "template": "educational-explainer",
+  "pillar": "deck",
+  "series": "Bridge Calculations",
+  "level": "L3",
+  "audience": [
+    "Second Officer",
+    "OOW",
+    "Chief Officer",
+    "Master",
+    "Deck Cadet"
+  ],
+  "title": "Tidal window calculation: earliest and latest time to cross a bar with your UKC",
+  "thumbnailText": "WHEN CAN YOU CROSS THE BAR?",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "tw-hook",
+      "kind": "hook",
+      "label": "PRACTICAL CALCULATION",
+      "heading": "Draught 10.6 m, bar 8.8 m charted: when can you cross?",
+      "motif": "anchor",
+      "beat": "hook",
+      "narration": "Your draught is 10.6 metres. The bar has 8.8 metres charted. When can you cross it?",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                40,
+                460
+              ],
+              [
+                960,
+                460
+              ],
+              [
+                960,
+                640
+              ],
+              [
+                40,
+                640
+              ]
+            ],
+            "color": "#38BDF8"
+          },
+          {
+            "type": "ship",
+            "x": 360,
+            "y": 540,
+            "variant": "bulk",
+            "len": 600
+          },
+          {
+            "type": "seabed",
+            "x": 0,
+            "y": 640,
+            "h": 16
+          }
+        ]
+      }
+    },
+    {
+      "id": "tw-ctx",
+      "kind": "diagram",
+      "label": "ARRIVAL PLANNING",
+      "heading": "The pilot wants your earliest and latest time",
+      "motif": "chart",
+      "beat": "context",
+      "narration": "You are the Second Officer planning arrival. The pilot will ask for the earliest and latest time your ship can cross the bar.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                40,
+                330
+              ],
+              [
+                960,
+                330
+              ],
+              [
+                960,
+                430
+              ],
+              [
+                40,
+                430
+              ]
+            ],
+            "color": "#F59E0B"
+          },
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 640,
+            "view": "top",
+            "len": 280,
+            "r": -90
+          },
+          {
+            "type": "clock",
+            "x": 200,
+            "y": 160,
+            "value": 0.4375,
+            "on": "earliest"
+          },
+          {
+            "type": "clock",
+            "x": 800,
+            "y": 160,
+            "value": 0.6458333333333334,
+            "on": "latest"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 270,
+            "text": "BAR 8.8 m",
+            "to": [
+              500,
+              380
+            ],
+            "on": "bar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tw-formula",
+      "kind": "diagram",
+      "label": "THE FORMULA",
+      "heading": "Tide needed = draught + squat + UKC - depth",
+      "motif": "bridge",
+      "beat": "explain",
+      "narration": "First, the required height of tide: your draught, plus squat, plus the UKC your company requires, minus the charted depth.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                40,
+                460
+              ],
+              [
+                960,
+                460
+              ],
+              [
+                960,
+                640
+              ],
+              [
+                40,
+                640
+              ]
+            ],
+            "color": "#38BDF8"
+          },
+          {
+            "type": "ship",
+            "x": 360,
+            "y": 540,
+            "variant": "bulk",
+            "len": 600
+          },
+          {
+            "type": "seabed",
+            "x": 0,
+            "y": 640,
+            "h": 16
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                40,
+                510
+              ],
+              [
+                960,
+                510
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 110,
+            "text": "TIDE = T + SQUAT + UKC - DEPTH",
+            "on": "required"
+          },
+          {
+            "type": "dim",
+            "x": 900,
+            "y": 460,
+            "to": [
+              900,
+              540
+            ],
+            "text": "T",
+            "on": "draught"
+          },
+          {
+            "type": "dim",
+            "x": 900,
+            "y": 540,
+            "to": [
+              900,
+              560
+            ],
+            "on": "squat"
+          },
+          {
+            "type": "dim",
+            "x": 800,
+            "y": 560,
+            "to": [
+              800,
+              640
+            ],
+            "text": "UKC",
+            "on": "ukc"
+          },
+          {
+            "type": "dim",
+            "x": 700,
+            "y": 510,
+            "to": [
+              700,
+              640
+            ],
+            "text": "DEPTH",
+            "on": "charted"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tw-figures",
+      "kind": "diagram",
+      "label": "THE FIGURES",
+      "heading": "You need 3.2 m of tide",
+      "motif": "chart",
+      "beat": "explain",
+      "narration": "Here: 10.6 plus 0.4 squat, plus 1.0 metre UKC, minus 8.8 charted. You need 3.2 metres of tide above chart datum.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                40,
+                460
+              ],
+              [
+                960,
+                460
+              ],
+              [
+                960,
+                640
+              ],
+              [
+                40,
+                640
+              ]
+            ],
+            "color": "#38BDF8"
+          },
+          {
+            "type": "ship",
+            "x": 360,
+            "y": 540,
+            "variant": "bulk",
+            "len": 600
+          },
+          {
+            "type": "seabed",
+            "x": 0,
+            "y": 640,
+            "h": 16
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                40,
+                510
+              ],
+              [
+                960,
+                510
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 110,
+            "text": "10.6 + 0.4 + 1.0 - 8.8",
+            "on": "10"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 200,
+            "text": "TIDE NEEDED = 3.2 m",
+            "variant": "result",
+            "on": "need"
+          },
+          {
+            "type": "dim",
+            "x": 900,
+            "y": 460,
+            "to": [
+              900,
+              510
+            ],
+            "text": "3.2 m",
+            "on": "datum"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tw-example",
+      "kind": "diagram",
+      "label": "READ THE CURVE",
+      "heading": "Window: 1030 to 1530",
+      "motif": "clock",
+      "beat": "example",
+      "narration": "Now read the tidal curve for the day. The tide rises through 3.2 metres at 1030 and falls back below it at 1530. Your window is 1030 to 1530.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                80,
+                641
+              ],
+              [
+                115,
+                651
+              ],
+              [
+                150,
+                651
+              ],
+              [
+                185,
+                641
+              ],
+              [
+                220,
+                621
+              ],
+              [
+                255,
+                594
+              ],
+              [
+                290,
+                560
+              ],
+              [
+                325,
+                522
+              ],
+              [
+                360,
+                482
+              ],
+              [
+                395,
+                443
+              ],
+              [
+                430,
+                406
+              ],
+              [
+                465,
+                375
+              ],
+              [
+                500,
+                352
+              ],
+              [
+                535,
+                337
+              ],
+              [
+                570,
+                332
+              ],
+              [
+                605,
+                337
+              ],
+              [
+                640,
+                352
+              ],
+              [
+                675,
+                375
+              ],
+              [
+                710,
+                406
+              ],
+              [
+                745,
+                443
+              ],
+              [
+                780,
+                482
+              ],
+              [
+                815,
+                522
+              ],
+              [
+                850,
+                560
+              ],
+              [
+                885,
+                594
+              ],
+              [
+                920,
+                621
+              ]
+            ],
+            "color": "#38BDF8"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                80,
+                444
+              ],
+              [
+                920,
+                444
+              ]
+            ],
+            "color": "#EF4444",
+            "on": "3"
+          },
+          {
+            "type": "label",
+            "x": 395,
+            "y": 250,
+            "text": "1030",
+            "to": [
+              395,
+              444
+            ],
+            "on": "1030"
+          },
+          {
+            "type": "label",
+            "x": 745,
+            "y": 250,
+            "text": "1530",
+            "to": [
+              745,
+              444
+            ],
+            "on": "1530"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                395,
+                300
+              ],
+              [
+                745,
+                300
+              ],
+              [
+                745,
+                700
+              ],
+              [
+                395,
+                700
+              ]
+            ],
+            "color": "#22C55E",
+            "on": "window"
+          },
+          {
+            "type": "eq",
+            "x": 570,
+            "y": 140,
+            "text": "WINDOW 1030 - 1530",
+            "variant": "result",
+            "on": "1030"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tw-mistake",
+      "kind": "diagram",
+      "label": "COMMON MISTAKE",
+      "heading": "Predicted is not observed",
+      "motif": "weather",
+      "beat": "mistake",
+      "narration": "The common mistake: treating the predicted height as fact. High pressure or an offshore wind can leave less water: about one centimetre for each hectopascal above 1013. Keep a margin, and check the tide gauge.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                40,
+                460
+              ],
+              [
+                960,
+                460
+              ],
+              [
+                960,
+                640
+              ],
+              [
+                40,
+                640
+              ]
+            ],
+            "color": "#38BDF8"
+          },
+          {
+            "type": "ship",
+            "x": 360,
+            "y": 540,
+            "variant": "bulk",
+            "len": 600
+          },
+          {
+            "type": "seabed",
+            "x": 0,
+            "y": 640,
+            "h": 16
+          },
+          {
+            "type": "gauge",
+            "x": 820,
+            "y": 200,
+            "value": 0.75,
+            "text": "hPa",
+            "on": "pressure"
+          },
+          {
+            "type": "arrow",
+            "x": 150,
+            "y": 380,
+            "to": [
+              150,
+              470
+            ],
+            "color": "#EF4444",
+            "on": "less"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 140,
+            "text": "1 CM PER HPA",
+            "on": "centimetre"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 720,
+            "text": "CHECK TIDE GAUGE",
+            "on": "gauge"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tw-take",
+      "kind": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "Tide needed first, then two times off the curve",
+      "motif": "voyage",
+      "beat": "takeaway",
+      "narration": "Tide needed first, then two times off the curve: that is your window."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ADMIRALTY Tide Tables",
+      "publisher": "UK Hydrographic Office",
+      "url": "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-tide-tables"
+    },
+    {
+      "title": "ADMIRALTY EasyTide FAQs (predicted values, chart datum, weather effects)",
+      "publisher": "UK Hydrographic Office",
+      "url": "https://easytide.admiralty.co.uk/FAQs"
+    },
+    {
+      "title": "Meteorological effects on tides",
+      "publisher": "Land Information New Zealand (LINZ)",
+      "url": "https://www.linz.govt.nz/guidance/marine-information/tides/meteorological-effects-tides"
+    },
+    {
+      "title": "Officer of the watch (unlimited) MCA digital assessment syllabus: operational navigation",
+      "publisher": "Maritime and Coastguard Agency",
+      "url": "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-30",
+    "notes": "Method: true depth = charted depth + height of tide above chart datum (UKHO EasyTide FAQ); required height of tide = draught + squat + required UKC - charted depth. Arithmetic checked: 10.6 + 0.4 + 1.0 - 8.8 = 3.2 m. All vessel, bar and tide figures are illustrative: the curve (LW 0.6 m about 0645, HW 4.6 m at 1300) is a constructed example and crosses 3.2 m at about 1030 and 1530. UKC requirement and squat allowance depend on company SMS, port/pilot rules and the ship's squat data. Predictions are computed for standard pressure 1013 hPa; a 1 hPa difference can change height by about 1 cm, and offshore winds lower sea level (LINZ); UKHO states predictions do not include meteorological effects."
+  },
+  "meta": {
+    "description": "How to calculate a tidal window for crossing a bar: required height of tide = draught + squat + UKC - charted depth, then read the earliest and latest times off the tidal curve. A worked example with illustrative figures gives 3.2 m and a window of 1030 to 1530, and shows why high pressure can take water away.",
+    "keywords": [
+      "tidal window calculation",
+      "how to calculate height of tide required",
+      "under keel clearance calculation",
+      "crossing a bar UKC",
+      "ADMIRALTY tide tables",
+      "squat and UKC",
+      "maritime calculation",
+      "second officer passage planning"
+    ],
+    "hashtags": [
+      "#Navigation",
+      "#UKC",
+      "#MaritimeCalculations",
+      "#DeckOfficer",
+      "#Seafarers"
+    ],
+    "question": "What UKC does your company require for a bar crossing, and does it include squat?"
+  },
+  "concept": {
+    "domain": "Navigation",
+    "category": "Tides",
+    "subcategory": "Tidal window",
+    "concept": "Calculating the tidal window for a bar crossing",
+    "microConcept": "Required height of tide = draught + squat + UKC - charted depth; earliest and latest time read off the tidal curve; meteorological effects need a margin",
+    "contentType": "Practical Calculation",
+    "audience": "OOW / Second Officer",
+    "department": "deck",
+    "knowledgeLevel": "Intermediate",
+    "shipType": "Deep-draught vessels",
+    "regulation": "SOLAS V/34 (passage planning)",
+    "equipment": "ADMIRALTY Tide Tables, tidal curve, tide gauge",
+    "calculation": "Required height of tide and tidal window",
+    "operationalStage": "Passage planning, arrival",
+    "safetyCriticality": "high",
+    "series": "Bridge Calculations",
+    "episode": 3,
+    "keyTakeaway": "Tide needed first, then two times off the curve: that is your window.",
+    "commonMistake": "Treating the predicted height of tide as fact and planning with no margin for pressure and wind.",
+    "relatedTopics": [
+      "Rule of twelfths: height of tide at a given time",
+      "Secondary port tidal corrections",
+      "Air draught under a bridge at high water",
+      "Barometric pressure correction to predicted tide"
+    ]
+  },
+  "id": "2026-12-30-tidal-window-bar-crossing-calculation",
+  "aspect": "9:16",
+  "origin": {
+    "type": "queue"
+  }
+}
