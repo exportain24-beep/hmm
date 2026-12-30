@@ -1,0 +1,300 @@
+{
+  "id": "ad-2026-12-31-notice-missed-chart",
+  "template": "site-lesson",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "Second Officer",
+    "OOW",
+    "Deck Cadet",
+    "Master"
+  ],
+  "title": "One missed notice, one wrong chart: count your Notices to Mariners",
+  "thumbnailText": "ONE MISSED NOTICE",
+  "aspect": "9:16",
+  "mood": "serious",
+  "promo": {
+    "service": "Notice to Mariners",
+    "guide": "notices",
+    "page": "https://heymariner.com/navigational-warnings/notices-to-mariners",
+    "guideUrl": "https://heymariner.com/guide/notices",
+    "style": "lesson-to-tool",
+    "hook": "One missed notice. One wrong chart.",
+    "safety": "The correction comes from the official notices of the hydrographic office.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-30.8dcd26b4",
+    "facts": [
+      {
+        "fact": "Hook line: One missed notice. One wrong chart.",
+        "source": "brief 6.9, spoken lines"
+      },
+      {
+        "fact": "A warning is sent by radio and is urgent; a notice comes every week and changes the chart for a long time",
+        "source": "guide notices, when it does not work"
+      },
+      {
+        "fact": "A permanent notice stays; (T) is temporary, (P) is preliminary, and both go on a paper chart in pencil",
+        "source": "brief 6.9"
+      },
+      {
+        "fact": "Type the day your charts were last corrected and press Show; the page lists the editions still to do",
+        "source": "guide notices, step 2"
+      },
+      {
+        "fact": "The notices themselves are free on the websites of the hydrographic offices; HeyMariner does not copy them, the links go there",
+        "source": "brief 6.9; guide notices, step 4"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "not-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "CHART CORRECTIONS",
+      "motif": "chart",
+      "heading": "One missed notice",
+      "narration": "One missed notice. One wrong chart.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 500,
+            "y": 360,
+            "text": "CHART",
+            "s": 1.4,
+            "on": "one"
+          },
+          {
+            "type": "tick",
+            "x": 400,
+            "y": 520,
+            "color": "#047857"
+          },
+          {
+            "type": "cross",
+            "x": 640,
+            "y": 520,
+            "color": "#C2410C",
+            "on": "missed"
+          },
+          {
+            "type": "tick",
+            "x": 520,
+            "y": 520,
+            "color": "#047857",
+            "on": "notice"
+          },
+          {
+            "type": "ring",
+            "x": 640,
+            "y": 520,
+            "r2": 70,
+            "color": "#C2410C",
+            "on": "wrong"
+          }
+        ]
+      }
+    },
+    {
+      "id": "not-kinds",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "WARNING OR NOTICE",
+      "motif": "chart",
+      "heading": "Radio now, or chart for long",
+      "narration": "A navigational warning comes by radio and is urgent. A Notice to Mariners comes every week, and changes the chart for a long time.",
+      "diagram": {
+        "bg": "chart",
+        "coast": "west",
+        "elements": [
+          {
+            "type": "radar",
+            "x": 620,
+            "y": 220,
+            "s": 0.6,
+            "on": "warning"
+          },
+          {
+            "type": "badge",
+            "x": 840,
+            "y": 120,
+            "text": "URGENT",
+            "color": "#B3126E",
+            "on": "urgent"
+          },
+          {
+            "type": "doc",
+            "x": 620,
+            "y": 520,
+            "text": "WEEKLY NOTICE",
+            "on": "notice"
+          },
+          {
+            "type": "clock",
+            "x": 860,
+            "y": 520,
+            "value": 0.25,
+            "on": "every"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 730,
+            "text": "CHANGES THE CHART",
+            "to": [
+              620,
+              600
+            ],
+            "on": "changes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "not-pencil",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "PERMANENT, T AND P",
+      "motif": "chart",
+      "heading": "T and P go in pencil",
+      "narration": "A permanent notice stays on the chart. Temporary, T, and preliminary, P, notices go on a paper chart in pencil.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 200,
+            "y": 300,
+            "text": "PERMANENT",
+            "on": "permanent"
+          },
+          {
+            "type": "tick",
+            "x": 200,
+            "y": 480,
+            "color": "#047857",
+            "on": "stays"
+          },
+          {
+            "type": "doc",
+            "x": 500,
+            "y": 300,
+            "text": "(T) TEMPORARY",
+            "on": "temporary"
+          },
+          {
+            "type": "doc",
+            "x": 800,
+            "y": 300,
+            "text": "(P) PRELIMINARY",
+            "on": "preliminary"
+          },
+          {
+            "type": "badge",
+            "x": 650,
+            "y": 520,
+            "text": "IN PENCIL",
+            "color": "#C2410C",
+            "on": "pencil"
+          }
+        ]
+      }
+    },
+    {
+      "id": "not-tool",
+      "kind": "screen",
+      "beat": "example",
+      "label": "WHAT IS STILL TO DO",
+      "motif": "bridge",
+      "heading": "Type the date, press Show",
+      "narration": "On HeyMariner's Notices to Mariners page, type the day your charts were last corrected, and press Show. You get the editions still to do. The notices come from the hydrographic office.",
+      "screen": {
+        "src": "kit/screens/notices-2.webp",
+        "style": "tilt",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 500,
+          "zoom": 1.2,
+          "on": "type"
+        },
+        "marks": [
+          {
+            "on": "type",
+            "x": 50,
+            "y": 452,
+            "w": 352,
+            "h": 92,
+            "label": "Last corrected",
+            "step": 1
+          },
+          {
+            "on": "show",
+            "x": 398,
+            "y": 456,
+            "w": 130,
+            "h": 82,
+            "label": "Show",
+            "step": 2
+          },
+          {
+            "on": "editions",
+            "x": 50,
+            "y": 556,
+            "w": 482,
+            "h": 46,
+            "label": "Editions still to do",
+            "step": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "not-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Notices to Mariners. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: keep up with the Notices to Mariners",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/notices"
+    },
+    {
+      "title": "HeyMariner video brief",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/video-brief.md"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-31",
+    "notes": "Brief 6.9 and guide notices steps 2 and 4 with its note on warnings. No live figures; the edition numbers on the screenshot are not read out. Brief 6.9 has no safety line; the desk line follows guide step 4."
+  },
+  "meta": {
+    "description": "A navigational warning is urgent; a Notice to Mariners changes the chart for a long time. Type the day your charts were last corrected and see the editions still to do.",
+    "keywords": [
+      "notices to mariners",
+      "chart correction",
+      "temporary and preliminary notices",
+      "second officer",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#ChartCorrection",
+      "#Navigation",
+      "#SecondOfficer"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-notice-missed-chart"
+  }
+}

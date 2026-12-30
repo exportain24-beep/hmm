@@ -1,0 +1,167 @@
+{
+  "id": "ad-2026-12-31-singapore-channel-nine",
+  "template": "site-teaser",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "OOW",
+    "Master",
+    "Deck Cadet"
+  ],
+  "title": "Singapore safety broadcasts: when is the next one on channel 9?",
+  "thumbnailText": "NEXT ONE ON CH 9?",
+  "aspect": "9:16",
+  "mood": "curious",
+  "promo": {
+    "service": "NAVTEX and coast radio (Singapore)",
+    "guide": "coast-radio",
+    "page": "https://heymariner.com/navigational-warnings/coast-radio",
+    "guideUrl": "https://heymariner.com/guide/coast-radio",
+    "style": "teaser",
+    "hook": "Bound for Singapore. When is the next warning on channel nine?",
+    "safety": "The corrected list of radio signals on board comes first.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-30.8dcd26b4",
+    "facts": [
+      {
+        "fact": "Singapore: the NAVTEX letter with its six times, and VHF warnings on channel 9 every two hours with the time left to the next one",
+        "source": "feed news 2026-12-29 (Safety broadcasts of Singapore); brief 6.9b"
+      },
+      {
+        "fact": "The coloured line counts down to the next broadcast",
+        "source": "guide coast-radio, step 2"
+      },
+      {
+        "fact": "Singapore and Hong Kong come last on the page",
+        "source": "guide coast-radio, step 5"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "sin-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "SAFETY BROADCASTS",
+      "motif": "radar",
+      "heading": "Next warning on Ch 9?",
+      "narration": "Bound for Singapore. When is the next warning on channel nine?",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 420,
+            "y": 560,
+            "variant": "container",
+            "len": 460,
+            "view": "side",
+            "on": "bound"
+          },
+          {
+            "type": "clock",
+            "x": 780,
+            "y": 240,
+            "value": 0.4,
+            "on": "next"
+          },
+          {
+            "type": "arrow",
+            "x": 640,
+            "y": 180,
+            "to": [
+              540,
+              380
+            ],
+            "color": "#0B7482",
+            "on": "warning"
+          },
+          {
+            "type": "badge",
+            "x": 260,
+            "y": 200,
+            "text": "CH 9",
+            "color": "#C2410C",
+            "on": "channel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sin-count",
+      "kind": "screen",
+      "beat": "example",
+      "label": "NEW: SINGAPORE",
+      "motif": "bridge",
+      "heading": "Every two hours, counted down",
+      "narration": "Now on HeyMariner's coast radio page: the NAVTEX letter of Singapore with its six times, and the channel nine warnings every two hours. A line counts down to the next one.",
+      "screen": {
+        "src": "kit/screens/coast-radio-5.webp",
+        "style": "tilt",
+        "tone": "light",
+        "focus": {
+          "x": 320,
+          "y": 310,
+          "zoom": 1.4,
+          "on": "counts"
+        },
+        "marks": [
+          {
+            "on": "counts",
+            "x": 192,
+            "y": 290,
+            "w": 272,
+            "h": 36,
+            "label": "Time to the next one",
+            "step": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "sin-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Coast radio times. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: NAVTEX and coast radio",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/coast-radio"
+    },
+    {
+      "title": "HeyMariner video feed, news of 29 Dec 2026",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/video-kit.json"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-31",
+    "notes": "Feed news 2026-12-29, brief 6.9b, guide coast-radio steps 2 and 5. No live figures. The screenshot shows the countdown line of another station; its times are not read out and the narration does not say it is Singapore."
+  },
+  "meta": {
+    "description": "New on HeyMariner: the safety broadcasts of Singapore. The NAVTEX letter with its six times and the VHF warnings on channel 9 every two hours, with the time left to the next one.",
+    "keywords": [
+      "Singapore",
+      "NAVTEX",
+      "VHF channel 9",
+      "coast radio",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#NAVTEX",
+      "#Singapore",
+      "#GMDSS"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-singapore-channel-nine"
+  }
+}

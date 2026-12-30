@@ -1,0 +1,277 @@
+{
+  "id": "ad-2027-01-01-next-rank-one-path",
+  "template": "site-compare",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "Deck Cadet",
+    "Third Officer",
+    "Engine Cadet",
+    "Deck Rating"
+  ],
+  "title": "Next rank: piles of books, or short lessons in the order you need them?",
+  "thumbnailText": "NEXT RANK: WHERE TO START?",
+  "aspect": "9:16",
+  "mood": "hopeful",
+  "promo": {
+    "service": "Learning Path",
+    "guide": "learn",
+    "page": "https://heymariner.com/learn",
+    "guideUrl": "https://heymariner.com/guide/learn",
+    "style": "comparison",
+    "hook": "Your next rank. A pile of books, notes on your phone, and no order. Or one path?",
+    "safety": "For study. It does not replace STCW training.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-30.8dcd26b4",
+    "facts": [
+      {
+        "fact": "360 short lessons for 15 roles, in the order each rank needs them",
+        "source": "brief 6.19"
+      },
+      {
+        "fact": "Free, no account, mostly text, so it opens on a slow connection; it does not replace STCW training",
+        "source": "brief 6.19"
+      },
+      {
+        "fact": "Choose your rank: deck or engine, from cadet and rating to master and chief engineer",
+        "source": "guide learn, step 1"
+      },
+      {
+        "fact": "The list of steps stands at the top; touch one to go to its lessons; each lesson is short",
+        "source": "guide learn, step 2"
+      },
+      {
+        "fact": "Spoken line: Read for your rank. Or for the next one.",
+        "source": "brief 6.19, spoken lines"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "nex-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "NEXT RANK",
+      "motif": "inspection",
+      "heading": "Books, notes, no order",
+      "narration": "Your next rank. A pile of books, notes on your phone, and no order. Or one path?",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 260,
+            "y": 300,
+            "text": "BOOK",
+            "on": "pile"
+          },
+          {
+            "type": "doc",
+            "x": 500,
+            "y": 360,
+            "text": "NOTES",
+            "on": "notes"
+          },
+          {
+            "type": "cross",
+            "x": 740,
+            "y": 300,
+            "color": "#C2410C",
+            "on": "order"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                160,
+                640
+              ],
+              [
+                500,
+                560
+              ],
+              [
+                840,
+                480
+              ]
+            ],
+            "mover": "dot",
+            "on": "path"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nex-old",
+      "kind": "diagram",
+      "beat": "context",
+      "label": "THE OLD WAY",
+      "motif": "inspection",
+      "heading": "Heavy files, weak signal",
+      "narration": "The old way: heavy files that will not load on a weak signal, and no idea what to read first.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 240,
+            "y": 240,
+            "text": "HEAVY FILE",
+            "on": "heavy"
+          },
+          {
+            "type": "cross",
+            "x": 240,
+            "y": 420,
+            "color": "#B3126E",
+            "on": "load"
+          },
+          {
+            "type": "gauge",
+            "x": 740,
+            "y": 260,
+            "value": 0.15,
+            "danger": 0.3,
+            "text": "SIGNAL",
+            "on": "weak"
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 560,
+            "text": "WHAT FIRST?",
+            "color": "#C2410C",
+            "on": "first"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nex-rank",
+      "kind": "screen",
+      "beat": "explain",
+      "label": "ONE PATH",
+      "motif": "bridge",
+      "heading": "Choose your rank",
+      "narration": "On HeyMariner's Learning Path, choose your rank, deck or engine, from cadet and rating to master and chief engineer. Three hundred and sixty short lessons for fifteen roles.",
+      "screen": {
+        "src": "kit/screens/learn-1.webp",
+        "style": "phone",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 440,
+          "zoom": 1.15,
+          "on": "choose"
+        },
+        "marks": [
+          {
+            "on": "choose",
+            "x": 14,
+            "y": 392,
+            "w": 266,
+            "h": 56,
+            "label": "Your rank",
+            "step": 1
+          },
+          {
+            "on": "lessons",
+            "x": 20,
+            "y": 534,
+            "w": 300,
+            "h": 34,
+            "label": "Lessons and level",
+            "step": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "nex-steps",
+      "kind": "screen",
+      "beat": "takeaway",
+      "label": "STEP BY STEP",
+      "motif": "bridge",
+      "heading": "In the order you need",
+      "narration": "The steps stand at the top. Touch one, and read its short lessons. Mostly text, so it opens on a slow connection. Read for your rank, or for the next one.",
+      "screen": {
+        "src": "kit/screens/learn-2.webp",
+        "style": "tilt",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 580,
+          "zoom": 1.2,
+          "on": "steps"
+        },
+        "marks": [
+          {
+            "on": "steps",
+            "x": 16,
+            "y": 416,
+            "w": 552,
+            "h": 320,
+            "label": "Steps",
+            "step": 3
+          },
+          {
+            "on": "touch",
+            "x": 16,
+            "y": 462,
+            "w": 552,
+            "h": 72,
+            "label": "Touch a step",
+            "step": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "nex-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Learning Path. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: study for your next rank",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/learn"
+    },
+    {
+      "title": "HeyMariner video brief",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/video-brief.md"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-31",
+    "notes": "Brief 6.19 (360 lessons, 15 roles, mostly text, does not replace STCW training) and guide learn steps 1-2. No live figures. Brief 6.19 has no safety line; the desk line follows its own words."
+  },
+  "meta": {
+    "description": "Short lessons for your rank, in the order you need them, from cadet to master and chief engineer. Mostly text, so it opens on a slow connection.",
+    "keywords": [
+      "learning path",
+      "next rank",
+      "STCW study",
+      "deck cadet",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#DeckCadet",
+      "#MaritimeTraining",
+      "#CareerAtSea"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-next-rank-one-path"
+  }
+}

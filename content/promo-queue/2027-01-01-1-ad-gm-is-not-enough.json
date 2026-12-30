@@ -1,0 +1,339 @@
+{
+  "id": "ad-2027-01-01-gm-is-not-enough",
+  "template": "site-calculator",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "Chief Officer",
+    "Second Officer",
+    "Deck Cadet",
+    "Master"
+  ],
+  "title": "Fluid GM in seconds: KM minus KG minus free surface correction",
+  "thumbnailText": "FLUID GM IN SECONDS",
+  "aspect": "9:16",
+  "mood": "serious",
+  "promo": {
+    "service": "Ship calculators (Metacentric height, GM)",
+    "guide": "gm",
+    "page": "https://heymariner.com/tools/metacentric-height-calculator",
+    "guideUrl": "https://heymariner.com/guide/gm",
+    "style": "calculator",
+    "hook": "Slack tanks after bunkering. What is your GM now?",
+    "safety": "To check your own sum and to study. The approved documents of your ship come first.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-30.8dcd26b4",
+    "facts": [
+      {
+        "fact": "GM is the distance from the centre of gravity to the metacentre",
+        "source": "brief 6.16"
+      },
+      {
+        "fact": "Fluid GM = KM - KG - free surface correction",
+        "source": "brief 6.16"
+      },
+      {
+        "fact": "Type KM from the hydrostatic tables for your draught, KG and displacement, and add the free surface moments of the slack tanks",
+        "source": "guide gm, step 1"
+      },
+      {
+        "fact": "Add beam, draught and length for the rolling period; the dark field shows the fluid GM first",
+        "source": "guide gm, step 2"
+      },
+      {
+        "fact": "GM alone does not prove that a ship is safe; the approved stability booklet or loading computer checks the whole GZ curve",
+        "source": "guide gm, when it does not work"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "gm--hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "STABILITY",
+      "motif": "inspection",
+      "heading": "Slack tanks. GM now?",
+      "narration": "Slack tanks after bunkering. What is your GM now?",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "section",
+            "x": 420,
+            "y": 660,
+            "w": 380,
+            "variant": "bulk",
+            "level": 0.5,
+            "ballast": 0.5,
+            "heel": 4,
+            "heelOn": "now",
+            "on": "slack"
+          },
+          {
+            "type": "ring",
+            "x": 420,
+            "y": 620,
+            "r2": 120,
+            "color": "#0B7482",
+            "on": "tanks"
+          },
+          {
+            "type": "pipe",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                900,
+                200
+              ],
+              [
+                760,
+                200
+              ],
+              [
+                760,
+                520
+              ]
+            ],
+            "flow": true,
+            "on": "bunkering"
+          },
+          {
+            "type": "gauge",
+            "x": 820,
+            "y": 680,
+            "value": 0.4,
+            "danger": 0.2,
+            "text": "GM",
+            "on": "gm"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm--sum",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "THE SUM",
+      "motif": "inspection",
+      "heading": "Fluid GM = KM - KG - FSC",
+      "narration": "GM is the distance from the centre of gravity to the metacentre. Fluid GM is KM, minus KG, minus the free surface correction.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "section",
+            "x": 300,
+            "y": 700,
+            "w": 300,
+            "variant": "bulk",
+            "level": 0.4,
+            "ballast": 0.5,
+            "on": "distance"
+          },
+          {
+            "type": "label",
+            "x": 560,
+            "y": 470,
+            "text": "G",
+            "to": [
+              300,
+              560
+            ],
+            "on": "gravity"
+          },
+          {
+            "type": "label",
+            "x": 560,
+            "y": 360,
+            "text": "M",
+            "to": [
+              300,
+              420
+            ],
+            "on": "metacentre"
+          },
+          {
+            "type": "eq",
+            "x": 720,
+            "y": 160,
+            "text": "Fluid GM =",
+            "s": 0.8,
+            "on": "fluid"
+          },
+          {
+            "type": "eq",
+            "x": 720,
+            "y": 250,
+            "text": "KM - KG",
+            "s": 0.8,
+            "on": "minus"
+          },
+          {
+            "type": "eq",
+            "x": 720,
+            "y": 340,
+            "text": "- free surface corr.",
+            "variant": "result",
+            "color": "#C2410C",
+            "s": 0.8,
+            "on": "correction"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm--input",
+      "kind": "screen",
+      "beat": "example",
+      "label": "THE CALCULATOR",
+      "motif": "bridge",
+      "heading": "KM, KG, displacement",
+      "narration": "On HeyMariner's GM calculator, type KM from the hydrostatic tables, KG and displacement, and add the free surface moments of the slack tanks.",
+      "screen": {
+        "src": "kit/screens/gm-1.webp",
+        "style": "phone",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 400,
+          "zoom": 1.15,
+          "on": "km"
+        },
+        "marks": [
+          {
+            "on": "km",
+            "x": 52,
+            "y": 168,
+            "w": 482,
+            "h": 80,
+            "label": "KM",
+            "step": 1
+          },
+          {
+            "on": "kg",
+            "x": 52,
+            "y": 303,
+            "w": 482,
+            "h": 80,
+            "label": "KG",
+            "step": 2
+          },
+          {
+            "on": "displacement",
+            "x": 52,
+            "y": 438,
+            "w": 482,
+            "h": 80,
+            "label": "Displacement",
+            "step": 3
+          },
+          {
+            "on": "free",
+            "x": 52,
+            "y": 573,
+            "w": 482,
+            "h": 80,
+            "label": "Free surface moments",
+            "step": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm--result",
+      "kind": "screen",
+      "beat": "takeaway",
+      "label": "FLUID GM FIRST",
+      "motif": "bridge",
+      "heading": "And the rolling period",
+      "narration": "Add beam, draught and length for the rolling period. The dark field shows the fluid GM first. But GM alone does not prove a ship is safe: the stability booklet checks the whole GZ curve.",
+      "screen": {
+        "src": "kit/screens/gm-2.webp",
+        "style": "float",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 400,
+          "zoom": 1.15,
+          "on": "fluid"
+        },
+        "marks": [
+          {
+            "on": "rolling",
+            "x": 52,
+            "y": 455,
+            "w": 482,
+            "h": 44,
+            "label": "Rolling period",
+            "step": 5
+          },
+          {
+            "on": "fluid",
+            "x": 52,
+            "y": 210,
+            "w": 482,
+            "h": 104,
+            "label": "Fluid GM",
+            "step": 6
+          },
+          {
+            "on": "alone",
+            "x": 52,
+            "y": 522,
+            "w": 482,
+            "h": 144,
+            "label": "Check the GZ curve",
+            "step": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm--end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "GM calculator. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: work out the GM",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/gm"
+    },
+    {
+      "title": "HeyMariner video brief",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/video-brief.md"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-31",
+    "notes": "Brief 6.16 (definition and formula) and guide gm steps 1-2 with its note on the GZ curve. The brief has no worked figures for GM, so the sum is shown as the formula only; the example figures on the screenshots are not read out."
+  },
+  "meta": {
+    "description": "Fluid GM is KM minus KG minus the free surface correction. HeyMariner's GM calculator gives it with the rolling period, and reminds you that the whole GZ curve still counts.",
+    "keywords": [
+      "metacentric height",
+      "fluid GM",
+      "free surface correction",
+      "ship stability",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#ShipStability",
+      "#ChiefOfficer",
+      "#DeckCadet"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-gm-is-not-enough"
+  }
+}
