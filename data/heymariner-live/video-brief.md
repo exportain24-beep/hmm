@@ -1,7 +1,7 @@
 # HeyMariner: complete brief for video making
 
 Newest version, with the live figures of this minute: https://heymariner.com/video-brief.md
-This copy was made on 30 Dec 2026, 07:05 UTC.
+This copy was made on 30 Dec 2026, 12:25 UTC.
 
 ## 0. How to use this file (read first)
 
@@ -37,12 +37,12 @@ You make explaining videos with graphics for HeyMariner, a free website for seaf
 
 ## 2. Live figures
 
-Read at 30 Dec 2026, 07:05 UTC. These figures change all day. Write the time on the picture when you use one.
+Read at 30 Dec 2026, 12:25 UTC. These figures change all day. Write the time on the picture when you use one.
 
-- Navigational warnings in force: 1,532, new in 24 hours: 189
+- Navigational warnings in force: 1,582, new in 24 hours: 196
 - Tropical storms now: none
-- Highest sea in our 14 seas (model): 5.6 m, Off California
-- Bulletins: storm warnings in METAREA I, IV, X, XI, XII, XVII, XVIII; gale warnings in METAREA II, III, V, VI, VII, XIV, XIX, XX
+- Highest sea in our 14 seas (model): 5.4 m, Off California
+- Bulletins: storm warnings in METAREA I, IV, X, XI, XII, XIV, XVII, XVIII; gale warnings in METAREA II, III, V, VI, VII, XIX, XX
 - **Service of the day for a video:** Flags and signals (https://heymariner.com/tools/nautical-flags)
 
 **All services on the site at this moment.** If one is not in section 6 yet, it is new: read its page and make a video about it.
@@ -75,6 +75,7 @@ Read at 30 Dec 2026, 07:05 UTC. These figures change all day. Write the time on 
 
 **New on the site**, newest first:
 
+- 2026-12-30: [The lights of the United States on the chart](https://heymariner.com/weather). Over 23,000 lights and lit buoys from the Light List of the US Coast Guard, corrected every week: character, height, range, dayboard, racon, horn and the coloured sectors. The chart now has about 73,000 lights.
 - 2026-12-30: [Buoys and lights that blink as at sea](https://heymariner.com/buoys). All marks of the IALA system by day and by night: say what you see and get the name and the side to pass, compare region A and B in the same channel, learn the four cardinal marks with a quiz, and type any light from the chart to watch it flash.
 - 2026-12-29: [Safety broadcasts of Singapore](https://heymariner.com/navigational-warnings/coast-radio). The NAVTEX letter of Singapore with its six times, the VHF warnings on channel 9 every two hours with the time left to the next one, the MMSI and the telephone of the control centre, and the rescue centre of Hong Kong.
 - 2026-12-29: [Life-saving appliances: lifeboat, liferaft and immersion suit](https://heymariner.com/life-saving-appliances). Four pages with our own diagrams: where the life-saving appliances stand on a ship, a list of how many your ship carries, the launching steps of lifeboats and liferafts, how a raft floats free, and an immersion suit from head to boot.
@@ -87,7 +88,7 @@ Read at 30 Dec 2026, 07:05 UTC. These figures change all day. Write the time on 
 - 2026-12-26: [NAVTEX stations and coast radio times](https://heymariner.com/navigational-warnings/coast-radio). The US NAVTEX stations with letter and call sign, the times in UTC of the six Atlantic, Gulf and Caribbean stations with the time to the next broadcast, the message letters A to Z, and the VHF safety broadcasts of the US Coast Guard. More countries follow.
 - 2026-12-26: [About 51,000 lights on the chart](https://heymariner.com/weather). Lights of the world stand on the chart in their own colour. Find one by its name or its international number. The card has the character, the phases, the height, the range, the structure and the sectors, and the chart draws where each colour is seen.
 - 2026-12-26: [Go to a position](https://heymariner.com/weather). Type a latitude and longitude, and the chart goes there and shows the forecast for that place. Touch any other place to read its position.
-- 2026-12-26: [Port facts from official port documents](https://heymariner.com/world-ports). For 59 ports the page now has pilotage, boarding places, notice times, VHF channels, reports and contacts from the port’s own documents, each with its source and its date.
+- 2026-12-26: [Port facts from official port documents](https://heymariner.com/world-ports). For 64 ports the page now has pilotage, boarding places, notice times, VHF channels, reports and contacts from the port’s own documents, each with its source and its date.
 - 2026-12-26: [Tide tables for any dates, and a PDF to print](https://heymariner.com/tides). The next 7 days are open to all. With the free account you choose any dates or a whole year. The PDF is set like a page of a tide table book.
 - 2026-12-26: [A user guide for every service](https://heymariner.com/guide). 47 guides explain the site step by step, with pictures of the real screens and answers when something does not work.
 
@@ -319,11 +320,11 @@ Each service has: what it is, the need, steps on the screen, facts, scenes, spok
 - **Page:** heymariner.com/weather
 
 ### 6.10b Lights and positions on the chart
-- **What it is:** About 51,000 lights of the world on the chart, each in its own colour, and a way to go to any position or light.
+- **What it is:** About 73,000 lights of the world on the chart, each in its own colour, and a way to go to any position or light.
 - **The need:** You see a light and know only its rhythm, or you have a position from a message. Finding both in books takes time.
 - **On the screen:** 1. Press the button with the crosshair at the right side of the chart. 2. Type a position, for example 49 30.0 N, 007 30.0 W, and press "Show it on the chart". 3. Or type the name or the number of a light, for example Bishop Rock or A0002, and press "Find the light". 4. Choose it from the list. 5. Read the card. 6. Zoom in close to see the sectors of the lights round you.
 - **The card has:** character, phases, height, range, the distance at which the light comes over the horizon for an eye 20 m above the sea, structure, sectors and racon, where they are known. The chart draws where each colour is seen.
-- **Facts:** From the US List of Lights (NGA), corrected to notice 34 of 2022, and OpenSeaMap. Not every light of the world is in the open sources. An example you may use: Bishop Rock, A0002, Fl(2) W 15s 44m 20M, a gray round granite tower of 49 m. That reads: two white flashes every 15 seconds, 44 metres above the water, seen for 20 miles.
+- **Facts:** From the US List of Lights (NGA), corrected to notice 34 of 2022, for the United States from the Light List of the US Coast Guard, corrected every week, and OpenSeaMap. Not every light of the world is in the open sources. An example you may use: Bishop Rock, A0002, Fl(2) W 15s 44m 20M, a gray round granite tower of 49 m. That reads: two white flashes every 15 seconds, 44 metres above the water, seen for 20 miles.
 - **Good subject for lessons:** how to read a light: Fl is flashing, (2) is the group, W is white, 15s is the period, 44m is the height, 20M is the range in nautical miles.
 - **Scenes:** A black sea at night. Two short white flashes, then dark. The words of the light write themselves beside it, one piece for each part. The chart opens and coloured sectors fan out from one point.
 - **Spoken lines:** "Two flashes, every fifteen seconds. Which light is it?" / "Type the name or the number. The light opens."
