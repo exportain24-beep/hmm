@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:25:00.405Z",
+  "updatedAt": "2026-12-30T19:25:13.917Z",
   "feedStatus": {
     "safety4sea": "failed: HTTP 415",
     "gcaptain": "ok (12)",
@@ -11,6 +11,30 @@
   },
   "minScore": 62,
   "items": [
+    {
+      "fingerprint": "7a5afc010a4e7c662b4e6b411c731531360c2d92",
+      "storyKey": "bea50308c0475fe60672608471fd5a32a5a61c1a",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Indian Crew Refuses to Rejoin Sanctioned Tanker in Yemen After Saudi Attack",
+      "url": "https://maritime-executive.com/article/indian-crew-refuses-to-rejoin-sanctioned-tanker-in-yemen-after-saudi-attack",
+      "summary": "The crew of the sanctioned product tanker Voyager Haven (IMO 9271896) has, according to reports, finally given up and is demanding repatriation after...",
+      "publishedAt": "2026-12-30T18:59:23.000Z",
+      "score": 66,
+      "scores": {
+        "recency": 0.99,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0.5,
+        "seafarerValue": 0.5,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0.5,
+        "corroboratingOutlets": 1
+      }
+    },
     {
       "fingerprint": "3b6c3edf953255781737d608739c3bc52ad4da6a",
       "storyKey": "c77b31a771b1340320ffa9421908b32b31a53ccf",
@@ -24,7 +48,7 @@
       "publishedAt": "2026-12-30T12:53:10.000Z",
       "score": 63,
       "scores": {
-        "recency": 0.88,
+        "recency": 0.86,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -48,7 +72,7 @@
       "publishedAt": "2026-12-30T18:00:57.000Z",
       "score": 60,
       "scores": {
-        "recency": 0.99,
+        "recency": 0.97,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -72,37 +96,13 @@
       "publishedAt": "2026-12-30T12:24:10.000Z",
       "score": 59,
       "scores": {
-        "recency": 0.87,
+        "recency": 0.85,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 0.5,
         "shareability": 1,
         "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "e5689931407cfee981fc072f279375530044b775",
-      "storyKey": "d4b55a5d95458d526e3663d1565d11a65e93fb4d",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "One Of The World's Largest LNG Carriers Hit By Multiple Unidentified Objects In Hormuz",
-      "url": "https://www.marineinsight.com/qatari-q-max-lng-carrier-bu-samra-damaged-hormuz/?utm_source=rss utm_medium=rss utm_campaign=qatari-q-max-lng-carrier-bu-samra-damaged-hormuz",
-      "summary": "Q-Max LNG carrier Bu Samra was damaged by multiple unidentified objects in the Strait of Hormuz. Nakilat says none of the crew were injured.",
-      "publishedAt": "2026-12-30T12:16:38.000Z",
-      "score": 58,
-      "scores": {
-        "recency": 0.87,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 1,
-        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -120,7 +120,7 @@
       "publishedAt": "2026-12-30T18:00:55.000Z",
       "score": 58,
       "scores": {
-        "recency": 0.99,
+        "recency": 0.97,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -144,12 +144,36 @@
       "publishedAt": "2026-12-30T15:41:39.000Z",
       "score": 57,
       "scores": {
-        "recency": 0.94,
+        "recency": 0.92,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 0,
+        "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "e5689931407cfee981fc072f279375530044b775",
+      "storyKey": "d4b55a5d95458d526e3663d1565d11a65e93fb4d",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "One Of The World's Largest LNG Carriers Hit By Multiple Unidentified Objects In Hormuz",
+      "url": "https://www.marineinsight.com/qatari-q-max-lng-carrier-bu-samra-damaged-hormuz/?utm_source=rss utm_medium=rss utm_campaign=qatari-q-max-lng-carrier-bu-samra-damaged-hormuz",
+      "summary": "Q-Max LNG carrier Bu Samra was damaged by multiple unidentified objects in the Strait of Hormuz. Nakilat says none of the crew were injured.",
+      "publishedAt": "2026-12-30T12:16:38.000Z",
+      "score": 57,
+      "scores": {
+        "recency": 0.85,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0.5,
+        "shareability": 1,
         "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -166,9 +190,9 @@
       "url": "https://maritime-executive.com/article/south-korea-arrests-seafarers-on-negligence-charges-after-tanker-collision",
       "summary": "Officials in South Korea reported they have now arrested the master and third mate from one of the tankers involved in a collision on December 25 and...",
       "publishedAt": "2026-12-29T18:25:08.000Z",
-      "score": 57,
+      "score": 56,
       "scores": {
-        "recency": 0.57,
+        "recency": 0.56,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -192,7 +216,7 @@
       "publishedAt": "2026-12-30T02:28:08.000Z",
       "score": 56,
       "scores": {
-        "recency": 0.69,
+        "recency": 0.68,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -216,7 +240,7 @@
       "publishedAt": "2026-12-29T20:36:10.000Z",
       "score": 55,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -238,38 +262,14 @@
       "url": "https://www.marineinsight.com/electric-supply-vessel-hydromover-002-sinks-singapore/?utm_source=rss utm_medium=rss utm_campaign=electric-supply-vessel-hydromover-002-sinks-singapore",
       "summary": "Fully electric supply vessel Hydromover 002 sank off Singapore after an incident involving a bunker barge, with all crew brought to safety and no injuries.",
       "publishedAt": "2026-12-30T12:52:33.000Z",
-      "score": 54,
+      "score": 53,
       "scores": {
-        "recency": 0.88,
+        "recency": 0.86,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 1,
         "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "73fabd934c2de0c7b375859d4381aa4f9362a7ef",
-      "storyKey": "148a7eaa4be894a8989750f65c79341f30118913",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow's Arctic Gas Exports",
-      "url": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports/",
-      "summary": "Russia's largest Arctic LNG project is showing early signs of disruption as a growing number of its specialized icebreaking tankers gather off Norway, just days before sweeping European Union and British restrictions take effect.",
-      "publishedAt": "2026-12-30T10:06:55.000Z",
-      "score": 52,
-      "scores": {
-        "recency": 0.83,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0.5,
-        "seafarerValue": 0,
-        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -288,7 +288,7 @@
       "publishedAt": "2026-12-29T20:23:25.000Z",
       "score": 52,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -312,13 +312,37 @@
       "publishedAt": "2026-12-30T18:00:59.000Z",
       "score": 52,
       "scores": {
-        "recency": 0.99,
+        "recency": 0.97,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
         "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "73fabd934c2de0c7b375859d4381aa4f9362a7ef",
+      "storyKey": "148a7eaa4be894a8989750f65c79341f30118913",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow's Arctic Gas Exports",
+      "url": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports/",
+      "summary": "Russia's largest Arctic LNG project is showing early signs of disruption as a growing number of its specialized icebreaking tankers gather off Norway, just days before sweeping European Union and British restrictions take effect.",
+      "publishedAt": "2026-12-30T10:06:55.000Z",
+      "score": 51,
+      "scores": {
+        "recency": 0.81,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -334,9 +358,9 @@
       "url": "https://www.hellenicshippingnews.com/cmes-takes-delivery-of-wind-assisted-methanol-dual-fuel-car-carrier/",
       "summary": "Chinese shipowner China Merchants Energy Shipping (CMES) has taken delivery of CM Shang Hai, a wind-assisted vessel with a capacity of 7,800 car equivalent units (CEU). China Merchants Shipbuilding Industry Group built the ship at its Haimen base. CMES and China Classification Society, which surveyed it, described it as the world's first wind-assisted methanol dual-fuel ...",
       "publishedAt": "2026-12-30T11:00:55.000Z",
-      "score": 51,
+      "score": 50,
       "scores": {
-        "recency": 0.84,
+        "recency": 0.82,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -360,7 +384,7 @@
       "publishedAt": "2026-12-29T20:33:51.000Z",
       "score": 49,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -384,13 +408,37 @@
       "publishedAt": "2026-12-30T11:00:57.000Z",
       "score": 49,
       "scores": {
-        "recency": 0.84,
+        "recency": 0.82,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
         "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "0672fee891a94cd33ecace92238c7feff4e25ddb",
+      "storyKey": "f19fae34b446b0573eadca4b94d9dfe179cf363f",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "U.S. Navy Assesses Threat to Merchant Shipping Near Cuba as ‘Low’",
+      "url": "https://gcaptain.com/u-s-navy-assesses-threat-to-merchant-shipping-near-cuba-as-low/",
+      "summary": "The U.S. Navy is assessing the threat to commercial shipping near Cuba as “low” following Monday’s U.S. military strikes in Havana, even as the Trump administration continues to invoke maritime...",
+      "publishedAt": "2026-12-30T17:24:00.000Z",
+      "score": 48,
+      "scores": {
+        "recency": 0.95,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -406,9 +454,9 @@
       "url": "https://www.hellenicshippingnews.com/the-port-of-barcelona-launches-a-tender-to-create-a-company-that-will-build-and-operate-the-shore-power-supply-network-for-vessels/",
       "summary": "The Management Board of the Port of Barcelona today approved the launch of a public tender for the award of a concession to design, build, operate and maintain the electricity supply service for vessels using Onshore Power Supply (OPS) systems, which allow ships to switch off their engines while berthed. The tender envisages the creation ...",
       "publishedAt": "2026-12-30T11:00:45.000Z",
-      "score": 49,
+      "score": 48,
       "scores": {
-        "recency": 0.84,
+        "recency": 0.82,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -432,7 +480,7 @@
       "publishedAt": "2026-12-30T12:53:48.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.88,
+        "recency": 0.86,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -456,7 +504,7 @@
       "publishedAt": "2026-12-30T18:00:49.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.99,
+        "recency": 0.97,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -480,7 +528,7 @@
       "publishedAt": "2026-12-30T09:59:04.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.8,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -504,7 +552,7 @@
       "publishedAt": "2026-12-29T16:19:50.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.55,
+        "recency": 0.53,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -526,9 +574,9 @@
       "url": "https://www.marineinsight.com/jeju-oil-spill-washes-ashore-tanker-collision/?utm_source=rss utm_medium=rss utm_campaign=jeju-oil-spill-washes-ashore-tanker-collision",
       "summary": "Oil spill from a South Korean tanker collision has washed ashore on Jeju Island, with 56 vessels, 10 aircraft and 220 people deployed for the cleanup.",
       "publishedAt": "2026-12-30T12:25:30.000Z",
-      "score": 46,
+      "score": 45,
       "scores": {
-        "recency": 0.87,
+        "recency": 0.85,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -552,37 +600,13 @@
       "publishedAt": "2026-12-30T11:00:43.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.84,
+        "recency": 0.82,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
         "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "1adcabce3ad5a627541f85414f3801ef927cd14b",
-      "storyKey": "13e9cb7ceeabe2998372d2b25528efc7cd6cd2db",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Croatian Fast Ferry's First Mate Faces Charges After Deadly Collision",
-      "url": "https://maritime-executive.com/article/croatian-fast-ferry-s-first-mate-faces-charges-after-deadly-collision",
-      "summary": "The first officer of a Croatian ferry faces serious charges in connection with a collision that killed four people on a sailboat earlier this year. On...",
-      "publishedAt": "2026-12-30T01:55:00.000Z",
-      "score": 44,
-      "scores": {
-        "recency": 0.68,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 1,
-        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -600,13 +624,37 @@
       "publishedAt": "2026-12-30T11:00:49.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.84,
+        "recency": 0.82,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0.5,
         "shareability": 0,
         "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "5133eb284c08fb44d5eabd23aab1ca344d28a514",
+      "storyKey": "833e8eee6b53b9f5a00608d65efec916b80064bb",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
+      "url": "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks/",
+      "summary": "Covert cargo transfers for Middle Eastern oil are finding homes further across the region, as the crucial operation to keep barrels moving expands despite some of the heaviest Iranian attacks on tankers this month.",
+      "publishedAt": "2026-12-30T17:47:13.000Z",
+      "score": 43,
+      "scores": {
+        "recency": 0.96,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -624,7 +672,7 @@
       "publishedAt": "2026-12-29T23:55:41.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.65,
+        "recency": 0.64,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -648,13 +696,37 @@
       "publishedAt": "2026-12-30T16:40:35.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.96,
+        "recency": 0.94,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "1adcabce3ad5a627541f85414f3801ef927cd14b",
+      "storyKey": "13e9cb7ceeabe2998372d2b25528efc7cd6cd2db",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Croatian Fast Ferry's First Mate Faces Charges After Deadly Collision",
+      "url": "https://maritime-executive.com/article/croatian-fast-ferry-s-first-mate-faces-charges-after-deadly-collision",
+      "summary": "The first officer of a Croatian ferry faces serious charges in connection with a collision that killed four people on a sailboat earlier this year. On...",
+      "publishedAt": "2026-12-30T01:55:00.000Z",
+      "score": 43,
+      "scores": {
+        "recency": 0.67,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0.5,
+        "shareability": 1,
+        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -672,36 +744,12 @@
       "publishedAt": "2026-12-29T23:33:01.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.65,
+        "recency": 0.63,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "55b6e4a9ac69376a833752e7546acb5fe7b2d979",
-      "storyKey": "3bc1e8b83669a41ade2096bb3f61ad7045029522",
-      "sourceId": "hellenic",
-      "sourceName": "Hellenic Shipping News",
-      "tier": "press",
-      "reliability": 0.75,
-      "title": "Yemen's Houthis say Saudi airstrikes kill 26 in Red Sea port city",
-      "url": "https://www.hellenicshippingnews.com/yemens-houthis-say-saudi-airstrikes-kill-26-in-red-sea-port-city/",
-      "summary": "Yemen's Houthis said Tuesday that Saudi airstrikes killed at least 26 people, including children, in the Red Sea port city of Mocha in the southwestern province of Taiz. The Houthi-run Saba news agency said the strikes targeted workers and rescuers along the city's coastline on Monday, adding that the death toll was preliminary. A local ...",
-      "publishedAt": "2026-12-30T18:00:53.000Z",
-      "score": 43,
-      "scores": {
-        "recency": 0.99,
-        "reliability": 0.75,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -720,37 +768,13 @@
       "publishedAt": "2026-12-29T20:28:29.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
         "seafarerValue": 0.5,
         "shareability": 1,
         "visualPotential": 0.5,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "ef9ca77b8e27c7f3d374c21fad40829153c034fa",
-      "storyKey": "e5d70a121335813e128623c1c67b23632231e766",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Steerprop Brings Ice Capability to Polish Search and Rescue Vessel",
-      "url": "https://maritime-executive.com/article/steerprop-brings-ice-capability-to-polish-search-and-rescue-vessel",
-      "summary": "Finnish marine propulsion specialist Steerprop has signed a contract with Remontowa Shipbuilding to supply the propulsion package for a new multi-purp...",
-      "publishedAt": "2026-12-29T15:11:00.000Z",
-      "score": 42,
-      "scores": {
-        "recency": 0.53,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -768,7 +792,7 @@
       "publishedAt": "2026-12-30T12:51:53.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.88,
+        "recency": 0.86,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -792,7 +816,7 @@
       "publishedAt": "2026-12-30T12:36:21.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.87,
+        "recency": 0.85,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -816,7 +840,7 @@
       "publishedAt": "2026-12-30T12:26:47.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.87,
+        "recency": 0.85,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -824,6 +848,30 @@
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0.5,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "55b6e4a9ac69376a833752e7546acb5fe7b2d979",
+      "storyKey": "3bc1e8b83669a41ade2096bb3f61ad7045029522",
+      "sourceId": "hellenic",
+      "sourceName": "Hellenic Shipping News",
+      "tier": "press",
+      "reliability": 0.75,
+      "title": "Yemen's Houthis say Saudi airstrikes kill 26 in Red Sea port city",
+      "url": "https://www.hellenicshippingnews.com/yemens-houthis-say-saudi-airstrikes-kill-26-in-red-sea-port-city/",
+      "summary": "Yemen's Houthis said Tuesday that Saudi airstrikes killed at least 26 people, including children, in the Red Sea port city of Mocha in the southwestern province of Taiz. The Houthi-run Saba news agency said the strikes targeted workers and rescuers along the city's coastline on Monday, adding that the death toll was preliminary. A local ...",
+      "publishedAt": "2026-12-30T18:00:53.000Z",
+      "score": 42,
+      "scores": {
+        "recency": 0.97,
+        "reliability": 0.75,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
     },
@@ -840,7 +888,7 @@
       "publishedAt": "2026-12-30T18:00:51.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.99,
+        "recency": 0.97,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -864,12 +912,36 @@
       "publishedAt": "2026-12-29T15:11:00.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "ef9ca77b8e27c7f3d374c21fad40829153c034fa",
+      "storyKey": "e5d70a121335813e128623c1c67b23632231e766",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Steerprop Brings Ice Capability to Polish Search and Rescue Vessel",
+      "url": "https://maritime-executive.com/article/steerprop-brings-ice-capability-to-polish-search-and-rescue-vessel",
+      "summary": "Finnish marine propulsion specialist Steerprop has signed a contract with Remontowa Shipbuilding to supply the propulsion package for a new multi-purp...",
+      "publishedAt": "2026-12-29T15:11:00.000Z",
+      "score": 41,
+      "scores": {
+        "recency": 0.52,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -888,36 +960,12 @@
       "publishedAt": "2026-12-29T09:07:05.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.46,
+        "recency": 0.45,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "ec74c2956397fa5746eaca992b460b21c260e450",
-      "storyKey": "48f9058643e8e0c750f8814807967489c8feb0c3",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
-      "url": "https://gcaptain.com/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria/",
-      "summary": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
-      "publishedAt": "2026-12-29T08:56:22.000Z",
-      "score": 40,
-      "scores": {
-        "recency": 0.46,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -936,7 +984,7 @@
       "publishedAt": "2026-12-30T11:00:59.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.84,
+        "recency": 0.82,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -960,7 +1008,7 @@
       "publishedAt": "2026-12-30T11:00:53.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.84,
+        "recency": 0.82,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -984,7 +1032,7 @@
       "publishedAt": "2026-12-30T11:00:47.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.84,
+        "recency": 0.82,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1008,7 +1056,7 @@
       "publishedAt": "2026-12-30T11:00:37.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.84,
+        "recency": 0.82,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1032,7 +1080,7 @@
       "publishedAt": "2026-12-30T11:00:35.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.84,
+        "recency": 0.82,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1056,7 +1104,7 @@
       "publishedAt": "2026-12-29T12:09:28.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.5,
+        "recency": 0.49,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1080,37 +1128,13 @@
       "publishedAt": "2026-12-30T11:00:51.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.84,
+        "recency": 0.82,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "e0e7326782e93a4621707522a38e35f944a516f9",
-      "storyKey": "6007bc10ff90035ad69eebc8e8d421fb95ba2ab2",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Mexico’s LNG Project Moves Forward Awarding Seatrium Construction Contract",
-      "url": "https://maritime-executive.com/article/mexico-s-lng-project-moves-forward-awarding-seatrium-construction-contract",
-      "summary": "The large LNG project slated for Mexico’s Pacific Coast marked a key milestone as it awarded an engineering, procurement, construction, installation,...",
-      "publishedAt": "2026-12-30T01:41:52.000Z",
-      "score": 38,
-      "scores": {
-        "recency": 0.68,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 0,
-        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -1128,7 +1152,7 @@
       "publishedAt": "2026-12-29T02:32:00.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -1152,7 +1176,7 @@
       "publishedAt": "2026-12-29T01:32:00.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -1164,25 +1188,25 @@
       }
     },
     {
-      "fingerprint": "1c2658a69cfbb86abdf0824dd095f4c6d984655a",
-      "storyKey": "b479081d06895db57077780d50baae5c9ffda5e3",
+      "fingerprint": "e0e7326782e93a4621707522a38e35f944a516f9",
+      "storyKey": "6007bc10ff90035ad69eebc8e8d421fb95ba2ab2",
       "sourceId": "marex",
       "sourceName": "The Maritime Executive",
       "tier": "press",
       "reliability": 0.85,
-      "title": "Eregli Shipyard Shows Strong Industrial Competency in EYDEP Assessment",
-      "url": "https://maritime-executive.com/article/eregli-shipyard-shows-strong-industrial-competency-in-eydep-assessment",
-      "summary": "Eregli Shipyard has achieved Level B under the Industrial Competency Assessment and Support Programme (EYDEP), administered by the Presidency of Defen...",
-      "publishedAt": "2026-12-29T01:30:53.000Z",
-      "score": 38,
+      "title": "Mexico’s LNG Project Moves Forward Awarding Seatrium Construction Contract",
+      "url": "https://maritime-executive.com/article/mexico-s-lng-project-moves-forward-awarding-seatrium-construction-contract",
+      "summary": "The large LNG project slated for Mexico’s Pacific Coast marked a key milestone as it awarded an engineering, procurement, construction, installation,...",
+      "publishedAt": "2026-12-30T01:41:52.000Z",
+      "score": 37,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.66,
         "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0.5,
-        "seafarerValue": 0,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0.5,
         "shareability": 0,
-        "visualPotential": 0,
+        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -1200,7 +1224,7 @@
       "publishedAt": "2026-12-29T16:08:35.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.54,
+        "recency": 0.53,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1224,7 +1248,7 @@
       "publishedAt": "2026-12-29T16:39:26.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.55,
+        "recency": 0.54,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1248,7 +1272,7 @@
       "publishedAt": "2026-12-30T12:17:25.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.87,
+        "recency": 0.85,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1272,7 +1296,7 @@
       "publishedAt": "2026-12-29T02:19:00.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1296,7 +1320,7 @@
       "publishedAt": "2026-12-30T11:00:41.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.84,
+        "recency": 0.82,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1320,7 +1344,7 @@
       "publishedAt": "2026-12-30T11:00:39.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.84,
+        "recency": 0.82,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1344,34 +1368,10 @@
       "publishedAt": "2026-12-29T02:34:00.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "c25e96d6b8413f73b695391c1516f953ff82271d",
-      "storyKey": "043efc40760b227d2933d25ad6aff4861a801886",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Shanghai Shows 25MW Offshore Wind Turbine as China Passes 50GW Installed",
-      "url": "https://maritime-executive.com/article/shanghai-shows-25mw-offshore-wind-turbine-as-china-passes-50gw-installed",
-      "summary": "China continues to push forward as the leader in offshore wind energy production, while the government continues to have lofty goals for the industry....",
-      "publishedAt": "2026-12-29T22:03:42.000Z",
-      "score": 32,
-      "scores": {
-        "recency": 0.62,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
@@ -1392,7 +1392,7 @@
       "publishedAt": "2026-12-29T02:33:00.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1404,25 +1404,25 @@
       }
     },
     {
-      "fingerprint": "8db3b98d91388536f63bc6b75831b04dda000ec4",
-      "storyKey": "af0ca8232012c459afe96bb3fcbcb8c300402045",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
+      "fingerprint": "c25e96d6b8413f73b695391c1516f953ff82271d",
+      "storyKey": "043efc40760b227d2933d25ad6aff4861a801886",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
       "tier": "press",
       "reliability": 0.85,
-      "title": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat",
-      "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
-      "summary": "U.S. forces destroyed another suspected Iranian mine-laying drone in the Strait of Hormuz on Monday, just four days after Treasury Secretary Scott Bessent dismissed Iranian claims of naval mine strikes...",
-      "publishedAt": "2026-12-28T23:51:59.000Z",
+      "title": "Shanghai Shows 25MW Offshore Wind Turbine as China Passes 50GW Installed",
+      "url": "https://maritime-executive.com/article/shanghai-shows-25mw-offshore-wind-turbine-as-china-passes-50gw-installed",
+      "summary": "China continues to push forward as the leader in offshore wind energy production, while the government continues to have lofty goals for the industry....",
+      "publishedAt": "2026-12-29T22:03:42.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.37,
+        "recency": 0.61,
         "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
+        "maritimeRelevance": 0,
+        "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 0,
-        "visualPotential": 0.5,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -1440,7 +1440,7 @@
       "publishedAt": "2026-12-29T20:16:00.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1464,7 +1464,7 @@
       "publishedAt": "2026-12-29T18:33:00.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.58,
+        "recency": 0.56,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1488,7 +1488,7 @@
       "publishedAt": "2026-12-30T12:41:41.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.88,
+        "recency": 0.86,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1512,7 +1512,7 @@
       "publishedAt": "2026-12-30T12:40:41.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.88,
+        "recency": 0.86,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1536,7 +1536,7 @@
       "publishedAt": "2026-12-30T12:35:46.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.87,
+        "recency": 0.85,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1560,7 +1560,7 @@
       "publishedAt": "2026-12-30T18:00:47.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.99,
+        "recency": 0.97,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1584,7 +1584,7 @@
       "publishedAt": "2026-12-29T15:10:00.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1608,7 +1608,7 @@
       "publishedAt": "2026-12-30T03:19:00.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.71,
+        "recency": 0.69,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1632,7 +1632,7 @@
       "publishedAt": "2026-12-30T01:09:54.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.67,
+        "recency": 0.66,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1656,7 +1656,7 @@
       "publishedAt": "2026-12-29T23:48:00.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.65,
+        "recency": 0.64,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1680,7 +1680,7 @@
       "publishedAt": "2026-12-29T23:07:00.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.63,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1704,7 +1704,7 @@
       "publishedAt": "2026-12-29T21:32:00.000Z",
       "score": 26,
       "scores": {
-        "recency": 0.62,
+        "recency": 0.6,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1728,7 +1728,7 @@
       "publishedAt": "2026-12-29T15:10:00.000Z",
       "score": 25,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
