@@ -3309,6 +3309,69 @@
     }
    ],
    "notes": "30 Dec 09:48 desk run: quota 1 (12:22 slot). No fresh verified incident found (Straits brief 30 Dec: only IRGC claims, unconfirmed; Korea third officer booking = minor update to HM-2026-122601, held). Selected MAIB investigation findings (spec 3D, Tier 1) - not previously carded; dated as report 3 Dec 2026, incident Dec 2025. Rejected: Cape Don lift (<55, already rejected), Russian Arctic LNG voyage (no safety outcome), Mexican Navy cocaine (<55), Rockland schooner grounding (small craft, <55)."
+  },
+  "HM-2026-123004": {
+   "eventId": "HM-2026-123004",
+   "slug": "schooner-roseway-sinks-rockland-storm",
+   "type": "incident",
+   "title": "Historic Schooner Roseway Sinks in Maine Storm",
+   "location": "ROCKLAND, MAINE, USA",
+   "eventDate": "2026-12-28",
+   "sources": [
+    {
+     "title": "Coast Guard rescues 3 people and 2 dogs from the schooner Roseway",
+     "publisher": "Bangor Daily News",
+     "url": "https://www.bangordailynews.com/2026/12/29/midcoast/midcoast-police-courts/rockland-maine-noreaster-roseway-coast-guard-rescue/",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Rockland thanks Coast Guard following overnight rescue of Schooner Roseway",
+     "publisher": "Penobscot Bay Pilot (City of Rockland statement)",
+     "url": "https://www.penbaypilot.com/article/rockland-thanks-coast-guard-following-overnight-rescue-schooner-roseway/277495",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Historic Schooner Sinks in Maine Harbor After a Dangerous Crossing",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/historic-schooner-sinks-in-maine-harbor-after-a-dangerous-crossing",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "101-Year-Old Historic Schooner Sinks Off US Coast After Running Aground In Powerful Storm",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/historic-schooner-roseway-submerged-maine-storm/",
+     "date": "2026-12-29"
+    }
+   ],
+   "verifiedFacts": [
+    "1925 Essex-built schooner Roseway (national historic landmark) dragged anchor in Rockland Harbor during a nor'easter on the evening of Mon 28 Dec 2026; crew called USCG about 19:45 local, second anchor failed (USCG Lt. Freeman via BDN; MarEx)",
+    "USCG Station Rockland 47-ft motor lifeboat rescued 3 people and 2 dogs; no injuries reported (BDN; City of Rockland via PenBay Pilot; MarEx)",
+    "Vessel grounded and settled/submerged, reported grounded in Owls Head; no diesel leak observed as of 29 Dec; USCG priority is pollution prevention; owner responsible for salvage (BDN; MarEx)",
+    "Weather: storm warning, NE gales 25-35 kn gusting 55 kn (City of Rockland)"
+   ],
+   "unverifiedClaims": [
+    "Second anchor not deployed for 'technical reasons' (Midcoast Villager via MarEx) vs equipment malfunction (USCG via BDN) - same gist, detail unclear"
+   ],
+   "conflicts": [
+    "Harbour: MarEx says Rockport; BDN, City of Rockland and USCG say Rockland/Owls Head (Rockland used)",
+    "Owner surname spelling differs between outlets (not used)"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 54,
+   "scoreBreakdown": {
+    "recency": 17,
+    "safety": 12,
+    "operational": 5,
+    "regulatory": 2,
+    "human": 6,
+    "industry": 4,
+    "source": 8
+   },
+   "status": "rejected",
+   "published": false,
+   "last_updated": "2026-12-30T13:20Z",
+   "versions": [],
+   "notes": "30 Dec 12:48 desk run: quota 1 (15:22 slot). Re-scored after sinking confirmed (09:48 run rejected the grounding stage as <55): small non-commercial historic sailing vessel, no injuries, no pollution so far -> 54, still below 55, no card. Candidate representative photo noted if salvage/pollution escalates: USCG Station Rockland 47-ft MLB (DVIDS 2705271, public domain). Other rejections this run: Korea Jindo collision 'arrests' (MarEx headline) still only bookings in Korean sources - no UPDATE card for HM-2026-122601; Bu Samra Nakilat statement (Marine Insight 30 Dec) = no material change to HM-2026-122906; Houthi threats to Saudi Red Sea ports (ongoing since Nov, no new incident); Florida Straits LNG diversions (tracking-based, no safety outcome); EU Russian LNG ban already queued (HM-2026-122803); Villa Vie Odyssey (7 Dec, old); Seahorse off Lebanon (Oct, old)."
   }
  }
 }
