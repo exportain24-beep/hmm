@@ -1110,9 +1110,11 @@
     "https://www.law.cornell.edu/cfr/text/33/83.17"
    ],
    "origin": "chained from 2026-12-30-doubt-signal-five-short-blasts-rule-34d",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-12-30",
-   "addedBy": "daily-video-desk"
+   "addedBy": "daily-video-desk",
+   "usedBy": "2026-12-31-rule-17c-stand-on-vessel-no-port-turn",
+   "usedAt": "2026-12-31"
   },
   {
    "id": "loose-gear-proof-test-and-certificates",
@@ -2405,6 +2407,46 @@
    "origin": "chained from 2026-12-29-imsbc-shipper-declaration-before-loading-bulk",
    "status": "open",
    "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "rule-19-d-avoid-alteration-to-port-forward-of-the-beam",
+   "title": "Rule 19(d): why an alteration to port is avoided for a vessel forward of the beam in restricted visibility",
+   "stream": "deck",
+   "pillar": "B COLREG",
+   "level": "L2",
+   "priority": 66,
+   "tags": [
+    "exam",
+    "critical",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.law.cornell.edu/cfr/text/33/83.19"
+   ],
+   "origin": "chained from 2026-12-31-rule-17c-stand-on-vessel-no-port-turn",
+   "status": "open",
+   "addedAt": "2026-12-31",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "reducing-speed-as-collision-avoidance-rule-8-e",
+   "title": "Reducing speed as collision avoidance: Rule 8(e)",
+   "stream": "deck",
+   "pillar": "B COLREG",
+   "level": "L2",
+   "priority": 66,
+   "tags": [
+    "exam",
+    "critical",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+   ],
+   "origin": "chained from 2026-12-31-rule-17c-stand-on-vessel-no-port-turn",
+   "status": "open",
+   "addedAt": "2026-12-31",
    "addedBy": "daily-video-desk"
   },
   {

@@ -1,0 +1,585 @@
+{
+  "id": "2026-12-31-rule-17c-stand-on-vessel-no-port-turn",
+  "template": "colreg-scenario",
+  "pillar": "colreg",
+  "series": "COLREG Stand-On Vessel",
+  "level": "L2",
+  "audience": [
+    "OOW",
+    "Deck Cadet",
+    "Second Officer",
+    "Master"
+  ],
+  "title": "COLREG Rule 17(c): why the stand-on vessel avoids a port turn",
+  "thumbnailText": "DON'T CHASE HER STERN",
+  "aspect": "9:16",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "r17-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "label": "CROSSING SITUATION",
+      "heading": "She is on your port bow and not giving way. Port turn?",
+      "motif": "radar",
+      "narration": "She is on your port bow and not giving way. Your instinct says: go round her stern. Why does Rule 17(c) say no?",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 500,
+            "y": 430,
+            "bearing": 60,
+            "status": "power",
+            "makingWay": true,
+            "len": 620
+          }
+        ]
+      }
+    },
+    {
+      "id": "r17-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "label": "THE SITUATION",
+      "heading": "Stand-on, and she has not acted",
+      "motif": "bridge",
+      "narration": "You are the OOW, stand-on in a crossing situation. The give-way ship has not acted, so Rule 17(a)(ii) allows you to manoeuvre alone.",
+      "cues": [
+        "stand-on",
+        "give-way",
+        "not acted",
+        "alone"
+      ],
+      "diagram": {
+        "bg": "chart",
+        "coast": "open",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 600,
+            "y": 620,
+            "view": "top",
+            "len": 200,
+            "r": -90
+          },
+          {
+            "type": "ship",
+            "x": 230,
+            "y": 330,
+            "view": "top",
+            "len": 200,
+            "r": 0
+          },
+          {
+            "type": "label",
+            "x": 830,
+            "y": 700,
+            "text": "STAND-ON",
+            "to": [
+              650,
+              640
+            ],
+            "on": "stand-on"
+          },
+          {
+            "type": "label",
+            "x": 230,
+            "y": 200,
+            "text": "GIVE-WAY",
+            "to": [
+              230,
+              300
+            ],
+            "on": "give-way"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                600,
+                520
+              ],
+              [
+                340,
+                340
+              ]
+            ],
+            "color": "#FDE047",
+            "on": "not acted"
+          },
+          {
+            "type": "badge",
+            "x": 800,
+            "y": 220,
+            "text": "RULE 17(a)(ii)",
+            "on": "alone"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r17-stern",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "THE TEMPTATION",
+      "heading": "Her stern means a port turn",
+      "motif": "chart",
+      "narration": "Passing round her stern means a turn to port. But she still has to keep out of your way, and her expected move is a turn to starboard.",
+      "cues": [
+        "port",
+        "keep out",
+        "starboard"
+      ],
+      "diagram": {
+        "bg": "chart",
+        "coast": "open",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 600,
+            "y": 620,
+            "view": "top",
+            "len": 200,
+            "r": -90
+          },
+          {
+            "type": "ship",
+            "x": 230,
+            "y": 330,
+            "view": "top",
+            "len": 200,
+            "r": 0
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                600,
+                560
+              ],
+              [
+                570,
+                480
+              ],
+              [
+                470,
+                420
+              ],
+              [
+                330,
+                400
+              ]
+            ],
+            "color": "#F59E0B",
+            "on": "port"
+          },
+          {
+            "type": "badge",
+            "x": 800,
+            "y": 220,
+            "text": "RULE 17(d)",
+            "on": "keep out"
+          },
+          {
+            "type": "label",
+            "x": 780,
+            "y": 700,
+            "text": "HER TURN: STARBOARD",
+            "to": [
+              450,
+              450
+            ],
+            "on": "expected"
+          },
+          {
+            "type": "arrow",
+            "x": 340,
+            "y": 340,
+            "to": [
+              450,
+              450
+            ],
+            "color": "#22C55E",
+            "on": "starboard"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r17-converge",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "BOTH TURN",
+      "heading": "Port meets starboard: bows swing together",
+      "motif": "lighthouse",
+      "narration": "If she turns to starboard just as you turn to port, both bows swing towards each other. You end up end-on, at close quarters.",
+      "cues": [
+        "starboard",
+        "port",
+        "towards",
+        "close quarters"
+      ],
+      "diagram": {
+        "bg": "chart",
+        "coast": "open",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 230,
+            "y": 330,
+            "view": "top",
+            "len": 200,
+            "r": 0,
+            "move": {
+              "to": [
+                330,
+                390
+              ],
+              "on": "she"
+            }
+          },
+          {
+            "type": "ship",
+            "x": 600,
+            "y": 620,
+            "view": "top",
+            "len": 200,
+            "r": -90,
+            "move": {
+              "to": [
+                540,
+                500
+              ],
+              "on": "just"
+            }
+          },
+          {
+            "type": "arrow",
+            "x": 330,
+            "y": 390,
+            "to": [
+              420,
+              450
+            ],
+            "color": "#22C55E",
+            "on": "starboard"
+          },
+          {
+            "type": "arrow",
+            "x": 560,
+            "y": 460,
+            "to": [
+              480,
+              420
+            ],
+            "color": "#F59E0B",
+            "on": "port"
+          },
+          {
+            "type": "zone",
+            "x": 450,
+            "y": 440,
+            "r2": 140,
+            "color": "#EF4444",
+            "on": "towards"
+          },
+          {
+            "type": "badge",
+            "x": 800,
+            "y": 680,
+            "text": "CLOSE QUARTERS",
+            "color": "#EF4444",
+            "on": "close quarters"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r17-example",
+      "kind": "diagram",
+      "beat": "example",
+      "label": "WHAT YOU DO",
+      "heading": "Slow down, or turn boldly to starboard",
+      "motif": "voyage",
+      "narration": "So you act alone: reduce speed, or make a bold turn to starboard. Now her late turn to starboard opens the gap instead of closing it.",
+      "cues": [
+        "reduce speed",
+        "bold",
+        "late turn",
+        "opens"
+      ],
+      "diagram": {
+        "bg": "chart",
+        "coast": "open",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 600,
+            "y": 620,
+            "view": "top",
+            "len": 200,
+            "r": -90,
+            "move": {
+              "to": [
+                800,
+                470
+              ],
+              "on": "bold"
+            }
+          },
+          {
+            "type": "ship",
+            "x": 230,
+            "y": 330,
+            "view": "top",
+            "len": 200,
+            "r": 0
+          },
+          {
+            "type": "value",
+            "x": 820,
+            "y": 220,
+            "from": 14,
+            "to2": 8,
+            "unit": "KN",
+            "decimals": 0,
+            "on": "reduce speed"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                600,
+                620
+              ],
+              [
+                640,
+                520
+              ],
+              [
+                760,
+                470
+              ],
+              [
+                900,
+                460
+              ]
+            ],
+            "color": "#22C55E",
+            "on": "bold"
+          },
+          {
+            "type": "arrow",
+            "x": 340,
+            "y": 340,
+            "to": [
+              440,
+              450
+            ],
+            "color": "#22C55E",
+            "on": "late turn"
+          },
+          {
+            "type": "label",
+            "x": 620,
+            "y": 700,
+            "text": "GAP OPENS",
+            "to": [
+              620,
+              470
+            ],
+            "on": "opens"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r17-mistake",
+      "kind": "diagram",
+      "beat": "mistake",
+      "label": "COMMON MISTAKE",
+      "heading": "Chasing her stern",
+      "motif": "clock",
+      "narration": "The common mistake: chasing her stern because it looks like the shortest way clear. If the circumstances allow, Rule 17(c) says no port turn for a ship on your port side.",
+      "cues": [
+        "chasing",
+        "shortest",
+        "Rule 17(c)",
+        "port side"
+      ],
+      "diagram": {
+        "bg": "chart",
+        "coast": "open",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 600,
+            "y": 620,
+            "view": "top",
+            "len": 200,
+            "r": -90
+          },
+          {
+            "type": "ship",
+            "x": 230,
+            "y": 330,
+            "view": "top",
+            "len": 200,
+            "r": 0
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                600,
+                560
+              ],
+              [
+                570,
+                480
+              ],
+              [
+                470,
+                420
+              ],
+              [
+                330,
+                400
+              ]
+            ],
+            "color": "#EF4444",
+            "on": "chasing"
+          },
+          {
+            "type": "label",
+            "x": 780,
+            "y": 700,
+            "text": "LOOKS SHORTEST",
+            "to": [
+              520,
+              450
+            ],
+            "on": "shortest"
+          },
+          {
+            "type": "badge",
+            "x": 800,
+            "y": 220,
+            "text": "RULE 17(c)",
+            "on": "Rule 17(c)"
+          },
+          {
+            "type": "cross",
+            "x": 500,
+            "y": 440,
+            "on": "no port turn"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r17-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "Ship on your port side? Don't turn to port",
+      "motif": "inspection",
+      "narration": "Ship on your port side? Don't turn to port. Slow down, or go to starboard."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "motif": "anchor",
+      "narration": "Follow HeyMariner for practical maritime knowledge."
+    }
+  ],
+  "concept": {
+    "domain": "Navigation",
+    "category": "COLREG",
+    "subcategory": "Steering and sailing rules: crossing situation",
+    "concept": "Why the stand-on vessel avoids altering to port (Rule 17(c))",
+    "microConcept": "A power-driven stand-on vessel acting alone under Rule 17(a)(ii) in a crossing should, if circumstances admit, not alter to port for a vessel on her own port side, because the give-way vessel's late turn to starboard would make both bows converge",
+    "contentType": "Common Mistake",
+    "audience": "Cadet / OOW",
+    "department": "deck",
+    "knowledgeLevel": "Intermediate",
+    "shipType": "All power-driven vessels",
+    "regulation": "COLREG Rule 17(a)(ii), 17(b), 17(c), 17(d); Rules 15 and 16",
+    "equipment": "Radar/ARPA, visual bearings",
+    "operationalStage": "Navigation watch at sea",
+    "safetyCriticality": "high",
+    "series": "COLREG Stand-On Vessel",
+    "episode": 1,
+    "keyTakeaway": "Ship on your port side? Don't turn to port. Slow down, or go to starboard.",
+    "commonMistake": "Turning to port to pass round the give-way vessel's stern, which puts both ships on converging turns if she finally alters to starboard.",
+    "relatedTopics": [
+      "Stand-on vessel: when you may act and when you must (Rule 17(a)(ii) and 17(b))",
+      "Rule 19(d): why an alteration to port is avoided for a vessel forward of the beam in restricted visibility",
+      "Rule 16: what early and substantial action by the give-way vessel looks like",
+      "Reducing speed as collision avoidance: Rule 8(e)"
+    ]
+  },
+  "sources": [
+    {
+      "title": "COLREG Rule 17: Action by stand-on vessel (33 CFR 83.17, text identical to International Rule 17)",
+      "publisher": "Legal Information Institute, Cornell",
+      "url": "https://www.law.cornell.edu/cfr/text/33/83.17"
+    },
+    {
+      "title": "Action by the stand-on vessel (MARS report 200115)",
+      "publisher": "The Nautical Institute",
+      "url": "https://www.nautinst.org/resources-page/200115-action-by-the-stand-on-vessel.html"
+    },
+    {
+      "title": "COLREGs: give way or stand on (Captain Grant H. Livingstone)",
+      "publisher": "gCaptain forum",
+      "url": "https://forum.gcaptain.com/t/colregs-give-way-or-stand-on-by-captain-grant-h-livingstone/45392"
+    },
+    {
+      "title": "Convention on the International Regulations for Preventing Collisions at Sea, 1972 (COLREGs)",
+      "publisher": "IMO",
+      "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-31",
+    "notes": "Rule 17(a)(ii): stand-on may act by her manoeuvre alone once it becomes apparent the give-way vessel is not taking appropriate action. 17(b): must take action that best aids when collision cannot be avoided by give-way alone. 17(c): power-driven vessel acting under (a)(ii) in a crossing with another power-driven vessel shall, if the circumstances of the case admit, not alter course to port for a vessel on her own port side. 17(d): give-way not relieved of her obligation. Converging-turn rationale (give-way's late starboard turn) from Livingstone/gCaptain; slow down or turn to starboard as options from NI MARS 200115 and Rule 8(e) (not prescribed manoeuvres). 14 to 8 knots is illustrative. Chart and lights pictures are schematic."
+  },
+  "meta": {
+    "description": "Why does COLREG Rule 17(c) tell a stand-on vessel not to alter course to port for a vessel on her own port side? Because the give-way ship's expected action is a turn to starboard, and if she makes it late while you turn to port, both bows swing towards each other. When you act alone, reduce speed or turn to starboard instead.",
+    "keywords": [
+      "COLREG Rule 17",
+      "Rule 17(c)",
+      "stand-on vessel",
+      "why not turn to port COLREG",
+      "crossing situation COLREG",
+      "give-way vessel not taking action",
+      "collision avoidance",
+      "OOW watchkeeping"
+    ],
+    "hashtags": [
+      "#COLREG",
+      "#CollisionAvoidance",
+      "#OOW",
+      "#DeckOfficer",
+      "#Seafarers"
+    ],
+    "question": "Stand-on and she is not giving way: would you slow down or turn to starboard first?"
+  },
+  "origin": {
+    "type": "queue"
+  }
+}
