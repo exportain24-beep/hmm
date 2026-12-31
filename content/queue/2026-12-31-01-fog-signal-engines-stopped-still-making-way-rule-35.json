@@ -1,0 +1,442 @@
+{
+  "id": "2026-12-31-fog-signal-engines-stopped-still-making-way-rule-35",
+  "template": "educational-explainer",
+  "pillar": "colreg",
+  "series": "COLREG Sound Signals",
+  "level": "L2",
+  "audience": [
+    "OOW",
+    "Deck Cadet",
+    "Second Officer",
+    "Master"
+  ],
+  "title": "Fog signals, COLREG Rule 35: engines stopped but still making way, one blast or two?",
+  "thumbnailText": "STOPPED: 1 BLAST OR 2?",
+  "aspect": "9:16",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "r35-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "label": "RESTRICTED VISIBILITY",
+      "heading": "Engines stopped, still moving: which fog signal?",
+      "motif": "weather",
+      "narration": "Thick fog. You stop engines, but your ship is still moving. Which fog signal do you sound now?",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 470,
+            "y": 590,
+            "variant": "general",
+            "len": 760
+          },
+          {
+            "type": "arrow",
+            "x": 870,
+            "y": 610,
+            "to": [
+              960,
+              610
+            ],
+            "color": "#F59E0B"
+          },
+          {
+            "type": "ring",
+            "x": 250,
+            "y": 330,
+            "r2": 60,
+            "pulse": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "r35-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "label": "RULE 19(e)",
+      "heading": "Fog signal ahead: you stop engines",
+      "motif": "bridge",
+      "narration": "You are the OOW in fog. A fog signal sounds forward of the beam, so you stop engines to take the way off.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 470,
+            "y": 590,
+            "variant": "general",
+            "len": 760
+          },
+          {
+            "type": "ring",
+            "x": 900,
+            "y": 250,
+            "r2": 70,
+            "pulse": true,
+            "color": "#F59E0B",
+            "on": "signal"
+          },
+          {
+            "type": "label",
+            "x": 800,
+            "y": 140,
+            "text": "FOG SIGNAL AHEAD",
+            "on": "forward"
+          },
+          {
+            "type": "arrow",
+            "x": 860,
+            "y": 520,
+            "to": [
+              960,
+              520
+            ],
+            "color": "#F59E0B",
+            "on": "beam"
+          },
+          {
+            "type": "badge",
+            "x": 250,
+            "y": 160,
+            "text": "ENGINES STOPPED",
+            "on": "stop"
+          },
+          {
+            "type": "cross",
+            "x": 330,
+            "y": 510,
+            "on": "way"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r35-one",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "RULE 35(a)",
+      "heading": "Making way: one prolonged blast",
+      "motif": "voyage",
+      "narration": "Rule 35 asks one question: are you making way through the water? Yes means one prolonged blast of four to six seconds, at intervals of not more than two minutes.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 470,
+            "y": 590,
+            "variant": "general",
+            "len": 760
+          },
+          {
+            "type": "arrow",
+            "x": 860,
+            "y": 610,
+            "to": [
+              960,
+              610
+            ],
+            "color": "#22C55E",
+            "on": "making"
+          },
+          {
+            "type": "ring",
+            "x": 250,
+            "y": 330,
+            "r2": 60,
+            "pulse": true,
+            "on": "prolonged"
+          },
+          {
+            "type": "dim",
+            "x": 120,
+            "y": 200,
+            "to": [
+              480,
+              200
+            ],
+            "text": "4 - 6 s",
+            "on": "four"
+          },
+          {
+            "type": "badge",
+            "x": 720,
+            "y": 160,
+            "text": "EVERY 2 MIN MAX",
+            "on": "intervals"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r35-two",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "RULE 35(b)",
+      "heading": "No way through the water: two prolonged",
+      "motif": "clock",
+      "narration": "Only with no way through the water do you change to two prolonged blasts, about two seconds apart, at the same intervals.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 470,
+            "y": 590,
+            "variant": "general",
+            "len": 760
+          },
+          {
+            "type": "cross",
+            "x": 900,
+            "y": 600,
+            "on": "no"
+          },
+          {
+            "type": "ring",
+            "x": 220,
+            "y": 330,
+            "r2": 55,
+            "pulse": true,
+            "on": "two"
+          },
+          {
+            "type": "ring",
+            "x": 300,
+            "y": 330,
+            "r2": 55,
+            "pulse": true,
+            "on": "prolonged"
+          },
+          {
+            "type": "dim",
+            "x": 220,
+            "y": 220,
+            "to": [
+              300,
+              220
+            ],
+            "text": "ABOUT 2 s",
+            "on": "apart"
+          },
+          {
+            "type": "badge",
+            "x": 720,
+            "y": 160,
+            "text": "EVERY 2 MIN MAX",
+            "on": "intervals"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r35-ex",
+      "kind": "diagram",
+      "beat": "example",
+      "label": "SPEED LOG",
+      "heading": "6, 3, 1 knot: still one blast",
+      "motif": "radar",
+      "narration": "Your log reads six knots, then three, then one. All that time she is making way: keep one blast. At zero through the water, change to two.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 470,
+            "y": 590,
+            "variant": "general",
+            "len": 760
+          },
+          {
+            "type": "value",
+            "x": 760,
+            "y": 180,
+            "from": 6,
+            "to2": 1,
+            "unit": " kn",
+            "decimals": 0,
+            "on": "six"
+          },
+          {
+            "type": "arrow",
+            "x": 860,
+            "y": 610,
+            "to": [
+              930,
+              610
+            ],
+            "color": "#22C55E",
+            "on": "three"
+          },
+          {
+            "type": "badge",
+            "x": 250,
+            "y": 170,
+            "text": "ONE BLAST",
+            "on": "keep"
+          },
+          {
+            "type": "badge",
+            "x": 250,
+            "y": 260,
+            "text": "ZERO: TWO BLASTS",
+            "on": "zero"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r35-mis",
+      "kind": "diagram",
+      "beat": "mistake",
+      "label": "COMMON MISTAKE",
+      "heading": "Two blasts while still moving",
+      "motif": "lighthouse",
+      "narration": "The common mistake: two blasts the moment engines stop, telling others you are stopped while you still carry way. And speed over ground in a current is not speed through the water.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 470,
+            "y": 590,
+            "variant": "general",
+            "len": 760
+          },
+          {
+            "type": "ring",
+            "x": 220,
+            "y": 330,
+            "r2": 55,
+            "color": "#EF4444",
+            "on": "two"
+          },
+          {
+            "type": "cross",
+            "x": 420,
+            "y": 200,
+            "on": "stopped"
+          },
+          {
+            "type": "arrow",
+            "x": 860,
+            "y": 610,
+            "to": [
+              960,
+              610
+            ],
+            "color": "#F59E0B",
+            "on": "carry"
+          },
+          {
+            "type": "label",
+            "x": 700,
+            "y": 150,
+            "text": "OVER GROUND IS NOT",
+            "on": "ground"
+          },
+          {
+            "type": "label",
+            "x": 700,
+            "y": 220,
+            "text": "THROUGH THE WATER",
+            "on": "through"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r35-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "Moving through the water: one. Stopped in it: two.",
+      "motif": "globe",
+      "narration": "Moving through the water, one prolonged blast. Stopped in the water, two."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge."
+    }
+  ],
+  "sources": [
+    {
+      "title": "COLREG Rule 35, Sound signals in restricted visibility (33 CFR 83.35, Inland Rules text identical in substance)",
+      "publisher": "Cornell Law School LII",
+      "url": "https://www.law.cornell.edu/cfr/text/33/83.35"
+    },
+    {
+      "title": "Convention on the International Regulations for Preventing Collisions at Sea, 1972 (COLREGs)",
+      "publisher": "IMO",
+      "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+    },
+    {
+      "title": "Rule 35: Sound signals in restricted visibility",
+      "publisher": "Cult of Sea",
+      "url": "https://cultofsea.com/colregs/part-d-sound-and-light-signals-rules-32-37/rule-35-sound-signals-in-restricted-visibility"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-31",
+    "notes": "Rule 35(a): power-driven vessel making way through the water, one prolonged blast at intervals of not more than 2 minutes; 35(b): underway but stopped and making no way through the water, two prolonged blasts in succession with an interval of about 2 seconds, at intervals of not more than 2 minutes (checked on 33 CFR 83.35, same wording as COLREG). Prolonged blast 4 to 6 seconds (Rule 32(c)). Rule 19(e): on hearing a fog signal apparently forward of the beam, reduce speed to the minimum to keep course and take all way off if necessary. Speed figures are illustrative. Note that a speed log in bottom-track mode shows speed over ground."
+  },
+  "meta": {
+    "description": "What fog signal does a power-driven vessel sound when the engines are stopped but she is still moving? COLREG Rule 35 turns on way through the water: one prolonged blast while making way, two prolonged blasts only when she has no way through the water.",
+    "keywords": [
+      "COLREG Rule 35",
+      "fog signals",
+      "restricted visibility sound signals",
+      "one prolonged blast",
+      "two prolonged blasts",
+      "making way through the water",
+      "OOW watchkeeping",
+      "COLREG exam question"
+    ],
+    "hashtags": [
+      "#COLREG",
+      "#Seamanship",
+      "#OOW",
+      "#Navigation",
+      "#Seafarers"
+    ],
+    "question": "When your engines stop in fog, how do you decide that you are no longer making way through the water?"
+  },
+  "concept": {
+    "domain": "Navigation",
+    "category": "COLREG",
+    "subcategory": "Sound signals in restricted visibility",
+    "concept": "Making way versus stopped: Rule 35(a) and 35(b)",
+    "microConcept": "The fog signal depends on way through the water, not on the engine: one prolonged blast every 2 minutes or less while making way, two prolonged blasts about 2 s apart only when no way through the water",
+    "contentType": "Watchkeeping Scenario",
+    "audience": "Cadet / OOW",
+    "department": "deck",
+    "knowledgeLevel": "Beginner",
+    "shipType": "Power-driven vessels",
+    "regulation": "COLREG Rules 19(e), 32(c), 35(a), 35(b)",
+    "equipment": "Whistle, speed log",
+    "operationalStage": "Navigation watch in restricted visibility",
+    "safetyCriticality": "high",
+    "series": "COLREG Sound Signals",
+    "episode": 3,
+    "keyTakeaway": "Moving through the water, one prolonged blast; stopped in the water, two.",
+    "commonMistake": "Changing to two prolonged blasts as soon as the engines stop, while the ship still carries way through the water.",
+    "relatedTopics": [
+      "Rule 19(e): hearing a fog signal forward of the beam",
+      "Rule 35(c): one prolonged and two short for NUC, RAM, CBD, sailing and fishing vessels",
+      "Anchored in fog: bell and gong signals under Rule 35(g)",
+      "Speed through the water versus speed over ground on the speed log",
+      "Rule 35(e): four blasts from a manned vessel being towed"
+    ]
+  },
+  "origin": {
+    "type": "queue"
+  }
+}

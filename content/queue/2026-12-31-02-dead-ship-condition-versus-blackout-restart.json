@@ -1,0 +1,483 @@
+{
+  "id": "2026-12-31-dead-ship-condition-versus-blackout-restart",
+  "template": "educational-explainer",
+  "pillar": "engine",
+  "series": "Engine Room Emergencies",
+  "level": "L2",
+  "audience": [
+    "Junior Engineer",
+    "Engine Cadet",
+    "Second Engineer",
+    "Electrical Officer"
+  ],
+  "title": "Dead ship condition vs blackout: how an engineer restarts a ship with no power",
+  "thumbnailText": "DEAD SHIP IS NOT A BLACKOUT",
+  "aspect": "9:16",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "ds-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "label": "ENGINE ROOM",
+      "heading": "Blackout or dead ship? Two different starts",
+      "motif": "generator",
+      "narration": "Blackout or dead ship? For an engineer they are two very different starting points.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 330,
+            "y": 560
+          },
+          {
+            "type": "cylinder",
+            "x": 760,
+            "y": 738,
+            "cells": 1,
+            "h": 320,
+            "text": "AIR"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ds-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "label": "BLACKOUT",
+      "heading": "Blackout: the air is still there",
+      "motif": "engine",
+      "narration": "You are the duty engineer. In a blackout the air receivers are still charged, so a standby generator starts straight away.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 300,
+            "y": 560
+          },
+          {
+            "type": "cylinder",
+            "x": 760,
+            "y": 738,
+            "cells": 2,
+            "h": 320,
+            "text": "AIR"
+          },
+          {
+            "type": "gauge",
+            "x": 760,
+            "y": 260,
+            "value": 0.85,
+            "text": "BAR",
+            "on": "receivers"
+          },
+          {
+            "type": "tick",
+            "x": 900,
+            "y": 330,
+            "on": "charged"
+          },
+          {
+            "type": "pipe",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                700,
+                520
+              ],
+              [
+                480,
+                520
+              ]
+            ],
+            "flow": true,
+            "on": "standby"
+          },
+          {
+            "type": "tick",
+            "x": 300,
+            "y": 300,
+            "on": "straight"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ds-def",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "SOLAS II-1",
+      "heading": "Dead ship: no power, no stored energy",
+      "motif": "inspection",
+      "narration": "Dead ship is worse: propulsion, boilers and auxiliaries down for lack of power. Design assumes no starting air or batteries for the main plant.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 300,
+            "y": 560
+          },
+          {
+            "type": "cylinder",
+            "x": 760,
+            "y": 738,
+            "cells": 2,
+            "h": 320,
+            "text": "AIR"
+          },
+          {
+            "type": "cross",
+            "x": 300,
+            "y": 280,
+            "on": "propulsion"
+          },
+          {
+            "type": "label",
+            "x": 300,
+            "y": 150,
+            "text": "NO POWER",
+            "on": "lack"
+          },
+          {
+            "type": "gauge",
+            "x": 760,
+            "y": 260,
+            "value": 0.02,
+            "text": "BAR",
+            "on": "air"
+          },
+          {
+            "type": "cross",
+            "x": 900,
+            "y": 330,
+            "on": "batteries"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ds-rule",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "SOLAS II-1/26",
+      "heading": "Restart without external aid",
+      "motif": "generator",
+      "narration": "SOLAS still wants a restart without outside help. So you begin at the emergency generator, with its own starting means, feeding the emergency switchboard.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 300,
+            "y": 560,
+            "s": 0.85
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 140,
+            "text": "NO EXTERNAL AID",
+            "on": "outside"
+          },
+          {
+            "type": "label",
+            "x": 300,
+            "y": 300,
+            "text": "EMERGENCY GENERATOR",
+            "on": "emergency"
+          },
+          {
+            "type": "tick",
+            "x": 140,
+            "y": 420,
+            "on": "starting"
+          },
+          {
+            "type": "pipe",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                470,
+                520
+              ],
+              [
+                700,
+                520
+              ],
+              [
+                700,
+                400
+              ]
+            ],
+            "flow": true,
+            "color": "#F59E0B",
+            "on": "feeding"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 330,
+            "text": "EMERGENCY SWITCHBOARD",
+            "on": "switchboard"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ds-ex",
+      "kind": "diagram",
+      "beat": "example",
+      "label": "THE RESTART CHAIN",
+      "heading": "Compressor, receiver, generator, engine",
+      "motif": "pump",
+      "narration": "On many ships an emergency compressor fills one air receiver. That air starts a main generator, then the main switchboard, auxiliaries and main engine.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "pump",
+            "x": 170,
+            "y": 700
+          },
+          {
+            "type": "cylinder",
+            "x": 420,
+            "y": 738,
+            "cells": 1,
+            "h": 300,
+            "text": "AIR"
+          },
+          {
+            "type": "engine",
+            "x": 760,
+            "y": 560,
+            "s": 0.8
+          },
+          {
+            "type": "label",
+            "x": 170,
+            "y": 520,
+            "text": "EMERGENCY COMPRESSOR",
+            "on": "compressor"
+          },
+          {
+            "type": "pipe",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                230,
+                650
+              ],
+              [
+                380,
+                650
+              ]
+            ],
+            "flow": true,
+            "on": "fills"
+          },
+          {
+            "type": "gauge",
+            "x": 420,
+            "y": 300,
+            "value": 0.8,
+            "text": "BAR",
+            "on": "receiver"
+          },
+          {
+            "type": "pipe",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                470,
+                560
+              ],
+              [
+                640,
+                560
+              ]
+            ],
+            "flow": true,
+            "on": "starts"
+          },
+          {
+            "type": "tick",
+            "x": 760,
+            "y": 330,
+            "on": "main"
+          },
+          {
+            "type": "badge",
+            "x": 760,
+            "y": 160,
+            "text": "AUX, THEN MAIN ENGINE",
+            "on": "auxiliaries"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ds-mis",
+      "kind": "diagram",
+      "beat": "mistake",
+      "label": "COMMON MISTAKE",
+      "heading": "Don't waste the only receiver",
+      "motif": "fire",
+      "narration": "The common mistake: wasting that receiver on failed starts. Check fuel, cooling water and interlocks first: it may be all the air you have.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "cylinder",
+            "x": 420,
+            "y": 738,
+            "cells": 1,
+            "h": 300,
+            "text": "AIR"
+          },
+          {
+            "type": "engine",
+            "x": 760,
+            "y": 560,
+            "s": 0.8
+          },
+          {
+            "type": "gauge",
+            "x": 420,
+            "y": 300,
+            "value": 0.15,
+            "danger": 0.3,
+            "text": "BAR",
+            "on": "wasting"
+          },
+          {
+            "type": "cross",
+            "x": 760,
+            "y": 330,
+            "on": "failed"
+          },
+          {
+            "type": "tick",
+            "x": 160,
+            "y": 300,
+            "on": "fuel"
+          },
+          {
+            "type": "tick",
+            "x": 160,
+            "y": 380,
+            "on": "cooling"
+          },
+          {
+            "type": "tick",
+            "x": 160,
+            "y": 460,
+            "on": "interlocks"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ds-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "Blackout: air left. Dead ship: build it up.",
+      "motif": "voyage",
+      "narration": "Blackout: you still have air. Dead ship: you build it from the emergency generator."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dead ship condition (encyclopedia of marine and energy technology)",
+      "publisher": "Wartsila",
+      "url": "https://www.wartsila.com/encyclopedia/term/dead-ship-condition"
+    },
+    {
+      "title": "MSC/Circ.736: interpretations of vague expressions in SOLAS chapter II-1 (regulation 26.4, dead ship start)",
+      "publisher": "IMO / BSH Deutsche Flagge",
+      "url": "https://www.deutsche-flagge.de/de/redaktion/dokumente/interpretationen/solas/ii-1/msc-circ-736-interpretations-of-vague-expressions-in-solas-chapter-ii1_treeview_12666.pdf"
+    },
+    {
+      "title": "Directive 2009/45/EC, Annex I chapter II-1 (SOLAS-derived definition of dead ship condition)",
+      "publisher": "legislation.gov.uk",
+      "url": "https://legislation.gov.uk/eudr/2009/45/annex/I/chapter/2/adopted?view=plain"
+    },
+    {
+      "title": "International Convention for the Safety of Life at Sea (SOLAS)",
+      "publisher": "IMO",
+      "url": "https://www.imo.org/en/About/Conventions/Pages/International-Convention-for-the-Safety-of-Life-at-Sea-(SOLAS),-1974.aspx"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-31",
+    "notes": "Definition: main propulsion plant, boilers and auxiliaries not in operation due to absence of power (SOLAS II-1/3, same wording in Directive 2009/45/EC). SOLAS II-1/26.4: means to bring machinery into operation from dead ship without external aid; MSC/Circ.736 names starting batteries, compressed air or the emergency generator as such means. Design assumption (Wartsila; IACS practice): compressed air and starting current for the main plant unavailable, emergency generator start-up equipment ready. The exact restart chain (emergency compressor hand, diesel or electrically driven from the emergency switchboard) depends on the ship's design and its dead ship procedure, hence 'on many ships'."
+  },
+  "meta": {
+    "description": "What is dead ship condition and why is it harder than a blackout? In a blackout the starting air is still there; in dead ship you assume it is gone and rebuild power from the emergency generator, as SOLAS II-1 requires a restart without external aid.",
+    "keywords": [
+      "dead ship condition",
+      "what is dead ship condition",
+      "dead ship vs blackout",
+      "SOLAS II-1 regulation 26",
+      "emergency generator",
+      "emergency air compressor",
+      "marine engineering",
+      "engineer oral exam"
+    ],
+    "hashtags": [
+      "#MarineEngineering",
+      "#EngineRoom",
+      "#SOLAS",
+      "#Seafarers",
+      "#ChiefEngineer"
+    ],
+    "question": "On your ship, what fills the first starting air receiver from dead ship: a hand, diesel or electric compressor?"
+  },
+  "concept": {
+    "domain": "Marine Engineering",
+    "category": "Electrical power and starting",
+    "subcategory": "Dead ship start",
+    "concept": "Dead ship condition versus blackout",
+    "microConcept": "Blackout leaves stored starting air; dead ship assumes none, so power is rebuilt from the emergency generator through the emergency switchboard, an emergency compressor and one air receiver to a main generator",
+    "contentType": "Difference Between Two Things",
+    "audience": "Engine cadet / Junior engineer",
+    "department": "engine",
+    "knowledgeLevel": "Intermediate",
+    "shipType": "All",
+    "regulation": "SOLAS II-1/3 (definition), II-1/26.4; MSC/Circ.736",
+    "equipment": "Emergency generator, emergency switchboard, emergency air compressor, starting air receiver",
+    "operationalStage": "Emergency / recovery",
+    "safetyCriticality": "high",
+    "series": "Engine Room Emergencies",
+    "episode": 5,
+    "keyTakeaway": "Blackout: you still have air. Dead ship: you build it from the emergency generator.",
+    "commonMistake": "Using up the first charged starting air receiver on repeated failed starts before checking fuel, cooling water and start interlocks.",
+    "relatedTopics": [
+      "Emergency air compressor: hand, diesel or electric start",
+      "Emergency generator automatic start and the 45-second rule",
+      "Starting air receiver capacity: how many consecutive starts SOLAS requires",
+      "Blackout test: what to check on board",
+      "Synchronising a generator to the busbar"
+    ]
+  },
+  "origin": {
+    "type": "queue"
+  }
+}
