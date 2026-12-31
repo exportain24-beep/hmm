@@ -2602,5 +2602,37 @@
         "at": "2026-12-31T02:01:53.856Z"
       }
     }
+  },
+  "2026-12-30-doubt-signal-five-short-blasts-rule-34d": {
+    "title": "Doubt signal: five short and rapid blasts, COLREG Rule 34(d) and Rule 17",
+    "producedAt": "2026-12-31T02:55:46.979Z",
+    "platforms": {
+      "youtube": {
+        "id": "SjCTDwFSuYo",
+        "url": "https://www.youtube.com/watch?v=SjCTDwFSuYo",
+        "at": "2026-12-31T04:00:12.770Z"
+      },
+      "facebook": {
+        "id": "1186186234000849",
+        "url": "https://www.facebook.com/reel/1186186234000849",
+        "at": "2026-12-31T04:00:29.904Z"
+      },
+      "instagram": {
+        "id": "18005347443106062",
+        "at": "2026-12-31T04:02:11.080Z"
+      },
+      "tiktok": {
+        "id": "6b35d3c45871fb99d5a9039a",
+        "at": "2026-12-31T04:02:22.247Z"
+      },
+      "linkedin": {
+        "id": "6b35d3ce066df54c82dd6dd2",
+        "at": "2026-12-31T04:02:33.233Z"
+      },
+      "x": {
+        "id": "6b35d3da5871fb99d5a90b84",
+        "at": "2026-12-31T04:02:42.368Z"
+      }
+    }
   }
 }
