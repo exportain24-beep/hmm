@@ -1,0 +1,277 @@
+{
+  "id": "ad-2027-01-01-red-over-white",
+  "template": "site-new",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "Deck Cadet",
+    "OOW",
+    "Third Officer",
+    "Second Officer",
+    "Rating"
+  ],
+  "title": "New on HeyMariner: navigation lights from every angle",
+  "thumbnailText": "RED OVER WHITE?",
+  "aspect": "9:16",
+  "mood": "curious",
+  "promo": {
+    "service": "Navigation lights",
+    "guide": "navigation-lights",
+    "page": "https://heymariner.com/navigation-lights",
+    "guideUrl": "https://heymariner.com/guide/navigation-lights",
+    "style": "new-feature",
+    "hook": "Night watch. Two lights in the dark, red over white. What is she doing?",
+    "safety": "For learning. Your ship's own documents and procedures come first.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-31.cd9d3390",
+    "facts": [
+      {
+        "fact": "New on the site: navigation lights from every angle; 18 kinds of ships, a slider to walk around her, only the lights that show from there",
+        "source": "live feed news 2026-12-31 (feed read 31 Dec 2026, 07:09 UTC)"
+      },
+      {
+        "fact": "Move the slider or press a button such as Port bow; the picture shows only the lights you see from there",
+        "source": "guide navigation-lights, step 2"
+      },
+      {
+        "fact": "Choose one of 18 kinds from the list",
+        "source": "guide navigation-lights, step 1"
+      },
+      {
+        "fact": "Under the picture, tap the pattern of lights you saw, for example red over white; the ship appears above",
+        "source": "guide navigation-lights, step 4"
+      },
+      {
+        "fact": "By day the same ship carries her black shapes",
+        "source": "live feed news 2026-12-31; guide navigation-lights, step 3"
+      },
+      {
+        "fact": "A quiz with ten ships in the dark closes the page",
+        "source": "live feed news 2026-12-31; guide navigation-lights, step 5"
+      },
+      {
+        "fact": "Safety line: HeyMariner does not replace the ship's own procedures or official publications (no section 6 entry yet)",
+        "source": "brief section 3"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "n-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "NEW ON HEYMARINER",
+      "motif": "bridge",
+      "heading": "Red over white. What is she?",
+      "narration": "Night watch. Two lights in the dark, red over white. What is she doing? New on HeyMariner: navigation lights, from every angle.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "compass",
+            "x": 840,
+            "y": 170,
+            "s": 0.7,
+            "on": "watch"
+          },
+          {
+            "type": "nightvessel",
+            "x": 500,
+            "y": 560,
+            "bearing": 90,
+            "status": "fishing",
+            "makingWay": false,
+            "s": 0.9,
+            "on": "lights"
+          },
+          {
+            "type": "arrow",
+            "x": 500,
+            "y": 790,
+            "to": [
+              500,
+              660
+            ],
+            "color": "#0B7482",
+            "on": "What"
+          },
+          {
+            "type": "ring",
+            "x": 500,
+            "y": 470,
+            "r2": 190,
+            "color": "#C2410C",
+            "on": "doing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-walk",
+      "kind": "screen",
+      "beat": "explain",
+      "label": "WALK AROUND HER",
+      "motif": "bridge",
+      "heading": "Only the lights you would see",
+      "narration": "Choose one of eighteen kinds of ships. Walk around her with the slider, or press a button such as Port bow. The picture shows only the lights you see from there.",
+      "screen": {
+        "src": "kit/screens/navigation-lights-2.webp",
+        "style": "phone",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 420,
+          "zoom": 1.2,
+          "on": "slider"
+        },
+        "marks": [
+          {
+            "on": "slider",
+            "x": 42,
+            "y": 458,
+            "w": 502,
+            "h": 80,
+            "label": "Slider: where you stand",
+            "step": 1
+          },
+          {
+            "on": "Port",
+            "x": 240,
+            "y": 704,
+            "w": 168,
+            "h": 68,
+            "label": "Port bow",
+            "step": 2
+          },
+          {
+            "on": "lights",
+            "x": 24,
+            "y": 30,
+            "w": 537,
+            "h": 328,
+            "label": "Only the lights you see",
+            "step": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-pattern",
+      "kind": "screen",
+      "beat": "example",
+      "label": "FROM WHAT YOU SAW",
+      "motif": "bridge",
+      "heading": "Tap the lights you saw",
+      "narration": "Saw a light at sea? Start from what you saw. Tap the pattern, for example red over white, and the ship appears above.",
+      "screen": {
+        "src": "kit/screens/navigation-lights-4.webp",
+        "style": "tilt",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 420,
+          "zoom": 1.3,
+          "on": "red"
+        },
+        "marks": [
+          {
+            "on": "red",
+            "x": 18,
+            "y": 346,
+            "w": 549,
+            "h": 146,
+            "label": "Red over white",
+            "step": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-day",
+      "kind": "diagram",
+      "beat": "takeaway",
+      "label": "BY DAY",
+      "motif": "bridge",
+      "heading": "Shapes by day, a quiz by night",
+      "narration": "By day, the same ship carries her black shapes. And a quiz with ten ships in the dark closes the page.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "text",
+            "x": 300,
+            "y": 110,
+            "text": "BY DAY",
+            "size": 44,
+            "on": "day"
+          },
+          {
+            "type": "dayshape",
+            "x": 300,
+            "y": 220,
+            "shapes": [
+              "cone-down",
+              "cone-up"
+            ],
+            "on": "shapes"
+          },
+          {
+            "type": "badge",
+            "x": 700,
+            "y": 260,
+            "text": "QUIZ: 10 SHIPS",
+            "color": "#C2410C",
+            "on": "quiz"
+          },
+          {
+            "type": "tick",
+            "x": 700,
+            "y": 420,
+            "color": "#047857",
+            "on": "closes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Navigation lights. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner navigation lights guide",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/navigation-lights"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2026-12-31",
+    "notes": "Live feed news of 31 Dec 2026 (read 31 Dec 07:09 UTC), guide navigation-lights steps 1-5, brief section 3. No live figures. The meaning of red over white is not read out; only the guide's own example."
+  },
+  "meta": {
+    "description": "New on HeyMariner: pick one of 18 kinds of ships and walk around her to see only the lights that show from where you stand. Saw a light at sea? Tap the pattern and get the ship.",
+    "keywords": [
+      "navigation lights",
+      "COLREG lights",
+      "day shapes",
+      "watchkeeping",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#NavigationLights",
+      "#Watchkeeping",
+      "#DeckCadet"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-red-over-white"
+  }
+}

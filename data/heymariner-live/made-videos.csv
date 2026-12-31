@@ -29,3 +29,4 @@ date,service,guide,hook,format,main picture,file
 2026-12-30,NAVTEX and coast radio (Singapore),coast-radio,Bound for Singapore. When is the next warning on channel nine?,teaser,coast-radio-5,2026-12-31-5-ad-singapore-channel-nine.json
 2026-12-30,Ship calculators (Metacentric height GM),gm,Slack tanks after bunkering. What is your GM now?,calculator,gm-2,2026-12-31-6-ad-gm-is-not-enough.json
 2026-12-30,Learning Path,learn,"Your next rank. A pile of books, notes on your phone, and no order. Or one path?",comparison,learn-2,2026-12-31-7-ad-next-rank-one-path.json
+2026-12-31,Navigation lights,navigation-lights,"Night watch. Two lights in the dark, red over white. What is she doing?",new-feature,navigation-lights-2,2027-01-01-1-ad-red-over-white.json
