@@ -182,6 +182,8 @@ export type DiagramEl = {
 export type DiagramSpec = {bg?: 'sea' | 'night' | 'deck' | 'engine' | 'chart' | 'blueprint';
   /** bg "chart": where the land is (src/video/scenes/coast.ts); left out = west, or open when something would lie on land */
   coast?: 'west' | 'east' | 'north' | 'south' | 'open' | 'channel' | 'river' | 'bend' | 'harbour' | 'bar';
+  /** bg sea, night, deck: fog = restricted visibility. Left out = fog when the title or hook is about fog, else clear. */
+  weather?: 'clear' | 'fog';
   elements: DiagramEl[]};
 
 export type ToonSet = 'deck' | 'bridge' | 'engineroom' | 'quay' | 'lifeboat' | 'office';

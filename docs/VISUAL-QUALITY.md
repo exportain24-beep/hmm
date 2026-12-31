@@ -9,6 +9,10 @@ The diagram renderer draws light, metal, water, glass, bloom and spring motion b
 - The sun (day) and moon (night) sit near (850,110) / (800,110): keep counters and labels off them.
 - Prefer a real scene (`sea`, `night`, `deck`, `engine`, `chart`) over `blueprint`. Blueprint is for formulas and cross-sections.
 - Show the thing, not its name: at least two drawn objects per diagram and at most four labels. Labels never cover the object they name.
+  Their plate is about 19 px per letter wide (badges too, 1 Jan 2027: words now sit in a pill, not over a small disc): keep text up to 14 letters, and
+  leave that room to ticks, crosses and other plates. Plates that would leave the picture move in by themselves.
+- **The weather is the one the voice names (1 Jan 2027).** The Rule 35 video said "Thick fog" under a sunny sky. Set `"weather": "fog"` on `sea`, `night`, `deck`
+  scenes in restricted visibility; ships pale into the fog, labels stay sharp. In fog use strong colours for marks, no yellow `value` or `text`.
 - Fill the canvas: main object 45-90 % of the width. No tiny objects in an empty frame.
 - Give things a job: `flow` on pipes, `level` on tanks, `value` on gauges, `move` or `path` with `mover: "ship"`, so something meaningful moves
   every 1-2 seconds.

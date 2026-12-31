@@ -3,7 +3,8 @@ import {test} from 'node:test';
 import type {ContentSpec, DiagramEl, SceneTiming} from '../src/shared/types';
 import {handover} from '../src/video/scenes/handover';
 import {aground, COASTS, coastFor, offShore} from '../src/video/scenes/coast';
-import {elementBox} from '../src/video/scenes/framing';
+import {badgeWidth, dimPlate, elementBox, keepIn} from '../src/video/scenes/framing';
+import {isFoggy, withWeather} from '../src/video/scenes/weather';
 import {carry, DIAGRAM_TYPES, diagramTimes, isObject, ownPicture, placeTanks, standsFor} from '../src/video/scenes/illustration';
 
 const words = 'you are the officer the detector shows smoke and the tank vents'.split(' ').map((text, i) => ({text, start: i * 0.5, end: i * 0.5 + 0.4}));
@@ -74,4 +75,26 @@ test('door and cylinders are drawn objects with their own room', () => {
     const [x0, y0, x1, y1] = elementBox(e);
     assert.ok(DIAGRAM_TYPES.includes(e.type) && isObject(e) && x0 > 0 && x1 < 1000 && y0 > 0 && y1 < 800, e.type);
   }
+});
+
+test('words on a badge get a plate of their own length, plates stay inside the picture', () => {
+  assert.equal(badgeWidth('3'), 0);
+  assert.ok(badgeWidth('RULE 17(d)') > 180);
+  const at = (e: Partial<DiagramEl>) => keepIn([{x: 0, y: 0, ...e} as DiagramEl])[0];
+  assert.ok(at({type: 'label', x: 90, y: 400, text: 'EMERGENCY COMPRESSOR'}).x > 200);
+  assert.ok(at({type: 'badge', x: 960, y: 100, text: 'RULE 17(d)'}).x < 890);
+  const free = {type: 'label', x: 500, y: 400, text: 'BRIDGE'} as DiagramEl;
+  assert.equal(keepIn([free])[0], free);
+  const d = {type: 'dim', x: 60, y: 300, to: [60, 700], text: 'HEIGHT ABOVE KEEL'} as DiagramEl;
+  const p = dimPlate(d);
+  assert.equal(p.lines.length, 2);
+  assert.ok(d.x + p.x - p.w / 2 >= 15);
+});
+test('a video about fog plays in fog, other videos and explicit weather are left alone', () => {
+  const spec = (title: string, weather?: string) => ({title, scenes: [{id: 'h', kind: 'hook', narration: 'x', diagram: {bg: 'sea', weather, elements: []}}, {id: 'c', kind: 'diagram', narration: 'x', diagram: {bg: 'chart', elements: []}}]}) as unknown as ContentSpec;
+  const foggy = withWeather(spec('Fog signals, Rule 35'));
+  assert.ok(isFoggy(foggy.scenes[0].diagram!) && !isFoggy(foggy.scenes[1].diagram!));
+  assert.ok(!isFoggy(withWeather(spec('Fog signals', 'clear')).scenes[0].diagram!));
+  const other = spec('Stand-on vessel');
+  assert.equal(withWeather(other), other);
 });

@@ -15,6 +15,41 @@ const FULL: Box = [0, 0, VW, VH];
 
 const w0 = (e: DiagramEl) => e.w ?? 420;
 
+/** Width of a badge's plate; 0 = one or two signs, drawn in a disc. */
+export const badgeWidth = (text: string): number => (text.length > 2 ? text.length * 18.5 + 48 : 0);
+
+const EDGE = 16; // plates keep this distance to the edge of the canvas
+const inside = (v: number, half: number, size: number) => (half * 2 + EDGE * 2 >= size ? size / 2 : Math.min(size - EDGE - half, Math.max(EDGE + half, v)));
+
+/** The text plate of a measurement line (relative to the element): beside the line's middle, never outside the canvas; a long text at
+ *  an upright line goes on two lines. */
+export const dimPlate = (e: DiagramEl): {x: number; y: number; w: number; h: number; lines: string[]} => {
+  const [dx, dy] = [(e.to?.[0] ?? e.x + 100) - e.x, (e.to?.[1] ?? e.y) - e.y];
+  const len = Math.hypot(dx, dy) || 1;
+  const text = e.text ?? '';
+  let lines = [text];
+  const gap = [...text].flatMap((c, i) => (c === ' ' ? [i] : [])).sort((a, b) => Math.abs(a - text.length / 2) - Math.abs(b - text.length / 2))[0];
+  if (text.length > 10 && gap && Math.abs(dy) > Math.abs(dx)) lines = [text.slice(0, gap), text.slice(gap + 1)];
+  const w = Math.max(...lines.map((q) => q.length)) * 16.5 + 28;
+  const h = 44 + (lines.length - 1) * 29;
+  const x = dx / 2 - (dy / len) * 33.6;
+  const y = dy / 2 + (dx / len) * 33.6;
+  if (e.r || e.flip || (e.s ?? 1) !== 1) return {x, y, w, h, lines};
+  return {x: inside(e.x + x, w / 2, VW) - e.x, y: inside(e.y + y, h / 2, VH) - e.y, w, h, lines};
+};
+
+/** Text plates that would run over the edge of the picture move in just far enough; everything else stays where the spec put it. */
+export const keepIn = (els: DiagramEl[]): DiagramEl[] => els.map((e) => {
+  if (!['label', 'badge', 'eq'].includes(e.type) || e.r) return e;
+  const b = local(e);
+  if (!b) return e;
+  const s = e.s ?? 1;
+  const x = inside(e.x, b[2] * s, VW);
+  const y = inside(e.y, 34 * s, VH);
+  const move = e.move ? {...e.move, to: [inside(e.move.to[0], b[2] * s, VW), inside(e.move.to[1], 34 * s, VH)] as [number, number]} : undefined;
+  return x === e.x && y === e.y && !move ? e : {...e, x, y, ...(move ? {move} : {})};
+});
+
 /** Half sizes drawn around the element's own origin: left, top, right, bottom (before its scale). null = needs the whole canvas. */
 const local = (e: DiagramEl): Box | null => {
   const text = (e.text ?? '').length;
@@ -29,7 +64,8 @@ const local = (e: DiagramEl): Box | null => {
       const h = (digits * s * 0.66 + (e.unit ?? '').length * s * 0.36) / 2;
       return [-h, -s, h, s * 0.3];
     }
-    case 'cross': case 'tick': case 'badge': return [-40, -40, 40, 44];
+    case 'cross': case 'tick': return [-40, -40, 40, 44];
+    case 'badge': { const h = Math.max(40, badgeWidth(e.text ?? '1') / 2 + 8); return [-h, -40, h, 44]; }
     case 'ring': { const r = (e.r2 ?? 60) + 10; return [-r, -r, r, r]; }
     case 'gauge': { const h = Math.max(82, text * 5.5 + 12); return [-h, -80, h, 112]; }
     case 'doc': return [-84, -104, 92, 114];
@@ -78,8 +114,10 @@ export const elementBox = (e: DiagramEl): Box => {
   if (e.type === 'zone') { const r = (e.r2 ?? 80) + 6; return [e.x - r, e.y - r, e.x + r, e.y + r]; }
   if (e.type === 'arrow' || e.type === 'dim') {
     const [x2, y2] = e.to ?? [e.x + 100, e.y + 100];
-    const m = e.type === 'dim' ? (e.text ?? '').length * 8.5 + 50 : 20;
-    return [Math.min(e.x, x2) - m, Math.min(e.y, y2) - 30, Math.max(e.x, x2) + m, Math.max(e.y, y2) + 30];
+    const box: Box = [Math.min(e.x, x2) - 20, Math.min(e.y, y2) - 30, Math.max(e.x, x2) + 20, Math.max(e.y, y2) + 30];
+    if (e.type !== 'dim' || !e.text) return box;
+    const p = dimPlate(e);
+    return [Math.min(box[0], e.x + p.x - p.w / 2 - 6), Math.min(box[1], e.y + p.y - p.h / 2 - 6), Math.max(box[2], e.x + p.x + p.w / 2 + 6), Math.max(box[3], e.y + p.y + p.h / 2 + 6)];
   }
   const b = local(e);
   if (!b) return FULL;

@@ -1,5 +1,19 @@
 # Graphics log (daily graphics engineer, newest first)
 
+## 2027-01-01 Real fog, words on badges readable, no plate over the edge
+- Safety check: all videos of 31 Dec rendered, passed QC and posted; `section`, `coast` and `cylinder` are used. The red advert runs of 31 Dec (05-16 UTC) came from an
+  unknown music mood, not from graphics, and are fixed since e55e093.
+- Research: in mist the contrast between planes falls off over a short distance, far edges go soft and take the colour of the air, drawpaintacademy.com/atmospheric-perspective/
+- Weakness (seen in all six published 31 Dec videos): words of a `badge` ran out of a small disc (MAYDAY was read as "AYDA", RULE 17(d) dark on dark); plates were cut at
+  the edge ("MERGENCY COMPRESSOR"); the Rule 35 video said "Thick fog" under a sunny sky.
+- Change: 1) badge with more than two signs = pill of its own length; labels, badges, eq and dim plates move in until they are whole, long texts at an upright `dim` take
+  two lines; the camera knows their real size. 2) `weather: "fog"` for sea, night, deck, set by itself when title or hook is about fog.
+- Files: src/video/scenes/weather.tsx (new), illustration.tsx, framing.ts, realism.tsx, HeyMarinerVideo.tsx, src/shared/types.ts, src/pipeline/spec.ts, prompts/script.md,
+  docs/VISUAL-QUALITY.md, tests/picture.test.ts
+- Test: typecheck, tests, validate; before/after stills of 12 scenes from 6 specs, fog on sea, night and deck; 12 s of fog video 65 s -> 71 s, other scenes unchanged.
+- Result: kept. Watch: do badges now cover something next to them? Revert commit: none.
+- Next idea: a real `bridge` element (span, piers, clearance), in the air-draught video the bridge was two pale zones; the ship cut open lengthwise.
+
 ## 2026-12-31 The chart has land and water; real watertight door and gas cylinders
 - Safety check: all videos and adverts of 30 Dec rendered, passed QC and posted; the one cancelled run was replaced by the next. `section` is used (DRI video).
 - Research: chart colours and symbols (buff land, green drying foreshore, blue shallows, white deep water, soundings, magenta rose), NOAA Chart No. 1,

@@ -7,9 +7,10 @@ import {Carried, Title, useScene, type SceneProps} from '../components/SceneShel
 import {C, clamp01, FONT_BODY, FONT_HEAD} from '../theme';
 import {ChartGround} from './chart';
 import {Cylinders, WatertightDoor} from './equipment';
-import {viewAt, viewKeys} from './framing';
+import {badgeWidth, dimPlate, keepIn, viewAt, viewKeys} from './framing';
 import {sectionSize, ShipSection} from './section';
-import {glowId, Lamp, RealismDefs, SeaScape, Shadow, smoother, springy, sway, Waterline} from './realism';
+import {FogFar, FogNear, isFoggy} from './weather';
+import {glowId, InFog, Lamp, RealismDefs, SeaScape, Shadow, smoother, springy, sway, Waterline} from './realism';
 
 const VW = 1000;
 const VH = 800;
@@ -537,12 +538,13 @@ const SHAPES: Record<string, Draw> = {
     const ny = dx / len * 14;
     const p = ease(clamp01(k * 1.6));
     const c = e.color ?? '#FDE047';
+    const plate = dimPlate(e);
     return (
       <g>
         <line x1={-nx} y1={-ny} x2={nx} y2={ny} stroke={c} strokeWidth={4} />
         <line x1={dx - nx} y1={dy - ny} x2={dx + nx} y2={dy + ny} stroke={c} strokeWidth={4} opacity={p > 0.95 ? 1 : 0} />
         <line x1={0} y1={0} x2={dx * p} y2={dy * p} stroke={c} strokeWidth={4} strokeDasharray="12 7" />
-        {e.text ? <g transform={`translate(${dx / 2 + nx * 2.4} ${dy / 2 + ny * 2.4})`} opacity={clamp01(k * 2 - 0.6)}><rect x={-(e.text.length * 16.5 + 28) / 2} y={-24} width={e.text.length * 16.5 + 28} height={44} rx={10} fill={c} /><text y={9} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={26} fill={inkOn(c)}>{e.text}</text></g> : null}
+        {e.text ? <g transform={`translate(${plate.x} ${plate.y})`} opacity={clamp01(k * 2 - 0.6)}><rect x={-plate.w / 2} y={-plate.h / 2 - 2} width={plate.w} height={plate.h} rx={10} fill={c} />{plate.lines.map((q, i) => <text key={i} y={9 + (i - (plate.lines.length - 1) / 2) * 29} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={26} fill={inkOn(c)}>{q}</text>)}</g> : null}
       </g>
     );
   },
@@ -562,7 +564,13 @@ const SHAPES: Record<string, Draw> = {
   ring: (e, k, t, accent) => <circle r={(e.r2 ?? 60) * (0.6 + 0.4 * ease(clamp01(k * 2))) + 4 * Math.sin(t * 5)} fill="none" stroke={e.color ?? accent} strokeWidth={7} />,
   tick: (_e, k) => <g transform={`scale(${0.4 + 0.6 * springy(k * 0.9, 1.9, 0.5)})`}><circle cx={3} cy={6} r={35} fill="#000" opacity={0.3} /><circle r={34} fill="#16A34A" /><circle r={34} fill="url(#rx-ball)" opacity={0.6} /><path d="M -15 2 L -4 14 L 17 -12" stroke="#fff" strokeWidth={8} fill="none" strokeLinecap="round" /></g>,
   cross: (_e, k) => <g transform={`scale(${0.4 + 0.6 * springy(k * 0.9, 1.9, 0.5)})`}><circle cx={3} cy={6} r={35} fill="#000" opacity={0.3} /><circle r={34} fill="#DC2626" /><circle r={34} fill="url(#rx-ball)" opacity={0.6} /><path d="M -13 -13 L 13 13 M 13 -13 L -13 13" stroke="#fff" strokeWidth={8} strokeLinecap="round" /></g>,
-  badge: (e, k, _t, accent) => <g transform={`scale(${0.4 + 0.6 * springy(k * 0.9, 1.9, 0.5)})`}><circle r={30} fill={e.color ?? accent} stroke={ink} strokeWidth={3} /><text y={11} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={900} fontSize={32} fill={inkOn(e.color ?? accent)}>{e.text ?? '1'}</text></g>,
+  badge: (e, k, _t, accent) => {
+    const text = e.text ?? '1';
+    const c = e.color ?? accent;
+    const w = badgeWidth(text);
+    // one or two signs sit in a disc, words get a plate of their own length (they used to run out of the disc)
+    return <g transform={`scale(${0.4 + 0.6 * springy(k * 0.9, 1.9, 0.5)})`}>{w ? <g><rect x={-w / 2 + 3} y={-22} width={w} height={56} rx={28} fill="#000" opacity={0.32} /><rect x={-w / 2} y={-28} width={w} height={56} rx={28} fill={c} stroke={ink} strokeWidth={3} /><rect x={-w / 2} y={-28} width={w} height={56} rx={28} fill="url(#rx-shade)" opacity={0.34} /></g> : <circle r={30} fill={c} stroke={ink} strokeWidth={3} />}<text y={w ? 10 : 11} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={w ? 800 : 900} fontSize={w ? 28 : 32} fill={inkOn(c)}>{text}</text></g>;
+  },
   value: (e, k) => {
     // the voice has just said the number, so a wrong one must not stand there: a small number appears finished, a large one counts fast
     const from = e.from ?? 0;
@@ -708,12 +716,12 @@ export const ownPicture = (spec: ContentSpec, scene: SceneSpec): DiagramSpec | n
   if (scene.kind === 'hook') {
     const d = all[0]?.diagram;
     const els = d ? settle(d.elements).filter(isObject).map((e) => ({...e, on: undefined})) : [];
-    return d && els.length ? {bg: d.bg, coast: d.coast, elements: els} : null;
+    return d && els.length ? {bg: d.bg, coast: d.coast, weather: d.weather, elements: els} : null;
   }
   // the right way, not the fault: a picture that ends on a red cross is only used when there is no other
   const order = [...all.filter((x) => x.beat === 'example').reverse(), ...all.filter((x) => x.beat !== 'mistake' && x.beat !== 'example').reverse(), ...all];
   const d = (order.find((x) => !settle(x.diagram!.elements).some((e) => e.type === 'cross')) ?? order[0])?.diagram;
-  return d ? {bg: d.bg, coast: d.coast, elements: settle(d.elements)} : null;
+  return d ? {bg: d.bg, coast: d.coast, weather: d.weather, elements: settle(d.elements)} : null;
 };
 
 /** The picture of a hook (melting into the background) or a takeaway (framed, below the card). */
@@ -739,8 +747,8 @@ export const placeTanks = (els: DiagramEl[]): DiagramEl[] =>
     : els;
 
 /** The diagram picture itself (also used for previews). */
-export const DiagramSvg: React.FC<{d: {bg?: string; coast?: string; elements: DiagramEl[]}; t: number; timing: SceneTiming; accent: string; width: number; height: number; settled?: boolean}> = ({d: raw, t, timing, accent, width, height, settled}) => {
-  const d = {...raw, elements: placeTanks(raw.elements)};
+export const DiagramSvg: React.FC<{d: {bg?: string; coast?: string; weather?: DiagramSpec['weather']; elements: DiagramEl[]}; t: number; timing: SceneTiming; accent: string; width: number; height: number; settled?: boolean}> = ({d: raw, t, timing, accent, width, height, settled}) => {
+  const d = {...raw, elements: keepIn(placeTanks(raw.elements))};
   // a scene that is pushed in brings its picture along: what waits for no word stands there already, it does not pop up on the way
   const carried = useContext(Carried).in;
   const times = settled ? d.elements.map(() => -9) : diagramTimes(d.elements, timing).map((at, i) => (carried && (at <= 0.2 || (at < 1 && !d.elements[i].on)) ? -0.4 : at));
@@ -748,6 +756,7 @@ export const DiagramSvg: React.FC<{d: {bg?: string; coast?: string; elements: Di
   const sections = d.elements.flatMap((e, i) => (e.type === 'section' && e.heel ? [i] : []));
   // a named coast is part of the lesson (the bend, the entrance): then the whole chart stays in view
   const view = bg === 'chart' && d.coast && d.coast !== 'open' ? WHOLE : viewAt(viewKeys(d.elements, times), t);
+  const fog = isFoggy({bg: bg as DiagramSpec['bg'], weather: d.weather});
   const cam = 1.004 + 0.026 * smoother(t / Math.max(1, timing.end - timing.start));
   return (
     <svg width={width} height={height} viewBox={`0 0 ${VW} ${VH}`} preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
@@ -756,7 +765,12 @@ export const DiagramSvg: React.FC<{d: {bg?: string; coast?: string; elements: Di
       <g transform={`translate(${VW / 2 + 2.2 * sway(t * 0.6, 1)} ${VH / 2 + 1.6 * sway(t * 0.5, 4)}) scale(${cam * view.zoom}) translate(${-view.cx} ${-view.cy})`}>
         <Backdrop bg={bg} t={t} coast={d.coast} elements={raw.elements} />
         {bg === 'engine' ? standsFor(d.elements, times).map((s, i) => <g key={`s${i}`} opacity={smoother((t - s.at) / 0.36)}><StandArt s={s} /></g>) : null}
-        {d.elements.map((e, i) => <Element key={i} e={e} t={t} at={times[i]} timing={timing} accent={accent} bg={bg} carrier={sections.map((q) => ({e: d.elements[q], at: times[q]})).sort((a, b) => Math.abs(a.e.x - (e.to?.[0] ?? e.x)) - Math.abs(b.e.x - (e.to?.[0] ?? e.x)))[0]} />)}
+        {fog ? <FogFar night={bg === 'night'} t={t} /> : null}
+        {/* in fog the things are drawn first, then the near fog, then what explains them */}
+        <InFog.Provider value={fog}>{(fog ? [true, false] : [null]).map((objects) => <React.Fragment key={String(objects)}>
+          {d.elements.map((e, i) => objects != null && isObject(e) !== objects ? null : <Element key={i} e={e} t={t} at={times[i]} timing={timing} accent={accent} bg={bg} carrier={sections.map((q) => ({e: d.elements[q], at: times[q]})).sort((a, b) => Math.abs(a.e.x - (e.to?.[0] ?? e.x)) - Math.abs(b.e.x - (e.to?.[0] ?? e.x)))[0]} />)}
+          {objects ? <FogNear night={bg === 'night'} t={t} /> : null}
+        </React.Fragment>)}</InFog.Provider>
       </g>
       <rect width={VW} height={VH} fill="url(#rx-vignette)" />
     </svg>

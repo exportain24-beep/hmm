@@ -1,6 +1,6 @@
 // Realism kit for the 2D diagrams: light, metal, water, glass, soft shadows and spring motion.
 // Pure SVG gradients (no filters), so it costs almost nothing to render on a GitHub runner.
-import React from 'react';
+import React, {createContext, useContext} from 'react';
 import {clamp01} from '../theme';
 
 const TAU = Math.PI * 2;
@@ -102,8 +102,12 @@ export const SeaScape: React.FC<{night: boolean; t: number}> = ({night, t}) => {
   );
 };
 
+/** True inside a picture in fog: the water at the hull takes the grey of the fog. */
+export const InFog = createContext(false);
+
 /** Water closing over a hull at its waterline (local coordinates: keel at y = 0). */
 export const Waterline: React.FC<{half: number; draft: number; t: number; night?: boolean; wake?: boolean}> = ({half, draft, t, night, wake = true}) => {
+  const fog = useContext(InFog);
   const y = -draft;
   let top = '';
   for (let i = 0; i <= 28; i++) {
@@ -112,7 +116,7 @@ export const Waterline: React.FC<{half: number; draft: number; t: number; night?
   }
   return (
     <g>
-      <path d={`${top} L ${half * 1.16} ${draft * 0.5} Q 0 ${draft * 1.5} ${-half * 1.16} ${draft * 0.5} Z`} fill={night ? '#0B2342' : '#1B6890'} opacity={0.6} />
+      <path d={`${top} L ${half * 1.16} ${draft * 0.5} Q 0 ${draft * 1.5} ${-half * 1.16} ${draft * 0.5} Z`} fill={night ? '#0B2342' : fog ? '#7E9BA8' : '#1B6890'} opacity={0.6} />
       <path d={top} fill="none" stroke="#fff" strokeWidth={night ? 2 : 4} strokeLinecap="round" opacity={night ? 0.25 : 0.75} />
       {wake ? Array.from({length: 9}, (_, i) => { const k = (t * 0.55 + i / 9) % 1; return <ellipse key={i} cx={half * (0.98 - 1.95 * k)} cy={y + 3 + 7 * k + (i % 3)} rx={8 + 30 * k} ry={2 + 2.5 * k} fill="#fff" opacity={(night ? 0.12 : 0.42) * (1 - k)} />; }) : null}
     </g>

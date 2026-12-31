@@ -1,4 +1,4 @@
-import React from 'react';
+import React, {useMemo} from 'react';
 import {AbsoluteFill, Sequence} from 'remotion';
 import {TEMPLATES} from '../shared/templates';
 import type {SceneKind, VideoProps} from '../shared/types';
@@ -16,6 +16,7 @@ import {ToonScene} from './scenes/toon';
 import {Handover, HANDOVER, handover} from './scenes/handover';
 import {DiagramScene} from './scenes/illustration';
 import {ScreenScene} from './scenes/screen';
+import {withWeather} from './scenes/weather';
 
 ensureFonts();
 
@@ -42,7 +43,8 @@ export const SCENES: Record<SceneKind, React.FC<SceneProps>> = {
   endcard: EndCardScene,
 };
 
-export const HeyMarinerVideo: React.FC<VideoProps> = ({spec, timeline, logo}) => {
+export const HeyMarinerVideo: React.FC<VideoProps> = ({spec: raw, timeline, logo}) => {
+  const spec = useMemo(() => withWeather(raw), [raw]);
   const accent = accentOf(spec.template);
   const tpl = TEMPLATES[spec.template];
   const fps = timeline.fps;

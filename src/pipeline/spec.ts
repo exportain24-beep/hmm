@@ -60,6 +60,7 @@ export const validateSpec = (s: ContentSpec): string[] => {
       if (els.length < (full ? 4 : 1)) e.push(`${at}: diagram needs at least ${full ? 4 : 1} elements (a real picture, not a title)`);
       if (els.length > 30) e.push(`${at}: diagram has more than 30 elements`);
       if (x.diagram?.bg && !['sea', 'night', 'deck', 'engine', 'chart', 'blueprint'].includes(x.diagram.bg)) e.push(`${at}: diagram bg "${x.diagram.bg}"`);
+      if (x.diagram?.weather && !['clear', 'fog'].includes(x.diagram.weather)) e.push(`${at}: diagram weather "${x.diagram.weather}" (use clear, fog)`);
       if (x.diagram?.coast) {
         const c = COASTS.find((q) => q === x.diagram?.coast);
         if (!c) e.push(`${at}: diagram coast "${x.diagram.coast}" (use ${COASTS.join(', ')})`);
