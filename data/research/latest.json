@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:24:48.586Z",
+  "updatedAt": "2026-12-31T18:50:10.198Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -24,7 +24,7 @@
       "publishedAt": "2026-12-31T16:05:21.000Z",
       "score": 64,
       "scores": {
-        "recency": 0.95,
+        "recency": 0.94,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -56,6 +56,30 @@
         "shareability": 0,
         "visualPotential": 0.5,
         "regulatoryImportance": 0.5,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "a6cdd2b671b50dc4ae55d11ceaa76e25c83575e0",
+      "storyKey": "1d65f77b675b8e601010d659321bda7268d1447f",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "France Rescues Stranded Ship That Was Drifting Toward Offshore Wind Farm",
+      "url": "https://maritime-executive.com/article/france-rescues-stranded-ship-that-was-drifting-toward-offshore-wind-farm",
+      "summary": "French authorities reported they completed a challenging rescue of a small cargo ship that had blacked out on Wednesday morning, December 30, and was...",
+      "publishedAt": "2026-12-31T18:34:49.000Z",
+      "score": 60,
+      "scores": {
+        "recency": 0.99,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
     },
@@ -120,7 +144,7 @@
       "publishedAt": "2026-12-31T11:57:29.000Z",
       "score": 57,
       "scores": {
-        "recency": 0.86,
+        "recency": 0.85,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -144,7 +168,7 @@
       "publishedAt": "2026-12-30T12:53:10.000Z",
       "score": 56,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -168,7 +192,7 @@
       "publishedAt": "2026-12-31T15:18:11.000Z",
       "score": 54,
       "scores": {
-        "recency": 0.93,
+        "recency": 0.92,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -192,7 +216,7 @@
       "publishedAt": "2026-12-31T13:09:26.000Z",
       "score": 53,
       "scores": {
-        "recency": 0.89,
+        "recency": 0.88,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -216,7 +240,7 @@
       "publishedAt": "2026-12-30T15:41:39.000Z",
       "score": 50,
       "scores": {
-        "recency": 0.54,
+        "recency": 0.53,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -240,7 +264,7 @@
       "publishedAt": "2026-12-30T21:38:20.000Z",
       "score": 49,
       "scores": {
-        "recency": 0.62,
+        "recency": 0.61,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -312,7 +336,7 @@
       "publishedAt": "2026-12-30T12:52:33.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -372,30 +396,6 @@
       }
     },
     {
-      "fingerprint": "73fabd934c2de0c7b375859d4381aa4f9362a7ef",
-      "storyKey": "148a7eaa4be894a8989750f65c79341f30118913",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow's Arctic Gas Exports",
-      "url": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports/",
-      "summary": "Russia's largest Arctic LNG project is showing early signs of disruption as a growing number of its specialized icebreaking tankers gather off Norway, just days before sweeping European Union and British restrictions take effect.",
-      "publishedAt": "2026-12-30T10:06:55.000Z",
-      "score": 46,
-      "scores": {
-        "recency": 0.47,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0.5,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "7e30e33b472841873ebc49451a01d7a11ea34e5f",
       "storyKey": "2c5e0e9d7395a546f2a4e742518c6fc3765c1186",
       "sourceId": "splash247",
@@ -408,7 +408,7 @@
       "publishedAt": "2026-12-31T10:07:46.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.83,
+        "recency": 0.82,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -456,7 +456,7 @@
       "publishedAt": "2026-12-31T11:55:05.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.86,
+        "recency": 0.85,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -564,6 +564,30 @@
       }
     },
     {
+      "fingerprint": "73fabd934c2de0c7b375859d4381aa4f9362a7ef",
+      "storyKey": "148a7eaa4be894a8989750f65c79341f30118913",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow's Arctic Gas Exports",
+      "url": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports/",
+      "summary": "Russia's largest Arctic LNG project is showing early signs of disruption as a growing number of its specialized icebreaking tankers gather off Norway, just days before sweeping European Union and British restrictions take effect.",
+      "publishedAt": "2026-12-30T10:06:55.000Z",
+      "score": 45,
+      "scores": {
+        "recency": 0.47,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "dbbcb82d2fccb3b05591807004f6ba925e0b8178",
       "storyKey": "0cfe0e86c436981f0540d692bde57c1b2ac9004d",
       "sourceId": "splash247",
@@ -636,30 +660,6 @@
       }
     },
     {
-      "fingerprint": "b0ab778299d3e9c561cd8c83c6dee96ba7886171",
-      "storyKey": "5113df9a96ca88b61f363997b08ed2bc08e3e73a",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "German Shipbuilders Call for Government Support to Combat Orders to China",
-      "url": "https://maritime-executive.com/article/german-shipbuilders-call-for-government-support-to-combat-orders-to-china",
-      "summary": "The association for the German shipbuilders (Verband für Schiffbau und Meerestechnik or VSM) is calling for greater support from the federal governmen...",
-      "publishedAt": "2026-12-30T23:27:52.000Z",
-      "score": 44,
-      "scores": {
-        "recency": 0.65,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "638060a02e2f3b007fde95ab2168c03553cb2d42",
       "storyKey": "d36c9d728cf6c0c81b54f164720b43c1260b9337",
       "sourceId": "gcaptain",
@@ -696,9 +696,33 @@
       "publishedAt": "2026-12-29T16:35:35.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.32,
+        "recency": 0.31,
         "reliability": 0.85,
         "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "b0ab778299d3e9c561cd8c83c6dee96ba7886171",
+      "storyKey": "5113df9a96ca88b61f363997b08ed2bc08e3e73a",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "German Shipbuilders Call for Government Support to Combat Orders to China",
+      "url": "https://maritime-executive.com/article/german-shipbuilders-call-for-government-support-to-combat-orders-to-china",
+      "summary": "The association for the German shipbuilders (Verband für Schiffbau und Meerestechnik or VSM) is calling for greater support from the federal governmen...",
+      "publishedAt": "2026-12-30T23:27:52.000Z",
+      "score": 43,
+      "scores": {
+        "recency": 0.64,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
@@ -720,7 +744,7 @@
       "publishedAt": "2026-12-30T20:12:56.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -744,7 +768,7 @@
       "publishedAt": "2026-12-30T20:16:30.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -768,7 +792,7 @@
       "publishedAt": "2026-12-29T16:40:28.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.32,
+        "recency": 0.31,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -792,7 +816,7 @@
       "publishedAt": "2026-12-31T11:56:40.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.86,
+        "recency": 0.85,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -816,7 +840,7 @@
       "publishedAt": "2026-12-31T11:52:55.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.86,
+        "recency": 0.85,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -840,7 +864,7 @@
       "publishedAt": "2026-12-31T12:50:41.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.88,
+        "recency": 0.87,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -870,30 +894,6 @@
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "56cf6416ce6d5b18abc4303ab5e9dbb176526e39",
-      "storyKey": "b51a57e5d517296750f6b49b73326eca1c205176",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "CDB Leasing puts GasLog LNG carrier up for auction",
-      "url": "https://splash247.com/cdb-leasing-puts-gaslog-lng-carrier-up-for-auction/",
-      "summary": "China Development Bank Financial Leasing is looking to offload an LNG carrier acquired from Peter Livanos-led GasLog nearly five years ago, with the ship heading for auction in January. The 2013-built GasLog Skagen has been put up for sale through the Guangzhou Shipping Exchange with a starting price of $97.33m. Bidding for the 155,000 cu",
-      "publishedAt": "2026-12-30T10:30:00.000Z",
-      "score": 41,
-      "scores": {
-        "recency": 0.48,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -972,6 +972,30 @@
       }
     },
     {
+      "fingerprint": "56cf6416ce6d5b18abc4303ab5e9dbb176526e39",
+      "storyKey": "b51a57e5d517296750f6b49b73326eca1c205176",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "CDB Leasing puts GasLog LNG carrier up for auction",
+      "url": "https://splash247.com/cdb-leasing-puts-gaslog-lng-carrier-up-for-auction/",
+      "summary": "China Development Bank Financial Leasing is looking to offload an LNG carrier acquired from Peter Livanos-led GasLog nearly five years ago, with the ship heading for auction in January. The 2013-built GasLog Skagen has been put up for sale through the Guangzhou Shipping Exchange with a starting price of $97.33m. Bidding for the 155,000 cu",
+      "publishedAt": "2026-12-30T10:30:00.000Z",
+      "score": 40,
+      "scores": {
+        "recency": 0.47,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "43edd3fc67a5ba197ec53b46d86994d329bbc15c",
       "storyKey": "bbde455b6ba5420a44248e0418248855ac0f5eea",
       "sourceId": "splash247",
@@ -984,7 +1008,7 @@
       "publishedAt": "2026-12-30T09:30:00.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.47,
+        "recency": 0.46,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -1008,7 +1032,7 @@
       "publishedAt": "2026-12-30T12:53:48.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1104,7 +1128,7 @@
       "publishedAt": "2026-12-29T16:32:44.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.32,
+        "recency": 0.31,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1128,7 +1152,7 @@
       "publishedAt": "2026-12-31T01:10:33.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.67,
+        "recency": 0.66,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1176,31 +1200,7 @@
       "publishedAt": "2026-12-30T22:28:00.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.63,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "98484125fdfd6cbf68105e9ef8a0888ca4c5a988",
-      "storyKey": "c27cada5242071efdce1c44ddaf3c4f2cfbe53a3",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Cadeler Cements Turbine Installation Leadership with New Contract",
-      "url": "https://maritime-executive.com/article/cadeler-cements-turbine-installation-leadership-with-new-contract",
-      "summary": "Offshore wind specialist Cadeler continues to cement its leadership in the transportation and installation of turbines after securing a major new cont...",
-      "publishedAt": "2026-12-30T19:35:00.000Z",
-      "score": 37,
-      "scores": {
-        "recency": 0.59,
+        "recency": 0.62,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1248,7 +1248,7 @@
       "publishedAt": "2026-12-31T12:48:12.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.88,
+        "recency": 0.87,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1272,7 +1272,7 @@
       "publishedAt": "2026-12-30T17:47:13.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.57,
+        "recency": 0.56,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1284,22 +1284,22 @@
       }
     },
     {
-      "fingerprint": "e937b9e91aebe615be2d7423f11ef17178f6aa31",
-      "storyKey": "911ba13e623025fc8cf34375682e0a917b3a2b04",
+      "fingerprint": "98484125fdfd6cbf68105e9ef8a0888ca4c5a988",
+      "storyKey": "c27cada5242071efdce1c44ddaf3c4f2cfbe53a3",
       "sourceId": "marex",
       "sourceName": "The Maritime Executive",
       "tier": "press",
       "reliability": 0.85,
-      "title": "Saudis Continue to Focus on Oil Targets in Houthi Ports",
-      "url": "https://maritime-executive.com/article/saudis-continue-to-focus-on-oil-targets-in-houthi-ports",
-      "summary": "Images taken over the Houthi ports of Ras Isa and Salif over the past seven days show that the Saudi air attack has been comprehensive and sustained....",
-      "publishedAt": "2026-12-30T16:40:35.000Z",
+      "title": "Cadeler Cements Turbine Installation Leadership with New Contract",
+      "url": "https://maritime-executive.com/article/cadeler-cements-turbine-installation-leadership-with-new-contract",
+      "summary": "Offshore wind specialist Cadeler continues to cement its leadership in the transportation and installation of turbines after securing a major new cont...",
+      "publishedAt": "2026-12-30T19:35:00.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.55,
+        "recency": 0.58,
         "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0.5,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
@@ -1320,7 +1320,7 @@
       "publishedAt": "2026-12-31T11:52:09.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.86,
+        "recency": 0.85,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0.5,
@@ -1344,7 +1344,7 @@
       "publishedAt": "2026-12-30T12:51:53.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1428,6 +1428,30 @@
       }
     },
     {
+      "fingerprint": "e937b9e91aebe615be2d7423f11ef17178f6aa31",
+      "storyKey": "911ba13e623025fc8cf34375682e0a917b3a2b04",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Saudis Continue to Focus on Oil Targets in Houthi Ports",
+      "url": "https://maritime-executive.com/article/saudis-continue-to-focus-on-oil-targets-in-houthi-ports",
+      "summary": "Images taken over the Houthi ports of Ras Isa and Salif over the past seven days show that the Saudi air attack has been comprehensive and sustained....",
+      "publishedAt": "2026-12-30T16:40:35.000Z",
+      "score": 35,
+      "scores": {
+        "recency": 0.55,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "bd5938017244488d8546904b76999c3d1b5ae227",
       "storyKey": "bed91e2f0e3ad37f528c7707dfe85d7ff8e9e2bb",
       "sourceId": "marex",
@@ -1440,7 +1464,7 @@
       "publishedAt": "2026-12-30T08:31:00.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.46,
+        "recency": 0.45,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1464,7 +1488,7 @@
       "publishedAt": "2026-12-30T08:29:00.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.46,
+        "recency": 0.45,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1548,30 +1572,6 @@
       }
     },
     {
-      "fingerprint": "4805b24d30d4a3390952f6192247d5faacf3f44f",
-      "storyKey": "2f97a2f8b9756b32ffb4fd21579e178aa6421cc7",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Bridge Over Parana River Takes Third Barge Hit in Three Months",
-      "url": "https://maritime-executive.com/article/bridge-over-argentina-s-parana-river-takes-third-barge-hit-in-three-months",
-      "summary": "At the riverine port of Corrientes, Argentina, a barge has hit a highway bridge spanning the Parana River for the third time since October - this time...",
-      "publishedAt": "2026-12-31T04:06:00.000Z",
-      "score": 34,
-      "scores": {
-        "recency": 0.72,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "f94376606af643bbd24d24861fc901e0b6c59a13",
       "storyKey": "3dedf1b9087e617b83dcd17faff232b2178e2033",
       "sourceId": "marex",
@@ -1584,9 +1584,33 @@
       "publishedAt": "2026-12-30T08:29:00.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.46,
+        "recency": 0.45,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "4805b24d30d4a3390952f6192247d5faacf3f44f",
+      "storyKey": "2f97a2f8b9756b32ffb4fd21579e178aa6421cc7",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Bridge Over Parana River Takes Third Barge Hit in Three Months",
+      "url": "https://maritime-executive.com/article/bridge-over-argentina-s-parana-river-takes-third-barge-hit-in-three-months",
+      "summary": "At the riverine port of Corrientes, Argentina, a barge has hit a highway bridge spanning the Parana River for the third time since October - this time...",
+      "publishedAt": "2026-12-31T04:06:00.000Z",
+      "score": 33,
+      "scores": {
+        "recency": 0.71,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -1608,7 +1632,7 @@
       "publishedAt": "2026-12-31T02:10:00.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.69,
+        "recency": 0.68,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1656,7 +1680,7 @@
       "publishedAt": "2026-12-31T12:03:02.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.86,
+        "recency": 0.85,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1680,7 +1704,7 @@
       "publishedAt": "2026-12-31T11:59:23.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.86,
+        "recency": 0.85,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1848,7 +1872,7 @@
       "publishedAt": "2026-12-30T08:30:00.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.46,
+        "recency": 0.45,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1872,7 +1896,7 @@
       "publishedAt": "2026-12-30T08:27:00.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.46,
+        "recency": 0.45,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1896,7 +1920,7 @@
       "publishedAt": "2026-12-31T00:15:54.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.66,
+        "recency": 0.65,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1944,31 +1968,7 @@
       "publishedAt": "2026-12-30T03:19:00.000Z",
       "score": 23,
       "scores": {
-        "recency": 0.41,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "088c3f49703ebd59a1a759869bc345f4aa50ff66",
-      "storyKey": "313d371a8252cb4a96e1ebe2f800989f99113b51",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Mexican Navy Seizes Cocaine Found Floating in the Pacific on Christmas Day",
-      "url": "https://maritime-executive.com/article/mexican-navy-seizes-cocaine-found-floating-in-the-pacific-on-christmas-day",
-      "summary": "The Mexican Navy believes it disrupted a cocaine smuggling operation, recovering approximately 1.2 tons of packaged cocaine found floating in the Paci...",
-      "publishedAt": "2026-12-30T01:09:54.000Z",
-      "score": 22,
-      "scores": {
-        "recency": 0.39,
+        "recency": 0.4,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
