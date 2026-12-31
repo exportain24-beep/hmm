@@ -1,6 +1,6 @@
 {
- "version": "2026-12-30.8dcd26b4",
- "readAt": "30 Dec 2026, 19:51 UTC",
+ "version": "2026-12-30.48b978d3",
+ "readAt": "31 Dec 2026, 00:24 UTC",
  "screens": [
   {
    "src": "kit/screens/account-1.webp",
@@ -84,7 +84,7 @@
    "text": "The button under a short lesson opens all lessons of the rank it belongs to."
   },
   {
-   "src": null,
+   "src": "kit/screens/buoys-1.webp",
    "guide": "buoys",
    "service": null,
    "page": "https://heymariner.com/buoys",
@@ -93,7 +93,7 @@
    "text": "Region B is for the Americas, Japan, Korea and the Philippines. Region A is for all other waters."
   },
   {
-   "src": null,
+   "src": "kit/screens/buoys-2.webp",
    "guide": "buoys",
    "service": null,
    "page": "https://heymariner.com/buoys",
@@ -102,7 +102,7 @@
    "text": "Choose the colours, the top mark or the light. One of them is enough. The mark appears under it, with the side to pass."
   },
   {
-   "src": null,
+   "src": "kit/screens/buoys-3.webp",
    "guide": "buoys",
    "service": null,
    "page": "https://heymariner.com/buoys",
@@ -111,7 +111,7 @@
    "text": "Scroll down to all marks. The lamps blink in their real time. “Stop the blinking” holds them still."
   },
   {
-   "src": null,
+   "src": "kit/screens/buoys-4.webp",
    "guide": "buoys",
    "service": null,
    "page": "https://heymariner.com/buoys",
@@ -120,7 +120,7 @@
    "text": "Open Light characteristics and type the light as the chart writes it, for example Fl(3) R 10s."
   },
   {
-   "src": null,
+   "src": "kit/screens/buoys-5.webp",
    "guide": "buoys",
    "service": null,
    "page": "https://heymariner.com/buoys",
@@ -1044,7 +1044,7 @@
    "page": "https://heymariner.com/ships/parts-of-a-ship",
    "step": 2,
    "title": "Save the drawing",
-   "text": "Press “Save the labelled diagram” for a picture to print or to use in class."
+   "text": "Touch “Save the diagram” under the drawing for a picture to print or to use in class."
   },
   {
    "src": "kit/screens/parts-of-a-ship-3.webp",
