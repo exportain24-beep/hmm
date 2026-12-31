@@ -1,0 +1,74 @@
+{
+  "id": "armed-men-seize-fishing-dhow-off-somalia",
+  "type": "security",
+  "headline": "Armed Men Seize Fishing Dhow Off Somalia",
+  "headlineAccent": "Off Somalia",
+  "subheadline": "Possible mothership: what should mariners watch?",
+  "location": "DURDURA, PUNTLAND, SOMALIA",
+  "dateLabel": "29 DEC 2026",
+  "insight": "UKMTO says eight armed men seized a fishing dhow off Durdura, Puntland, on 29 Dec. MSCIO calls it a hijacking and warns it may be used as a pirate mothership.",
+  "publishAtUtc": "2026-12-31T06:22:00Z",
+  "eventId": "HM-2026-123101",
+  "priorityScore": 70,
+  "pillar": "safety",
+  "audience": [
+    "Master",
+    "Chief Officer",
+    "OOW",
+    "Ship Security Officer",
+    "Company Security Officer",
+    "Ship Manager"
+  ],
+  "sources": [
+    {
+      "title": "UKMTO: Armed Persons Seize Fishing Dhow Off Somalia (UKMTO Warning 282-26)",
+      "publisher": "DefconLevel (relaying UKMTO)",
+      "url": "https://www.defconlevel.com/alert/2026-12-30-ukmto-armed-persons-seize-fishing-dhow-off-somalia",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "New Piracy Warning Off Somalia After Fishing Vessel is Seized",
+      "publisher": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/new-piracy-warning-off-somalia-after-fishing-vessel-is-seized",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "Suspected pirates seize fishing dhow off Somalia's Puntland coast",
+      "publisher": "Baird Maritime",
+      "url": "https://www.bairdmaritime.com/security/incidents/piracy/puntland-pirates-seize-fishing-dhow",
+      "date": "2026-12-31"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-31T04:10:00Z",
+    "notes": "New event. CORROBORATED: UKMTO Warning 282-26 (30 Dec) reports a delayed third-party report that eight armed persons, believed to be pirates, boarded and seized a fishing dhow off Durdura, Somalia, at about 1100 UTC on 29 Dec 2026; UKMTO says it may indicate a wider Pirate Action Group and advises vessels to transit with caution and report suspicious activity. MSCIO classified it as a hijacking on 30 Dec, warned the dhow may be heading south and could be used as a mothership. Reported by MarEx (30 Dec) and Baird Maritime (31 Dec). Event date 29 Dec, reports 30-31 Dec: current. UNCONFIRMED, not used: dhow name, flag, crew number, distance offshore. Photo: representative public-domain U.S. Navy photo (DVIDS 9218301) of a USS Chosin VBSS team approaching a suspected pirate dhow in the Gulf of Aden, November 2009, not this vessel."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2507/9218301/2000w_q95.jpg",
+    "credit": "U.S. Navy photo by Petty Officer 1st Class Scott Taylor / DVIDS",
+    "license": "Public domain (U.S. government work)",
+    "representative": true
+  },
+  "meta": {
+    "description": "UKMTO reports that eight armed persons, believed to be pirates, boarded and seized a fishing dhow off Durdura in Puntland, Somalia, at about 1100 UTC on 29 December 2026; the report reached UKMTO late via a third party. The EU's Maritime Security Centre Indian Ocean (MSCIO) has classified the incident as a hijacking and warns the dhow may be heading south and could be used as a mothership for attacks on merchant ships. UKMTO says the activity may indicate a wider Pirate Action Group and advises vessels to transit with caution and report any suspicious activity.",
+    "keywords": [
+      "Somali piracy",
+      "UKMTO",
+      "MSCIO",
+      "pirate mothership",
+      "Puntland",
+      "maritime security"
+    ],
+    "hashtags": [
+      "#Piracy",
+      "#MaritimeSecurity",
+      "#UKMTO",
+      "#Somalia",
+      "#Shipping"
+    ],
+    "question": "Transiting off Somalia this season: what has changed in your watchkeeping and BMP measures?",
+    "altText": "Representative public-domain U.S. Navy photo of a boarding team in a rigid-hull boat pointing toward a suspected pirate dhow in the Gulf of Aden, with HeyMariner card text: armed men seize a fishing dhow off Durdura, Puntland, Somalia, on 29 December 2026."
+  }
+}

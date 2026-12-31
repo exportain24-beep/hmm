@@ -3548,7 +3548,7 @@
    "published": false,
    "last_updated": "2026-12-30T19:10Z",
    "versions": [],
-   "notes": "Rejected 30 Dec 18:48 run: single-party claim, no independent confirmation. Revisit if UKMTO/JMIC or owners confirm. | 30 Dec 21:48 run: still no UKMTO/JMIC confirmation; remains rejected."
+   "notes": "Rejected 30 Dec 18:48 run: single-party claim, no independent confirmation. Revisit if UKMTO/JMIC or owners confirm. | 30 Dec 21:48 run: still no UKMTO/JMIC confirmation; remains rejected. | 31 Dec 03:48 run: still no confirmation; remains rejected."
   },
   "HM-2026-123007": {
    "eventId": "HM-2026-123007",
@@ -3615,6 +3615,65 @@
     }
    ],
    "notes": "30 Dec 21:48 desk run, quota 2 (22:22, 00:22). UPDATE only on refloat/tow completion, pollution, or court ruling."
+  },
+  "HM-2026-123101": {
+   "eventId": "HM-2026-123101",
+   "slug": "armed-men-seize-fishing-dhow-off-somalia",
+   "type": "security",
+   "title": "Armed Men Seize Fishing Dhow Off Somalia",
+   "location": "DURDURA, PUNTLAND, SOMALIA",
+   "eventDate": "2026-12-29",
+   "reportDate": "2026-12-30",
+   "sources": [
+    {
+     "title": "UKMTO: Armed Persons Seize Fishing Dhow Off Somalia (UKMTO Warning 282-26)",
+     "publisher": "DefconLevel (relaying UKMTO)",
+     "url": "https://www.defconlevel.com/alert/2026-12-30-ukmto-armed-persons-seize-fishing-dhow-off-somalia",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "New Piracy Warning Off Somalia After Fishing Vessel is Seized",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/new-piracy-warning-off-somalia-after-fishing-vessel-is-seized",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Suspected pirates seize fishing dhow off Somalia's Puntland coast",
+     "publisher": "Baird Maritime",
+     "url": "https://www.bairdmaritime.com/security/incidents/piracy/puntland-pirates-seize-fishing-dhow",
+     "date": "2026-12-31"
+    }
+   ],
+   "verifiedFacts": [
+    "Eight armed persons boarded and seized a fishing dhow off Durdura, Somalia, ~1100 UTC 29 Dec 2026 (UKMTO Warning 282-26, delayed third-party report)",
+    "MSCIO classified it as a hijacking on 30 Dec; dhow possibly heading south; possible mothership use",
+    "UKMTO: may indicate wider Pirate Action Group; transit with caution, report suspicious activity"
+   ],
+   "unverifiedClaims": [
+    "Dhow identity, flag and crew number not established"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 70,
+   "scoreBreakdown": {
+    "recency": 18,
+    "safety": 15,
+    "operational": 12,
+    "regulatory": 4,
+    "human": 6,
+    "industry": 6,
+    "source": 9
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-31T04:10Z",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-31T0622-armed-men-seize-fishing-dhow-off-somalia.json",
+     "at": "2026-12-31T04:10Z"
+    }
+   ]
   }
  }
 }
