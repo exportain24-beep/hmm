@@ -2859,5 +2859,38 @@
         "at": "2026-12-31T20:02:55.243Z"
       }
     }
+  },
+  "ad-2026-12-31-singapore-channel-nine": {
+    "title": "Singapore safety broadcasts: when is the next one on channel 9?",
+    "fingerprint": "ad-singapore-channel-nine",
+    "producedAt": "2026-12-31T20:33:57.633Z",
+    "platforms": {
+      "youtube": {
+        "id": "rrmXXTod-gg",
+        "url": "https://www.youtube.com/watch?v=rrmXXTod-gg",
+        "at": "2026-12-31T22:00:20.397Z"
+      },
+      "facebook": {
+        "id": "1765190725298952",
+        "url": "https://www.facebook.com/reel/1765190725298952",
+        "at": "2026-12-31T22:00:35.930Z"
+      },
+      "instagram": {
+        "id": "18127109477323050",
+        "at": "2026-12-31T22:01:24.073Z"
+      },
+      "tiktok": {
+        "id": "6b36d0b5392b2fb2d35f9e64",
+        "at": "2026-12-31T22:01:35.702Z"
+      },
+      "linkedin": {
+        "id": "6b36d0c0bb0f54f22d1b69bc",
+        "at": "2026-12-31T22:01:46.725Z"
+      },
+      "x": {
+        "id": "6b36d0cb1ce30ac4b7b5119c",
+        "at": "2026-12-31T22:01:52.924Z"
+      }
+    }
   }
 }
