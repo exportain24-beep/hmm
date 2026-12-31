@@ -249,5 +249,11 @@
     "error": "python3 failed (exit 2): usage: music_bed.py [-h] --duration DURATION --out OUT\n                    [--mood {calm,hopeful,upbeat,warm,curious,tense,epic}]\n                    [--bpm BPM] [--seed SEED] [--drop DROP]\nmusic_bed.py: error: argument --mood: invalid choice: 'serious' (choose from calm, hopeful, upbeat, warm, curious, tense, epic)\n",
     "at": "2026-12-31T11:25:50.728Z",
     "run": "52955916102"
+  },
+  {
+    "stage": "audio",
+    "error": "python3 failed (exit 2): usage: music_bed.py [-h] --duration DURATION --out OUT\n                    [--mood {calm,hopeful,upbeat,warm,curious,tense,epic}]\n                    [--bpm BPM] [--seed SEED] [--drop DROP]\nmusic_bed.py: error: argument --mood: invalid choice: 'serious' (choose from calm, hopeful, upbeat, warm, curious, tense, epic)\n",
+    "at": "2026-12-31T11:40:40.994Z",
+    "run": "52957903139"
   }
 ]
