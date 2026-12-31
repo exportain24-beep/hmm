@@ -2666,5 +2666,37 @@
         "at": "2026-12-31T07:03:05.380Z"
       }
     }
+  },
+  "2026-12-31-dead-ship-condition-versus-blackout-restart": {
+    "title": "Dead ship condition vs blackout: how an engineer restarts a ship with no power",
+    "producedAt": "2026-12-31T08:56:02.864Z",
+    "platforms": {
+      "youtube": {
+        "id": "ChhBVaWOZmI",
+        "url": "https://www.youtube.com/watch?v=ChhBVaWOZmI",
+        "at": "2026-12-31T10:00:09.312Z"
+      },
+      "facebook": {
+        "id": "1537696008224533",
+        "url": "https://www.facebook.com/reel/1537696008224533",
+        "at": "2026-12-31T10:00:21.390Z"
+      },
+      "instagram": {
+        "id": "18202001800352487",
+        "at": "2026-12-31T10:02:04.880Z"
+      },
+      "tiktok": {
+        "id": "6b36281d1ce30ac4b7666333",
+        "at": "2026-12-31T10:02:16.321Z"
+      },
+      "linkedin": {
+        "id": "6b362829066df54c82ff41bd",
+        "at": "2026-12-31T10:02:27.274Z"
+      },
+      "x": {
+        "id": "6b3628335871fb99d5ca1e3f",
+        "at": "2026-12-31T10:02:34.124Z"
+      }
+    }
   }
 }
