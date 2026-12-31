@@ -1,6 +1,6 @@
 {
- "version": "2026-12-31.1eb8b649",
- "readAt": "31 Dec 2026, 18:24 UTC",
+ "version": "2026-12-31.b720dc4e",
+ "readAt": "31 Dec 2026, 20:08 UTC",
  "screens": [
   {
    "src": "kit/screens/account-1.webp",
@@ -1461,7 +1461,7 @@
    "text": "Read the rules, tick the box and press “Share this route”. The ship’s name, IMO number, MMSI, voyage and times are taken out of RTZ files. With an account your name, rank and country stand with the route, or only rank and country if you choose so. You get a private link to change or remove the route later. Keep it."
   },
   {
-   "src": null,
+   "src": "kit/screens/ship-register-1.webp",
    "guide": "ship-register",
    "service": "Ship register",
    "page": "https://heymariner.com/ship-register",
@@ -1470,7 +1470,7 @@
    "text": "A name, a former name, the IMO number, the MMSI or the call sign. A full IMO number opens the ship at once."
   },
   {
-   "src": null,
+   "src": "kit/screens/ship-register-2.webp",
    "guide": "ship-register",
    "service": "Ship register",
    "page": "https://heymariner.com/ship-register",
