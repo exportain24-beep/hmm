@@ -2569,5 +2569,38 @@
         "at": "2026-12-30T22:02:02.039Z"
       }
     }
+  },
+  "ad-2026-12-31-us-lights-on-chart": {
+    "title": "New on HeyMariner: over 23,000 US lights and lit buoys on the chart",
+    "fingerprint": "ad-us-lights-on-chart",
+    "producedAt": "2026-12-31T00:38:08.938Z",
+    "platforms": {
+      "youtube": {
+        "id": "OxO8BdDs6FM",
+        "url": "https://www.youtube.com/watch?v=OxO8BdDs6FM",
+        "at": "2026-12-31T02:00:19.365Z"
+      },
+      "facebook": {
+        "id": "1834719087805476",
+        "url": "https://www.facebook.com/reel/1834719087805476",
+        "at": "2026-12-31T02:00:40.221Z"
+      },
+      "instagram": {
+        "id": "17962038960342973",
+        "at": "2026-12-31T02:01:24.232Z"
+      },
+      "tiktok": {
+        "id": "6b35b7756fcef7f14c4a7b11",
+        "at": "2026-12-31T02:01:35.504Z"
+      },
+      "linkedin": {
+        "id": "6b35b780897ea29066d40aa7",
+        "at": "2026-12-31T02:01:46.367Z"
+      },
+      "x": {
+        "id": "6b35b78b1ce30ac4b73bbcf1",
+        "at": "2026-12-31T02:01:53.856Z"
+      }
+    }
   }
 }
