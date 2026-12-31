@@ -1,0 +1,68 @@
+{
+  "id": "imsbc-amendment-08-25-mandatory",
+  "type": "regulation",
+  "headline": "New IMSBC Code Rules Mandatory From 1 January",
+  "headlineAccent": "From 1 January",
+  "subheadline": "Is your cargo acceptance ready?",
+  "location": "WORLDWIDE (IMO)",
+  "dateLabel": "1 JAN 2027",
+  "insight": "IMSBC Amendment 08-25 is mandatory for all ships from 1 Jan 2027. Stabilized fish meal becomes Class 9 DG; apatite concentrate and phosphate rock fines join Group A.",
+  "publishAtUtc": "2026-12-31T09:22:00Z",
+  "eventId": "HM-2026-123102",
+  "priorityScore": 76,
+  "pillar": "regulation",
+  "audience": [
+    "Master",
+    "Chief Officer",
+    "DPA",
+    "Ship Manager",
+    "Chartering",
+    "Superintendent"
+  ],
+  "sources": [
+    {
+      "title": "Regulatory News No. 18/2026: IMSBC Code Amendment 08-25",
+      "publisher": "ABS",
+      "url": "https://ww2.eagle.org/content/dam/eagle/regulatory-news/2026/regulatory-news-imsbc-code.pdf",
+      "date": "2026"
+    },
+    {
+      "title": "Class News 02/2026: Amendments (08-25) to IMSBC Code",
+      "publisher": "Lloyd's Register",
+      "url": "https://www.lr.org/en/knowledge/class-news/02-26/",
+      "date": "2026-01-21"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-31T07:20:00Z",
+    "notes": "New event. CORROBORATED by two Tier 2 class societies (ABS Regulatory News 18/2026; LR Class News 02/2026), both citing IMO Resolution MSC.575(110), adopted 26 June 2025 at MSC 110, deemed accepted 1 July 2026, entry into force 1 January 2027 for new and existing ships (voluntary from 1 January 2026). Changes: stabilized fish meal (UN 2216) reclassified from MHB to Class 9 dangerous goods (dangerous goods Document of Compliance needed per LR), separate Group C schedule for fish meal not meeting DG criteria; apatite concentrate and uncalcined phosphate rock fines become Group A (may liquefy above TML); new Group B schedules aluminium sulphate granular and ferric sulphate granular; several new Group C schedules; duplicated SCBA sentences deleted from some schedules. Effective date is tomorrow; the amendment itself is not new and is not presented as new, only as becoming mandatory. Tier 1 IMO page not opened this run. Photo representative: handymax bulk carrier Sabrina I (public domain, Wikimedia Commons), not linked to any cargo in this story."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sabrina_I.jpg?width=1600",
+    "credit": "Nsandel / Wikimedia Commons",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "IMSBC Code Amendment 08-25 (IMO Resolution MSC.575(110), adopted June 2025) becomes mandatory for new and existing ships on 1 January 2027. Stabilized fish meal (UN 2216) moves from MHB to Class 9 dangerous goods, so carrying ships need a dangerous goods Document of Compliance, while fish meal not meeting the DG criteria gets its own Group C schedule. Apatite concentrate and uncalcined phosphate rock fines become Group A cargoes that may liquefy above their transportable moisture limit, and new schedules are added for cargoes including aluminium sulphate, ferric sulphate, iron ore briquettes and zinc slag.",
+    "keywords": [
+      "IMSBC Code",
+      "Amendment 08-25",
+      "Group A cargo",
+      "cargo liquefaction",
+      "fish meal",
+      "bulk carriers"
+    ],
+    "hashtags": [
+      "#IMSBC",
+      "#BulkCarrier",
+      "#IMO",
+      "#CargoSafety",
+      "#Shipping"
+    ],
+    "question": "Has your company updated its cargo acceptance checklists for Amendment 08-25?",
+    "altText": "Representative public-domain photo of a handymax bulk carrier photographed from a bridge, with HeyMariner card text: IMSBC Code Amendment 08-25 becomes mandatory for all ships from 1 January 2027."
+  }
+}
