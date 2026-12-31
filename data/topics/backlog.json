@@ -550,6 +550,26 @@
    "usedAt": "2026-12-29"
   },
   {
+   "id": "emergency-generator-automatic-start-and-the-45-second-rule",
+   "title": "Emergency generator automatic start and the 45-second rule",
+   "stream": "engine",
+   "pillar": "F Engineering",
+   "level": "L2",
+   "priority": 80,
+   "tags": [
+    "psc",
+    "exam",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.deutsche-flagge.de/de/redaktion/dokumente/interpretationen/solas/ii-1/msc-circ-736-interpretations-of-vague-expressions-in-solas-chapter-ii1_treeview_12666.pdf"
+   ],
+   "origin": "chained from 2026-12-31-dead-ship-condition-versus-blackout-restart",
+   "status": "open",
+   "addedAt": "2026-12-31",
+   "addedBy": "daily-video-desk"
+  },
+  {
    "id": "solid-bulk-cargo-liquefaction-imsbc",
    "title": "Solid bulk cargo liquefaction (IMSBC)",
    "stream": "deck",
@@ -1068,9 +1088,11 @@
     "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
    ],
    "origin": "chained from 2026-12-30-bend-signal-one-prolonged-blast-rule-34e",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-12-30",
-   "addedBy": "daily-video-desk"
+   "addedBy": "daily-video-desk",
+   "usedBy": "2026-12-31-fog-signal-engines-stopped-still-making-way-rule-35",
+   "usedAt": "2026-12-31"
   },
   {
    "id": "rule-17-c-why-the-stand-on-vessel-avoids-turning-to-port",
@@ -1158,9 +1180,11 @@
     "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
    ],
    "origin": "Wrong sequence (high-side tanks, slack tanks) adds free surface and can tip the ship over",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-12-27",
-   "addedBy": "weekly-discovery"
+   "addedBy": "weekly-discovery",
+   "usedBy": "2026-12-31-correcting-angle-of-loll-low-side-tank-first",
+   "usedAt": "2026-12-31"
   },
   {
    "id": "shear-force-bending-moment-percent-allowable",
@@ -1245,9 +1269,11 @@
     "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-tide-tables"
    ],
    "origin": "chained from 2026-12-30-tidal-window-bar-crossing-calculation",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-12-30",
-   "addedBy": "daily-video-desk"
+   "addedBy": "daily-video-desk",
+   "usedBy": "2026-12-31-air-draught-bridge-clearance-at-high-water-calculation",
+   "usedAt": "2026-12-31"
   },
   {
    "id": "dead-ship-condition-what-it-means",
@@ -1267,9 +1293,11 @@
     "https://www.ntsb.gov/news/press-releases/Pages/NR20260915.aspx"
    ],
    "origin": "Classic oral question; NTSB lesson on loss of electrical power",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-11-15",
-   "addedBy": "weekly-scout"
+   "addedBy": "weekly-scout",
+   "usedBy": "2026-12-31-dead-ship-condition-versus-blackout-restart",
+   "usedAt": "2026-12-31"
   },
   {
    "id": "vessel-towing-who-gives-way",
@@ -1341,9 +1369,11 @@
     "https://www.imo.org/en/OurWork/Safety/Pages/RadioCommunications-Default.aspx"
    ],
    "origin": "Using the wrong priority either delays help or wastes SAR resources",
-   "status": "open",
+   "status": "used",
    "addedAt": "2026-12-27",
-   "addedBy": "weekly-discovery"
+   "addedBy": "weekly-discovery",
+   "usedBy": "2026-12-31-mayday-pan-pan-securite-engine-failure-drifting",
+   "usedAt": "2026-12-31"
   },
   {
    "id": "receiving-a-dsc-distress-alert-when-to-acknowledge",
@@ -1363,6 +1393,26 @@
    "origin": "chained from 2026-12-28-false-vhf-dsc-distress-alert-cancel",
    "status": "open",
    "addedAt": "2026-12-28",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "mayday-relay-when-to-send-distress-for-another-vessel",
+   "title": "MAYDAY RELAY: when to send distress for another vessel",
+   "stream": "safety",
+   "pillar": "J GMDSS & Communication",
+   "level": "L1",
+   "priority": 72,
+   "tags": [
+    "exam",
+    "critical",
+    "faq"
+   ],
+   "startFrom": [
+    "https://life.itu.int/radioclub/rr/chapt-7.pdf"
+   ],
+   "origin": "chained from 2026-12-31-mayday-pan-pan-securite-engine-failure-drifting",
+   "status": "open",
+   "addedAt": "2026-12-31",
    "addedBy": "daily-video-desk"
   },
   {
@@ -4256,6 +4306,64 @@
    "addedBy": "daily-video-desk"
   },
   {
+   "id": "rule-19-e-hearing-a-fog-signal-forward-of-the-beam",
+   "title": "Rule 19(e): hearing a fog signal forward of the beam",
+   "stream": "deck",
+   "pillar": "B COLREG",
+   "level": "L2",
+   "priority": 58,
+   "tags": [
+    "exam",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx",
+    "https://www.law.cornell.edu/cfr/text/33/83.35"
+   ],
+   "origin": "chained from 2026-12-31-fog-signal-engines-stopped-still-making-way-rule-35",
+   "status": "open",
+   "addedAt": "2026-12-31",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "squat-and-air-draught-under-a-bridge",
+   "title": "Squat and air draught under a bridge",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L3",
+   "priority": 58,
+   "tags": [
+    "exam",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-tide-tables"
+   ],
+   "origin": "chained from 2026-12-31-air-draught-bridge-clearance-at-high-water-calculation",
+   "status": "open",
+   "addedAt": "2026-12-31",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "loll-or-list-three-checks-before-you-ballast",
+   "title": "Loll or list: three checks before you ballast",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L4",
+   "priority": 58,
+   "tags": [
+    "exam",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+   ],
+   "origin": "chained from 2026-12-31-correcting-angle-of-loll-low-side-tank-first",
+   "status": "open",
+   "addedAt": "2026-12-31",
+   "addedBy": "daily-video-desk"
+  },
+  {
    "id": "mooring-winch-brakes-and-brake-rendering",
    "title": "Mooring winch brakes and brake rendering",
    "stream": "deck",
@@ -4643,6 +4751,101 @@
    "origin": "chained from 2026-12-30-watertight-doors-closed-at-sea-solas-ii-1-22",
    "status": "open",
    "addedAt": "2026-12-30",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "emergency-air-compressor-hand-diesel-or-electric-start",
+   "title": "Emergency air compressor: hand, diesel or electric start",
+   "stream": "engine",
+   "pillar": "F Engineering",
+   "level": "L2",
+   "priority": 58,
+   "tags": [
+    "exam",
+    "critical"
+   ],
+   "startFrom": [
+    "https://www.deutsche-flagge.de/de/redaktion/dokumente/interpretationen/solas/ii-1/msc-circ-736-interpretations-of-vague-expressions-in-solas-chapter-ii1_treeview_12666.pdf"
+   ],
+   "origin": "chained from 2026-12-31-dead-ship-condition-versus-blackout-restart",
+   "status": "open",
+   "addedAt": "2026-12-31",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "securite-warning-for-a-drifting-container-or-hazard",
+   "title": "SECURITE warning for a drifting container or hazard",
+   "stream": "safety",
+   "pillar": "J GMDSS & Communication",
+   "level": "L1",
+   "priority": 58,
+   "tags": [
+    "exam",
+    "critical"
+   ],
+   "startFrom": [
+    "https://life.itu.int/radioclub/rr/chapt-7.pdf"
+   ],
+   "origin": "chained from 2026-12-31-mayday-pan-pan-securite-engine-failure-drifting",
+   "status": "open",
+   "addedAt": "2026-12-31",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "drifting-towards-a-lee-shore-when-to-let-go-the-anchor",
+   "title": "Drifting towards a lee shore: when to let go the anchor",
+   "stream": "safety",
+   "pillar": "J GMDSS & Communication",
+   "level": "L1",
+   "priority": 56,
+   "tags": [
+    "critical",
+    "accident"
+   ],
+   "startFrom": [
+    "https://life.itu.int/radioclub/rr/chapt-7.pdf"
+   ],
+   "origin": "chained from 2026-12-31-mayday-pan-pan-securite-engine-failure-drifting",
+   "status": "open",
+   "addedAt": "2026-12-31",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "overhead-power-cables-safe-vertical-clearance",
+   "title": "Overhead power cables: safe vertical clearance",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L3",
+   "priority": 56,
+   "tags": [
+    "critical",
+    "accident"
+   ],
+   "startFrom": [
+    "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-tide-tables"
+   ],
+   "origin": "chained from 2026-12-31-air-draught-bridge-clearance-at-high-water-calculation",
+   "status": "open",
+   "addedAt": "2026-12-31",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "timber-deck-cargo-and-loll-from-absorbed-water",
+   "title": "Timber deck cargo and loll from absorbed water",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L4",
+   "priority": 56,
+   "tags": [
+    "critical",
+    "accident"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+   ],
+   "origin": "chained from 2026-12-31-correcting-angle-of-loll-low-side-tank-first",
+   "status": "open",
+   "addedAt": "2026-12-31",
    "addedBy": "daily-video-desk"
   },
   {
@@ -6208,6 +6411,46 @@
    "addedBy": "weekly-discovery"
   },
   {
+   "id": "anchored-in-fog-bell-and-gong-signals-under-rule-35-g",
+   "title": "Anchored in fog: bell and gong signals under Rule 35(g)",
+   "stream": "deck",
+   "pillar": "B COLREG",
+   "level": "L2",
+   "priority": 52,
+   "tags": [
+    "exam",
+    "faq"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx",
+    "https://www.law.cornell.edu/cfr/text/33/83.35"
+   ],
+   "origin": "chained from 2026-12-31-fog-signal-engines-stopped-still-making-way-rule-35",
+   "status": "open",
+   "addedAt": "2026-12-31",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "rule-35-c-one-prolonged-two-short-for-nuc-ram-cbd-sailing-fishing",
+   "title": "Rule 35(c): one prolonged and two short for NUC, RAM, CBD, sailing and fishing vessels",
+   "stream": "deck",
+   "pillar": "B COLREG",
+   "level": "L2",
+   "priority": 52,
+   "tags": [
+    "exam",
+    "faq"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx",
+    "https://www.law.cornell.edu/cfr/text/33/83.35"
+   ],
+   "origin": "chained from 2026-12-31-fog-signal-engines-stopped-still-making-way-rule-35",
+   "status": "open",
+   "addedAt": "2026-12-31",
+   "addedBy": "daily-video-desk"
+  },
+  {
    "id": "admiralty-list-of-radio-signals-which-volume-for-what",
    "title": "Admiralty List of Radio Signals: which volume for what",
    "stream": "deck",
@@ -6544,6 +6787,64 @@
    "addedBy": "daily-video-desk"
   },
   {
+   "id": "speed-through-the-water-versus-speed-over-ground-on-the-speed-log",
+   "title": "Speed through the water versus speed over ground on the speed log",
+   "stream": "deck",
+   "pillar": "B COLREG",
+   "level": "L2",
+   "priority": 52,
+   "tags": [
+    "exam",
+    "faq"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx",
+    "https://www.law.cornell.edu/cfr/text/33/83.35"
+   ],
+   "origin": "chained from 2026-12-31-fog-signal-engines-stopped-still-making-way-rule-35",
+   "status": "open",
+   "addedAt": "2026-12-31",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "pan-pan-message-format-what-to-say-and-in-what-order",
+   "title": "PAN PAN message format: what to say and in what order",
+   "stream": "safety",
+   "pillar": "J GMDSS & Communication",
+   "level": "L1",
+   "priority": 52,
+   "tags": [
+    "exam",
+    "faq"
+   ],
+   "startFrom": [
+    "https://life.itu.int/radioclub/rr/chapt-7.pdf"
+   ],
+   "origin": "chained from 2026-12-31-mayday-pan-pan-securite-engine-failure-drifting",
+   "status": "open",
+   "addedAt": "2026-12-31",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "meteorological-effects-on-predicted-tide-heights",
+   "title": "Meteorological effects on predicted tide heights",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L3",
+   "priority": 52,
+   "tags": [
+    "exam",
+    "faq"
+   ],
+   "startFrom": [
+    "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-tide-tables"
+   ],
+   "origin": "chained from 2026-12-31-air-draught-bridge-clearance-at-high-water-calculation",
+   "status": "open",
+   "addedAt": "2026-12-31",
+   "addedBy": "daily-video-desk"
+  },
+  {
    "id": "hatch-cover-weathertightness-checks",
    "title": "Hatch cover weathertightness checks",
    "stream": "deck",
@@ -6851,6 +7152,44 @@
    "origin": "chained from 2026-12-29-fuel-spray-hot-surfaces-220-degrees",
    "status": "open",
    "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "height-of-tide-at-any-time-the-admiralty-tidal-curve-method",
+   "title": "Height of tide at any time: the ADMIRALTY tidal curve method",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L3",
+   "priority": 46,
+   "tags": [
+    "exam",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-tide-tables"
+   ],
+   "origin": "chained from 2026-12-31-air-draught-bridge-clearance-at-high-water-calculation",
+   "status": "open",
+   "addedAt": "2026-12-31",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "correcting-a-list-with-ballast-the-moment-calculation",
+   "title": "Correcting a list with ballast: the moment calculation",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L4",
+   "priority": 46,
+   "tags": [
+    "exam",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+   ],
+   "origin": "chained from 2026-12-31-correcting-angle-of-loll-low-side-tank-first",
+   "status": "open",
+   "addedAt": "2026-12-31",
    "addedBy": "daily-video-desk"
   },
   {
@@ -7536,6 +7875,44 @@
    "addedBy": "daily-video-desk"
   },
   {
+   "id": "gz-curve-with-negative-initial-gm",
+   "title": "GZ curve with negative initial GM",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L4",
+   "priority": 46,
+   "tags": [
+    "exam",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+   ],
+   "origin": "chained from 2026-12-31-correcting-angle-of-loll-low-side-tank-first",
+   "status": "open",
+   "addedAt": "2026-12-31",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "trim-and-air-draught-why-the-highest-point-may-be-aft",
+   "title": "Trim and air draught: why the highest point may be aft",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L3",
+   "priority": 46,
+   "tags": [
+    "exam",
+    "visual"
+   ],
+   "startFrom": [
+    "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-tide-tables"
+   ],
+   "origin": "chained from 2026-12-31-air-draught-bridge-clearance-at-high-water-calculation",
+   "status": "open",
+   "addedAt": "2026-12-31",
+   "addedBy": "daily-video-desk"
+  },
+  {
    "id": "bank-effect-and-ship-interaction-in-channels",
    "title": "Bank effect and ship interaction in channels",
    "stream": "deck",
@@ -7985,6 +8362,61 @@
    "origin": "chained from 2026-12-29-imsbc-shipper-declaration-before-loading-bulk",
    "status": "open",
    "addedAt": "2026-12-29",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "rule-35-e-four-blasts-from-a-manned-vessel-being-towed",
+   "title": "Rule 35(e): four blasts from a manned vessel being towed",
+   "stream": "deck",
+   "pillar": "B COLREG",
+   "level": "L2",
+   "priority": 38,
+   "tags": [
+    "exam"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx",
+    "https://www.law.cornell.edu/cfr/text/33/83.35"
+   ],
+   "origin": "chained from 2026-12-31-fog-signal-engines-stopped-still-making-way-rule-35",
+   "status": "open",
+   "addedAt": "2026-12-31",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "free-surface-98-percent-full-tanks-and-the-worst-tanks-rule",
+   "title": "Free surface: 98 percent full tanks and the worst tanks rule",
+   "stream": "deck",
+   "pillar": "E Maritime Calculations",
+   "level": "L4",
+   "priority": 38,
+   "tags": [
+    "exam"
+   ],
+   "startFrom": [
+    "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+   ],
+   "origin": "chained from 2026-12-31-correcting-angle-of-loll-low-side-tank-first",
+   "status": "open",
+   "addedAt": "2026-12-31",
+   "addedBy": "daily-video-desk"
+  },
+  {
+   "id": "starting-air-receiver-capacity-how-many-consecutive-starts-solas-requires",
+   "title": "Starting air receiver capacity: how many consecutive starts SOLAS requires",
+   "stream": "engine",
+   "pillar": "F Engineering",
+   "level": "L2",
+   "priority": 38,
+   "tags": [
+    "exam"
+   ],
+   "startFrom": [
+    "https://www.deutsche-flagge.de/de/redaktion/dokumente/interpretationen/solas/ii-1/msc-circ-736-interpretations-of-vague-expressions-in-solas-chapter-ii1_treeview_12666.pdf"
+   ],
+   "origin": "chained from 2026-12-31-dead-ship-condition-versus-blackout-restart",
+   "status": "open",
+   "addedAt": "2026-12-31",
    "addedBy": "daily-video-desk"
   },
   {

@@ -1,0 +1,427 @@
+{
+  "id": "2026-12-31-correcting-angle-of-loll-low-side-tank-first",
+  "template": "educational-explainer",
+  "pillar": "deck",
+  "series": "Stability Calculations",
+  "level": "L4",
+  "audience": [
+    "Chief Officer",
+    "Second Officer",
+    "Master",
+    "Deck Cadet"
+  ],
+  "title": "Angle of loll: how to correct it, and why you fill the low-side tank first",
+  "thumbnailText": "LOLL: LOW SIDE FIRST",
+  "aspect": "9:16",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "ll-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "label": "SHIP STABILITY",
+      "heading": "Fill the high side, and she flops over",
+      "motif": "tank",
+      "narration": "Your ship lies eight degrees to port. You fill a starboard tank to bring her up, and she flops to starboard.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "section",
+            "x": 500,
+            "y": 650,
+            "w": 420,
+            "variant": "general",
+            "level": 0.5,
+            "value": 0.6,
+            "heel": -8,
+            "heelOn": "lies"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ll-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "label": "LIST OR LOLL?",
+      "heading": "List: weight off centre. Loll: negative GM.",
+      "motif": "inspection",
+      "narration": "The Chief Officer asks: list or loll? A list comes from weight off the centreline. A loll comes from negative GM, and she can lie to either side.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "section",
+            "x": 500,
+            "y": 650,
+            "w": 420,
+            "variant": "general",
+            "level": 0.5,
+            "value": 0.6
+          },
+          {
+            "type": "label",
+            "x": 220,
+            "y": 150,
+            "text": "LIST",
+            "on": "list"
+          },
+          {
+            "type": "arrow",
+            "x": 640,
+            "y": 420,
+            "to": [
+              640,
+              520
+            ],
+            "color": "#F59E0B",
+            "on": "weight"
+          },
+          {
+            "type": "label",
+            "x": 780,
+            "y": 150,
+            "text": "LOLL: GM BELOW ZERO",
+            "on": "negative"
+          },
+          {
+            "type": "arrow",
+            "x": 300,
+            "y": 300,
+            "to": [
+              700,
+              300
+            ],
+            "color": "#EF4444",
+            "on": "either"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ll-signs",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "THE SIGNS",
+      "heading": "No off-centre weight, lazy roll",
+      "motif": "weather",
+      "narration": "Signs of loll: no off-centre weight to explain the heel, a slow, lazy roll about that angle, and she may flop from side to side.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "section",
+            "x": 500,
+            "y": 650,
+            "w": 420,
+            "variant": "general",
+            "level": 0.5,
+            "value": 0.6,
+            "heel": -8,
+            "heelOn": "heel"
+          },
+          {
+            "type": "tick",
+            "x": 500,
+            "y": 330,
+            "on": "weight"
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 120,
+            "text": "SLOW, LAZY ROLL",
+            "on": "lazy"
+          },
+          {
+            "type": "arrow",
+            "x": 300,
+            "y": 220,
+            "to": [
+              700,
+              220
+            ],
+            "color": "#F59E0B",
+            "on": "flop"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ll-cure",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "THE CURE",
+      "heading": "Lower G: low side, small divided tank",
+      "motif": "pump",
+      "narration": "The cure is to lower G, never to shift weight across. Fill a small, divided double bottom tank on the low side first, and press it up full.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "section",
+            "x": 500,
+            "y": 650,
+            "w": 420,
+            "variant": "general",
+            "level": 0.5,
+            "value": 0.6,
+            "heel": -8
+          },
+          {
+            "type": "arrow",
+            "x": 500,
+            "y": 260,
+            "to": [
+              500,
+              420
+            ],
+            "color": "#22C55E",
+            "on": "lower"
+          },
+          {
+            "type": "cross",
+            "x": 760,
+            "y": 260,
+            "on": "across"
+          },
+          {
+            "type": "ring",
+            "x": 380,
+            "y": 625,
+            "r2": 55,
+            "color": "#22C55E",
+            "on": "low"
+          },
+          {
+            "type": "label",
+            "x": 200,
+            "y": 720,
+            "text": "LOW SIDE DB TANK",
+            "to": [
+              370,
+              630
+            ],
+            "on": "first"
+          },
+          {
+            "type": "tick",
+            "x": 380,
+            "y": 560,
+            "on": "full"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ll-ex",
+      "kind": "diagram",
+      "beat": "example",
+      "label": "WHAT YOU SEE",
+      "heading": "Heels more first, then comes upright",
+      "motif": "clock",
+      "narration": "At first she heels a little more, from the free surface. Then G drops, GM turns positive, and she comes upright. Only then fill the other side.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "section",
+            "x": 500,
+            "y": 650,
+            "w": 420,
+            "variant": "general",
+            "level": 0.5,
+            "value": 0.6,
+            "heel": 0,
+            "ballast": 0.9
+          },
+          {
+            "type": "arrow",
+            "x": 500,
+            "y": 260,
+            "to": [
+              500,
+              400
+            ],
+            "color": "#22C55E",
+            "on": "drops"
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 120,
+            "text": "GM POSITIVE",
+            "color": "#22C55E",
+            "on": "positive"
+          },
+          {
+            "type": "tick",
+            "x": 500,
+            "y": 330,
+            "on": "upright"
+          },
+          {
+            "type": "ring",
+            "x": 620,
+            "y": 625,
+            "r2": 55,
+            "on": "other"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ll-mis",
+      "kind": "diagram",
+      "beat": "mistake",
+      "label": "COMMON MISTAKE",
+      "heading": "High side first: she flops over",
+      "motif": "fire",
+      "narration": "The common mistake: filling the high side first. With negative GM she can flop through upright to the other side, often further, with a violent lurch.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "section",
+            "x": 500,
+            "y": 650,
+            "w": 420,
+            "variant": "general",
+            "level": 0.5,
+            "value": 0.6,
+            "heel": -8
+          },
+          {
+            "type": "ring",
+            "x": 620,
+            "y": 625,
+            "r2": 55,
+            "color": "#EF4444",
+            "on": "high"
+          },
+          {
+            "type": "arrow",
+            "x": 300,
+            "y": 230,
+            "to": [
+              720,
+              230
+            ],
+            "color": "#EF4444",
+            "on": "flop"
+          },
+          {
+            "type": "cross",
+            "x": 500,
+            "y": 120,
+            "on": "further"
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 720,
+            "text": "VIOLENT LURCH",
+            "color": "#EF4444",
+            "on": "lurch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ll-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "Loll: lower G, low side first",
+      "motif": "lifeboat",
+      "narration": "Loll: lower G, low side first, one tank at a time."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Why do ships sink: angle of loll explained",
+      "publisher": "Marine Insight",
+      "url": "https://www.marineinsight.com/why-do-ships-sink-angle-of-loll-explained/"
+    },
+    {
+      "title": "Corrective actions for angle of loll and list",
+      "publisher": "Marine Gyaan",
+      "url": "https://marinegyaan.com/what-are-the-corrective-actions-for-angle-of-loll-and-list/6"
+    },
+    {
+      "title": "Angle of loll",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Angle_of_loll"
+    },
+    {
+      "title": "MIN 653 Amendment 1: deck oral examination syllabus (stability)",
+      "publisher": "Maritime and Coastguard Agency",
+      "url": "https://assets.publishing.service.gov.uk/media/69e78c96d36883a64473b7ce/MIN_653_Deck_Oral_Exam_Syllabus_-_Amendment_1__April_2026_.pdf"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-31",
+    "notes": "Loll: negative initial GM, the ship lies at the angle where GM becomes zero and can lie to either side (Wikipedia; Marine Insight). Correction by lowering G, not by moving weight transversely; ballast on the low side first, initial increase in heel from free surface, then heel decreases rapidly (Marine Insight); fill the low-side tank first, then centre, then the other side, choose subdivided double bottom tanks with small free surface (Marine Gyaan). Flopping over to the other side, possibly at a larger angle, if the high side is filled first is the standard textbook warning. The 8 degree heel is illustrative. Before ballasting confirm there is no off-centre weight, sound all tanks and check hull integrity."
+  },
+  "meta": {
+    "description": "How to correct an angle of loll safely: recognise it (negative GM, no off-centre weight, lazy roll, lies to either side), then lower G by filling a small divided double bottom tank on the low side first. Filling the high side first can make her flop over to the other side.",
+    "keywords": [
+      "angle of loll",
+      "how to correct angle of loll",
+      "loll vs list",
+      "negative GM",
+      "ship stability",
+      "free surface effect",
+      "chief officer oral exam",
+      "double bottom ballast"
+    ],
+    "hashtags": [
+      "#ShipStability",
+      "#ChiefOfficer",
+      "#Seamanship",
+      "#DeckOfficer",
+      "#Seafarers"
+    ],
+    "question": "How would you prove the heel is a loll and not a list before you touch the ballast?"
+  },
+  "concept": {
+    "domain": "Ship Stability",
+    "category": "Transverse stability",
+    "subcategory": "Loll and list",
+    "concept": "Correcting an angle of loll",
+    "microConcept": "Tell loll from list, then lower G by pressing up a small divided low-side double bottom tank first; heel increases briefly from free surface, then she comes upright; never fill the high side first",
+    "contentType": "Oral Exam Question",
+    "audience": "Chief Officer / OOW",
+    "department": "deck",
+    "knowledgeLevel": "Advanced",
+    "shipType": "All",
+    "regulation": "IS Code 2008 stability criteria (background)",
+    "equipment": "Ballast system, double bottom tanks, loading computer",
+    "calculation": "GM and free surface (qualitative)",
+    "operationalStage": "Cargo operations / at sea",
+    "safetyCriticality": "high",
+    "series": "Stability Calculations",
+    "episode": 3,
+    "keyTakeaway": "Loll: lower G, low side first, one tank at a time.",
+    "commonMistake": "Filling a high-side tank first, which can make the ship flop through upright to a larger angle on the other side.",
+    "relatedTopics": [
+      "Loll or list: three checks before you ballast",
+      "GZ curve with negative initial GM",
+      "Timber deck cargo and loll from absorbed water",
+      "Free surface: 98 percent full tanks and the worst tanks rule",
+      "Correcting a list with ballast: the moment calculation"
+    ]
+  },
+  "origin": {
+    "type": "queue"
+  }
+}

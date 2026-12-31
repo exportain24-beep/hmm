@@ -1,0 +1,821 @@
+{
+  "id": "2026-12-31-air-draught-bridge-clearance-at-high-water-calculation",
+  "template": "educational-explainer",
+  "pillar": "deck",
+  "series": "Bridge Calculations",
+  "level": "L3",
+  "audience": [
+    "Second Officer",
+    "OOW",
+    "Chief Officer",
+    "Master",
+    "Deck Cadet"
+  ],
+  "title": "Air draught calculation: bridge clearance at high water, step by step",
+  "thumbnailText": "WILL YOU CLEAR THE BRIDGE?",
+  "aspect": "9:16",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "ad-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "label": "PRACTICAL CALCULATION",
+      "heading": "Bridge 38 m, air draught 35.8 m: enough at HW?",
+      "motif": "voyage",
+      "narration": "The chart shows 38 metres under the bridge. Your air draught is 35.8. Enough at high water?",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                40,
+                150
+              ],
+              [
+                960,
+                150
+              ],
+              [
+                960,
+                200
+              ],
+              [
+                40,
+                200
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                60,
+                200
+              ],
+              [
+                120,
+                200
+              ],
+              [
+                120,
+                560
+              ],
+              [
+                60,
+                560
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                880,
+                200
+              ],
+              [
+                940,
+                200
+              ],
+              [
+                940,
+                560
+              ],
+              [
+                880,
+                560
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "ship",
+            "x": 470,
+            "y": 590,
+            "variant": "container",
+            "len": 620
+          }
+        ]
+      }
+    },
+    {
+      "id": "ad-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "label": "RIVER PASSAGE",
+      "heading": "The pilot asks for your margin",
+      "motif": "chart",
+      "narration": "You are the Second Officer planning a river passage. The pilot wants your air draught and the clearance at the bridge.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                40,
+                150
+              ],
+              [
+                960,
+                150
+              ],
+              [
+                960,
+                200
+              ],
+              [
+                40,
+                200
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                60,
+                200
+              ],
+              [
+                120,
+                200
+              ],
+              [
+                120,
+                560
+              ],
+              [
+                60,
+                560
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                880,
+                200
+              ],
+              [
+                940,
+                200
+              ],
+              [
+                940,
+                560
+              ],
+              [
+                880,
+                560
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "ship",
+            "x": 470,
+            "y": 590,
+            "variant": "container",
+            "len": 620
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 100,
+            "text": "BRIDGE",
+            "on": "river"
+          },
+          {
+            "type": "dim",
+            "x": 300,
+            "y": 340,
+            "to": [
+              300,
+              520
+            ],
+            "text": "AIR DRAUGHT",
+            "on": "air"
+          },
+          {
+            "type": "dim",
+            "x": 400,
+            "y": 200,
+            "to": [
+              400,
+              520
+            ],
+            "text": "CLEARANCE",
+            "on": "clearance"
+          },
+          {
+            "type": "arrow",
+            "x": 800,
+            "y": 640,
+            "to": [
+              940,
+              640
+            ],
+            "color": "#22C55E",
+            "on": "bridge"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ad-air",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "STEP 1",
+      "heading": "Air draught = height above keel - draught",
+      "motif": "inspection",
+      "narration": "Step one, air draught: height of the highest point above the keel, from the ship's plans, minus the draught at the marks. 44.2 minus 8.4 gives 35.8 metres.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                40,
+                560
+              ],
+              [
+                960,
+                560
+              ],
+              [
+                960,
+                720
+              ],
+              [
+                40,
+                720
+              ]
+            ],
+            "color": "#38BDF8"
+          },
+          {
+            "type": "ship",
+            "x": 420,
+            "y": 650,
+            "variant": "container",
+            "len": 620
+          },
+          {
+            "type": "dim",
+            "x": 80,
+            "y": 390,
+            "to": [
+              80,
+              650
+            ],
+            "text": "ABOVE KEEL",
+            "on": "keel"
+          },
+          {
+            "type": "dim",
+            "x": 900,
+            "y": 560,
+            "to": [
+              900,
+              650
+            ],
+            "text": "DRAUGHT",
+            "on": "draught"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 110,
+            "text": "AIR DRAUGHT = HEIGHT - DRAUGHT",
+            "on": "44"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 190,
+            "text": "44.2 - 8.4 = 35.8 m",
+            "variant": "result",
+            "on": "gives"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ad-hat",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "STEP 2",
+      "heading": "Clearance is charted above HAT",
+      "motif": "anchor",
+      "narration": "ADMIRALTY charts give bridge clearances above Highest Astronomical Tide; check your chart's note. Clearance now is the charted figure, plus HAT, minus the height of tide.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                40,
+                150
+              ],
+              [
+                960,
+                150
+              ],
+              [
+                960,
+                200
+              ],
+              [
+                40,
+                200
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                60,
+                200
+              ],
+              [
+                120,
+                200
+              ],
+              [
+                120,
+                560
+              ],
+              [
+                60,
+                560
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                880,
+                200
+              ],
+              [
+                940,
+                200
+              ],
+              [
+                940,
+                560
+              ],
+              [
+                880,
+                560
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                120,
+                420
+              ],
+              [
+                880,
+                420
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 380,
+            "text": "HAT",
+            "on": "Highest"
+          },
+          {
+            "type": "dim",
+            "x": 500,
+            "y": 200,
+            "to": [
+              500,
+              420
+            ],
+            "text": "CHARTED 38.0 m",
+            "on": "check"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 650,
+            "text": "CLEARANCE = CHARTED + HAT - TIDE",
+            "on": "plus"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                120,
+                470
+              ],
+              [
+                880,
+                470
+              ]
+            ],
+            "color": "#38BDF8",
+            "on": "height"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ad-ex",
+      "kind": "diagram",
+      "beat": "example",
+      "label": "THE FIGURES",
+      "heading": "38.6 m clearance, 2.8 m to spare",
+      "motif": "clock",
+      "narration": "HAT here is 4.9 metres, high water today 4.3. So 38.0 plus 4.9 minus 4.3 gives 38.6 metres. Take off 35.8, and 2.8 metres are spare.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                40,
+                150
+              ],
+              [
+                960,
+                150
+              ],
+              [
+                960,
+                200
+              ],
+              [
+                40,
+                200
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                60,
+                200
+              ],
+              [
+                120,
+                200
+              ],
+              [
+                120,
+                560
+              ],
+              [
+                60,
+                560
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                880,
+                200
+              ],
+              [
+                940,
+                200
+              ],
+              [
+                940,
+                560
+              ],
+              [
+                880,
+                560
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "ship",
+            "x": 470,
+            "y": 590,
+            "variant": "container",
+            "len": 620
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 70,
+            "text": "38.0 + 4.9 - 4.3 = 38.6 m",
+            "on": "38"
+          },
+          {
+            "type": "dim",
+            "x": 400,
+            "y": 200,
+            "to": [
+              400,
+              520
+            ],
+            "text": "38.6 m",
+            "on": "gives"
+          },
+          {
+            "type": "dim",
+            "x": 300,
+            "y": 340,
+            "to": [
+              300,
+              520
+            ],
+            "text": "35.8 m",
+            "on": "Take"
+          },
+          {
+            "type": "dim",
+            "x": 300,
+            "y": 200,
+            "to": [
+              300,
+              340
+            ],
+            "text": "2.8 m",
+            "color": "#22C55E",
+            "on": "spare"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ad-mis",
+      "kind": "diagram",
+      "beat": "mistake",
+      "label": "COMMON MISTAKE",
+      "heading": "Lighter ship, higher air draught",
+      "motif": "cargo",
+      "narration": "The common mistake: using the loaded air draught after discharging. A lighter ship rises and her air draught grows. Recalculate whenever the draught changes.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                40,
+                150
+              ],
+              [
+                960,
+                150
+              ],
+              [
+                960,
+                200
+              ],
+              [
+                40,
+                200
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                60,
+                200
+              ],
+              [
+                120,
+                200
+              ],
+              [
+                120,
+                560
+              ],
+              [
+                60,
+                560
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                880,
+                200
+              ],
+              [
+                940,
+                200
+              ],
+              [
+                940,
+                560
+              ],
+              [
+                880,
+                560
+              ]
+            ],
+            "color": "#94A3B8"
+          },
+          {
+            "type": "ship",
+            "x": 470,
+            "y": 590,
+            "variant": "container",
+            "len": 620,
+            "move": {
+              "to": [
+                470,
+                550
+              ],
+              "on": "rises"
+            }
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 260,
+            "text": "LOADED FIGURE",
+            "color": "#EF4444",
+            "on": "loaded"
+          },
+          {
+            "type": "arrow",
+            "x": 330,
+            "y": 400,
+            "to": [
+              330,
+              300
+            ],
+            "color": "#EF4444",
+            "on": "grows"
+          },
+          {
+            "type": "tick",
+            "x": 700,
+            "y": 260,
+            "on": "Recalculate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ad-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "Higher water, less clearance",
+      "motif": "weather",
+      "narration": "Higher water, less clearance. Lighter ship, more air draught."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ADMIRALTY chart 5600 notes: overhead clearance heights are above Highest Astronomical Tide",
+      "publisher": "UK Hydrographic Office",
+      "url": "https://assets.admiralty.co.uk/public/documents/2024-02/5600.pdf"
+    },
+    {
+      "title": "ADMIRALTY Tide Tables",
+      "publisher": "UK Hydrographic Office",
+      "url": "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-tide-tables"
+    },
+    {
+      "title": "Mariner's guide to bridges on the tidal Thames (air draught passage planning)",
+      "publisher": "Port of London Authority",
+      "url": "https://pla.co.uk/sites/default/files/2024-02/mariners-guide-to-bridges-on-the-tidal-thames-2012-edition.pdf"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-31",
+    "notes": "UKHO chart note: overhead clearance heights are above HAT. Other authorities may publish clearances above other levels (the PLA guide gives arch heights above CD and MHWS), so the narration says to check the chart's note. Method: clearance at time = charted clearance above HAT + (HAT - predicted height of tide above CD). Arithmetic: 44.2 - 8.4 = 35.8; 38.0 + 4.9 - 4.3 = 38.6; 38.6 - 35.8 = 2.8. All ship, bridge and tide figures are illustrative. The minimum margin required is set by port/pilot rules and the company SMS; predicted tides exclude meteorological effects, and squat and trim also change the air draught."
+  },
+  "meta": {
+    "description": "How to calculate air draught and bridge clearance at high water: air draught = height of the highest point above the keel minus draught, clearance = charted clearance above HAT plus HAT minus height of tide. A worked example with illustrative figures leaves 2.8 m to spare.",
+    "keywords": [
+      "air draught calculation",
+      "bridge clearance calculation",
+      "how to calculate air draft",
+      "highest astronomical tide",
+      "vertical clearance chart",
+      "maritime calculation",
+      "second officer passage planning",
+      "ADMIRALTY tide tables"
+    ],
+    "hashtags": [
+      "#Navigation",
+      "#MaritimeCalculations",
+      "#DeckOfficer",
+      "#PassagePlanning",
+      "#Seafarers"
+    ],
+    "question": "What minimum air draught margin does your company or port require under a bridge?"
+  },
+  "concept": {
+    "domain": "Navigation",
+    "category": "Passage planning",
+    "subcategory": "Overhead clearance",
+    "concept": "Calculating air draught and bridge clearance at high water",
+    "microConcept": "Air draught = height of highest point above keel - draught; clearance now = charted clearance above HAT + HAT - height of tide; margin = clearance - air draught",
+    "contentType": "Practical Calculation",
+    "audience": "OOW / Second Officer",
+    "department": "deck",
+    "knowledgeLevel": "Intermediate",
+    "shipType": "All, especially container ships and ships in ballast",
+    "regulation": "SOLAS V/34 (passage planning)",
+    "equipment": "ADMIRALTY charts, tide tables, ship's general arrangement plan, draught marks",
+    "calculation": "Air draught and overhead clearance",
+    "operationalStage": "Passage planning / port approach",
+    "safetyCriticality": "high",
+    "series": "Bridge Calculations",
+    "episode": 4,
+    "keyTakeaway": "Higher water, less clearance; lighter ship, more air draught.",
+    "commonMistake": "Using the loaded air draught after discharging, when the lighter ship sits higher and her air draught has grown.",
+    "relatedTopics": [
+      "Height of tide at any time: the ADMIRALTY tidal curve method",
+      "Overhead power cables: safe vertical clearance",
+      "Trim and air draught: why the highest point may be aft",
+      "Squat and air draught under a bridge",
+      "Meteorological effects on predicted tide heights"
+    ]
+  },
+  "origin": {
+    "type": "queue"
+  }
+}

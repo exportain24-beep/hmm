@@ -1,0 +1,409 @@
+{
+  "id": "2026-12-31-mayday-pan-pan-securite-engine-failure-drifting",
+  "template": "educational-explainer",
+  "pillar": "safety",
+  "series": "GMDSS on the Bridge",
+  "level": "L1",
+  "audience": [
+    "OOW",
+    "Deck Cadet",
+    "Master",
+    "GMDSS Operator"
+  ],
+  "title": "MAYDAY, PAN PAN or SECURITE: which priority when your engine fails off the coast?",
+  "thumbnailText": "MAYDAY OR PAN PAN?",
+  "aspect": "9:16",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "mp-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "label": "GMDSS",
+      "heading": "Engine stopped, drifting: MAYDAY or PAN PAN?",
+      "motif": "bridge",
+      "narration": "Your engine has stopped and you are drifting. MAYDAY, PAN PAN, or nothing yet?",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 250,
+            "y": 420,
+            "view": "top",
+            "len": 220
+          },
+          {
+            "type": "arrow",
+            "x": 380,
+            "y": 420,
+            "to": [
+              520,
+              420
+            ],
+            "color": "#F59E0B"
+          }
+        ],
+        "coast": "east"
+      }
+    },
+    {
+      "id": "mp-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "label": "THE SITUATION",
+      "heading": "8 miles off, drifting at 1 knot",
+      "motif": "chart",
+      "narration": "You are the OOW. The main engine failed eight miles off the coast. Wind sets you towards land at one knot, and repairs need four hours.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 200,
+            "y": 420,
+            "view": "top",
+            "len": 200
+          },
+          {
+            "type": "dim",
+            "x": 290,
+            "y": 330,
+            "to": [
+              580,
+              330
+            ],
+            "text": "8 NM",
+            "on": "eight"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                300,
+                420
+              ],
+              [
+                520,
+                420
+              ]
+            ],
+            "color": "#F59E0B",
+            "on": "sets"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 420,
+            "text": "COAST",
+            "on": "land"
+          },
+          {
+            "type": "clock",
+            "x": 200,
+            "y": 640,
+            "value": 0.1667,
+            "on": "four"
+          }
+        ],
+        "coast": "east"
+      }
+    },
+    {
+      "id": "mp-may",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "DISTRESS",
+      "heading": "MAYDAY: grave and imminent danger",
+      "motif": "fire",
+      "narration": "MAYDAY is for grave and imminent danger, when you need immediate assistance: a fire out of control, or flooding you cannot stop.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 300,
+            "y": 420,
+            "view": "top",
+            "len": 240
+          },
+          {
+            "type": "badge",
+            "x": 300,
+            "y": 170,
+            "text": "MAYDAY",
+            "color": "#EF4444",
+            "on": "MAYDAY"
+          },
+          {
+            "type": "ring",
+            "x": 300,
+            "y": 420,
+            "r2": 150,
+            "color": "#EF4444",
+            "on": "imminent"
+          },
+          {
+            "type": "fire",
+            "x": 330,
+            "y": 420,
+            "size": 1,
+            "on": "fire"
+          },
+          {
+            "type": "label",
+            "x": 300,
+            "y": 650,
+            "text": "FLOODING",
+            "on": "flooding"
+          }
+        ],
+        "coast": "east"
+      }
+    },
+    {
+      "id": "mp-pan",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "URGENCY AND SAFETY",
+      "heading": "PAN PAN: urgent. SECURITE: warning.",
+      "motif": "radar",
+      "narration": "PAN PAN is urgency: a very urgent message about the safety of a ship or person, with no immediate danger yet. SECURITE is for navigational or weather warnings.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 260,
+            "y": 420,
+            "view": "top",
+            "len": 220
+          },
+          {
+            "type": "badge",
+            "x": 260,
+            "y": 170,
+            "text": "PAN PAN",
+            "color": "#F59E0B",
+            "on": "PAN"
+          },
+          {
+            "type": "ring",
+            "x": 260,
+            "y": 420,
+            "r2": 130,
+            "color": "#F59E0B",
+            "on": "urgent"
+          },
+          {
+            "type": "badge",
+            "x": 260,
+            "y": 660,
+            "text": "SECURITE",
+            "color": "#38BDF8",
+            "on": "SECURITE"
+          },
+          {
+            "type": "buoy",
+            "x": 470,
+            "y": 560,
+            "variant": "special",
+            "on": "navigational"
+          }
+        ],
+        "coast": "east"
+      }
+    },
+    {
+      "id": "mp-ex",
+      "kind": "diagram",
+      "beat": "example",
+      "label": "YOUR CALL",
+      "heading": "8 hours to the coast: PAN PAN now",
+      "motif": "clock",
+      "narration": "Eight hours from the coast, repairs in four: you send PAN PAN on the Master's authority. If the drift time shrinks and the anchor cannot hold, upgrade to MAYDAY.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 200,
+            "y": 420,
+            "view": "top",
+            "len": 200,
+            "move": {
+              "to": [
+                400,
+                420
+              ],
+              "on": "shrinks"
+            }
+          },
+          {
+            "type": "badge",
+            "x": 230,
+            "y": 170,
+            "text": "PAN PAN",
+            "color": "#F59E0B",
+            "on": "PAN"
+          },
+          {
+            "type": "tick",
+            "x": 360,
+            "y": 170,
+            "on": "authority"
+          },
+          {
+            "type": "anchor",
+            "x": 470,
+            "y": 560,
+            "on": "anchor"
+          },
+          {
+            "type": "badge",
+            "x": 230,
+            "y": 660,
+            "text": "UPGRADE: MAYDAY",
+            "color": "#EF4444",
+            "on": "upgrade"
+          }
+        ],
+        "coast": "east"
+      }
+    },
+    {
+      "id": "mp-mis",
+      "kind": "diagram",
+      "beat": "mistake",
+      "label": "COMMON MISTAKE",
+      "heading": "Waiting for MAYDAY to say anything",
+      "motif": "lighthouse",
+      "narration": "The common mistake: saying nothing until it is a MAYDAY. An early PAN PAN gives rescuers hours to prepare. A late MAYDAY gives them minutes.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 470,
+            "y": 420,
+            "view": "top",
+            "len": 200
+          },
+          {
+            "type": "cross",
+            "x": 470,
+            "y": 250,
+            "on": "nothing"
+          },
+          {
+            "type": "clock",
+            "x": 200,
+            "y": 200,
+            "value": 0.25,
+            "on": "hours"
+          },
+          {
+            "type": "clock",
+            "x": 200,
+            "y": 620,
+            "value": 0.01,
+            "color": "#EF4444",
+            "on": "minutes"
+          }
+        ],
+        "coast": "east"
+      }
+    },
+    {
+      "id": "mp-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "label": "KEY TAKEAWAY",
+      "heading": "Danger now, coming, or for others?",
+      "motif": "globe",
+      "narration": "Danger now: MAYDAY. Danger coming: PAN PAN. Warning others: SECURITE."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ITU Radio Regulations, Chapter VII: distress and safety communications (Nos. 32.3, 32.9, 33.11, 33.34)",
+      "publisher": "ITU",
+      "url": "https://life.itu.int/radioclub/rr/chapt-7.pdf"
+    },
+    {
+      "title": "GMDSS VHF DSC procedures for small boat users",
+      "publisher": "Maritime and Coastguard Agency (GOV.UK)",
+      "url": "https://www.gov.uk/government/publications/gmdss-sea-areas-and-procedures-for-small-boat-users/gmdss-vhf-dsc-procedures-for-small-boat-users"
+    },
+    {
+      "title": "Radiocommunications (GMDSS)",
+      "publisher": "IMO",
+      "url": "https://www.imo.org/en/OurWork/Safety/Pages/RadioCommunications-Default.aspx"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2026-12-31",
+    "notes": "ITU RR No. 32.9: distress alert when threatened by grave and imminent danger and requiring immediate assistance; No. 33.11: urgency when the station has a very urgent message concerning the safety of a mobile unit or person; No. 33.34: safety signal SECURITE for an important navigational or meteorological warning; Nos. 32.3 and 33.14: distress and urgency calls only on the authority of the person responsible for the ship. MCA: MAYDAY only in grave and imminent danger with assistance required; PAN PAN when concerned about the safety of a person or vessel. Distances, drift and repair times are an illustrative scenario; the decision to escalate is the Master's judgement."
+  },
+  "meta": {
+    "description": "When should a ship call MAYDAY, PAN PAN or SECURITE? A drifting ship with a failed main engine shows the line between distress (grave and imminent danger), urgency and safety messages under the ITU Radio Regulations, and why an early PAN PAN beats a late MAYDAY.",
+    "keywords": [
+      "MAYDAY vs PAN PAN",
+      "when to use PAN PAN",
+      "SECURITE message",
+      "GMDSS priority",
+      "distress urgency safety",
+      "main engine failure at sea",
+      "VHF radio procedure",
+      "deck officer"
+    ],
+    "hashtags": [
+      "#GMDSS",
+      "#MaritimeSafety",
+      "#OOW",
+      "#Seafarers",
+      "#DeckOfficer"
+    ],
+    "question": "In your SMS, who may authorise a PAN PAN call when the Master is not on the bridge?"
+  },
+  "concept": {
+    "domain": "GMDSS and Communication",
+    "category": "Radiotelephony",
+    "subcategory": "Message priority",
+    "concept": "Choosing distress, urgency or safety priority",
+    "microConcept": "Distress = grave and imminent danger needing immediate assistance; urgency = very urgent message about the safety of a ship or person; safety = navigational or meteorological warning; send early and upgrade",
+    "contentType": "What Would You Do?",
+    "audience": "Cadet / OOW",
+    "department": "deck",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "ITU Radio Regulations Articles 32 and 33",
+    "equipment": "VHF / MF DSC, radiotelephone",
+    "operationalStage": "Emergency at sea",
+    "safetyCriticality": "high",
+    "series": "GMDSS on the Bridge",
+    "episode": 2,
+    "keyTakeaway": "Danger now: MAYDAY. Danger coming: PAN PAN. Warning others: SECURITE.",
+    "commonMistake": "Staying silent until the situation is a MAYDAY instead of sending an early PAN PAN.",
+    "relatedTopics": [
+      "PAN PAN message format: what to say and in what order",
+      "MAYDAY RELAY: when to send distress for another vessel",
+      "SECURITE warning for a drifting container or hazard",
+      "Drifting towards a lee shore: when to let go the anchor",
+      "Receiving a DSC distress alert: when to acknowledge"
+    ]
+  },
+  "origin": {
+    "type": "queue"
+  }
+}
