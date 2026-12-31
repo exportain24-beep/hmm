@@ -1,0 +1,73 @@
+{
+  "id": "tug-capsizes-colonia-skipper-killed",
+  "type": "incident",
+  "headline": "Tug Capsizes at Colonia Port, Skipper Killed",
+  "headlineAccent": "Skipper Killed",
+  "subheadline": "Does your tug crew brief for a sudden set of the ship?",
+  "location": "COLONIA, URUGUAY",
+  "dateLabel": "30 DEC 2026",
+  "insight": "Buquebus tug Alcion capsized while assisting the ferry Silvia Ana L in strong winds on 30 Dec. Her skipper died, a deckhand survived; the Navy has opened an inquiry.",
+  "eventId": "HM-2026-123107",
+  "priorityScore": 70,
+  "publishAtUtc": "2026-12-31T22:22:00Z",
+  "pillar": "news",
+  "audience": [
+    "Tug Master",
+    "Ferry Master",
+    "Pilot",
+    "Harbour Master",
+    "DPA"
+  ],
+  "sources": [
+    {
+      "title": "Un muerto al volcar un remolcador de Buquebus en el puerto de Colonia (Armada Nacional statement)",
+      "publisher": "Infobae",
+      "url": "https://www.infobae.com/america/america-latina/2026/12/30/un-muerto-al-volcar-un-remolcador-de-buquebus-en-el-puerto-de-colonia/",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "El puerto de Colonia opera con un solo acceso tras el vuelco fatal de un remolcador de Buquebus",
+      "publisher": "ArgenPorts",
+      "url": "https://argenports.com/nota/el-puerto-de-colonia-opera-con-un-solo-acceso-tras-el-vuelco-fatal-de-un-remolcador-de-buquebus/",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Tug Capsizes at Uruguayan Ferry Terminal, Killing Skipper",
+      "publisher": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/tug-capsizes-at-uruguayan-ferry-terminal-killing-skipper",
+      "date": "2026-12-31"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-31T22:15:00Z",
+    "notes": "VERIFIED (Armada Nacional communique via Prefectura del Puerto de Colonia, reported by Infobae 30 Dec): at 13:50 on 30 Dec a tug of Los Cipreses S.A. (Buquebus) assisting the berthing of the passenger ferry Silvia Ana L at the Port of Colonia capsized after strong wind made the ferry drift and the tug moved unexpectedly and took on water; the tug's skipper died (confirmed at the scene), the deck crewman survived; the Navy opened a maritime summary inquiry coordinated with the prosecutor's office. CORROBORATED (ArgenPorts 31 Dec, MarEx 31 Dec): tug named Alcion; wreck blocks the west entrance, port operating through the east access; Silvia Ana L returned to Buenos Aires for lack of an assist tug; prosecutor ordered expert examinations; skipper named locally as Guillermo Sanjurjo, 38 (name not used on card). UNCONFIRMED, not used as fact: gusts about 35 kn (local weather station via Pescare); union claims the tug was undersized and rest periods inadequate. Event 30 Dec vs reports 30-31 Dec vs card 31 Dec: current. Photo: public-domain U.S. Navy (DVIDS) photo of Valiant-class harbour tugs guiding a cargo ship into Yokosuka, 2021; not this incident, labelled representative."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2104/6623454/2000w_q95.jpg",
+    "credit": "U.S. Navy / MC2 Tyler Fraser (DVIDS)",
+    "license": "Public domain (U.S. government work)",
+    "representative": true
+  },
+  "meta": {
+    "description": "The Buquebus harbour tug Alcion capsized at about 13:50 on 30 December 2026 while assisting the high-speed ferry Silvia Ana L to berth at the Port of Colonia, Uruguay; according to the Uruguayan Navy, strong wind made the ferry drift, the tug moved unexpectedly, took on water and turned over. The tug's skipper died and the deck crewman survived. The Navy has opened a maritime inquiry with the prosecutor's office, the wreck blocks the port's west entrance and the ferry returned to Buenos Aires for lack of an assist tug.",
+    "keywords": [
+      "tug capsize",
+      "girting",
+      "ship assist",
+      "ferry berthing",
+      "Colonia",
+      "Uruguay"
+    ],
+    "hashtags": [
+      "#TugSafety",
+      "#MaritimeSafety",
+      "#Tugboat",
+      "#Seafarers",
+      "#Shipping"
+    ],
+    "question": "What is your stop-work signal when a ship starts to set down onto the tug?",
+    "altText": "Public-domain U.S. Navy photo of harbour tugs guiding a cargo ship into port, used as a representative image, with HeyMariner card text: tug capsizes at Colonia port, Uruguay, skipper killed, 30 December 2026."
+  }
+}

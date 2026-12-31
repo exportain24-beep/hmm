@@ -3992,6 +3992,139 @@
      "at": "2026-12-31T19:20Z"
     }
    ]
+  },
+  "HM-2026-123107": {
+   "eventId": "HM-2026-123107",
+   "slug": "tug-capsizes-colonia-skipper-killed",
+   "type": "incident",
+   "title": "Tug Capsizes at Colonia Port, Skipper Killed",
+   "location": "COLONIA, URUGUAY",
+   "eventDate": "2026-12-30",
+   "reportDate": "2026-12-30",
+   "sources": [
+    {
+     "title": "Un muerto al volcar un remolcador de Buquebus en el puerto de Colonia (Armada Nacional statement)",
+     "publisher": "Infobae",
+     "url": "https://www.infobae.com/america/america-latina/2026/12/30/un-muerto-al-volcar-un-remolcador-de-buquebus-en-el-puerto-de-colonia/",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "El puerto de Colonia opera con un solo acceso tras el vuelco fatal de un remolcador de Buquebus",
+     "publisher": "ArgenPorts",
+     "url": "https://argenports.com/nota/el-puerto-de-colonia-opera-con-un-solo-acceso-tras-el-vuelco-fatal-de-un-remolcador-de-buquebus/",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Tug Capsizes at Uruguayan Ferry Terminal, Killing Skipper",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/tug-capsizes-at-uruguayan-ferry-terminal-killing-skipper",
+     "date": "2026-12-31"
+    }
+   ],
+   "verifiedFacts": [
+    "13:50 30 Dec 2026: Buquebus (Los Cipreses S.A.) tug assisting ferry Silvia Ana L berthing at Colonia capsized after wind made the ferry drift and the tug took on water (Armada Nacional)",
+    "Skipper died; deck crewman survived (Armada Nacional)",
+    "Navy maritime summary inquiry opened with prosecutor's office (Armada Nacional)",
+    "Tug named Alcion; wreck blocks west entrance, port operating via east access; ferry returned to Buenos Aires (ArgenPorts, MarEx)"
+   ],
+   "unverifiedClaims": [
+    "Gusts about 35 kn (local station via Pescare)",
+    "Union claims tug undersized and rest periods inadequate"
+   ],
+   "conflicts": [
+    "Infobae first report did not name the tug; ArgenPorts/MarEx name it Alcion"
+   ],
+   "verificationStatus": "VERIFIED",
+   "priorityScore": 70,
+   "scoreBreakdown": {
+    "recency": 18,
+    "safety": 17,
+    "operational": 10,
+    "regulatory": 3,
+    "human": 9,
+    "industry": 5,
+    "source": 8
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-31T22:15Z",
+   "notes": "31 Dec 21:48 desk run: quota 2 (22:22, 00:22). Rejected: Raon Teresa tanker fire (18 Dec, stale), Omaya grounding Istanbul (7 Dec, stale), Mozambique fishing vessel (8 Dec, stale); Novorossiysk refloat deadline and Arctic LNG STS (below 55, no safety outcome); finance/newbuild/cruise-port items below 55; Al Tarf, Ocean Freedom, Voyager Haven, Fujairah car carrier, Kairos (already carded, no material update).",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-31T2222-tug-capsizes-colonia-skipper-killed.json",
+     "at": "2026-12-31T22:15Z"
+    }
+   ]
+  },
+  "HM-2026-123108": {
+   "eventId": "HM-2026-123108",
+   "slug": "polar-rules-cover-fishing-vessels-yachts",
+   "type": "regulation",
+   "title": "Polar Rules Now Cover Fishing Vessels, Yachts",
+   "location": "ARCTIC AND ANTARCTIC",
+   "eventDate": "2027-01-01",
+   "reportDate": "2026-11-24",
+   "effectiveDate": "2027-01-01",
+   "sources": [
+    {
+     "title": "Resolution MSC.532(107): Amendments to SOLAS chapter XIV",
+     "publisher": "IMO",
+     "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.532(107).pdf",
+     "date": "2023-06-08"
+    },
+    {
+     "title": "Regulatory News: Amendments to the Polar Code",
+     "publisher": "ABS",
+     "url": "https://ww2.eagle.org/content/dam/eagle/regulatory-news/2025/Regulatory%20News%20Amendments%20to%20the%20Polar%20Code.pdf",
+     "date": "2025"
+    },
+    {
+     "title": "New Requirements for Ships Operating in Polar Waters",
+     "publisher": "Russian Maritime Register of Shipping",
+     "url": "https://rs-class.org/en/news/general/new-requirements-for-ships-operating-in-polar-waters/",
+     "date": "2025-12-01"
+    },
+    {
+     "title": "IMO Regulatory Update 2027",
+     "publisher": "UK P&I Club",
+     "url": "https://www.ukpandi.com/news-and-resources/news/article/imo-regulatory-update-2027/",
+     "date": "2026-11-24"
+    }
+   ],
+   "verifiedFacts": [
+    "MSC.532(107) extends SOLAS XIV to fishing vessels >=24 m LOA, pleasure yachts >=300 GT not in trade, cargo ships 300-<500 GT (IMO)",
+    "Such ships built before 1 Jan 2026 must meet Polar Code I-A chapters 9-1 and 11-1 by 1 Jan 2027 (IMO, XIV/2.3)",
+    "Applies on Antarctic voyages and Arctic voyages beyond flag State territorial sea; flag may limit 9-1.3.1/9-1.3.2 for fishing vessels and domestic small cargo ships (IMO, XIV/3-1)"
+   ],
+   "unverifiedClaims": [
+    "Detailed equipment list (two searchlights, two non-magnetic heading devices, GNSS compass above 80 deg) per RS only; not used"
+   ],
+   "conflicts": [
+    "ABS table: first intermediate/renewal survey after 1 Jan 2027 vs IMO text fixed date 1 Jan 2027; IMO text used"
+   ],
+   "verificationStatus": "VERIFIED",
+   "priorityScore": 73,
+   "scoreBreakdown": {
+    "recency": 15,
+    "safety": 13,
+    "operational": 12,
+    "regulatory": 15,
+    "human": 2,
+    "industry": 6,
+    "source": 10
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-31T22:15Z",
+   "notes": "Adopted 2023, in force 1 Jan 2026; card reports the 1 Jan 2027 deadline for existing ships, scheduled 00:22 UTC on 1 Jan.",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2027-01-01T0022-polar-rules-cover-fishing-vessels-yachts.json",
+     "at": "2026-12-31T22:15Z"
+    }
+   ]
   }
  }
 }

@@ -1,0 +1,79 @@
+{
+  "id": "polar-rules-cover-fishing-vessels-yachts",
+  "type": "regulation",
+  "headline": "Polar Rules Now Cover Fishing Vessels, Yachts",
+  "headlineAccent": "Fishing Vessels, Yachts",
+  "subheadline": "Is your small ship ready for ice before it sails south?",
+  "location": "ARCTIC AND ANTARCTIC",
+  "dateLabel": "1 JAN 2027",
+  "insight": "From 1 Jan 2027, existing fishing vessels of 24 m+, yachts of 300 GT+ and cargo ships of 300-500 GT must meet Polar Code navigation and voyage-planning rules.",
+  "eventId": "HM-2026-123108",
+  "priorityScore": 73,
+  "publishAtUtc": "2027-01-01T00:22:00Z",
+  "pillar": "news",
+  "audience": [
+    "Fishing Vessel Skipper",
+    "Yacht Captain",
+    "Master",
+    "Navigating Officer",
+    "DPA"
+  ],
+  "sources": [
+    {
+      "title": "Resolution MSC.532(107): Amendments to SOLAS chapter XIV",
+      "publisher": "IMO",
+      "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.532(107).pdf",
+      "date": "2023-06-08"
+    },
+    {
+      "title": "Regulatory News: Amendments to the Polar Code",
+      "publisher": "ABS",
+      "url": "https://ww2.eagle.org/content/dam/eagle/regulatory-news/2025/Regulatory%20News%20Amendments%20to%20the%20Polar%20Code.pdf",
+      "date": "2025"
+    },
+    {
+      "title": "New Requirements for Ships Operating in Polar Waters",
+      "publisher": "Russian Maritime Register of Shipping",
+      "url": "https://rs-class.org/en/news/general/new-requirements-for-ships-operating-in-polar-waters/",
+      "date": "2025-12-01"
+    },
+    {
+      "title": "IMO Regulatory Update 2027",
+      "publisher": "UK P&I Club",
+      "url": "https://www.ukpandi.com/news-and-resources/news/article/imo-regulatory-update-2027/",
+      "date": "2026-11-24"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-31T22:15:00Z",
+    "notes": "VERIFIED (IMO resolution MSC.532(107), adopted 8 June 2023, in force 1 Jan 2026): SOLAS XIV/2.1 extends chapter XIV to fishing vessels of 24 m LOA and above, pleasure yachts of 300 GT and upwards not engaged in trade and cargo ships of 300 GT and upwards but below 500 GT; XIV/2.3: such ships constructed before 1 January 2026 shall meet chapters 9-1 and 11-1 of Polar Code part I-A by 1 January 2027; XIV/3-1: applies on all Antarctic voyages and on Arctic voyages beyond the flag State's territorial sea; the Administration may decide how far paragraphs 9-1.3.1 and 9-1.3.2 apply to fishing vessels and to non-international cargo ships of 300-500 GT. CORROBORATED (ABS, RS, UK P&I): chapter 9-1 covers up-to-date ice information, equipment fit for expected conditions, heading and position-fixing systems and visual ice detection in darkness; chapter 11-1 covers voyage planning (ice extent, places of refuge, marine mammal and protected areas, remoteness from SAR). CONFLICT: one ABS table cites 'first intermediate or renewal survey after 1 January 2027'; the IMO text gives a fixed date of 1 January 2027, which the card uses. Not new rules: adopted 2023; the card reports the compliance deadline for existing ships, effective 1 Jan 2027. Photo: NOAA Photo Library (AMLR Program) photo of NOAA Ship Surveyor passing an iceberg off Elephant Island, Antarctica; representative."
+  },
+  "image": {
+    "url": "https://s3.amazonaws.com/s3-east-testmedia-noaa.woc.noaa.gov/dam/Photos/legacy/pl23_fish8784.jpg",
+    "credit": "NOAA NMFS SWFSC AMLR Program / David Sandwell",
+    "license": "Public domain (NOAA Photo Library)",
+    "representative": true
+  },
+  "meta": {
+    "description": "Under IMO resolution MSC.532(107), SOLAS chapter XIV and the Polar Code now apply to fishing vessels of 24 m and over, pleasure yachts of 300 GT and over not engaged in trade, and cargo ships of 300 to under 500 GT operating in Antarctic waters or in Arctic waters beyond their flag State's territorial sea. Ships in these groups built before 1 January 2026 must meet Polar Code chapters 9-1 (safety of navigation) and 11-1 (voyage planning) by 1 January 2027. That means up-to-date ice information, heading and position-fixing systems and equipment fit for polar conditions, means to detect ice visually in darkness, and voyage plans that cover ice, places of refuge, protected areas and distance from search and rescue; flag States may decide how far some equipment rules apply to fishing vessels and domestic small cargo ships.",
+    "keywords": [
+      "Polar Code",
+      "SOLAS chapter XIV",
+      "fishing vessels",
+      "superyachts",
+      "voyage planning",
+      "ice navigation"
+    ],
+    "hashtags": [
+      "#PolarCode",
+      "#IMO",
+      "#FishingVessels",
+      "#Superyachts",
+      "#MaritimeSafety"
+    ],
+    "question": "Who on board checks the ice information before your next polar voyage plan is signed?",
+    "altText": "NOAA photo of the research ship Surveyor passing an iceberg near Elephant Island, Antarctica, used as a representative image, with HeyMariner card text: Polar Code navigation rules now cover fishing vessels and yachts from 1 January 2027."
+  }
+}
