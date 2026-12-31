@@ -2634,5 +2634,37 @@
         "at": "2026-12-31T04:02:42.368Z"
       }
     }
+  },
+  "2026-12-31-fog-signal-engines-stopped-still-making-way-rule-35": {
+    "title": "Fog signals, COLREG Rule 35: engines stopped but still making way, one blast or two?",
+    "producedAt": "2026-12-31T05:55:37.870Z",
+    "platforms": {
+      "youtube": {
+        "id": "s7BNH1sgBKY",
+        "url": "https://www.youtube.com/watch?v=s7BNH1sgBKY",
+        "at": "2026-12-31T07:00:07.105Z"
+      },
+      "facebook": {
+        "id": "1508693191239961",
+        "url": "https://www.facebook.com/reel/1508693191239961",
+        "at": "2026-12-31T07:00:18.805Z"
+      },
+      "instagram": {
+        "id": "17927127393539062",
+        "at": "2026-12-31T07:02:35.991Z"
+      },
+      "tiktok": {
+        "id": "6b35fe0c1ce30ac4b75508c8",
+        "at": "2026-12-31T07:02:47.008Z"
+      },
+      "linkedin": {
+        "id": "6b35fe176fcef7f14c6505d0",
+        "at": "2026-12-31T07:02:57.767Z"
+      },
+      "x": {
+        "id": "6b35fe221ce30ac4b7550b62",
+        "at": "2026-12-31T07:03:05.380Z"
+      }
+    }
   }
 }
