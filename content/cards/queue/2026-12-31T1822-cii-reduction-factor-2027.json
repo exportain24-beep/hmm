@@ -1,0 +1,39 @@
+{
+  "id": "cii-reduction-factor-2027",
+  "type": "regulation",
+  "headline": "CII Target Tightens to 13.625% From 1 January",
+  "headlineAccent": "From 1 January",
+  "subheadline": "Is your SEEMP Part III plan ready for 2027?",
+  "location": "WORLDWIDE (IMO)",
+  "dateLabel": "1 JAN 2027",
+  "insight": "From 1 Jan 2027 the IMO CII reduction factor rises to 13.625% below the 2019 reference line, up from 11% in 2026, then 2.625 points a year to 21.5% in 2030.",
+  "publishAtUtc": "2026-12-31T18:22:00Z",
+  "eventId": "HM-2026-123105",
+  "priorityScore": 64,
+  "pillar": "regulation",
+  "audience": ["Master", "Chief Engineer", "DPA", "Ship Manager", "Technical Superintendent", "Chartering"],
+  "sources": [
+    {"title": "Marine Environment Protection Committee (MEPC 83), 7 to 11 April 2025", "publisher": "IMO", "url": "https://www.imo.org/en/mediacentre/meetingsummaries/pages/mepc-83rd-session.aspx", "date": "2025-04-11"},
+    {"title": "IMO MEPC 83: GHG requirements approved, taking effect from 2028", "publisher": "DNV", "url": "https://www.dnv.com/news/2025/imo-mepc-83-ghg-requirements-approved-taking-effect-from-2028/", "date": "2025-04"},
+    {"title": "Maritime Compliance: IMO Regulatory Update for Year 2027", "publisher": "MaritimeCyprus", "url": "https://maritimecyprus.com/2026/12/23/maritime-compliance-imo-regulatory-update-for-year-2027/", "date": "2026-12-23"}
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-31T16:20:00Z",
+    "notes": "New event HM-2026-123105. VERIFIED: IMO MEPC 83 meeting summary (Tier 1) states the Committee adopted amendments to the 2021 CII reduction factor guidelines defining factors for 2027 to 2030; DNV (Tier 2) gives the values 13.625% (2027), 16.250% (2028), 18.875% (2029), 21.500% (2030); MaritimeCyprus 2027 regulatory update (23 Dec 2026) confirms 13.625% for the 2027 reporting year, up from 11% in 2026, for ships of 5,000 GT and above. The decision dates from April 2025 and is presented only as taking effect for the 2027 operating year, not as new. Photo: representative public-domain U.S. Navy photo of the container ship Maersk Alabama at sea, not linked to this rule."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_ship_MV_Maersk_Alabama.jpg?width=1600",
+    "credit": "U.S. Navy / Wikimedia Commons",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "From 1 January 2027 the Carbon Intensity Indicator (CII) reduction factor under MARPOL Annex VI regulation 28 rises to 13.625% below the 2019 reference line, up from 11% for 2026, for ships of 5,000 GT and above. The factors were set by IMO MEPC 83 in April 2025 in amended CII reduction factor guidelines and continue at 16.25% for 2028, 18.875% for 2029 and 21.5% for 2030. Ships' 2027 operational data will be rated A to E against the tighter line, and SEEMP Part III implementation plans should reflect the new target.",
+    "keywords": ["CII", "carbon intensity indicator", "MARPOL Annex VI", "SEEMP Part III", "MEPC 83", "decarbonisation"],
+    "hashtags": ["#CII", "#IMO", "#Decarbonisation", "#MARPOL", "#Shipping"],
+    "question": "Will your ship still rate C or better against a 13.625% reduction line in 2027?",
+    "altText": "Representative public-domain U.S. Navy photo of the container ship Maersk Alabama under way at sea, with HeyMariner card text: the IMO CII reduction factor tightens to 13.625% from 1 January 2027."
+  }
+}

@@ -3869,6 +3869,64 @@
      "at": "2026-12-31T13:45Z"
     }
    ]
+  },
+  "HM-2026-123105": {
+   "eventId": "HM-2026-123105",
+   "slug": "cii-reduction-factor-2027",
+   "type": "regulation",
+   "title": "CII Target Tightens to 13.625% From 1 January",
+   "location": "WORLDWIDE (IMO)",
+   "eventDate": "2027-01-01",
+   "reportDate": "2026-12-23",
+   "sources": [
+    {
+     "title": "Marine Environment Protection Committee (MEPC 83), 7 to 11 April 2025",
+     "publisher": "IMO",
+     "url": "https://www.imo.org/en/mediacentre/meetingsummaries/pages/mepc-83rd-session.aspx",
+     "date": "2025-04-11"
+    },
+    {
+     "title": "IMO MEPC 83: GHG requirements approved, taking effect from 2028",
+     "publisher": "DNV",
+     "url": "https://www.dnv.com/news/2025/imo-mepc-83-ghg-requirements-approved-taking-effect-from-2028/",
+     "date": "2025-04"
+    },
+    {
+     "title": "Maritime Compliance: IMO Regulatory Update for Year 2027",
+     "publisher": "MaritimeCyprus",
+     "url": "https://maritimecyprus.com/2026/12/23/maritime-compliance-imo-regulatory-update-for-year-2027/",
+     "date": "2026-12-23"
+    }
+   ],
+   "verifiedFacts": [
+    "IMO MEPC 83 (April 2025) adopted amended CII reduction factor guidelines defining factors for 2027-2030",
+    "Reduction factors: 13.625% (2027), 16.250% (2028), 18.875% (2029), 21.500% (2030) vs 2019 reference (DNV)",
+    "2026 factor 11%; 2027 factor applies to ships of 5,000 GT and above (MaritimeCyprus)"
+   ],
+   "unverifiedClaims": [],
+   "conflicts": [],
+   "verificationStatus": "VERIFIED",
+   "priorityScore": 64,
+   "scoreBreakdown": {
+    "recency": 14,
+    "safety": 2,
+    "operational": 12,
+    "regulatory": 15,
+    "human": 2,
+    "industry": 9,
+    "source": 10
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-31T16:20Z",
+   "notes": "31 Dec 15:48 desk run: quota 1 (18:22 slot). Rejected: US destroys Iranian mine-laying drone (28 Dec, military, no new shipping guidance); IMO SG 15 ships attacked (21 Dec, old); UKMTO 279-26 (29 Dec, already reviewed); Nordic Helena grounding (10 Dec, old); Alya Beren (2 Dec, old); Senator Dardanelles (1 Dec, old); Jokull sinking (25 Nov, old); Houthi claim vs USS Truman (naval, unverified claim); Royal Navy frigate water ingress (naval, below 55); Kavita/Voyager Haven/Ocean Freedom/EU LNG ban (already in events, no material update); industry/finance items below 55.",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-31T1822-cii-reduction-factor-2027.json",
+     "at": "2026-12-31T16:20Z"
+    }
+   ]
   }
  }
 }
