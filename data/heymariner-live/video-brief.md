@@ -1,7 +1,7 @@
 # HeyMariner: complete brief for video making
 
 Newest version, with the live figures of this minute: https://heymariner.com/video-brief.md
-This copy was made on 31 Dec 2026, 00:24 UTC.
+This copy was made on 31 Dec 2026, 06:25 UTC.
 
 ## 0. How to use this file (read first)
 
@@ -37,11 +37,11 @@ You make explaining videos with graphics for HeyMariner, a free website for seaf
 
 ## 2. Live figures
 
-Read at 31 Dec 2026, 00:24 UTC. These figures change all day. Write the time on the picture when you use one.
+Read at 31 Dec 2026, 06:25 UTC. These figures change all day. Write the time on the picture when you use one.
 
-- Navigational warnings in force: 1,648, new in 24 hours: 180
+- Navigational warnings in force: 1,671, new in 24 hours: 170
 - Tropical storms now: none
-- Highest sea in our 14 seas (model): 6.4 m, Bay of Biscay
+- Highest sea in our 14 seas (model): 7.2 m, Bay of Biscay
 - Bulletins: hurricane warnings in METAREA XII; storm warnings in METAREA I, IV, XI, XIV, XVII, XVIII; gale warnings in METAREA II, III, V, VI, VII, X, XIX, XX
 - **Service of the day for a video:** ECDIS makers (https://heymariner.com/route-exchange/ecdis)
 
@@ -75,6 +75,7 @@ Read at 31 Dec 2026, 00:24 UTC. These figures change all day. Write the time on 
 
 **New on the site**, newest first:
 
+- 2026-12-31: [Navigation lights from every angle](https://heymariner.com/navigation-lights). Choose one of 18 kinds of ships, walk around her with a slider and see only the lights that show from there. By day the same ship carries her black shapes. Saw a light at sea? Tap the pattern and get the ship. A quiz with ten ships closes the page.
 - 2026-12-30: [The lights of the United States on the chart](https://heymariner.com/weather). Over 23,000 lights and lit buoys from the Light List of the US Coast Guard, corrected every week: character, height, range, dayboard, racon, horn and the coloured sectors. The chart now has about 73,000 lights.
 - 2026-12-30: [Buoys and lights that blink as at sea](https://heymariner.com/buoys). All marks of the IALA system by day and by night: say what you see and get the name and the side to pass, compare region A and B in the same channel, learn the four cardinal marks with a quiz, and type any light from the chart to watch it flash.
 - 2026-12-29: [Safety broadcasts of Singapore](https://heymariner.com/navigational-warnings/coast-radio). The NAVTEX letter of Singapore with its six times, the VHF warnings on channel 9 every two hours with the time left to the next one, the MMSI and the telephone of the control centre, and the rescue centre of Hong Kong.

@@ -1,6 +1,6 @@
 {
- "version": "2026-12-30.48b978d3",
- "readAt": "31 Dec 2026, 00:24 UTC",
+ "version": "2026-12-31.b3bbeab3",
+ "readAt": "31 Dec 2026, 06:25 UTC",
  "screens": [
   {
    "src": "kit/screens/account-1.webp",
@@ -883,6 +883,51 @@
    "step": 3,
    "title": "Read the answer",
    "text": "You get the NAVAREA of the port. Touch it to read the warnings in force there."
+  },
+  {
+   "src": null,
+   "guide": "navigation-lights",
+   "service": null,
+   "page": "https://heymariner.com/navigation-lights",
+   "step": 1,
+   "title": "Choose the vessel",
+   "text": "Take one of 18 kinds from the list. The boxes under it change her length, her speed or her tow."
+  },
+  {
+   "src": null,
+   "guide": "navigation-lights",
+   "service": null,
+   "page": "https://heymariner.com/navigation-lights",
+   "step": 2,
+   "title": "Walk around her",
+   "text": "Move the slider or press a button such as Port bow. The picture shows only the lights that you see from there."
+  },
+  {
+   "src": null,
+   "guide": "navigation-lights",
+   "service": null,
+   "page": "https://heymariner.com/navigation-lights",
+   "step": 3,
+   "title": "Change to day",
+   "text": "Press Day. The lights go out and her black shapes hang on the halyard."
+  },
+  {
+   "src": null,
+   "guide": "navigation-lights",
+   "service": null,
+   "page": "https://heymariner.com/navigation-lights",
+   "step": 4,
+   "title": "Start from what you saw",
+   "text": "Under the picture, tap the pattern of lights you saw, for example red over white. The ship appears above."
+  },
+  {
+   "src": null,
+   "guide": "navigation-lights",
+   "service": null,
+   "page": "https://heymariner.com/navigation-lights",
+   "step": 5,
+   "title": "Test yourself",
+   "text": "Start the quiz: ten ships in the dark. On the page Day shapes there is one with shapes."
   },
   {
    "src": "kit/screens/news-1.webp",
