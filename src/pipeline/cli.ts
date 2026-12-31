@@ -64,12 +64,34 @@ const cmdRun = async () => {
     return;
   }
   const spec = plan.spec;
-  const errors = validateSpec(spec);
-  if (errors.length) throw new PipelineError('script', `spec ${spec.id} invalid: ${errors.join('; ')}`);
-  log('plan', 'topic selected', {id: spec.id, template: spec.template, reason: plan.reason});
-  log('script', 'script generated', {scenes: spec.scenes.length, factCheck: spec.factCheck.status});
-
-  const out = await produce(spec, {skipRender: has('skip-render')});
+  const queueFile = 'queueFile' in plan ? (plan.queueFile as string | undefined) : undefined;
+  // A queued script that fails twice is set aside (content/<queue>/failed/), so the next one goes out
+  // instead of the same failure every hour.
+  const setAsideOnRepeat = (e: unknown) => {
+    if (!queueFile || isDryRun() || id) return;
+    const f = p('data/state/queue-failures.json');
+    const counts = existsSync(f) ? (JSON.parse(readFileSync(f, 'utf8')) as Record<string, number>) : {};
+    counts[spec.id] = (counts[spec.id] ?? 0) + 1;
+    writeJson(f, counts);
+    if (counts[spec.id] >= 2 && existsSync(queueFile)) {
+      const dir = `${queueFile.split('/').slice(0, -1).join('/')}/failed`;
+      mkdirSync(dir, {recursive: true});
+      copyFileSync(queueFile, `${dir}/${queueFile.split('/').pop()}`);
+      rmSync(queueFile);
+      log('plan', `set aside after ${counts[spec.id]} failures: ${spec.id} (${(e as Error).message.slice(0, 160)})`);
+    }
+  };
+  let out: Awaited<ReturnType<typeof produce>>;
+  try {
+    const errors = validateSpec(spec);
+    if (errors.length) throw new PipelineError('script', `spec ${spec.id} invalid: ${errors.join('; ')}`);
+    log('plan', 'topic selected', {id: spec.id, template: spec.template, reason: plan.reason});
+    log('script', 'script generated', {scenes: spec.scenes.length, factCheck: spec.factCheck.status});
+    out = await produce(spec, {skipRender: has('skip-render')});
+  } catch (e) {
+    setAsideOnRepeat(e);
+    throw e;
+  }
   const meta = buildMetadata(spec, out.timeline, out.voiceId, new Date().toISOString());
   writeJson(`${out.workDir}/metadata.json`, meta);
   writeFileSync(`${out.workDir}/upload.md`, uploadKit(meta));
