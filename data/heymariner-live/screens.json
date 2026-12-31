@@ -1,6 +1,6 @@
 {
- "version": "2026-12-31.b3bbeab3",
- "readAt": "31 Dec 2026, 06:25 UTC",
+ "version": "2026-12-31.cd9d3390",
+ "readAt": "31 Dec 2026, 07:09 UTC",
  "screens": [
   {
    "src": "kit/screens/account-1.webp",
@@ -885,7 +885,7 @@
    "text": "You get the NAVAREA of the port. Touch it to read the warnings in force there."
   },
   {
-   "src": null,
+   "src": "kit/screens/navigation-lights-1.webp",
    "guide": "navigation-lights",
    "service": null,
    "page": "https://heymariner.com/navigation-lights",
@@ -894,7 +894,7 @@
    "text": "Take one of 18 kinds from the list. The boxes under it change her length, her speed or her tow."
   },
   {
-   "src": null,
+   "src": "kit/screens/navigation-lights-2.webp",
    "guide": "navigation-lights",
    "service": null,
    "page": "https://heymariner.com/navigation-lights",
@@ -903,7 +903,7 @@
    "text": "Move the slider or press a button such as Port bow. The picture shows only the lights that you see from there."
   },
   {
-   "src": null,
+   "src": "kit/screens/navigation-lights-3.webp",
    "guide": "navigation-lights",
    "service": null,
    "page": "https://heymariner.com/navigation-lights",
@@ -912,7 +912,7 @@
    "text": "Press Day. The lights go out and her black shapes hang on the halyard."
   },
   {
-   "src": null,
+   "src": "kit/screens/navigation-lights-4.webp",
    "guide": "navigation-lights",
    "service": null,
    "page": "https://heymariner.com/navigation-lights",
@@ -921,7 +921,7 @@
    "text": "Under the picture, tap the pattern of lights you saw, for example red over white. The ship appears above."
   },
   {
-   "src": null,
+   "src": "kit/screens/navigation-lights-5.webp",
    "guide": "navigation-lights",
    "service": null,
    "page": "https://heymariner.com/navigation-lights",

@@ -1,7 +1,7 @@
 # HeyMariner: complete brief for video making
 
 Newest version, with the live figures of this minute: https://heymariner.com/video-brief.md
-This copy was made on 31 Dec 2026, 06:25 UTC.
+This copy was made on 31 Dec 2026, 07:09 UTC.
 
 ## 0. How to use this file (read first)
 
@@ -37,9 +37,9 @@ You make explaining videos with graphics for HeyMariner, a free website for seaf
 
 ## 2. Live figures
 
-Read at 31 Dec 2026, 06:25 UTC. These figures change all day. Write the time on the picture when you use one.
+Read at 31 Dec 2026, 07:09 UTC. These figures change all day. Write the time on the picture when you use one.
 
-- Navigational warnings in force: 1,671, new in 24 hours: 170
+- Navigational warnings in force: 1,681, new in 24 hours: 158
 - Tropical storms now: none
 - Highest sea in our 14 seas (model): 7.2 m, Bay of Biscay
 - Bulletins: hurricane warnings in METAREA XII; storm warnings in METAREA I, IV, XI, XIV, XVII, XVIII; gale warnings in METAREA II, III, V, VI, VII, X, XIX, XX
