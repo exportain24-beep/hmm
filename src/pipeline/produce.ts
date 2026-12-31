@@ -40,6 +40,11 @@ export const contactSheet = (video: string, tl: Timeline, out: string) => {
 
 /** Thumbnail from the strongest visual moment of the video itself (topic graphic + big highlighted headline).
  * Vertical videos get the Reels cover (Facebook + Instagram, 4:5 safe zone) plus a 16:9 version. */
+/** music_bed.py knows 7 moods; an unknown mood in a hand-written spec must never stop a video. */
+const MOODS = ['calm', 'hopeful', 'upbeat', 'warm', 'curious', 'tense', 'epic'];
+const MOOD_ALIAS: Record<string, string> = {serious: 'tense', urgent: 'tense', dramatic: 'epic', neutral: 'calm', informative: 'curious', positive: 'hopeful', energetic: 'upbeat', friendly: 'warm'};
+const musicMood = (m: string) => (MOODS.includes(m) ? m : MOOD_ALIAS[m] ?? 'calm');
+
 export const makeThumbnail = (spec: ContentSpec, timeline: Timeline, video: string, out: string, wide: string) => {
   const vis = spec.scenes.findIndex((s) => THREE_D_KINDS.includes(s.kind) || ['screen', 'diagram', 'radar', 'ukc', 'stat', 'compare'].includes(s.kind));
   const k = Math.min(vis >= 0 ? vis : 1, timeline.scenes.length - 1);
@@ -68,7 +73,7 @@ export const produce = async (spec: ContentSpec, opts: {skipRender?: boolean} = 
   // audio: original music bed + synced sound design + ducked broadcast mix (-14 LUFS)
   const seed = parseInt(sha1(spec.id).slice(0, 6), 16) % 97 + 1;
   const turn = timeline.scenes[Math.max(1, Math.floor(timeline.scenes.length / 2))].start;
-  run('python3', [p('tools/audio/music_bed.py'), '--duration', timeline.totalSeconds.toFixed(2), '--mood', spec.mood, '--seed', String(seed), '--drop', turn.toFixed(2), '--out', `${workDir}/music.wav`], {stage: 'audio'});
+  run('python3', [p('tools/audio/music_bed.py'), '--duration', timeline.totalSeconds.toFixed(2), '--mood', musicMood(spec.mood), '--seed', String(seed), '--drop', turn.toFixed(2), '--out', `${workDir}/music.wav`], {stage: 'audio'});
   writeJson(`${workDir}/sfx.json`, sfxEvents(spec, timeline));
   run('python3', [p('tools/audio/sfx.py'), '--events', `${workDir}/sfx.json`, '--out', `${workDir}/sfx.wav`], {stage: 'audio'});
   run('python3', [p('tools/audio/mix_audio.py'), '--voice', voFile, '--music', `${workDir}/music.wav`, '--sfx', `${workDir}/sfx.wav`, '--music-db', '-24', '--sfx-db', '-9', '--total', timeline.totalSeconds.toFixed(2), '--out', `${workDir}/mix.m4a`], {stage: 'audio'});

@@ -25,6 +25,7 @@ export const validateSpec = (s: ContentSpec): string[] => {
   if (!s.factCheck || !['verified', 'unverified'].includes(s.factCheck.status)) e.push('factCheck.status missing');
   const sc = s.scenes ?? [];
   if (sc.length < 3 || sc.length > 12) e.push('scenes: need 3 to 12');
+  if (!['calm', 'hopeful', 'upbeat', 'warm', 'curious', 'tense', 'epic'].includes(s.mood)) e.push(`mood "${s.mood}" (use calm, hopeful, upbeat, warm, curious, tense or epic)`);
   if (sc[0]?.kind !== 'hook' && !(s.promo && ['diagram', 'screen'].includes(sc[0]?.kind ?? ''))) e.push('first scene must be a hook (no logo intro)');
   if (sc[sc.length - 1]?.kind !== 'endcard') e.push('last scene must be an endcard');
   const ids = new Set<string>();
