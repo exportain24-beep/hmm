@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:24:55.169Z",
+  "updatedAt": "2026-12-31T02:47:02.493Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -48,7 +48,7 @@
       "publishedAt": "2026-12-30T19:44:00.000Z",
       "score": 65,
       "scores": {
-        "recency": 0.86,
+        "recency": 0.85,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -168,7 +168,7 @@
       "publishedAt": "2026-12-30T15:41:39.000Z",
       "score": 54,
       "scores": {
-        "recency": 0.78,
+        "recency": 0.77,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -192,7 +192,7 @@
       "publishedAt": "2026-12-30T21:38:20.000Z",
       "score": 54,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.89,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -216,7 +216,7 @@
       "publishedAt": "2026-12-30T02:28:08.000Z",
       "score": 54,
       "scores": {
-        "recency": 0.58,
+        "recency": 0.57,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -264,7 +264,7 @@
       "publishedAt": "2026-12-30T19:54:00.000Z",
       "score": 52,
       "scores": {
-        "recency": 0.86,
+        "recency": 0.85,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -468,30 +468,6 @@
       }
     },
     {
-      "fingerprint": "038b7f6a4aa7c2891ad8f4ec4c0d9efdea5896cc",
-      "storyKey": "9e527e44db8f0ce85f52272302b67ef601ebdf6f",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Houthis demand evacuation of Saudi Red Sea ports",
-      "url": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
-      "summary": "Yemen’s Houthis have demanded the immediate evacuation of seven Saudi Arabian ports on the Red Sea, warning shipowners to cancel voyages to the kingdom’s western seaboard or risk having their vessels targeted. In a notice circulated to the shipping industry on Wednesday, the Houthi-run Humanitarian Operations Coordination Center (HOCC) warned that the ports would become",
-      "publishedAt": "2026-12-30T09:44:25.000Z",
-      "score": 50,
-      "scores": {
-        "recency": 0.68,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "940b9c37c281e80d8cd92564f1a7607d3986d8be",
       "storyKey": "f1a69178d74d965bba4c420add8b9a3d56a7962c",
       "sourceId": "hellenic",
@@ -528,7 +504,7 @@
       "publishedAt": "2026-12-30T10:06:55.000Z",
       "score": 49,
       "scores": {
-        "recency": 0.69,
+        "recency": 0.68,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -552,13 +528,37 @@
       "publishedAt": "2026-12-30T10:08:00.000Z",
       "score": 49,
       "scores": {
-        "recency": 0.69,
+        "recency": 0.68,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0.5,
         "shareability": 1,
         "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "038b7f6a4aa7c2891ad8f4ec4c0d9efdea5896cc",
+      "storyKey": "9e527e44db8f0ce85f52272302b67ef601ebdf6f",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Houthis demand evacuation of Saudi Red Sea ports",
+      "url": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
+      "summary": "Yemen’s Houthis have demanded the immediate evacuation of seven Saudi Arabian ports on the Red Sea, warning shipowners to cancel voyages to the kingdom’s western seaboard or risk having their vessels targeted. In a notice circulated to the shipping industry on Wednesday, the Houthi-run Humanitarian Operations Coordination Center (HOCC) warned that the ports would become",
+      "publishedAt": "2026-12-30T09:44:25.000Z",
+      "score": 49,
+      "scores": {
+        "recency": 0.67,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -588,30 +588,6 @@
       }
     },
     {
-      "fingerprint": "7d43f186aa1e2bfe3dfe0364f0361c4da43cd671",
-      "storyKey": "5f7fac8b3d6131200daec333c6b1b1cd58afe257",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Bulgaria Will Remove Derelict Tanker After Chinese Owner Fails to Act",
-      "url": "https://maritime-executive.com/article/bulgaria-will-remove-derelict-tanker-after-chinese-owner-fails-to-act",
-      "summary": "Bulgaria’s deadline for the owner of the derelict tanker Kairos (150,000 dwt) to remove the vessel from the coast has passed without action, as expect...",
-      "publishedAt": "2026-12-30T20:12:56.000Z",
-      "score": 48,
-      "scores": {
-        "recency": 0.87,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "3ad850efd1e0aa4eac9f41bb4308ea34626f235c",
       "storyKey": "8ae5b9438b35fa8d0c5c9d1de1fa623599d8a575",
       "sourceId": "gcaptain",
@@ -624,7 +600,7 @@
       "publishedAt": "2026-12-30T20:16:30.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.87,
+        "recency": 0.86,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -646,6 +622,30 @@
       "url": "https://gcaptain.com/china-deploys-worlds-first-methanol-dual-fuel-car-carrier-equipped-with-wind-sails/",
       "summary": "China Merchants Energy Shipping (CMES) has deployed what it describes as the world's first car carrier combining methanol dual-fuel propulsion with wind-assisted technology, marking another milestone in China's rapidly expanding...",
       "publishedAt": "2026-12-30T19:52:36.000Z",
+      "score": 47,
+      "scores": {
+        "recency": 0.85,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "7d43f186aa1e2bfe3dfe0364f0361c4da43cd671",
+      "storyKey": "5f7fac8b3d6131200daec333c6b1b1cd58afe257",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Bulgaria Will Remove Derelict Tanker After Chinese Owner Fails to Act",
+      "url": "https://maritime-executive.com/article/bulgaria-will-remove-derelict-tanker-after-chinese-owner-fails-to-act",
+      "summary": "Bulgaria’s deadline for the owner of the derelict tanker Kairos (150,000 dwt) to remove the vessel from the coast has passed without action, as expect...",
+      "publishedAt": "2026-12-30T20:12:56.000Z",
       "score": 47,
       "scores": {
         "recency": 0.86,
@@ -708,30 +708,6 @@
       }
     },
     {
-      "fingerprint": "baeda6125a4280db4c74f3f74f8b53e98d256bce",
-      "storyKey": "52f09fbbe480add03552a75dadd1916a937d7eae",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Samudera extends newbuild push with Japanese boxship deal",
-      "url": "https://splash247.com/samudera-extends-newbuild-push-with-japanese-boxship-deal/",
-      "summary": "Singapore-listed Samudera Shipping Line has returned to Japanese shipbuilding, ordering two containerships less than two months after contracting a similar-sized pair in China. The Indonesian-controlled carrier has signed contracts with Naikai Zosen for two 2,900 teu vessels, with the first scheduled for completion by the end of 2029 and the second in 2030. No price",
-      "publishedAt": "2026-12-29T16:35:35.000Z",
-      "score": 46,
-      "scores": {
-        "recency": 0.46,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "953da644a72c81b9db8e4e1e3475953204dcda11",
       "storyKey": "3993d44176872ab8b27f90d1f687f8ddb11682c8",
       "sourceId": "hellenic",
@@ -756,24 +732,24 @@
       }
     },
     {
-      "fingerprint": "f1dd1327c460e64a82b426d3eb1ad581a3e9ac6f",
-      "storyKey": "16e698a68dac45dd0fa7c1940bcb02fd97c31f4f",
+      "fingerprint": "baeda6125a4280db4c74f3f74f8b53e98d256bce",
+      "storyKey": "52f09fbbe480add03552a75dadd1916a937d7eae",
       "sourceId": "splash247",
       "sourceName": "Splash247",
       "tier": "press",
       "reliability": 0.85,
-      "title": "PIL adds to Hudong-Zhonghua newbuild series",
-      "url": "https://splash247.com/pil-adds-to-hudong-zhonghua-newbuild-series/",
-      "summary": "Singapore's Pacific International Lines (PIL) has reportedly extended its newbuilding drive in China with an order for two more 13,000 teu LNG dual-fuel containerships at Hudong-Zhonghua Shipbuilding. Chinese shipbuilding sources identified this week's agreement involving the Shanghai yard and China Shipbuilding Trading, adding to four sister vessels contracted in January. No price or delivery schedule",
-      "publishedAt": "2026-12-29T16:40:28.000Z",
+      "title": "Samudera extends newbuild push with Japanese boxship deal",
+      "url": "https://splash247.com/samudera-extends-newbuild-push-with-japanese-boxship-deal/",
+      "summary": "Singapore-listed Samudera Shipping Line has returned to Japanese shipbuilding, ordering two containerships less than two months after contracting a similar-sized pair in China. The Indonesian-controlled carrier has signed contracts with Naikai Zosen for two 2,900 teu vessels, with the first scheduled for completion by the end of 2029 and the second in 2030. No price",
+      "publishedAt": "2026-12-29T16:35:35.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.46,
+        "recency": 0.45,
         "reliability": 0.85,
         "maritimeRelevance": 1,
-        "educationalValue": 0.5,
+        "educationalValue": 0,
         "seafarerValue": 0,
-        "shareability": 0,
+        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -828,6 +804,30 @@
       }
     },
     {
+      "fingerprint": "f1dd1327c460e64a82b426d3eb1ad581a3e9ac6f",
+      "storyKey": "16e698a68dac45dd0fa7c1940bcb02fd97c31f4f",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "PIL adds to Hudong-Zhonghua newbuild series",
+      "url": "https://splash247.com/pil-adds-to-hudong-zhonghua-newbuild-series/",
+      "summary": "Singapore's Pacific International Lines (PIL) has reportedly extended its newbuilding drive in China with an order for two more 13,000 teu LNG dual-fuel containerships at Hudong-Zhonghua Shipbuilding. Chinese shipbuilding sources identified this week's agreement involving the Shanghai yard and China Shipbuilding Trading, adding to four sister vessels contracted in January. No price or delivery schedule",
+      "publishedAt": "2026-12-29T16:40:28.000Z",
+      "score": 44,
+      "scores": {
+        "recency": 0.45,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "6df67186768aed3a36650312448b7b277de5986b",
       "storyKey": "f2636694bd458db82dd0855f4fede0e9b2c10dfc",
       "sourceId": "marineinsight",
@@ -864,7 +864,7 @@
       "publishedAt": "2026-12-30T09:30:00.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.68,
+        "recency": 0.67,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -912,7 +912,7 @@
       "publishedAt": "2026-12-30T19:46:38.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.86,
+        "recency": 0.85,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -936,7 +936,7 @@
       "publishedAt": "2026-12-31T01:10:33.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.96,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -960,7 +960,7 @@
       "publishedAt": "2026-12-30T22:41:41.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.92,
+        "recency": 0.91,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -996,30 +996,6 @@
       }
     },
     {
-      "fingerprint": "1adcabce3ad5a627541f85414f3801ef927cd14b",
-      "storyKey": "13e9cb7ceeabe2998372d2b25528efc7cd6cd2db",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Croatian Fast Ferry's First Mate Faces Charges After Deadly Collision",
-      "url": "https://maritime-executive.com/article/croatian-fast-ferry-s-first-mate-faces-charges-after-deadly-collision",
-      "summary": "The first officer of a Croatian ferry faces serious charges in connection with a collision that killed four people on a sailboat earlier this year. On...",
-      "publishedAt": "2026-12-30T01:55:00.000Z",
-      "score": 42,
-      "scores": {
-        "recency": 0.57,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 1,
-        "visualPotential": 0.5,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "5133eb284c08fb44d5eabd23aab1ca344d28a514",
       "storyKey": "833e8eee6b53b9f5a00608d65efec916b80064bb",
       "sourceId": "gcaptain",
@@ -1032,7 +1008,7 @@
       "publishedAt": "2026-12-30T17:47:13.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.82,
+        "recency": 0.81,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1092,6 +1068,30 @@
       }
     },
     {
+      "fingerprint": "1adcabce3ad5a627541f85414f3801ef927cd14b",
+      "storyKey": "13e9cb7ceeabe2998372d2b25528efc7cd6cd2db",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Croatian Fast Ferry's First Mate Faces Charges After Deadly Collision",
+      "url": "https://maritime-executive.com/article/croatian-fast-ferry-s-first-mate-faces-charges-after-deadly-collision",
+      "summary": "The first officer of a Croatian ferry faces serious charges in connection with a collision that killed four people on a sailboat earlier this year. On...",
+      "publishedAt": "2026-12-30T01:55:00.000Z",
+      "score": 41,
+      "scores": {
+        "recency": 0.56,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0.5,
+        "shareability": 1,
+        "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "e645355dacec8efa736f8aa9e06c122559260354",
       "storyKey": "df48c3ca5a360dfc855d3e61a4e26c43f30ce494",
       "sourceId": "marex",
@@ -1104,7 +1104,7 @@
       "publishedAt": "2026-12-29T23:33:01.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.54,
+        "recency": 0.53,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -1188,30 +1188,6 @@
       }
     },
     {
-      "fingerprint": "b0f0aae33e85c023d468116f1d4e08cb1034f56e",
-      "storyKey": "0903cbfa5c13581da35117d38375a67ed623bc96",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Aker Solutions scores Equinor platform revamp work",
-      "url": "https://splash247.com/aker-solutions-scores-equinor-platform-revamp-work/",
-      "summary": "Norwegian offshore engineering contractor Aker Solutions has secured work from Equinor to prepare the Åsgard B platform for production from two gas discoveries in the Norwegian Sea. The front-end engineering and design (FEED) contract covers modifications to the platform’s processing facilities to handle production from the Linnorm and Mistral Sør subsea developments at Haltenbanken. The",
-      "publishedAt": "2026-12-29T16:32:44.000Z",
-      "score": 40,
-      "scores": {
-        "recency": 0.46,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 1,
-        "visualPotential": 0.5,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "e937b9e91aebe615be2d7423f11ef17178f6aa31",
       "storyKey": "911ba13e623025fc8cf34375682e0a917b3a2b04",
       "sourceId": "marex",
@@ -1224,7 +1200,7 @@
       "publishedAt": "2026-12-30T16:40:35.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.8,
+        "recency": 0.79,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -1248,7 +1224,7 @@
       "publishedAt": "2026-12-30T12:51:53.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.73,
+        "recency": 0.72,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1272,7 +1248,7 @@
       "publishedAt": "2026-12-30T12:36:21.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.73,
+        "recency": 0.72,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1392,13 +1368,37 @@
       "publishedAt": "2026-12-30T11:00:00.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.7,
+        "recency": 0.69,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
         "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "b0f0aae33e85c023d468116f1d4e08cb1034f56e",
+      "storyKey": "0903cbfa5c13581da35117d38375a67ed623bc96",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Aker Solutions scores Equinor platform revamp work",
+      "url": "https://splash247.com/aker-solutions-scores-equinor-platform-revamp-work/",
+      "summary": "Norwegian offshore engineering contractor Aker Solutions has secured work from Equinor to prepare the Åsgard B platform for production from two gas discoveries in the Norwegian Sea. The front-end engineering and design (FEED) contract covers modifications to the platform’s processing facilities to handle production from the Linnorm and Mistral Sør subsea developments at Haltenbanken. The",
+      "publishedAt": "2026-12-29T16:32:44.000Z",
+      "score": 39,
+      "scores": {
+        "recency": 0.45,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0.5,
+        "shareability": 1,
+        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -1656,36 +1656,12 @@
       "publishedAt": "2026-12-31T00:15:54.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.95,
+        "recency": 0.94,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "aa88456f791c1f31e71b1bd294d6657aa1967208",
-      "storyKey": "e7f0ca3521266a92920392a84fd19394a4a3cb03",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "TGS bags fresh West African seismic work",
-      "url": "https://splash247.com/tgs-bags-fresh-west-african-seismic-work/",
-      "summary": "Norwegian seismic specialist TGS has secured another contract offshore West Africa, adding nearly four months of deepwater survey work to its 2027 programme. The Oslo-listed company has been contracted by an unnamed independent oil and gas producer to carry out an ocean bottom node (OBN) survey starting in the first quarter of next year. The",
-      "publishedAt": "2026-12-29T16:30:11.000Z",
-      "score": 30,
-      "scores": {
-        "recency": 0.46,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -1704,7 +1680,7 @@
       "publishedAt": "2026-12-29T22:03:42.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.52,
+        "recency": 0.51,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0.5,
@@ -1728,7 +1704,7 @@
       "publishedAt": "2026-12-29T20:16:00.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.5,
+        "recency": 0.49,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1764,6 +1740,30 @@
       }
     },
     {
+      "fingerprint": "aa88456f791c1f31e71b1bd294d6657aa1967208",
+      "storyKey": "e7f0ca3521266a92920392a84fd19394a4a3cb03",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "TGS bags fresh West African seismic work",
+      "url": "https://splash247.com/tgs-bags-fresh-west-african-seismic-work/",
+      "summary": "Norwegian seismic specialist TGS has secured another contract offshore West Africa, adding nearly four months of deepwater survey work to its 2027 programme. The Oslo-listed company has been contracted by an unnamed independent oil and gas producer to carry out an ocean bottom node (OBN) survey starting in the first quarter of next year. The",
+      "publishedAt": "2026-12-29T16:30:11.000Z",
+      "score": 29,
+      "scores": {
+        "recency": 0.45,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "6b144a2488223fe7a4c71f6024655db96cf09744",
       "storyKey": "0a8b48009c21d54dbea4a55c11f0dd81d42d9b66",
       "sourceId": "marex",
@@ -1776,7 +1776,7 @@
       "publishedAt": "2026-12-29T18:33:00.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.48,
+        "recency": 0.47,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1800,7 +1800,7 @@
       "publishedAt": "2026-12-30T12:41:41.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.73,
+        "recency": 0.72,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1824,7 +1824,7 @@
       "publishedAt": "2026-12-30T12:40:41.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.73,
+        "recency": 0.72,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1848,7 +1848,7 @@
       "publishedAt": "2026-12-30T12:35:46.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.73,
+        "recency": 0.72,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1872,7 +1872,7 @@
       "publishedAt": "2026-12-30T03:19:00.000Z",
       "score": 26,
       "scores": {
-        "recency": 0.59,
+        "recency": 0.58,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1896,7 +1896,7 @@
       "publishedAt": "2026-12-30T01:09:54.000Z",
       "score": 25,
       "scores": {
-        "recency": 0.56,
+        "recency": 0.55,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1966,7 +1966,7 @@
       "url": "https://maritime-executive.com/article/historic-schooner-sinks-in-maine-harbor-after-a-dangerous-crossing",
       "summary": "After it was acquired by a young influencer in a deal on Facebook Marketplace, the historic century-old schooner Roseway set sail from Nova Scotia for...",
       "publishedAt": "2026-12-29T21:32:00.000Z",
-      "score": 25,
+      "score": 24,
       "scores": {
         "recency": 0.51,
         "reliability": 0.85,
