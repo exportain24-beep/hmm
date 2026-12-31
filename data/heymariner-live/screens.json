@@ -1,6 +1,6 @@
 {
- "version": "2026-12-31.cd9d3390",
- "readAt": "31 Dec 2026, 12:24 UTC",
+ "version": "2026-12-31.1eb8b649",
+ "readAt": "31 Dec 2026, 18:24 UTC",
  "screens": [
   {
    "src": "kit/screens/account-1.webp",
@@ -1459,6 +1459,33 @@
    "step": 5,
    "title": "Agree and send it",
    "text": "Read the rules, tick the box and press “Share this route”. The ship’s name, IMO number, MMSI, voyage and times are taken out of RTZ files. With an account your name, rank and country stand with the route, or only rank and country if you choose so. You get a private link to change or remove the route later. Keep it."
+  },
+  {
+   "src": null,
+   "guide": "ship-register",
+   "service": "Ship register",
+   "page": "https://heymariner.com/ship-register",
+   "step": 1,
+   "title": "Type what you know",
+   "text": "A name, a former name, the IMO number, the MMSI or the call sign. A full IMO number opens the ship at once."
+  },
+  {
+   "src": null,
+   "guide": "ship-register",
+   "service": "Ship register",
+   "page": "https://heymariner.com/ship-register",
+   "step": 2,
+   "title": "Read her particulars",
+   "text": "Her size, tonnage and year of build come from the register at once. The live part is asked from the receivers when you open the page, and again every minute."
+  },
+  {
+   "src": null,
+   "guide": "ship-register",
+   "service": "Ship register",
+   "page": "https://heymariner.com/ship-register",
+   "step": 3,
+   "title": "Keep her address",
+   "text": "Press “Share” to copy the address. It is made with the IMO number, so it still works when she changes her name."
   },
   {
    "src": "kit/screens/squat-ukc-1.webp",

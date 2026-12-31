@@ -1,7 +1,7 @@
 # HeyMariner: complete brief for video making
 
 Newest version, with the live figures of this minute: https://heymariner.com/video-brief.md
-This copy was made on 31 Dec 2026, 12:24 UTC.
+This copy was made on 31 Dec 2026, 18:24 UTC.
 
 ## 0. How to use this file (read first)
 
@@ -37,13 +37,13 @@ You make explaining videos with graphics for HeyMariner, a free website for seaf
 
 ## 2. Live figures
 
-Read at 31 Dec 2026, 12:24 UTC. These figures change all day. Write the time on the picture when you use one.
+Read at 31 Dec 2026, 18:24 UTC. These figures change all day. Write the time on the picture when you use one.
 
-- Navigational warnings in force: 1,741, new in 24 hours: 181
+- Navigational warnings in force: 1,741, new in 24 hours: 138
 - Tropical storms now: none
-- Highest sea in our 14 seas (model): 7.1 m, Bay of Biscay
+- Highest sea in our 14 seas (model): 6.5 m, Gulf of Alaska
 - Bulletins: hurricane warnings in METAREA IV, XII; storm warnings in METAREA I, XI, XVII; gale warnings in METAREA II, III, V, VI, VII, X, XIV, XVIII, XIX, XX
-- **Service of the day for a video:** ECDIS makers (https://heymariner.com/route-exchange/ecdis)
+- **Service of the day for a video:** Flags and signals (https://heymariner.com/tools/nautical-flags)
 
 **All services on the site at this moment.** If one is not in section 6 yet, it is new: read its page and make a video about it.
 
@@ -54,11 +54,12 @@ Read at 31 Dec 2026, 12:24 UTC. These figures change all day. Write the time on 
 - [Tide tables](https://heymariner.com/tides): High and low water at more than 6,000 stations, set like a tide table book, with the curve, the height at any hour and the hours with enough water. The next 7 days are open to all; the free account opens any date and whole years. PDF to print. (Worked out for the minute you ask.)
 - [Separation schemes](https://heymariner.com/traffic-separation-schemes): Traffic lanes with their direction, separation zones and names on a live chart, and a list by sea area that says what each position was compared with.
 - [ECA map](https://heymariner.com/emission-control-areas): All emission control areas on a chart with their dates, and a sum that tells when to start the fuel change-over.
-- [Navigational warnings](https://heymariner.com/navigational-warnings): Every warning in force on a 3D chart, coloured by kind. Copy the text with one button, or download a whole area as a ZIP without an account. (Looked for every ten minutes.)
+- [Navigational warnings](https://heymariner.com/navigational-warnings): Warnings in force on a 3D chart, coloured by kind. Copy the text with one button, or download a whole area as a ZIP without an account. (Each list read every 20 to 30 minutes.)
 - [Marine weather](https://heymariner.com/weather): Wind, gusts, waves, swell, pressure, rain, visibility and sea temperature on a turning globe, hour by hour for eight days, and as tables for 14 seas. (New model run four times a day.)
 - [Tropical storms](https://heymariner.com/weather/storms): Every live storm with its forecast track and gale field. Give your position, course and speed, and see how close you get and which courses keep clear. (Looked for every ten minutes.)
 - [METAREA bulletins](https://heymariner.com/weather/metarea): High seas forecasts, meteorological warnings and ice bulletins of the national weather services for all 21 METAREAs, in one place. (Looked for every 15 minutes.)
 - [Live ship map](https://heymariner.com/live-ships): Ships on a vector chart with name, type, course, speed, destination and track. Open a ship for its full page, and add a photo you took. (Live AIS.)
+- [Ship register](https://heymariner.com/ship-register): Ships of the world with flag, type, size, tonnage, year built, builder and former names. Open one for her live position, next port and ETA. (Positions live, particulars weekly.)
 - [My ships](https://heymariner.com/my-ships): Keep a list of ships and see where they are, the weather round them and any storm on the way. The list stays on your device. (Live AIS.)
 - [Noon report](https://heymariner.com/noon-report): Fill in the figures of the day and get average speed, slip, consumption, CO₂ and ETA, with a report text to copy into an email.
 - [Ship calculators](https://heymariner.com/tools): Great circle, ETA, squat and under keel clearance, true wind, compass error, GM, CII and more. Each has the formula and a worked example.
@@ -226,7 +227,7 @@ Each service has: what it is, the need, steps on the screen, facts, scenes, spok
 - **To find one:** 1. Choose from port and to port. 2. Choose your ECDIS maker and type. 3. Open the route, look at the chart and the first part of the waypoints. 4. Download one ZIP.
 - **To share one:** 1. Export the route from the ECDIS to a USB stick. 2. Choose the file; the waypoints are read and the ports are filled in. 3. Choose the ECDIS type that made it. 4. Add up to five user maps. No account is needed to share.
 - **The rule:** Share 2 routes, download 1. No payment. To download you need a free account.
-- **Facts:** 125 routes shared so far. 44 ECDIS makers and planning programs in the list. The ship's name, IMO number and voyage data are taken out of RTZ files. The ZIP holds a clean RTZ, other formats, the user maps, the original file and a safety check list.
+- **Facts:** 521 routes shared so far. 44 ECDIS makers and planning programs in the list. The ship's name, IMO number and voyage data are taken out of RTZ files. The ZIP holds a clean RTZ, other formats, the user maps, the original file and a safety check list.
 - **Why the ECDIS type matters:** makers add their own data to an RTZ file, and older software reads only older versions. HeyMariner packs a clean copy first.
 - **Scenes:** Ship A sends a glowing route line up. It turns into a card, a name plate falls off (privacy), it is packed in a neat box, and ship B opens it on another kind of screen. Two cards go in, one comes out.
 - **Spoken lines:** "One ship shares a route. Every ship can use it." / "Share two. Download one. No payment." / "Choose your ECDIS, and get a file that is made for it."
