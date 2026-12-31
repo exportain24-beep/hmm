@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:24:55.846Z",
+  "updatedAt": "2026-12-31T18:24:48.586Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -24,7 +24,7 @@
       "publishedAt": "2026-12-31T16:05:21.000Z",
       "score": 64,
       "scores": {
-        "recency": 0.97,
+        "recency": 0.95,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -48,7 +48,7 @@
       "publishedAt": "2026-12-30T22:00:41.000Z",
       "score": 63,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -72,7 +72,7 @@
       "publishedAt": "2026-12-30T19:44:00.000Z",
       "score": 60,
       "scores": {
-        "recency": 0.61,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -96,7 +96,7 @@
       "publishedAt": "2026-12-30T18:59:23.000Z",
       "score": 59,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.58,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -120,7 +120,7 @@
       "publishedAt": "2026-12-31T11:57:29.000Z",
       "score": 57,
       "scores": {
-        "recency": 0.88,
+        "recency": 0.86,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -142,39 +142,15 @@
       "url": "https://www.marineinsight.com/indian-seafarer-killed-drone-attack-ocean-freedom-hormuz/?utm_source=rss utm_medium=rss utm_campaign=indian-seafarer-killed-drone-attack-ocean-freedom-hormuz",
       "summary": "An Indian seafarer was killed in a drone attack on MV Ocean Freedom in the Strait of Hormuz. The other 16 Indian crew members on board are safe.",
       "publishedAt": "2026-12-30T12:53:10.000Z",
-      "score": 57,
+      "score": 56,
       "scores": {
-        "recency": 0.52,
+        "recency": 0.51,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 1,
         "shareability": 0,
         "visualPotential": 0.5,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "3d2a9e661c8db5c54f49ba9384ab13eea8b4a024",
-      "storyKey": "533078773a821c4769028047b5a22489d9b59f01",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Arctic LNG Tanker Heads to Africa for Unprecedented Cargo Transfer Hours Before EU Ban",
-      "url": "https://gcaptain.com/arctic-lng-tanker-heads-to-africa-for-unprecedented-cargo-transfer-hours-before-eu-ban/",
-      "summary": "A Russian Arctic icebreaking LNG tanker is preparing for an apparent ship-to-ship cargo transfer off the coast of Morocco, opening a potential new chapter in Moscow’s global liquefied natural gas trade just hours before a European Union import ban takes full effect.",
-      "publishedAt": "2026-12-31T13:09:26.000Z",
-      "score": 54,
-      "scores": {
-        "recency": 0.91,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -192,7 +168,7 @@
       "publishedAt": "2026-12-31T15:18:11.000Z",
       "score": 54,
       "scores": {
-        "recency": 0.95,
+        "recency": 0.93,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -200,6 +176,30 @@
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0.5,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "3d2a9e661c8db5c54f49ba9384ab13eea8b4a024",
+      "storyKey": "533078773a821c4769028047b5a22489d9b59f01",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Arctic LNG Tanker Heads to Africa for Unprecedented Cargo Transfer Hours Before EU Ban",
+      "url": "https://gcaptain.com/arctic-lng-tanker-heads-to-africa-for-unprecedented-cargo-transfer-hours-before-eu-ban/",
+      "summary": "A Russian Arctic icebreaking LNG tanker is preparing for an apparent ship-to-ship cargo transfer off the coast of Morocco, opening a potential new chapter in Moscow’s global liquefied natural gas trade just hours before a European Union import ban takes full effect.",
+      "publishedAt": "2026-12-31T13:09:26.000Z",
+      "score": 53,
+      "scores": {
+        "recency": 0.89,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
     },
@@ -216,7 +216,7 @@
       "publishedAt": "2026-12-30T15:41:39.000Z",
       "score": 50,
       "scores": {
-        "recency": 0.55,
+        "recency": 0.54,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -240,7 +240,7 @@
       "publishedAt": "2026-12-30T21:38:20.000Z",
       "score": 49,
       "scores": {
-        "recency": 0.63,
+        "recency": 0.62,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -262,9 +262,9 @@
       "url": "https://maritime-executive.com/article/historic-lightship-to-return-to-swansea-marina-following-restoration",
       "summary": "A beloved and iconic lightship that has been a fixture of the Swansea Marina in the United Kingdom for decades is set to return to her mooring after u...",
       "publishedAt": "2026-12-30T19:54:00.000Z",
-      "score": 48,
+      "score": 47,
       "scores": {
-        "recency": 0.61,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -272,30 +272,6 @@
         "shareability": 0,
         "visualPotential": 0.5,
         "regulatoryImportance": 0.5,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "7e30e33b472841873ebc49451a01d7a11ea34e5f",
-      "storyKey": "2c5e0e9d7395a546f2a4e742518c6fc3765c1186",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "COSCO rounds off year with $1bn boxship order",
-      "url": "https://splash247.com/cosco-rounds-off-year-with-1bn-boxship-order/",
-      "summary": "China's COSCO Shipping is closing out a bumper year of containership contracting with a $1bn order for 12 newbuilds at compatriot Huangpu Wenchong Shipbuilding. The Shanghai- and Hong Kong-listed liner heavyweight has approved the construction of a dozen 6,000 teu vessels through wholly owned subsidiary COSCO Asset Management. The contracts, signed with the CSSC-controlled shipyard",
-      "publishedAt": "2026-12-31T10:07:46.000Z",
-      "score": 47,
-      "scores": {
-        "recency": 0.85,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
     },
@@ -312,7 +288,7 @@
       "publishedAt": "2026-12-31T12:07:59.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.89,
+        "recency": 0.86,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -336,7 +312,7 @@
       "publishedAt": "2026-12-30T12:52:33.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.52,
+        "recency": 0.51,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -360,7 +336,7 @@
       "publishedAt": "2026-12-30T22:00:58.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -368,30 +344,6 @@
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0.5,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "730604f8e5fb05ca1e502afb0940c55abedd1819",
-      "storyKey": "64a8f0145def29395704b081d4d203f2f002e2de",
-      "sourceId": "hellenic",
-      "sourceName": "Hellenic Shipping News",
-      "tier": "press",
-      "reliability": 0.75,
-      "title": "Arctic shipping routes open",
-      "url": "https://www.hellenicshippingnews.com/arctic-shipping-routes-open/",
-      "summary": "Satellite measurements show we are heading for another year of below-average ice cover in the Arctic. As sea ice melts during the summer months, two major shipping routes have opened in the Arctic Ocean. In 2008 satellites saw that the Northwest Passage and the Northern Sea Route were open simultaneously for the first time since ...",
-      "publishedAt": "2026-12-30T22:00:45.000Z",
-      "score": 47,
-      "scores": {
-        "recency": 0.64,
-        "reliability": 0.75,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0.5,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
     },
@@ -408,7 +360,7 @@
       "publishedAt": "2026-12-30T22:00:35.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -432,12 +384,36 @@
       "publishedAt": "2026-12-30T10:06:55.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.49,
+        "recency": 0.47,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "7e30e33b472841873ebc49451a01d7a11ea34e5f",
+      "storyKey": "2c5e0e9d7395a546f2a4e742518c6fc3765c1186",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "COSCO rounds off year with $1bn boxship order",
+      "url": "https://splash247.com/cosco-rounds-off-year-with-1bn-boxship-order/",
+      "summary": "China's COSCO Shipping is closing out a bumper year of containership contracting with a $1bn order for 12 newbuilds at compatriot Huangpu Wenchong Shipbuilding. The Shanghai- and Hong Kong-listed liner heavyweight has approved the construction of a dozen 6,000 teu vessels through wholly owned subsidiary COSCO Asset Management. The contracts, signed with the CSSC-controlled shipyard",
+      "publishedAt": "2026-12-31T10:07:46.000Z",
+      "score": 46,
+      "scores": {
+        "recency": 0.83,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -456,37 +432,13 @@
       "publishedAt": "2026-12-30T09:44:25.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.48,
+        "recency": 0.47,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
         "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "549e7ab0fed84c060b85775e06a96a76c26058c4",
-      "storyKey": "35d7ac94eb6c729d43ac88ca032406a222b7c742",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Car Carrier Loaded With 3,000 Cars Catches Fire After Projectile Strike Off UAE's Fujairah",
-      "url": "https://www.marineinsight.com/car-carrier-projectile-fire-fujairah/?utm_source=rss utm_medium=rss utm_campaign=car-carrier-projectile-fire-fujairah",
-      "summary": "A car carrier identified as the YT Victory caught fire after an unknown projectile struck it off Fujairah in the UAE on December 30, 2026, UKMTO reported.",
-      "publishedAt": "2026-12-31T12:03:51.000Z",
-      "score": 46,
-      "scores": {
-        "recency": 0.88,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0.5,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -504,7 +456,7 @@
       "publishedAt": "2026-12-31T11:55:05.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.88,
+        "recency": 0.86,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -528,12 +480,36 @@
       "publishedAt": "2026-12-30T22:00:59.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "730604f8e5fb05ca1e502afb0940c55abedd1819",
+      "storyKey": "64a8f0145def29395704b081d4d203f2f002e2de",
+      "sourceId": "hellenic",
+      "sourceName": "Hellenic Shipping News",
+      "tier": "press",
+      "reliability": 0.75,
+      "title": "Arctic shipping routes open",
+      "url": "https://www.hellenicshippingnews.com/arctic-shipping-routes-open/",
+      "summary": "Satellite measurements show we are heading for another year of below-average ice cover in the Arctic. As sea ice melts during the summer months, two major shipping routes have opened in the Arctic Ocean. In 2008 satellites saw that the Northwest Passage and the Northern Sea Route were open simultaneously for the first time since ...",
+      "publishedAt": "2026-12-30T22:00:45.000Z",
+      "score": 46,
+      "scores": {
+        "recency": 0.62,
+        "reliability": 0.75,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -552,7 +528,7 @@
       "publishedAt": "2026-12-30T22:00:37.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -576,7 +552,7 @@
       "publishedAt": "2026-12-30T22:00:33.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -600,12 +576,36 @@
       "publishedAt": "2026-12-30T10:08:00.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.49,
+        "recency": 0.47,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0.5,
         "shareability": 1,
+        "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "549e7ab0fed84c060b85775e06a96a76c26058c4",
+      "storyKey": "35d7ac94eb6c729d43ac88ca032406a222b7c742",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Car Carrier Loaded With 3,000 Cars Catches Fire After Projectile Strike Off UAE's Fujairah",
+      "url": "https://www.marineinsight.com/car-carrier-projectile-fire-fujairah/?utm_source=rss utm_medium=rss utm_campaign=car-carrier-projectile-fire-fujairah",
+      "summary": "A car carrier identified as the YT Victory caught fire after an unknown projectile struck it off Fujairah in the UAE on December 30, 2026, UKMTO reported.",
+      "publishedAt": "2026-12-31T12:03:51.000Z",
+      "score": 45,
+      "scores": {
+        "recency": 0.86,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 0,
         "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -624,7 +624,7 @@
       "publishedAt": "2026-12-30T22:00:49.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -648,7 +648,7 @@
       "publishedAt": "2026-12-30T23:27:52.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.66,
+        "recency": 0.65,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -672,7 +672,7 @@
       "publishedAt": "2026-12-30T19:52:36.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.61,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -720,36 +720,12 @@
       "publishedAt": "2026-12-30T20:12:56.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.61,
+        "recency": 0.6,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "f79f57400ec115f2e3502eb7a99428480583d726",
-      "storyKey": "b892ff549e25a70c057581429047eaaeac66ee7b",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes",
-      "url": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/",
-      "summary": "Iran said on Thursday that it was ready for a return to open warfare after US President Donald Trump reportedly met top security officials to discuss next steps in the conflict including a possible resumption of military action.",
-      "publishedAt": "2026-12-31T12:50:41.000Z",
-      "score": 42,
-      "scores": {
-        "recency": 0.9,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0.5,
-        "seafarerValue": 0,
-        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -768,31 +744,7 @@
       "publishedAt": "2026-12-30T20:16:30.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.61,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "0672fee891a94cd33ecace92238c7feff4e25ddb",
-      "storyKey": "f19fae34b446b0573eadca4b94d9dfe179cf363f",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "U.S. Navy Assesses Threat to Merchant Shipping Near Cuba as ‘Low’",
-      "url": "https://gcaptain.com/u-s-navy-assesses-threat-to-merchant-shipping-near-cuba-as-low/",
-      "summary": "The U.S. Navy is assessing the threat to commercial shipping near Cuba as “low” following Monday’s U.S. military strikes in Havana, even as the Trump administration continues to invoke maritime...",
-      "publishedAt": "2026-12-30T17:24:00.000Z",
-      "score": 42,
-      "scores": {
-        "recency": 0.57,
+        "recency": 0.6,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -840,7 +792,7 @@
       "publishedAt": "2026-12-31T11:56:40.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.88,
+        "recency": 0.86,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -864,12 +816,60 @@
       "publishedAt": "2026-12-31T11:52:55.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.88,
+        "recency": 0.86,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "f79f57400ec115f2e3502eb7a99428480583d726",
+      "storyKey": "b892ff549e25a70c057581429047eaaeac66ee7b",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes",
+      "url": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/",
+      "summary": "Iran said on Thursday that it was ready for a return to open warfare after US President Donald Trump reportedly met top security officials to discuss next steps in the conflict including a possible resumption of military action.",
+      "publishedAt": "2026-12-31T12:50:41.000Z",
+      "score": 41,
+      "scores": {
+        "recency": 0.88,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "0672fee891a94cd33ecace92238c7feff4e25ddb",
+      "storyKey": "f19fae34b446b0573eadca4b94d9dfe179cf363f",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "U.S. Navy Assesses Threat to Merchant Shipping Near Cuba as ‘Low’",
+      "url": "https://gcaptain.com/u-s-navy-assesses-threat-to-merchant-shipping-near-cuba-as-low/",
+      "summary": "The U.S. Navy is assessing the threat to commercial shipping near Cuba as “low” following Monday’s U.S. military strikes in Havana, even as the Trump administration continues to invoke maritime...",
+      "publishedAt": "2026-12-30T17:24:00.000Z",
+      "score": 41,
+      "scores": {
+        "recency": 0.56,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -888,7 +888,7 @@
       "publishedAt": "2026-12-30T10:30:00.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.49,
+        "recency": 0.48,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -896,30 +896,6 @@
         "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "6df67186768aed3a36650312448b7b277de5986b",
-      "storyKey": "f2636694bd458db82dd0855f4fede0e9b2c10dfc",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "101-Year-Old Historic Schooner Sinks Off US Coast After Running Aground In Powerful Storm",
-      "url": "https://www.marineinsight.com/historic-schooner-roseway-submerged-maine-storm/?utm_source=rss utm_medium=rss utm_campaign=historic-schooner-roseway-submerged-maine-storm",
-      "summary": "Historic schooner Roseway became submerged off Maine after running aground in a nor'easter, and the US Coast Guard rescued 3 people and 2 dogs on board.",
-      "publishedAt": "2026-12-30T12:53:48.000Z",
-      "score": 41,
-      "scores": {
-        "recency": 0.52,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0.5,
-        "regulatoryImportance": 0.5,
         "corroboratingOutlets": 1
       }
     },
@@ -936,7 +912,7 @@
       "publishedAt": "2026-12-30T22:00:47.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -960,7 +936,7 @@
       "publishedAt": "2026-12-30T09:59:04.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.48,
+        "recency": 0.47,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -984,7 +960,7 @@
       "publishedAt": "2026-12-31T10:00:00.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.84,
+        "recency": 0.82,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1008,7 +984,55 @@
       "publishedAt": "2026-12-30T09:30:00.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.48,
+        "recency": 0.47,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "6df67186768aed3a36650312448b7b277de5986b",
+      "storyKey": "f2636694bd458db82dd0855f4fede0e9b2c10dfc",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "101-Year-Old Historic Schooner Sinks Off US Coast After Running Aground In Powerful Storm",
+      "url": "https://www.marineinsight.com/historic-schooner-roseway-submerged-maine-storm/?utm_source=rss utm_medium=rss utm_campaign=historic-schooner-roseway-submerged-maine-storm",
+      "summary": "Historic schooner Roseway became submerged off Maine after running aground in a nor'easter, and the US Coast Guard rescued 3 people and 2 dogs on board.",
+      "publishedAt": "2026-12-30T12:53:48.000Z",
+      "score": 40,
+      "scores": {
+        "recency": 0.51,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0.5,
+        "regulatoryImportance": 0.5,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "c2c5bc02223e23c2542d8437c8d369217c3ff39e",
+      "storyKey": "9a49d37e5463467bb6e18f3c285276d727aea395",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Trump Administration Increasingly Invokes Shipping Security to Justify Cuba Strikes, but Where Was the Threat?",
+      "url": "https://gcaptain.com/trump-administration-increasingly-invokes-shipping-security-to-justify-cuba-strikes-but-where-was-the-threat/",
+      "summary": "The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually...",
+      "publishedAt": "2026-12-29T23:55:41.000Z",
+      "score": 38,
+      "scores": {
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -1030,9 +1054,9 @@
       "url": "https://maritime-executive.com/article/croatian-fast-ferry-s-first-mate-faces-charges-after-deadly-collision",
       "summary": "The first officer of a Croatian ferry faces serious charges in connection with a collision that killed four people on a sailboat earlier this year. On...",
       "publishedAt": "2026-12-30T01:55:00.000Z",
-      "score": 39,
+      "score": 38,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1054,110 +1078,14 @@
       "url": "https://gcaptain.com/cadeler-lands-major-offshore-wind-contract-as-scotlands-inch-cape-delivers-first-power/",
       "summary": "Offshore wind installation giant Cadeler has secured a major foundation transport and installation contract in Europe worth an estimated €200 million to €300 million, further expanding its business beyond its...",
       "publishedAt": "2026-12-30T19:46:38.000Z",
-      "score": 38,
+      "score": 37,
       "scores": {
-        "recency": 0.61,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "c2c5bc02223e23c2542d8437c8d369217c3ff39e",
-      "storyKey": "9a49d37e5463467bb6e18f3c285276d727aea395",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Trump Administration Increasingly Invokes Shipping Security to Justify Cuba Strikes, but Where Was the Threat?",
-      "url": "https://gcaptain.com/trump-administration-increasingly-invokes-shipping-security-to-justify-cuba-strikes-but-where-was-the-threat/",
-      "summary": "The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually...",
-      "publishedAt": "2026-12-29T23:55:41.000Z",
-      "score": 38,
-      "scores": {
-        "recency": 0.38,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "672da3b44d6a76f643d1e430576b1859e99876a5",
-      "storyKey": "ff8bcbaa12c836dbf7e4729c78a2160d193c4c80",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Sale of Zim to Hapag-Lloyd and Israeli Investors Begins to Draw Support",
-      "url": "https://maritime-executive.com/article/sale-of-zim-to-hapag-lloyd-and-israeli-investors-begins-to-draw-support",
-      "summary": "The sale of container carrier Zim, which would see it split apart, with parts going to Hapag-Lloyd and Israeli investors, is beginning to win supporte...",
-      "publishedAt": "2026-12-30T22:41:41.000Z",
-      "score": 38,
-      "scores": {
-        "recency": 0.65,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "8b03930cc713c021199b5a12eb0508ab121c0a78",
-      "storyKey": "cba0d4607f85c0625251ae1207554cad1013ff5a",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Second Tanker Hit at Port of Jazan, Saudi Arabia",
-      "url": "https://maritime-executive.com/article/second-tanker-hit-at-port-of-jazan-saudi-arabia",
-      "summary": "On Wednesday morning, a tanker was hit near the Jazan refinery on Saudi Arabia's Red Sea coast, the latest Houthi strike on Saudi energy interests in...",
-      "publishedAt": "2026-12-30T22:28:00.000Z",
-      "score": 38,
-      "scores": {
-        "recency": 0.65,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "1fa455d2a647134bed816351d37c3c53e1a41110",
-      "storyKey": "c7be86ece91a59290681275c4cc6a4a23e0d76d2",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
-      "url": "https://gcaptain.com/chinas-lng-imports-set-for-eight-year-low-as-war-curbs-demand/",
-      "summary": "Chinese liquefied natural gas imports are poised to fall to the lowest in eight years, after elevated prices triggered by the US-Iran war curbed demand from one of the world’s biggest buyers.",
-      "publishedAt": "2026-12-31T12:48:12.000Z",
-      "score": 37,
-      "scores": {
-        "recency": 0.9,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -1200,13 +1128,61 @@
       "publishedAt": "2026-12-31T01:10:33.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.69,
+        "recency": 0.67,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "672da3b44d6a76f643d1e430576b1859e99876a5",
+      "storyKey": "ff8bcbaa12c836dbf7e4729c78a2160d193c4c80",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Sale of Zim to Hapag-Lloyd and Israeli Investors Begins to Draw Support",
+      "url": "https://maritime-executive.com/article/sale-of-zim-to-hapag-lloyd-and-israeli-investors-begins-to-draw-support",
+      "summary": "The sale of container carrier Zim, which would see it split apart, with parts going to Hapag-Lloyd and Israeli investors, is beginning to win supporte...",
+      "publishedAt": "2026-12-30T22:41:41.000Z",
+      "score": 37,
+      "scores": {
+        "recency": 0.63,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "8b03930cc713c021199b5a12eb0508ab121c0a78",
+      "storyKey": "cba0d4607f85c0625251ae1207554cad1013ff5a",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Second Tanker Hit at Port of Jazan, Saudi Arabia",
+      "url": "https://maritime-executive.com/article/second-tanker-hit-at-port-of-jazan-saudi-arabia",
+      "summary": "On Wednesday morning, a tanker was hit near the Jazan refinery on Saudi Arabia's Red Sea coast, the latest Houthi strike on Saudi energy interests in...",
+      "publishedAt": "2026-12-30T22:28:00.000Z",
+      "score": 37,
+      "scores": {
+        "recency": 0.63,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -1224,7 +1200,7 @@
       "publishedAt": "2026-12-30T19:35:00.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1248,12 +1224,36 @@
       "publishedAt": "2026-12-31T12:04:48.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.88,
+        "recency": 0.86,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "1fa455d2a647134bed816351d37c3c53e1a41110",
+      "storyKey": "c7be86ece91a59290681275c4cc6a4a23e0d76d2",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
+      "url": "https://gcaptain.com/chinas-lng-imports-set-for-eight-year-low-as-war-curbs-demand/",
+      "summary": "Chinese liquefied natural gas imports are poised to fall to the lowest in eight years, after elevated prices triggered by the US-Iran war curbed demand from one of the world’s biggest buyers.",
+      "publishedAt": "2026-12-31T12:48:12.000Z",
+      "score": 36,
+      "scores": {
+        "recency": 0.88,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -1272,36 +1272,12 @@
       "publishedAt": "2026-12-30T17:47:13.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.58,
+        "recency": 0.57,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "2ec1e2d8a8d615807adb21a421660b917a40c5c2",
-      "storyKey": "c6cc1470199c01ce4c0e81be3a830944358986d9",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Evergreen promotes company veteran to president",
-      "url": "https://splash247.com/evergreen-promotes-company-veteran-to-president/",
-      "summary": "Taiwanese liner giant Evergreen Marine has named company veteran Lin Wen-kuei as its next president, succeeding the retiring Wu Kuang-hui. Lin, currently chief executive vice president, will take over at the world’s seventh-largest containerline on February 1 next year, following board approval this week. He will also assume the role of company spokesman. Lin joined",
-      "publishedAt": "2026-12-30T11:00:00.000Z",
-      "score": 36,
-      "scores": {
-        "recency": 0.5,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -1320,7 +1296,7 @@
       "publishedAt": "2026-12-30T16:40:35.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.56,
+        "recency": 0.55,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -1344,7 +1320,7 @@
       "publishedAt": "2026-12-31T11:52:09.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.88,
+        "recency": 0.86,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0.5,
@@ -1368,7 +1344,7 @@
       "publishedAt": "2026-12-30T12:51:53.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.52,
+        "recency": 0.51,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1392,7 +1368,7 @@
       "publishedAt": "2026-12-30T22:00:57.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1400,54 +1376,6 @@
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0.5,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "db3e9acb31c04eafee03101b3b313723e534d873",
-      "storyKey": "775cab75bcfba6e96ef0f903fb64ae17d694619b",
-      "sourceId": "hellenic",
-      "sourceName": "Hellenic Shipping News",
-      "tier": "press",
-      "reliability": 0.75,
-      "title": "From Hormuz To Houston, Embedded Volatility Shapes Dirty Tanker Freight",
-      "url": "https://www.hellenicshippingnews.com/from-hormuz-to-houston-embedded-volatility-shapes-dirty-tanker-freight/",
-      "summary": "The global dirty tanker market enters 2027 with a new organizing principle: volatility is no longer confined to a single vessel class, loading region or trade lane. The disruption in 2026 transformed crude routing, vessel selection and the pace at which localized tightness spreads globally. Route diversification following the Hormuz disruption is reshaping vessel economics, ...",
-      "publishedAt": "2026-12-30T22:00:55.000Z",
-      "score": 36,
-      "scores": {
-        "recency": 0.64,
-        "reliability": 0.75,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "605db03a62aab0666c72f24ee049c199292e0f4c",
-      "storyKey": "a00780bc203cb6b7c1b07e61787a78c68165bc6b",
-      "sourceId": "hellenic",
-      "sourceName": "Hellenic Shipping News",
-      "tier": "press",
-      "reliability": 0.75,
-      "title": "Panama Canal to cap ship transits due to El Nino drought",
-      "url": "https://www.hellenicshippingnews.com/panama-canal-to-cap-ship-transits-due-to-el-nino-drought/",
-      "summary": "The Panama Canal will cut the number of ships passing through it starting next month due to a lack of rainfall as the El Nino weather pattern takes hold over the region, the canal operator said on Thursday. The vital waterway across Panama in Central America links the Atlantic and Pacific Oceans. About 5% of ...",
-      "publishedAt": "2026-12-30T22:00:53.000Z",
-      "score": 36,
-      "scores": {
-        "recency": 0.64,
-        "reliability": 0.75,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
     },
@@ -1464,7 +1392,7 @@
       "publishedAt": "2026-12-30T22:00:43.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1472,6 +1400,30 @@
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0.5,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "2ec1e2d8a8d615807adb21a421660b917a40c5c2",
+      "storyKey": "c6cc1470199c01ce4c0e81be3a830944358986d9",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Evergreen promotes company veteran to president",
+      "url": "https://splash247.com/evergreen-promotes-company-veteran-to-president/",
+      "summary": "Taiwanese liner giant Evergreen Marine has named company veteran Lin Wen-kuei as its next president, succeeding the retiring Wu Kuang-hui. Lin, currently chief executive vice president, will take over at the world’s seventh-largest containerline on February 1 next year, following board approval this week. He will also assume the role of company spokesman. Lin joined",
+      "publishedAt": "2026-12-30T11:00:00.000Z",
+      "score": 35,
+      "scores": {
+        "recency": 0.48,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
     },
@@ -1488,7 +1440,7 @@
       "publishedAt": "2026-12-30T08:31:00.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.47,
+        "recency": 0.46,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1512,11 +1464,59 @@
       "publishedAt": "2026-12-30T08:29:00.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.47,
+        "recency": 0.46,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0.5,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "db3e9acb31c04eafee03101b3b313723e534d873",
+      "storyKey": "775cab75bcfba6e96ef0f903fb64ae17d694619b",
+      "sourceId": "hellenic",
+      "sourceName": "Hellenic Shipping News",
+      "tier": "press",
+      "reliability": 0.75,
+      "title": "From Hormuz To Houston, Embedded Volatility Shapes Dirty Tanker Freight",
+      "url": "https://www.hellenicshippingnews.com/from-hormuz-to-houston-embedded-volatility-shapes-dirty-tanker-freight/",
+      "summary": "The global dirty tanker market enters 2027 with a new organizing principle: volatility is no longer confined to a single vessel class, loading region or trade lane. The disruption in 2026 transformed crude routing, vessel selection and the pace at which localized tightness spreads globally. Route diversification following the Hormuz disruption is reshaping vessel economics, ...",
+      "publishedAt": "2026-12-30T22:00:55.000Z",
+      "score": 35,
+      "scores": {
+        "recency": 0.62,
+        "reliability": 0.75,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "605db03a62aab0666c72f24ee049c199292e0f4c",
+      "storyKey": "a00780bc203cb6b7c1b07e61787a78c68165bc6b",
+      "sourceId": "hellenic",
+      "sourceName": "Hellenic Shipping News",
+      "tier": "press",
+      "reliability": 0.75,
+      "title": "Panama Canal to cap ship transits due to El Nino drought",
+      "url": "https://www.hellenicshippingnews.com/panama-canal-to-cap-ship-transits-due-to-el-nino-drought/",
+      "summary": "The Panama Canal will cut the number of ships passing through it starting next month due to a lack of rainfall as the El Nino weather pattern takes hold over the region, the canal operator said on Thursday. The vital waterway across Panama in Central America links the Atlantic and Pacific Oceans. About 5% of ...",
+      "publishedAt": "2026-12-30T22:00:53.000Z",
+      "score": 35,
+      "scores": {
+        "recency": 0.62,
+        "reliability": 0.75,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
@@ -1536,7 +1536,7 @@
       "publishedAt": "2026-12-30T22:00:29.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -1560,7 +1560,7 @@
       "publishedAt": "2026-12-31T04:06:00.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.74,
+        "recency": 0.72,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1584,7 +1584,7 @@
       "publishedAt": "2026-12-30T08:29:00.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.47,
+        "recency": 0.46,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1608,7 +1608,7 @@
       "publishedAt": "2026-12-31T02:10:00.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.7,
+        "recency": 0.69,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1632,7 +1632,7 @@
       "publishedAt": "2026-12-30T01:41:52.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1656,7 +1656,7 @@
       "publishedAt": "2026-12-31T12:03:02.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.88,
+        "recency": 0.86,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1680,7 +1680,7 @@
       "publishedAt": "2026-12-31T11:59:23.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.88,
+        "recency": 0.86,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1704,7 +1704,7 @@
       "publishedAt": "2026-12-30T22:00:51.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1728,7 +1728,7 @@
       "publishedAt": "2026-12-30T22:00:39.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1752,7 +1752,7 @@
       "publishedAt": "2026-12-30T20:32:00.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.62,
+        "recency": 0.6,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1776,7 +1776,7 @@
       "publishedAt": "2026-12-30T22:00:31.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1800,7 +1800,7 @@
       "publishedAt": "2026-12-30T22:00:27.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1824,7 +1824,7 @@
       "publishedAt": "2026-12-30T22:00:25.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1848,7 +1848,7 @@
       "publishedAt": "2026-12-30T08:30:00.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.47,
+        "recency": 0.46,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1872,7 +1872,7 @@
       "publishedAt": "2026-12-30T08:27:00.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.47,
+        "recency": 0.46,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1896,7 +1896,7 @@
       "publishedAt": "2026-12-31T00:15:54.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.67,
+        "recency": 0.66,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1920,7 +1920,7 @@
       "publishedAt": "2026-12-30T22:00:54.000Z",
       "score": 25,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0,
