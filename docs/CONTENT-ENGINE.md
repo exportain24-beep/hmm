@@ -78,3 +78,13 @@ Layout: full-bleed authentic incident photo, slanted yellow category badge top l
 - Daily video desk: `npx tsx src/pipeline/cli.ts topics-next` and take the highest-priority open topic of each stream (skip one only if it cannot be verified or would break visual variety, and say why). Mark it `"status": "used"`, `"usedBy": <spec id>`, `"usedAt": <date>`. A topic may come back only as a new topic entry at another level.
 - Weekly topic scout: explores imo.org (Our Work, conventions, Media Centre, recent MSC/MEPC outcomes, entry-into-force dates) and admiralty.co.uk (charts, ENC/ECDIS, publications, MSI, S-100) plus mariners' recurring questions (PSC annual reports and CICs, MAIB/NTSB/TSIB lessons, CoC oral syllabi), adds new topics and re-scores open ones. `startFrom` is only where to begin: every fact is verified on the primary source before scripting.
 - Rebuild/merge the seed list: `python3 tools/build-topic-backlog.py` (keeps status and topics the scout added).
+
+## Core basics first (owner, 31 Dec 2026)
+
+HeyMariner Shorts are mostly the common, basic, regularly needed things: COLREG lights, day shapes, sound signals
+and the steering rules; IALA buoyage; bridge and engine-room watch duties; everyday deck work (anchoring, mooring,
+draught, log book, position fixing) and engine-room work (purifier, boiler, pumps, cooling, generators, bilge/OWS);
+routine safety (alarms, drills, extinguishers, lifejackets, PPE, permits, enclosed space).
+`tools/core-syllabus.py` seeds these as backlog topics with the tag `core` (weight 40) and re-scores the backlog:
+L4/L5 topics -15, niche news/amendments/rare cargoes -20. The desk makes at least 5 of every 6 Shorts from `core`
+topics, one simple idea each, at L1-L2 depth, and at most 1 niche/news topic a day.
