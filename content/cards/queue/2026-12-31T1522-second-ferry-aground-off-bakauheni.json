@@ -1,0 +1,78 @@
+{
+  "id": "second-ferry-aground-off-bakauheni",
+  "type": "incident",
+  "headline": "Second Ferry Aground Off Bakauheni in Four Days",
+  "headlineAccent": "in Four Days",
+  "subheadline": "What does Sunda Strait weather mean for ro-pax ops?",
+  "location": "BAKAUHENI, INDONESIA",
+  "dateLabel": "30 DEC 2026",
+  "insight": "Ro-pax Rishel grounded off Rimau Balak Island on 30 Dec; all 300 passengers evacuated, freed by four tugs. Tribuana 1, 718 aboard, grounded nearby on 27 Dec.",
+  "eventId": "HM-2026-123104",
+  "priorityScore": 62,
+  "publishAtUtc": "2026-12-31T15:22:00Z",
+  "pillar": "news",
+  "audience": [
+    "Master",
+    "OOW",
+    "DPA",
+    "Ferry Operator",
+    "Pilot"
+  ],
+  "sources": [
+    {
+      "title": "Grounded ferry refloated off Lampung, Indonesia; all 300 passengers safe",
+      "publisher": "Baird Maritime",
+      "url": "https://www.bairdmaritime.com/security/incidents/accidents/rishel-ferry-refloated-off-sumatra",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Two Ferries Run Aground off South Sumatra Port in One Week",
+      "publisher": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/two-ferries-run-aground-off-south-sumatra-port-in-one-week",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Indonesian ferry with 718 people runs aground",
+      "publisher": "Marine Insight",
+      "url": "https://www.marineinsight.com/indonesian-ferry-718-people-runs-aground/",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "KMP Tribuana 1 yang Kandas Dievakuasi, Ratusan Penumpang Dialihkan",
+      "publisher": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261227082346-20-1443257/kmp-tribuana-1-yang-kandas-dievakuasi-ratusan-penumpang-dialihkan",
+      "date": "2026-12-27"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-31T13:45:00Z",
+    "notes": "CORROBORATED: Rishel (6,747 GT ro-pax, Surya Timur Line) left Ciwandan, Banten at 03:16 on 30 Dec 2026 for the Wika Beton berth, Lampung; aground 05:29 about 0.3 nm north of Rimau Balak Island near Bakauheni; 300 passengers evacuated from 14:00, 27 crew stayed aboard; four tugs refloated her at about 23:50 local; berthed Ketapang, South Lampung on 31 Dec; 216 vehicles aboard; KNKT (NTSC) investigating (Baird Maritime 31 Dec; MarEx 31 Dec reports two groundings near Bakauheni within a week). Tribuana 1 (Bakauheni-Merak) grounded off Kelapa Island shortly after departure on 27 Dec; 666 passengers and 52 crew safe; freed herself astern and returned to pier 4 (CNN Indonesia, CNBC Indonesia, Marine Insight citing Basarnas/KSOP). UNCONFIRMED, not used: cause of the Rishel grounding (not stated); Tribuana 1 cause given only as suspected bad weather/strong winds. Event dates 27 and 30 Dec vs reports 27-31 Dec vs card 31 Dec: recent. Photo: representative public-domain U.S. Coast Guard photo of a different passenger ferry aground near Jamaica Bay, New York, 2014 (DVIDS 1368278), not either Indonesian ferry."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1405/1368278/2000w_q95.jpg",
+    "credit": "U.S. Coast Guard photo by Petty Officer 3rd Class Ali Blackburn / DVIDS",
+    "license": "Public domain (U.S. government work)",
+    "representative": true
+  },
+  "meta": {
+    "description": "The 6,747 GT ro-pax ferry Rishel ran aground about 0.3 nm north of Rimau Balak Island near Bakauheni, Lampung, early on 30 December 2026 while sailing from Ciwandan, Banten. All 300 passengers were evacuated, the 27 crew stayed aboard, and four tugs refloated the ship that night; Indonesia's KNKT is investigating. Three days earlier, on 27 December, the Merak-bound ferry Tribuana 1 grounded off Kelapa Island near the same port with 666 passengers and 52 crew aboard, all safe.",
+    "keywords": [
+      "Bakauheni",
+      "ferry grounding",
+      "Sunda Strait",
+      "ro-pax safety",
+      "Indonesia ferries"
+    ],
+    "hashtags": [
+      "#FerrySafety",
+      "#Grounding",
+      "#Indonesia",
+      "#MaritimeSafety",
+      "#Shipping"
+    ],
+    "question": "What is your go/no-go rule for departing a tight ferry port in strong winds?",
+    "altText": "Representative public-domain U.S. Coast Guard photo of a passenger ferry aground in shallow water, with HeyMariner card text: second ferry aground off Bakauheni, Indonesia, in four days; all 300 passengers of the Rishel evacuated."
+  }
+}

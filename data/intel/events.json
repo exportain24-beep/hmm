@@ -3800,6 +3800,75 @@
     "industry": 9,
     "source": 8
    }
+  },
+  "HM-2026-123104": {
+   "eventId": "HM-2026-123104",
+   "slug": "second-ferry-aground-off-bakauheni",
+   "type": "incident",
+   "title": "Second Ferry Aground Off Bakauheni in Four Days",
+   "location": "BAKAUHENI, INDONESIA",
+   "eventDate": "2026-12-30",
+   "reportDate": "2026-12-31",
+   "sources": [
+    {
+     "title": "Grounded ferry refloated off Lampung, Indonesia; all 300 passengers safe",
+     "publisher": "Baird Maritime",
+     "url": "https://www.bairdmaritime.com/security/incidents/accidents/rishel-ferry-refloated-off-sumatra",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Two Ferries Run Aground off South Sumatra Port in One Week",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/two-ferries-run-aground-off-south-sumatra-port-in-one-week",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Indonesian ferry with 718 people runs aground",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/indonesian-ferry-718-people-runs-aground/",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "KMP Tribuana 1 yang Kandas Dievakuasi, Ratusan Penumpang Dialihkan",
+     "publisher": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261227082346-20-1443257/kmp-tribuana-1-yang-kandas-dievakuasi-ratusan-penumpang-dialihkan",
+     "date": "2026-12-27"
+    }
+   ],
+   "verifiedFacts": [
+    "Ro-pax Rishel (6,747 GT, Surya Timur Line) aground 05:29 local 30 Dec 2026 about 0.3 nm N of Rimau Balak Island near Bakauheni, en route Ciwandan-Lampung (Wika Beton berth)",
+    "All 300 passengers evacuated from 14:00; 27 crew stayed aboard; 216 vehicles aboard",
+    "Four tugs refloated Rishel ~23:50 local 30 Dec; berthed Ketapang, South Lampung on 31 Dec; KNKT investigating",
+    "Tribuana 1 (Bakauheni-Merak) grounded off Kelapa Island shortly after departure 27 Dec; 666 passengers + 52 crew safe; freed herself astern, returned to pier 4"
+   ],
+   "unverifiedClaims": [
+    "Cause of Rishel grounding not stated",
+    "Tribuana 1 cause only 'suspected bad weather/strong winds' (Basarnas)"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 62,
+   "scoreBreakdown": {
+    "recency": 17,
+    "safety": 14,
+    "operational": 11,
+    "regulatory": 3,
+    "humanConsequence": 6,
+    "industry": 4,
+    "sourceReliability": 7
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-31T13:45Z",
+   "notes": "31 Dec 12:48 desk run: quota 1 (15:22 slot). Both groundings clustered as one event (same port, same week). Rejected this run: Panama Canal 49 ft draft (announced 2 Dec, effective 27 Dec: not new); Fitburg court verdict (5 Nov, old); UKMTO alert 279-26 Hormuz tanker (29 Dec, unnamed, no new facts); TAIC Westport barge report (18 Dec, 2024 event, below threshold vs fresher item); Jindo spill third mate booked (no material change for HM Jindo event); IMO 32-deaths figure (single secondary mention, not verified at source); industry/finance items below threshold. Commons file pages unreachable this run, so a DVIDS public-domain representative photo was used.",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-31T1522-second-ferry-aground-off-bakauheni.json",
+     "publishAtUtc": "2026-12-31T15:22:00Z",
+     "at": "2026-12-31T13:45Z"
+    }
+   ]
   }
  }
 }
