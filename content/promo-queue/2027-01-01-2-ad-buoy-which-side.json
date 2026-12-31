@@ -1,0 +1,340 @@
+{
+  "id": "ad-2027-01-01-buoy-which-side",
+  "template": "site-walkthrough",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "OOW",
+    "Deck Cadet",
+    "Deck Rating",
+    "Master"
+  ],
+  "title": "Name a buoy and the side to pass it, in three steps",
+  "thumbnailText": "WHICH SIDE TO PASS?",
+  "aspect": "9:16",
+  "mood": "curious",
+  "promo": {
+    "service": "Buoys and lights",
+    "guide": "buoys",
+    "page": "https://heymariner.com/buoys",
+    "guideUrl": "https://heymariner.com/guide/buoys",
+    "style": "walkthrough",
+    "hook": "A buoy ahead in the dark. Which mark is it, and which side do you pass?",
+    "safety": "For learning. Your corrected charts and publications come first.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-31.b720dc4e",
+    "facts": [
+      {
+        "fact": "All marks of the IALA system by day and by night: say what you see and get the name and the side to pass, compare region A and B in the same channel",
+        "source": "live feed news 2026-12-30 (Buoys and lights that blink as at sea), feed read 31 Dec 2026, 20:08 UTC"
+      },
+      {
+        "fact": "Choose your region: region B is for the Americas, Japan, Korea and the Philippines; region A is for all other waters",
+        "source": "guide buoys, step 1"
+      },
+      {
+        "fact": "Say what you see: the colours, the top mark or the light; one of them is enough; the mark appears with the side to pass",
+        "source": "guide buoys, step 2"
+      },
+      {
+        "fact": "Open Light characteristics and type the light as the chart writes it, and watch it flash",
+        "source": "guide buoys, step 4; live feed news 2026-12-30"
+      },
+      {
+        "fact": "Result: which mark you see, on which side to pass it, and how its light flashes",
+        "source": "guide buoys, result"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "b-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "NIGHT WATCH",
+      "motif": "lighthouse",
+      "heading": "Which side do you pass?",
+      "narration": "A buoy ahead in the dark. Which mark is it, and which side do you pass?",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 700,
+            "view": "top",
+            "variant": "general",
+            "len": 220,
+            "on": "ahead"
+          },
+          {
+            "type": "buoy",
+            "x": 620,
+            "y": 380,
+            "variant": "east",
+            "s": 0.9,
+            "on": "buoy"
+          },
+          {
+            "type": "light",
+            "x": 620,
+            "y": 300,
+            "color": "#FFFFFF",
+            "pulse": true,
+            "on": "dark"
+          },
+          {
+            "type": "ring",
+            "x": 620,
+            "y": 360,
+            "r2": 110,
+            "color": "#C2410C",
+            "on": "mark"
+          },
+          {
+            "type": "arrow",
+            "x": 500,
+            "y": 590,
+            "to": [
+              580,
+              440
+            ],
+            "color": "#0B7482",
+            "on": "side"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b-problem",
+      "kind": "diagram",
+      "beat": "context",
+      "label": "THE PROBLEM",
+      "motif": "chart",
+      "heading": "Seconds to name the mark",
+      "narration": "Colours, a top mark, a light that flashes. You have seconds to name it. And the same channel is not marked the same in region A and region B.",
+      "diagram": {
+        "bg": "chart",
+        "coast": "channel",
+        "elements": [
+          {
+            "type": "buoy",
+            "x": 280,
+            "y": 280,
+            "variant": "port",
+            "s": 0.8,
+            "on": "colours"
+          },
+          {
+            "type": "buoy",
+            "x": 280,
+            "y": 530,
+            "variant": "starboard",
+            "s": 0.8,
+            "on": "colours"
+          },
+          {
+            "type": "buoy",
+            "x": 720,
+            "y": 400,
+            "variant": "north",
+            "s": 0.8,
+            "on": "top"
+          },
+          {
+            "type": "light",
+            "x": 720,
+            "y": 320,
+            "color": "#FFFFFF",
+            "pulse": true,
+            "on": "flashes"
+          },
+          {
+            "type": "clock",
+            "x": 500,
+            "y": 400,
+            "s": 0.7,
+            "value": 0.1,
+            "color": "#C2410C",
+            "on": "seconds"
+          },
+          {
+            "type": "badge",
+            "x": 300,
+            "y": 120,
+            "text": "REGION A",
+            "on": "region"
+          },
+          {
+            "type": "badge",
+            "x": 700,
+            "y": 120,
+            "text": "REGION B",
+            "color": "#B3126E",
+            "on": "b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b-s1",
+      "kind": "screen",
+      "beat": "explain",
+      "label": "STEP 1",
+      "motif": "chart",
+      "heading": "Choose your region",
+      "narration": "Step one: on HeyMariner, choose your region. Region B is for the Americas, Japan, Korea and the Philippines. Region A is for all other waters.",
+      "screen": {
+        "src": "kit/screens/buoys-1.webp",
+        "style": "tilt",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 290,
+          "zoom": 1.3,
+          "on": "choose"
+        },
+        "marks": [
+          {
+            "on": "B",
+            "x": 48,
+            "y": 272,
+            "w": 472,
+            "h": 66,
+            "label": "Region B",
+            "step": 1
+          },
+          {
+            "on": "A",
+            "x": 48,
+            "y": 193,
+            "w": 400,
+            "h": 66,
+            "label": "Region A",
+            "step": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "b-s2",
+      "kind": "screen",
+      "beat": "explain",
+      "label": "STEP 2",
+      "motif": "lighthouse",
+      "heading": "Say what you see",
+      "narration": "Step two: say what you see. The colours, the top mark or the light: one of them is enough. The mark appears, with the side to pass.",
+      "screen": {
+        "src": "kit/screens/buoys-2.webp",
+        "style": "phone",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 400,
+          "zoom": 1.3,
+          "on": "light"
+        },
+        "marks": [
+          {
+            "on": "light",
+            "x": 44,
+            "y": 264,
+            "w": 498,
+            "h": 80,
+            "label": "Light at night",
+            "step": 3
+          },
+          {
+            "on": "appears",
+            "x": 46,
+            "y": 368,
+            "w": 512,
+            "h": 196,
+            "label": "The mark, side to pass",
+            "step": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "b-s3",
+      "kind": "screen",
+      "beat": "takeaway",
+      "label": "STEP 3",
+      "motif": "lighthouse",
+      "heading": "Watch the light flash",
+      "narration": "Step three: open Light characteristics, type the light as your chart writes it, and watch it flash.",
+      "screen": {
+        "src": "kit/screens/buoys-4.webp",
+        "style": "float",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 260,
+          "zoom": 1.25,
+          "on": "type"
+        },
+        "marks": [
+          {
+            "on": "type",
+            "x": 44,
+            "y": 152,
+            "w": 498,
+            "h": 82,
+            "label": "The light as on the chart",
+            "step": 5
+          },
+          {
+            "on": "flash",
+            "x": 46,
+            "y": 574,
+            "w": 494,
+            "h": 264,
+            "label": "Watch it flash",
+            "step": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "b-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Which mark, which side to pass, and how its light flashes. Free, no account needed, on heymariner.com.",
+      "body": "Buoys and lights. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner buoys guide",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/buoys"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2027-01-01",
+    "notes": "Live feed news of 2026-12-30 (read 31 Dec 2026, 20:08 UTC), guide buoys steps 1, 2, 4 and result. No live figures. The light and the mark on the screenshots are not read out."
+  },
+  "meta": {
+    "description": "A buoy in the dark and seconds to name it. Choose your region, say what you see, and HeyMariner names the mark and the side to pass. Type a light from your chart and watch it flash.",
+    "keywords": [
+      "buoys",
+      "IALA",
+      "cardinal marks",
+      "light characteristics",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#Buoyage",
+      "#Navigation",
+      "#DeckCadet"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-buoy-which-side"
+  }
+}

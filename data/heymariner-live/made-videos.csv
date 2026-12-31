@@ -30,3 +30,5 @@ date,service,guide,hook,format,main picture,file
 2026-12-30,Ship calculators (Metacentric height GM),gm,Slack tanks after bunkering. What is your GM now?,calculator,gm-2,2026-12-31-6-ad-gm-is-not-enough.json
 2026-12-30,Learning Path,learn,"Your next rank. A pile of books, notes on your phone, and no order. Or one path?",comparison,learn-2,2026-12-31-7-ad-next-rank-one-path.json
 2026-12-31,Navigation lights,navigation-lights,"Night watch. Two lights in the dark, red over white. What is she doing?",new-feature,navigation-lights-2,2027-01-01-1-ad-red-over-white.json
+2026-12-31,Buoys and lights,buoys,"A buoy ahead in the dark. Which mark is it, and which side do you pass?",walkthrough,buoys-2,2027-01-01-2-ad-buoy-which-side.json
+2026-12-31,Flags and signals,flags,"Pilot station ahead. One flag says I require a pilot. Another says pilot on board. Which is which?",problem-solution,flags-3,2027-01-01-3-ad-pilot-flag-g-or-h.json

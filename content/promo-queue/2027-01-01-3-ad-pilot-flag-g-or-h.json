@@ -1,0 +1,302 @@
+{
+  "id": "ad-2027-01-01-pilot-flag-g-or-h",
+  "template": "site-problem",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "Deck Cadet",
+    "OOW",
+    "Deck Rating",
+    "Master"
+  ],
+  "title": "I require a pilot, or pilot on board? Find any flag in seconds",
+  "thumbnailText": "G OR H?",
+  "aspect": "9:16",
+  "mood": "curious",
+  "promo": {
+    "service": "Flags and signals",
+    "guide": "flags",
+    "page": "https://heymariner.com/tools/nautical-flags",
+    "guideUrl": "https://heymariner.com/guide/flags",
+    "style": "problem-solution",
+    "hook": "Pilot station ahead. One flag says I require a pilot. Another says pilot on board. Which is which?",
+    "safety": "For learning. For a real signal, use the code book on the bridge.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-31.b720dc4e",
+    "facts": [
+      {
+        "fact": "G: I require a pilot. H: pilot on board",
+        "source": "brief 6.18, facts for quizzes"
+      },
+      {
+        "fact": "All 40 signal flags with meanings, a speller and a quiz",
+        "source": "brief 6.18"
+      },
+      {
+        "fact": "Look up a flag you see: search by colour or meaning, for example yellow or pilot",
+        "source": "guide flags, step 3"
+      },
+      {
+        "fact": "Press Start the quiz and choose the letter of each flag; a few rounds a day are enough before an exam",
+        "source": "guide flags, step 4"
+      },
+      {
+        "fact": "For a real signal use the book on the bridge",
+        "source": "guide flags, when it does not work"
+      },
+      {
+        "fact": "serviceOfTheDay: Flags and signals",
+        "source": "live feed, read 31 Dec 2026, 20:08 UTC"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "f-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "PILOT STATION",
+      "motif": "voyage",
+      "heading": "G or H?",
+      "narration": "Pilot station ahead. One flag says I require a pilot. Another says pilot on board. Which is which?",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 620,
+            "y": 560,
+            "view": "side",
+            "variant": "general",
+            "len": 460,
+            "on": "pilot"
+          },
+          {
+            "type": "ship",
+            "x": 180,
+            "y": 560,
+            "view": "side",
+            "variant": "pilotboat",
+            "len": 200,
+            "on": "station"
+          },
+          {
+            "type": "arrow",
+            "x": 290,
+            "y": 500,
+            "to": [
+              400,
+              500
+            ],
+            "color": "#0B7482",
+            "on": "flag"
+          },
+          {
+            "type": "ring",
+            "x": 640,
+            "y": 330,
+            "r2": 90,
+            "color": "#C2410C",
+            "on": "which"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f-old",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "THE OLD WAY",
+      "motif": "voyage",
+      "heading": "Learned once, half forgotten",
+      "narration": "Forty signal flags, learned once for an exam, and half forgotten when you need one. G is I require a pilot. H is pilot on board.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "value",
+            "x": 500,
+            "y": 150,
+            "from": 0,
+            "to2": 40,
+            "unit": "signal flags",
+            "decimals": 0,
+            "color": "#C2410C",
+            "on": "forty"
+          },
+          {
+            "type": "doc",
+            "x": 300,
+            "y": 330,
+            "text": "EXAM",
+            "on": "exam"
+          },
+          {
+            "type": "cross",
+            "x": 700,
+            "y": 330,
+            "color": "#B3126E",
+            "on": "forgotten"
+          },
+          {
+            "type": "badge",
+            "x": 250,
+            "y": 540,
+            "text": "G",
+            "on": "g"
+          },
+          {
+            "type": "label",
+            "x": 560,
+            "y": 540,
+            "text": "I REQUIRE A PILOT",
+            "to": [
+              300,
+              540
+            ],
+            "on": "require"
+          },
+          {
+            "type": "badge",
+            "x": 250,
+            "y": 680,
+            "text": "H",
+            "color": "#047857",
+            "on": "h"
+          },
+          {
+            "type": "label",
+            "x": 560,
+            "y": 680,
+            "text": "PILOT ON BOARD",
+            "to": [
+              300,
+              680
+            ],
+            "on": "board"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f-find",
+      "kind": "screen",
+      "beat": "example",
+      "label": "ON HEYMARINER",
+      "motif": "voyage",
+      "heading": "Find the flag you see",
+      "narration": "On HeyMariner, look up the flag you see. Search by colour or meaning, like yellow, and the flags appear with what they say.",
+      "screen": {
+        "src": "kit/screens/flags-3.webp",
+        "style": "float",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 420,
+          "zoom": 1.25,
+          "on": "search"
+        },
+        "marks": [
+          {
+            "on": "search",
+            "x": 22,
+            "y": 190,
+            "w": 540,
+            "h": 76,
+            "label": "Find by colour or meaning",
+            "step": 1
+          },
+          {
+            "on": "appear",
+            "x": 22,
+            "y": 592,
+            "w": 542,
+            "h": 124,
+            "label": "G Golf: I require a pilot",
+            "step": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f-quiz",
+      "kind": "screen",
+      "beat": "takeaway",
+      "label": "KEEP IT",
+      "motif": "voyage",
+      "heading": "A few rounds a day",
+      "narration": "Then press Start the quiz and choose the letter of each flag. A few rounds a day are enough before an exam.",
+      "screen": {
+        "src": "kit/screens/flags-4.webp",
+        "style": "phone",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 300,
+          "zoom": 1.3,
+          "on": "quiz"
+        },
+        "marks": [
+          {
+            "on": "choose",
+            "x": 52,
+            "y": 180,
+            "w": 481,
+            "h": 328,
+            "label": "Choose the letter",
+            "step": 3
+          },
+          {
+            "on": "rounds",
+            "x": 46,
+            "y": 114,
+            "w": 494,
+            "h": 58,
+            "label": "Flag 1 of 10",
+            "step": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "f-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Flags and signals. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner nautical flags guide",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/flags"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2027-01-01",
+    "notes": "Brief 6.18 (G and H, 40 flags), guide flags steps 3 and 4 and its note on the code book. No live figures."
+  },
+  "meta": {
+    "description": "G or H at the pilot station? Search any signal flag by colour or meaning and see what it says. Then a few quiz rounds a day before your exam.",
+    "keywords": [
+      "signal flags",
+      "International Code of Signals",
+      "pilot flag",
+      "flag quiz",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#SignalFlags",
+      "#DeckCadet",
+      "#Seamanship"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-pilot-flag-g-or-h"
+  }
+}
