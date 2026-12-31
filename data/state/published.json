@@ -2698,5 +2698,37 @@
         "at": "2026-12-31T10:02:34.124Z"
       }
     }
+  },
+  "2026-12-31-mayday-pan-pan-securite-engine-failure-drifting": {
+    "title": "MAYDAY, PAN PAN or SECURITE: which priority when your engine fails off the coast?",
+    "producedAt": "2026-12-31T12:02:37.057Z",
+    "platforms": {
+      "youtube": {
+        "id": "s9Q1Afq28_s",
+        "url": "https://www.youtube.com/watch?v=s9Q1Afq28_s",
+        "at": "2026-12-31T13:00:21.749Z"
+      },
+      "facebook": {
+        "id": "2429197521213373",
+        "url": "https://www.facebook.com/reel/2429197521213373",
+        "at": "2026-12-31T13:00:32.640Z"
+      },
+      "instagram": {
+        "id": "18119574926625044",
+        "at": "2026-12-31T13:02:08.139Z"
+      },
+      "tiktok": {
+        "id": "6b365253bb0f54f22dde6bb6",
+        "at": "2026-12-31T13:02:21.764Z"
+      },
+      "linkedin": {
+        "id": "6b36525e1ce30ac4b7791d59",
+        "at": "2026-12-31T13:02:32.721Z"
+      },
+      "x": {
+        "id": "6b3652692d966fc1e330ccb7",
+        "at": "2026-12-31T13:02:41.857Z"
+      }
+    }
   }
 }
