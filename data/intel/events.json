@@ -3927,6 +3927,71 @@
      "at": "2026-12-31T16:20Z"
     }
    ]
+  },
+  "HM-2026-123106": {
+   "eventId": "HM-2026-123106",
+   "slug": "powerless-cargo-ship-towed-clear-wind-farm",
+   "type": "incident",
+   "title": "Powerless Cargo Ship Towed Clear of Wind Farm",
+   "location": "YEU-NOIRMOUTIER, FRANCE",
+   "eventDate": "2026-12-30",
+   "reportDate": "2026-12-30",
+   "sources": [
+    {
+     "title": "Prise en charge du cargo VEGA PHILIPPA",
+     "publisher": "Préfecture maritime de l'Atlantique",
+     "url": "https://www.premar-atlantique.gouv.fr/communiques-presse/prise-en-charge-du-cargo-vega-philippa",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Remorquage du cargo VEGA PHILIPPA",
+     "publisher": "Préfecture maritime de l'Atlantique",
+     "url": "https://www.premar-atlantique.gouv.fr/communiques-presse/remorquage-du-cargo-vega-philippa",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "France Rescues Stranded Ship That Was Drifting Toward Offshore Wind Farm",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/france-rescues-stranded-ship-that-was-drifting-toward-offshore-wind-farm",
+     "date": "2026-12-31"
+    }
+   ],
+   "verifiedFacts": [
+    "General electrical failure early 30 Dec 2026 left Vega Philippa without propulsion (Premar Atlantique)",
+    "Anchored 11:30 in 38 m about 3 nm west of Yeu-Noirmoutier wind farm at CROSS Etel's request; ORSEC maritime level 2 (Premar)",
+    "Anchor chain cut with Navy-flown oxy-cutter after release hook found corroded; VB Abeille Bretagne bow tow plus Saint-Nazaire harbour tug (Premar)",
+    "Owner served formal notice to provide towage (Premar)",
+    "Berthed Saint-Nazaire morning 31 Dec; blackout cause to be investigated (MarEx)"
+   ],
+   "unverifiedClaims": [
+    "Flag Antigua and Barbuda, 3,800 dwt, German management (MarEx only)",
+    "Crew number not published"
+   ],
+   "conflicts": [
+    "Wind 20-25 kn (first communique, MarEx) vs 27 kn (second communique): reported as 20-27 kn"
+   ],
+   "verificationStatus": "VERIFIED",
+   "priorityScore": 68,
+   "scoreBreakdown": {
+    "recency": 18,
+    "safety": 14,
+    "operational": 12,
+    "regulatory": 5,
+    "human": 3,
+    "industry": 6,
+    "source": 10
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2026-12-31T19:20Z",
+   "notes": "31 Dec 18:48 desk run: quota 1 (20:22 slot). Rejected: UKMTO 279-26 tanker hit in Hormuz 29 Dec (already reviewed, no new detail); Houthi Saudi ports threat (covered by HM-2026-123103); Kavita/Voyager Haven/Ocean Freedom/Kairos/Fujairah car carrier (already in events, no material update); Russian LNG tankers off Norway and sanctioned cargo ship into Med (no safety outcome, below 55); newbuild/finance/industry items below 55; Roseway (already rejected).",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-31T2022-powerless-cargo-ship-towed-clear-wind-farm.json",
+     "at": "2026-12-31T19:20Z"
+    }
+   ]
   }
  }
 }

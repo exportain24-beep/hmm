@@ -1,0 +1,73 @@
+{
+  "id": "powerless-cargo-ship-towed-clear-wind-farm",
+  "type": "incident",
+  "headline": "Powerless Cargo Ship Towed Clear of Wind Farm",
+  "headlineAccent": "of Wind Farm",
+  "subheadline": "Would your anchor gear work after a full blackout?",
+  "location": "YEU-NOIRMOUTIER, FRANCE",
+  "dateLabel": "30 DEC 2026",
+  "insight": "Vega Philippa lost all power on 30 Dec, anchoring 3 nm from the Yeu-Noirmoutier wind farm. A corroded release hook meant the chain was cut before a tow to Saint-Nazaire.",
+  "eventId": "HM-2026-123106",
+  "priorityScore": 68,
+  "publishAtUtc": "2026-12-31T20:22:00Z",
+  "pillar": "news",
+  "audience": [
+    "Master",
+    "Chief Engineer",
+    "Electrical Officer",
+    "DPA",
+    "Offshore Wind Operator"
+  ],
+  "sources": [
+    {
+      "title": "Prise en charge du cargo VEGA PHILIPPA",
+      "publisher": "Préfecture maritime de l'Atlantique",
+      "url": "https://www.premar-atlantique.gouv.fr/communiques-presse/prise-en-charge-du-cargo-vega-philippa",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "Remorquage du cargo VEGA PHILIPPA",
+      "publisher": "Préfecture maritime de l'Atlantique",
+      "url": "https://www.premar-atlantique.gouv.fr/communiques-presse/remorquage-du-cargo-vega-philippa",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "France Rescues Stranded Ship That Was Drifting Toward Offshore Wind Farm",
+      "publisher": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/france-rescues-stranded-ship-that-was-drifting-toward-offshore-wind-farm",
+      "date": "2026-12-31"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-31T19:20:00Z",
+    "notes": "VERIFIED (Préfecture maritime de l'Atlantique, 30 Dec): general electrical failure early on 30 Dec left the cargo ship Vega Philippa without propulsion; at CROSS Etel's request she anchored at 11:30 in 38 m about 3 nm west of the Yeu-Noirmoutier offshore wind farm; ORSEC maritime level 2 activated; SW wind 20-27 kn, 3 m swell; anchor could not be heaved without power and the chain release hook was out of service through corrosion, so a Navy helicopter brought an oxy-cutting tool and the chain was cut; VB Abeille Bretagne towed at the bow with a Saint-Nazaire harbour tug at the stern; Navy EEI team and Saint-Nazaire pilot flown aboard by H160; prefect issued a formal notice to the owner. CORROBORATED (MarEx 31 Dec): tow completed and ship berthed at Saint-Nazaire on the morning of 31 Dec; blackout cause to be investigated. UNCONFIRMED, not used as fact: flag (Antigua and Barbuda), 3,800 dwt and German management (MarEx only); crew number not published; cause of blackout not stated. Event 30-31 Dec vs reports 30-31 Dec vs card 31 Dec: current. Photo: public-domain Wikimedia Commons archive photo (2005, Brest) of the rescue tug Abeille Bourbon, renamed VB Abeille Bretagne in 2025 (same IMO 9308687, Boluda), the tug that towed Vega Philippa; not a photo of this operation, so labelled representative."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abeille_Bourbon_travers.jpg?width=1600",
+    "credit": "Pline / Wikimedia Commons",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "The cargo ship Vega Philippa suffered a general electrical failure early on 30 December 2026 and lost propulsion off Vendée, France; at CROSS Etel's request she anchored in 38 m about 3 nm west of the Yeu-Noirmoutier offshore wind farm in 20-27 knot winds and a 3 m swell. With no power to heave the anchor and the chain release hook seized by corrosion, a French Navy helicopter flew in an oxy-cutting tool to cut the chain, and the rescue tug VB Abeille Bretagne towed her, with a harbour tug at the stern, to Saint-Nazaire, where she berthed on 31 December. The Atlantic maritime prefect served the owner a formal notice to provide towage, and the cause of the blackout is to be investigated.",
+    "keywords": [
+      "blackout",
+      "loss of propulsion",
+      "offshore wind farm",
+      "emergency towing",
+      "anchor equipment",
+      "Saint-Nazaire"
+    ],
+    "hashtags": [
+      "#MaritimeSafety",
+      "#Blackout",
+      "#OffshoreWind",
+      "#EmergencyTowing",
+      "#Shipping"
+    ],
+    "question": "When did your crew last test letting go and slipping the anchor on a dead ship?",
+    "altText": "Archive public-domain photo of the French rescue tug Abeille Bourbon, now VB Abeille Bretagne, alongside in Brest, with HeyMariner card text: powerless cargo ship Vega Philippa towed clear of the Yeu-Noirmoutier wind farm, 30 December 2026."
+  }
+}
