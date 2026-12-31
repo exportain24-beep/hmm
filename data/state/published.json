@@ -2762,5 +2762,38 @@
         "at": "2026-12-31T17:03:04.753Z"
       }
     }
+  },
+  "ad-2026-12-31-notice-missed-chart": {
+    "title": "One missed notice, one wrong chart: count your Notices to Mariners",
+    "fingerprint": "ad-notice-missed-chart",
+    "producedAt": "2026-12-31T17:25:30.852Z",
+    "platforms": {
+      "youtube": {
+        "id": "Zb-1ilB5ZoI",
+        "url": "https://www.youtube.com/watch?v=Zb-1ilB5ZoI",
+        "at": "2026-12-31T17:25:40.037Z"
+      },
+      "facebook": {
+        "id": "2277595393640804",
+        "url": "https://www.facebook.com/reel/2277595393640804",
+        "at": "2026-12-31T17:26:00.051Z"
+      },
+      "instagram": {
+        "id": "18215769673371501",
+        "at": "2026-12-31T17:28:29.288Z"
+      },
+      "tiktok": {
+        "id": "6b3690be5ba8f6132393d4be",
+        "at": "2026-12-31T17:28:40.371Z"
+      },
+      "linkedin": {
+        "id": "6b3690c95871fb99d5fb5e30",
+        "at": "2026-12-31T17:28:51.706Z"
+      },
+      "x": {
+        "id": "6b3690d4bb0f54f22dfd9658",
+        "at": "2026-12-31T17:28:58.843Z"
+      }
+    }
   }
 }
