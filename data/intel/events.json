@@ -3729,13 +3729,31 @@
   },
   "HM-2026-123103": {
    "eventId": "HM-2026-123103",
-   "slug": "second-tanker-hit-jazan",
+   "slug": "tanker-hit-jazan-houthis-threaten-ports",
    "type": "security",
-   "title": "Second Tanker Hit at Port of Jazan",
+   "title": "Tanker Hit at Jazan as Houthis Threaten Saudi Ports",
    "location": "JAZAN, SAUDI ARABIA",
-   "eventDate": "2026-12",
+   "eventDate": "2026-12-30",
    "reportDate": "2026-12-30",
    "sources": [
+    {
+     "title": "UKMTO incident report: tanker struck by unidentified projectile at Jazan (relayed)",
+     "publisher": "UKMTO via The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/30/projectile-hits-tanker-moored-at-saudi-red-sea-refinery-ukmto-says/",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Tanker hit at Jazan Aramco refinery as Saudi authorities clear threat",
+     "publisher": "Baird Maritime",
+     "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/tanker-hit-at-jazan-aramco-refinery-as-saudi-authorities-clear-threat",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Houthis demand evacuation of Saudi Red Sea ports",
+     "publisher": "Splash247",
+     "url": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
+     "date": "2026-12-30"
+    },
     {
      "title": "Second Tanker Hit at Port of Jazan, Saudi Arabia",
      "publisher": "The Maritime Executive",
@@ -3743,18 +3761,45 @@
      "date": "2026-12-30"
     }
    ],
-   "verifiedFacts": [],
-   "unverifiedClaims": [
-    "Details not opened this run; single outlet in automated scan"
+   "verifiedFacts": [
+    "UKMTO: unidentified projectile struck a tanker moored at Saudi Aramco's Jazan refinery, reported 0146 UTC (04:46 local) 30 Dec 2026; crew safe; no environmental impact reported",
+    "Houthi-run HOCC notice demanded evacuation of seven Saudi Red Sea ports (Jeddah, King Abdullah Port, Yanbu Commercial, King Fahd Industrial Port Yanbu, Rabigh, Jazan, NEOM) and told shipowners to cancel voyages or risk being targeted (threat, attributed)",
+    "Saudi civil defence issued then cancelled a danger warning for Jazan on 30 Dec"
    ],
-   "conflicts": [],
-   "verificationStatus": "UNCONFIRMED",
-   "priorityScore": null,
-   "status": "rejected",
+   "unverifiedClaims": [
+    "Tanker identity, flag and damage not released",
+    "Responsibility: no claim for the tanker strike",
+    "Houthi (Saree) claims of strikes on Najran, Al-Madaya, Yanbu pumping station, Abha airport: not confirmed by Saudi Arabia",
+    "'Second tanker' framing (MarEx headline) not established"
+   ],
+   "conflicts": [
+    "Notice timing: Splash247 says circulated Wednesday 30 Dec; Baird/Defense Post place Houthi statements on Tuesday 29 Dec"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 70,
+   "status": "queued",
    "published": false,
-   "last_updated": "2026-12-31T07:20Z",
-   "notes": "Deferred: not independently verified this run; conflict-incident share already high in recent cards (Fujairah, Bu Samra, Ocean Freedom, Somalia); slot given to regulation for mix.",
-   "versions": []
+   "last_updated": "2026-12-31T10:05Z",
+   "notes": "31 Dec 09:48 desk run: quota 1 (12:22 slot). Re-opened after 07:20 deferral: now verified via UKMTO relays and merged with the HOCC seven-ports notice (same event). Related: HM-2026-122711 (Ras Isa). Other rejections this run: MAIB Resolute (already published 27 Dec); Finland Fitburg (event 31 Dec 2025, old); Kenya bulker abandonment (= HM-2026-122907 Kavita, no material change); Voyager Haven crew (already UPDATE card 31 Dec 00:22); industry/finance items (Seatrium FLNG, Evergreen, newbuilds) below threshold for cards.",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2026-12-31T1222-tanker-hit-jazan-houthis-threaten-ports.json",
+     "publishAtUtc": "slot 2026-12-31T12:22Z",
+     "at": "2026-12-31T10:05Z",
+     "priorityScore": 70,
+     "headline": "Tanker Hit at Jazan as Houthis Threaten Ports"
+    }
+   ],
+   "scoreBreakdown": {
+    "recency": 16,
+    "safety": 15,
+    "operational": 14,
+    "regulatory": 3,
+    "human": 5,
+    "industry": 9,
+    "source": 8
+   }
   }
  }
 }

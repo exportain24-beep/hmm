@@ -1,0 +1,72 @@
+{
+  "id": "tanker-hit-jazan-houthis-threaten-ports",
+  "type": "security",
+  "headline": "Tanker Hit at Jazan as Houthis Threaten Ports",
+  "headlineAccent": "Houthis Threaten Ports",
+  "subheadline": "What should ships bound for Saudi Red Sea ports know?",
+  "location": "JAZAN, SAUDI ARABIA",
+  "dateLabel": "30 DEC 2026",
+  "insight": "UKMTO: a projectile hit a tanker moored at Aramco's Jazan refinery on 30 Dec; crew safe, no pollution. Hours earlier, the Houthis warned ships off 7 Saudi Red Sea ports.",
+  "eventId": "HM-2026-123103",
+  "priorityScore": 70,
+  "pillar": "news",
+  "audience": [
+    "Master",
+    "CSO",
+    "Ship Manager",
+    "Chartering",
+    "OOW"
+  ],
+  "sources": [
+    {
+      "title": "Projectile Hits Tanker Moored at Saudi Red Sea Refinery, UKMTO Says",
+      "publisher": "The Defense Post (citing UKMTO)",
+      "url": "https://thedefensepost.com/2026/12/30/projectile-hits-tanker-moored-at-saudi-red-sea-refinery-ukmto-says/",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "Tanker hit at Jazan Aramco refinery as Saudi authorities clear threat",
+      "publisher": "Baird Maritime (citing UKMTO)",
+      "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/tanker-hit-at-jazan-aramco-refinery-as-saudi-authorities-clear-threat",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "Houthis demand evacuation of Saudi Red Sea ports",
+      "publisher": "Splash247",
+      "url": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
+      "date": "2026-12-30"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2026-12-31T10:05:00Z",
+    "notes": "CORROBORATED: UKMTO report (relayed by The Defense Post, Baird Maritime, Splash247, all 30 Dec): unidentified projectile struck a tanker moored at Saudi Aramco's Jazan refinery, reported 0146 UTC (04:46 local) 30 Dec 2026; crew safe; no environmental impact reported. Houthi-run HOCC notice (Splash247, Baird, Defense Post) demanded evacuation of seven Saudi Red Sea ports (Jeddah, King Abdullah Port, Yanbu Commercial Port, King Fahd Industrial Port Yanbu, Rabigh, Jazan, NEOM) and told shipowners to cancel voyages or risk being targeted. Attributed as a threat, not as fact. UNCONFIRMED, not used: tanker name/flag/damage (UKMTO gave none); responsibility (no claim for the tanker strike); Houthi claims of strikes on Najran, Al-Madaya, Yanbu pumping station and Abha airport (Saudi has not confirmed); 'second tanker' framing in one outlet headline. Event date 30 Dec vs report 30 Dec vs card 31 Dec: recent. Photo: representative public-domain U.S. Navy photo of a merchant ship transiting the Red Sea seen from USS Sterett, July 2020 (DVIDS 6303527), not the struck tanker."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2008/6303527/2000w_q95.jpg",
+    "credit": "U.S. Navy photo by Seaman Drace Wilson / DVIDS",
+    "license": "Public domain (U.S. government work)",
+    "representative": true
+  },
+  "meta": {
+    "description": "UKMTO reported that an unidentified projectile struck a tanker moored at Saudi Aramco's Jazan refinery on the Red Sea at about 0146 UTC on 30 December 2026; the crew were safe and no environmental impact was reported. The vessel was not named and no group has claimed the strike. Hours earlier the Houthi-run HOCC demanded the evacuation of seven Saudi Red Sea ports (Jeddah, King Abdullah Port, Yanbu Commercial, King Fahd Industrial Port Yanbu, Rabigh, Jazan and NEOM) and told shipowners to cancel voyages or risk their vessels being targeted.",
+    "keywords": [
+      "Jazan",
+      "UKMTO",
+      "Red Sea security",
+      "Saudi ports",
+      "tanker attack",
+      "Houthi threat"
+    ],
+    "hashtags": [
+      "#MaritimeSecurity",
+      "#RedSea",
+      "#UKMTO",
+      "#Tankers",
+      "#Shipping"
+    ],
+    "question": "Would you keep a Red Sea port call to Jeddah or Yanbu on the schedule this week?",
+    "altText": "Representative public-domain U.S. Navy photo of a merchant ship transiting the Red Sea seen from a warship's bridge wing, with HeyMariner card text: tanker hit by a projectile at Jazan refinery as the Houthis threaten seven Saudi Red Sea ports."
+  }
+}
