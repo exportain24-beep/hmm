@@ -2827,5 +2827,37 @@
         "at": "2026-12-31T19:01:12.464Z"
       }
     }
+  },
+  "2026-12-31-rule-17c-stand-on-vessel-no-port-turn": {
+    "title": "COLREG Rule 17(c): why the stand-on vessel avoids a port turn",
+    "producedAt": "2026-12-31T19:22:22.196Z",
+    "platforms": {
+      "youtube": {
+        "id": "aMsY_OPFIfE",
+        "url": "https://www.youtube.com/watch?v=aMsY_OPFIfE",
+        "at": "2026-12-31T20:00:10.291Z"
+      },
+      "facebook": {
+        "id": "2316074336457940",
+        "url": "https://www.facebook.com/reel/2316074336457940",
+        "at": "2026-12-31T20:00:23.088Z"
+      },
+      "instagram": {
+        "id": "18224721733349280",
+        "at": "2026-12-31T20:02:25.728Z"
+      },
+      "tiktok": {
+        "id": "6b36b4d21ce30ac4b7a8e3cb",
+        "at": "2026-12-31T20:02:36.994Z"
+      },
+      "linkedin": {
+        "id": "6b36b4dd5871fb99d50ce631",
+        "at": "2026-12-31T20:02:48.170Z"
+      },
+      "x": {
+        "id": "6b36b4e9897ea2906640fe15",
+        "at": "2026-12-31T20:02:55.243Z"
+      }
+    }
   }
 }
