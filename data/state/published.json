@@ -2990,5 +2990,37 @@
         "at": "2027-01-01T06:01:45.792Z"
       }
     }
+  },
+  "2027-01-01-two-stroke-vs-four-stroke-marine-diesel-engine": {
+    "title": "Two-stroke vs four-stroke marine diesel: the main difference explained",
+    "producedAt": "2027-01-01T08:44:46.393Z",
+    "platforms": {
+      "youtube": {
+        "id": "nK9QQQLJ4Sw",
+        "url": "https://www.youtube.com/watch?v=nK9QQQLJ4Sw",
+        "at": "2027-01-01T08:45:08.458Z"
+      },
+      "facebook": {
+        "id": "1196019882973190",
+        "url": "https://www.facebook.com/reel/1196019882973190",
+        "at": "2027-01-01T08:45:21.813Z"
+      },
+      "instagram": {
+        "id": "17923677555259152",
+        "at": "2027-01-01T08:47:59.858Z"
+      },
+      "tiktok": {
+        "id": "6b3768405871fb99d5506e93",
+        "at": "2027-01-01T08:48:11.103Z"
+      },
+      "linkedin": {
+        "id": "6b37684b85d68a419c19aa0d",
+        "at": "2027-01-01T08:48:22.144Z"
+      },
+      "x": {
+        "id": "6b376856392b2fb2d398309d",
+        "at": "2027-01-01T08:48:28.984Z"
+      }
+    }
   }
 }
