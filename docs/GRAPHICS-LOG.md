@@ -1,5 +1,20 @@
 # Graphics log (daily graphics engineer, newest first)
 
+## 2027-01-02 The engine cylinder cut open: `piston` element
+- Safety check: all six videos and the adverts of 1 Jan rendered, passed QC and posted; no failed run. Published files cannot be downloaded from the daily run any more
+  (artifact store not allowed), so their specs were rendered again as stills.
+- Research: uniflow scavenging - air in through piston-controlled ports low in the liner, upwards, exhaust out through valves in the head,
+  en.wikipedia.org/wiki/Scavenging_(engine); valve angles are typical textbook values, drawn for understanding, not for one maker's engine
+- Weakness (specs of 1 Jan): the two-stroke/four-stroke lesson and the blow-through lesson talk about pistons, ports, valves and water in the cylinder, the picture was the same
+  closed engine with up to six labels; "four strokes, two turns" was only a number.
+- Change: element `piston`: four-stroke trunk engine or crosshead two-stroke, everything placed by the crank angle. Strokes run on the spoken words, with stroke list and turn
+  counter; water on the piston sprays out of the open indicator cock, or stops the piston and bends the rod.
+- Files: src/video/scenes/cylinder.tsx (new), illustration.tsx, framing.ts, src/shared/types.ts, src/pipeline/spec.ts, prompts/script.md, docs/VISUAL-QUALITY.md,
+  tests/picture.test.ts
+- Test: typecheck, tests, validate; both lessons of 1 Jan as before/after stills; 21 stills of 3 old specs as before; 20 s of video 100 s -> 97 s.
+- Result: kept. Watch: does the desk use it, with `strokes` on the right words? Revert commit: none.
+- Next idea: a real `switchboard` (the fire-extinguisher video shows three gauges for it); a `bridge` with span and clearance; the ship cut open lengthwise; `doc` with fields.
+
 ## 2027-01-01 Real fog, words on badges readable, no plate over the edge
 - Safety check: all videos of 31 Dec rendered, passed QC and posted; `section`, `coast` and `cylinder` are used. The red advert runs of 31 Dec (05-16 UTC) came from an
   unknown music mood, not from graphics, and are fixed since e55e093.

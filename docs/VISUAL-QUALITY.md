@@ -41,4 +41,6 @@ The diagram renderer draws light, metal, water, glass, bloom and spring motion b
   diagram its `coast` (list in `prompts/script.md`): river bend = `bend`, narrow channel = `channel`, port entry = `harbour`, bar = `bar`, open sea or TSS =
   `open`. Never draw land with `zone`; labels like HIGH GROUND go on the land. `validate` refuses a ship, track or buoy on land. Same coast in every
   scene of one situation, and give one ship a `move` or a `path` with `mover`, so the chart is not a still.
+- **Inside an engine = `piston` (2 Jan 2027).** The two-stroke/four-stroke video explained pistons, ports and valves over the same closed engine with six labels. A topic that
+  happens inside a cylinder shows the cylinder cut open (fields in `prompts/script.md`), its `strokes` on the spoken words; two of them side by side (h 480-600) compare engines.
 - **Never fake equipment with a `tank` (31 Dec 2026).** Gas bottles = `cylinder`, watertight door = `wtdoor` (shuts on its word, water comes through with `flow`).

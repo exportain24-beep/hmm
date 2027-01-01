@@ -7,6 +7,7 @@ import {Carried, Title, useScene, type SceneProps} from '../components/SceneShel
 import {C, clamp01, FONT_BODY, FONT_HEAD} from '../theme';
 import {ChartGround} from './chart';
 import {Cylinders, WatertightDoor} from './equipment';
+import {CutCylinder, cylinderAt, type CylinderRun} from './cylinder';
 import {badgeWidth, dimPlate, keepIn, viewAt, viewKeys} from './framing';
 import {sectionSize, ShipSection} from './section';
 import {FogFar, FogNear, isFoggy} from './weather';
@@ -104,7 +105,7 @@ const Backdrop: React.FC<{bg: string; t: number; coast?: string; elements: Diagr
 };
 
 // ---------- shapes (drawn at local origin, scaled by s) ----------
-type Draw = (e: DiagramEl & {_bg?: string; _heel?: number}, k: number, t: number, accent: string) => React.ReactNode;
+type Draw = (e: DiagramEl & {_bg?: string; _heel?: number; _run?: CylinderRun}, k: number, t: number, accent: string) => React.ReactNode;
 
 const Shaded: React.FC<{d: string; fill: string; shade?: string; sw?: number}> = ({d, fill, shade = 'rx-shade', sw = 2}) => <g><path d={d} fill={fill} stroke={ink} strokeWidth={sw} strokeOpacity={0.75} strokeLinejoin="round" /><path d={d} fill={`url(#${shade})`} /></g>;
 const box = (x: number, y: number, w: number, h: number) => `M ${x} ${y} h ${w} v ${h} h ${-w} Z`;
@@ -209,6 +210,7 @@ const SHAPES: Record<string, Draw> = {
   ship: (e, _k, t) => (e.view === 'top' ? shipTop(e.len ?? 300, e.color ?? '#20324F') : shipSide(e.variant ?? 'general', e.len ?? 520, e.color ?? '#20324F', t, e._bg)),
   wtdoor: (e, _k, t) => <WatertightDoor e={e} open={e._heel ?? 0} t={t} />,
   cylinder: (e, _k, t) => <Cylinders e={e} t={t} />,
+  piston: (e, _k, t, accent) => <CutCylinder e={e} run={e._run ?? {deg: 20, bend: 0, water: 0}} t={t} accent={accent} />,
   section: (e, k, t) => <ShipSection e={e} k={k} t={t} heel={e._heel ?? 0} />,
   hull: (e) => {
     const w = e.w ?? 260;
@@ -650,7 +652,7 @@ const Element: React.FC<{e: DiagramEl; t: number; at: number; timing: SceneTimin
   if (!draw) return null;
   return (
     <g transform={`translate(${x} ${y + slide}) rotate(${e.r ?? 0}) scale(${(e.flip ? -1 : 1) * s} ${s})`} opacity={appear * fadeOut}>
-      {draw({...e, _bg: bg, _heel: heel}, k, t, accent)}
+      {draw({...e, _bg: bg, _heel: heel, ...(e.type === 'piston' ? {_run: cylinderAt(e, at, t, (w, after) => wordTime(w, timing, after))} : {})}, k, t, accent)}
     </g>
   );
 };

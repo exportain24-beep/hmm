@@ -162,6 +162,11 @@ export type DiagramEl = {
   cells?: number;
   /** wtdoor: value = how far open 0-1, shuts on this word; cylinder: manifold with hoses over the bank */
   shutOn?: string;
+  /** piston (engine cylinder cut open, variant 4stroke | 2stroke): the spoken words the strokes run on; level = water on the piston 0-1,
+   *  cock = indicator cock open (true) or shut (false), bendOn = the word the connecting rod bends on */
+  strokes?: string[];
+  cock?: boolean;
+  bendOn?: string;
   pipe?: boolean;
   /** nightvessel: observer's relative bearing from the vessel's head (0 ahead, 90 her starboard beam, 180 astern) */
   bearing?: number;

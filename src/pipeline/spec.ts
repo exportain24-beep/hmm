@@ -55,7 +55,7 @@ export const validateSpec = (s: ContentSpec): string[] => {
     if (x.diagram && !['diagram', 'hook', 'takeaway'].includes(x.kind)) e.push(`${at}: "diagram" belongs to a diagram, hook or takeaway scene`);
     if (x.kind === 'diagram' || (x.diagram && ['hook', 'takeaway'].includes(x.kind))) {
       const full = x.kind === 'diagram';
-      const TYPES = ['ship', 'section', 'wtdoor', 'cylinder', 'hull', 'quay', 'seabed', 'ladder', 'person', 'lifeboat', 'davit', 'liferaft', 'lifebuoy', 'anchor', 'bollard', 'winch', 'engine', 'pump', 'valve', 'pipe', 'tank', 'gauge', 'detector', 'extinguisher', 'fire', 'smoke', 'buoy', 'light', 'sector', 'compass', 'radar', 'clock', 'doc', 'container', 'hatch', 'ecdis', 'nightvessel', 'dayshape', 'eq', 'arrow', 'dim', 'label', 'text', 'zone', 'ring', 'tick', 'cross', 'badge', 'value', 'path'];
+      const TYPES = ['ship', 'section', 'wtdoor', 'cylinder', 'piston', 'hull', 'quay', 'seabed', 'ladder', 'person', 'lifeboat', 'davit', 'liferaft', 'lifebuoy', 'anchor', 'bollard', 'winch', 'engine', 'pump', 'valve', 'pipe', 'tank', 'gauge', 'detector', 'extinguisher', 'fire', 'smoke', 'buoy', 'light', 'sector', 'compass', 'radar', 'clock', 'doc', 'container', 'hatch', 'ecdis', 'nightvessel', 'dayshape', 'eq', 'arrow', 'dim', 'label', 'text', 'zone', 'ring', 'tick', 'cross', 'badge', 'value', 'path'];
       const els = x.diagram?.elements ?? [];
       if (els.length < (full ? 4 : 1)) e.push(`${at}: diagram needs at least ${full ? 4 : 1} elements (a real picture, not a title)`);
       if (els.length > 30) e.push(`${at}: diagram has more than 30 elements`);
@@ -90,6 +90,15 @@ export const validateSpec = (s: ContentSpec): string[] => {
           if (el.heelOn && !words.includes(el.heelOn.toLowerCase().replace(/[^a-z0-9']/g, ''))) e.push(`${at}: section heelOn "${el.heelOn}" is not in the narration`);
         }
         if (el.type === 'wtdoor' && el.shutOn && !words.includes(el.shutOn.toLowerCase().replace(/[^a-z0-9']/g, ''))) e.push(`${at}: wtdoor shutOn "${el.shutOn}" is not in the narration`);
+        if (el.type === 'piston') {
+          if (!['4stroke', '2stroke'].includes(el.variant ?? '')) e.push(`${at}: piston needs variant "4stroke" or "2stroke"`);
+          const n4 = el.strokes?.length ?? 0;
+          if (n4 && (el.level ? n4 > 1 || !el.cock : el.variant === '2stroke' ? n4 > 2 : n4 !== 4)) e.push(`${at}: piston strokes: four words for a 4stroke (intake, compression, power, exhaust), one or two for a 2stroke (air coming in, power), one (the water coming out) with level + cock`);
+          let from = 0;
+          for (const w of [...(el.strokes ?? [])]) { const q = words.indexOf(w.toLowerCase().replace(/[^a-z0-9' ]/g, '').split(' ')[0], from); if (q < 0) e.push(`${at}: piston stroke "${w}" is not in the narration (in spoken order)`); else from = q + 1; }
+          if (el.bendOn && !words.includes(el.bendOn.toLowerCase().replace(/[^a-z0-9']/g, ''))) e.push(`${at}: piston bendOn "${el.bendOn}" is not in the narration`);
+          if (el.bendOn && (!el.level || el.cock)) e.push(`${at}: piston bendOn needs water ("level") and a shut cock`);
+        }
         if (el.type === 'dayshape' && !(el.shapes ?? []).every((x) => ['ball', 'cone-up', 'cone-down', 'cylinder', 'diamond'].includes(x))) e.push(`${at}: dayshape shapes must be ball, cone-up, cone-down, cylinder, diamond`);
       });
       if (full && els.filter((el) => el.on).length < 3) e.push(`${at}: diagram needs at least 3 elements timed to spoken words ("on")`);

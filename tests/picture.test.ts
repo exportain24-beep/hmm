@@ -6,6 +6,7 @@ import {aground, COASTS, coastFor, offShore} from '../src/video/scenes/coast';
 import {badgeWidth, dimPlate, elementBox, keepIn} from '../src/video/scenes/framing';
 import {isFoggy, withWeather} from '../src/video/scenes/weather';
 import {carry, DIAGRAM_TYPES, diagramTimes, isObject, ownPicture, placeTanks, standsFor} from '../src/video/scenes/illustration';
+import {crownAt, cylinderAt, readout} from '../src/video/scenes/cylinder';
 
 const words = 'you are the officer the detector shows smoke and the tank vents'.split(' ').map((text, i) => ({text, start: i * 0.5, end: i * 0.5 + 0.4}));
 const timing = {id: 's', start: 0, end: 7, cueTimes: [], words} as SceneTiming;
@@ -97,4 +98,25 @@ test('a video about fog plays in fog, other videos and explicit weather are left
   assert.ok(!isFoggy(withWeather(spec('Fog signals', 'clear')).scenes[0].diagram!));
   const other = spec('Stand-on vessel');
   assert.equal(withWeather(other), other);
+});
+
+test('the cut-open cylinder runs on the spoken words', () => {
+  const at: Record<string, number> = {intake: 2, compression: 3, power: 4, exhaust: 5};
+  const word = (w?: string) => (w ? at[w] ?? null : null);
+  const four = {type: 'piston', variant: '4stroke', x: 360, y: 738, h: 640, strokes: ['intake', 'compression', 'power', 'exhaust']} as DiagramEl;
+  const deg = (t: number) => cylinderAt(four, 0, t, word).deg;
+  assert.ok(deg(0) < -100 && Math.abs(deg(1.95)) < 2);
+  assert.equal(Math.round(deg(3)), 180);
+  assert.equal(Math.round(deg(5)), 540);
+  assert.equal(readout(four, 359).row, 1);
+  assert.equal(readout(four, 720).turns, 2);
+  assert.ok(crownAt(four, 0) > crownAt(four, 90) && crownAt(four, 90) > crownAt(four, 180));
+  const two = {...four, variant: '2stroke', strokes: undefined} as DiagramEl;
+  for (const e of [four, two]) for (let d = 0; d < 360; d += 5) assert.ok(crownAt(e, d) < (e === four ? 412 : 455), `${e.variant} ${d}`); // never through the head
+  // shut cock: the piston stops against the water; open cock: the water is gone at the top
+  const lock = {...four, strokes: undefined, level: 0.9, cock: false, bendOn: 'power'} as DiagramEl;
+  assert.ok(cylinderAt(lock, 0, 9, word).deg < 345 && cylinderAt(lock, 0, 9, word).bend === 1 && cylinderAt(lock, 0, 3.9, word).bend === 0);
+  assert.equal(cylinderAt({...lock, cock: true, bendOn: undefined, strokes: ['intake']} as DiagramEl, 0, 9, word).water, 0);
+  const [x0, y0, x1, y1] = elementBox(four);
+  assert.ok(DIAGRAM_TYPES.includes('piston') && x0 > 0 && x1 < 1000 && y0 > 0 && y1 < 800);
 });
