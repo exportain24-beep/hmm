@@ -1,6 +1,6 @@
 {
- "version": "2026-12-31.46624b8c",
- "readAt": "1 Jan 2027, 00:24 UTC",
+ "version": "2026-12-31.37e545a0",
+ "readAt": "1 Jan 2027, 07:31 UTC",
  "screens": [
   {
    "src": "kit/screens/account-1.webp",
@@ -1486,6 +1486,33 @@
    "step": 3,
    "title": "Keep her address",
    "text": "Press “Share” to copy the address. It is made with the IMO number, so it still works when she changes her name."
+  },
+  {
+   "src": "kit/screens/solas-and-dry-dock-1.webp",
+   "guide": "solas-and-dry-dock",
+   "service": null,
+   "page": "https://heymariner.com/regulations/solas",
+   "step": 1,
+   "title": "Enter your tonnage",
+   "text": "On the SOLAS page go to “Which SOLAS rules apply to my ship?”. Write the gross tonnage, then choose the kind of ship and her voyages. The list changes at once."
+  },
+  {
+   "src": "kit/screens/solas-and-dry-dock-2.webp",
+   "guide": "solas-and-dry-dock",
+   "service": null,
+   "page": "https://heymariner.com/regulations/solas",
+   "step": 2,
+   "title": "Open Dry dock",
+   "text": "The link stands at the top of the page."
+  },
+  {
+   "src": "kit/screens/solas-and-dry-dock-3.webp",
+   "guide": "solas-and-dry-dock",
+   "service": null,
+   "page": "https://heymariner.com/regulations/solas",
+   "step": 3,
+   "title": "Fill in three dates",
+   "text": "Take them from the survey status of your class: last bottom inspection, end of the Safety Construction Certificate, delivery. Then say whether the last one was in dock and which kind of ship she is."
   },
   {
    "src": "kit/screens/squat-ukc-1.webp",
