@@ -3282,5 +3282,38 @@
         "at": "2027-01-01T20:02:47.131Z"
       }
     }
+  },
+  "ad-2027-01-02-ships-one-page": {
+    "title": "The ships you care about, on one page: position and weather, no account",
+    "fingerprint": "ad-ships-one-page",
+    "producedAt": "2027-01-01T20:39:15.183Z",
+    "platforms": {
+      "youtube": {
+        "id": "_9-5R-Q0-es",
+        "url": "https://www.youtube.com/watch?v=_9-5R-Q0-es",
+        "at": "2027-01-01T22:00:08.038Z"
+      },
+      "facebook": {
+        "id": "1762344122173582",
+        "url": "https://www.facebook.com/reel/1762344122173582",
+        "at": "2027-01-01T22:00:21.978Z"
+      },
+      "instagram": {
+        "id": "18353639659249948",
+        "at": "2027-01-01T22:01:05.618Z"
+      },
+      "tiktok": {
+        "id": "6b3822225491fab350604c44",
+        "at": "2027-01-01T22:01:17.236Z"
+      },
+      "linkedin": {
+        "id": "6b38222e392b2fb2d3ee3572",
+        "at": "2027-01-01T22:01:28.395Z"
+      },
+      "x": {
+        "id": "6b3822395871fb99d5a69566",
+        "at": "2027-01-01T22:01:34.586Z"
+      }
+    }
   }
 }
