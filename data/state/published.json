@@ -3054,5 +3054,38 @@
         "at": "2027-01-01T10:38:46.838Z"
       }
     }
+  },
+  "ad-2027-01-01-red-over-white": {
+    "title": "New on HeyMariner: navigation lights from every angle",
+    "fingerprint": "ad-red-over-white",
+    "producedAt": "2027-01-01T10:41:50.161Z",
+    "platforms": {
+      "youtube": {
+        "id": "JwoVsZ_F11U",
+        "url": "https://www.youtube.com/watch?v=JwoVsZ_F11U",
+        "at": "2027-01-01T12:00:07.494Z"
+      },
+      "facebook": {
+        "id": "1743268434069820",
+        "url": "https://www.facebook.com/reel/1743268434069820",
+        "at": "2027-01-01T12:00:30.911Z"
+      },
+      "instagram": {
+        "id": "18135022585890793",
+        "at": "2027-01-01T12:02:00.694Z"
+      },
+      "tiktok": {
+        "id": "6b3795b9392b2fb2d3aa61b4",
+        "at": "2027-01-01T12:02:12.286Z"
+      },
+      "linkedin": {
+        "id": "6b3795c57dc5efb273322bf4",
+        "at": "2027-01-01T12:02:23.407Z"
+      },
+      "x": {
+        "id": "6b3795d05871fb99d5632501",
+        "at": "2027-01-01T12:02:29.435Z"
+      }
+    }
   }
 }
