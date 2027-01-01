@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-01T23:24:48.575Z",
+  "updatedAt": "2027-01-01T23:46:01.630Z",
   "feedStatus": {
-    "safety4sea": "ok (0)",
+    "safety4sea": "failed: HTTP 415",
     "gcaptain": "ok (12)",
-    "splash247": "ok (10)",
+    "splash247": "failed: HTTP 415",
     "marex": "ok (25)",
     "marineinsight": "ok (15)",
     "hellenic": "ok (20)",
@@ -60,30 +60,6 @@
       }
     },
     {
-      "fingerprint": "a6cdd2b671b50dc4ae55d11ceaa76e25c83575e0",
-      "storyKey": "1d65f77b675b8e601010d659321bda7268d1447f",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "France Rescues Stranded Ship That Was Drifting Toward Offshore Wind Farm",
-      "url": "https://maritime-executive.com/article/france-rescues-stranded-ship-that-was-drifting-toward-offshore-wind-farm",
-      "summary": "French authorities reported they completed a challenging rescue of a small cargo ship that had blacked out on Wednesday morning, December 30, and was...",
-      "publishedAt": "2026-12-31T18:34:49.000Z",
-      "score": 52,
-      "scores": {
-        "recency": 0.51,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0.5,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "3b6c3edf953255781737d608739c3bc52ad4da6a",
       "storyKey": "c77b31a771b1340320ffa9421908b32b31a53ccf",
       "sourceId": "marineinsight",
@@ -103,6 +79,30 @@
         "seafarerValue": 1,
         "shareability": 0,
         "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "a6cdd2b671b50dc4ae55d11ceaa76e25c83575e0",
+      "storyKey": "1d65f77b675b8e601010d659321bda7268d1447f",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "France Rescues Stranded Ship That Was Drifting Toward Offshore Wind Farm",
+      "url": "https://maritime-executive.com/article/france-rescues-stranded-ship-that-was-drifting-toward-offshore-wind-farm",
+      "summary": "French authorities reported they completed a challenging rescue of a small cargo ship that had blacked out on Wednesday morning, December 30, and was...",
+      "publishedAt": "2026-12-31T18:34:49.000Z",
+      "score": 51,
+      "scores": {
+        "recency": 0.51,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -144,7 +144,7 @@
       "publishedAt": "2027-01-01T18:51:13.000Z",
       "score": 48,
       "scores": {
-        "recency": 0.9,
+        "recency": 0.89,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -168,7 +168,7 @@
       "publishedAt": "2026-12-31T22:49:08.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.57,
+        "recency": 0.56,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -192,7 +192,7 @@
       "publishedAt": "2026-12-31T15:18:11.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.48,
+        "recency": 0.47,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -240,7 +240,7 @@
       "publishedAt": "2026-12-30T15:41:39.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.28,
+        "recency": 0.27,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -270,30 +270,6 @@
         "educationalValue": 0,
         "seafarerValue": 1,
         "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "038b7f6a4aa7c2891ad8f4ec4c0d9efdea5896cc",
-      "storyKey": "9e527e44db8f0ce85f52272302b67ef601ebdf6f",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Houthis demand evacuation of Saudi Red Sea ports",
-      "url": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
-      "summary": "Yemen’s Houthis have demanded the immediate evacuation of seven Saudi Arabian ports on the Red Sea, warning shipowners to cancel voyages to the kingdom’s western seaboard or risk having their vessels targeted. In a notice circulated to the shipping industry on Wednesday, the Houthi-run Humanitarian Operations Coordination Center (HOCC) warned that the ports would become",
-      "publishedAt": "2026-12-30T09:44:25.000Z",
-      "score": 42,
-      "scores": {
-        "recency": 0.24,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -360,7 +336,7 @@
       "publishedAt": "2027-01-01T17:14:04.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.87,
+        "recency": 0.86,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -396,30 +372,6 @@
       }
     },
     {
-      "fingerprint": "dbbcb82d2fccb3b05591807004f6ba925e0b8178",
-      "storyKey": "0cfe0e86c436981f0540d692bde57c1b2ac9004d",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Seatrium breaks into FLNG newbuild market with $2.3bn Mexican deal",
-      "url": "https://splash247.com/seatrium-breaks-into-flng-newbuild-market-with-2-3bn-mexican-deal/",
-      "summary": "Singapore’s Seatrium has secured its first floating LNG newbuilding contract, landing a deal worth more than S$3bn ($2.3bn) to build a pair of processing barges for Mexico’s Amigo LNG export project. The Singapore-listed yard group has been brought in by compatriot developer LNG Alliance through its subsidiary Amigo LNG Holdings to take over the engineering,",
-      "publishedAt": "2026-12-30T10:08:00.000Z",
-      "score": 41,
-      "scores": {
-        "recency": 0.24,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 1,
-        "visualPotential": 0.5,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "a936f30fe340602d4be5baef10a2d285f0edc84f",
       "storyKey": "4fb4b545db651b119bb10e25f0d731bb113de128",
       "sourceId": "marex",
@@ -432,7 +384,7 @@
       "publishedAt": "2026-12-31T20:30:00.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.54,
+        "recency": 0.53,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -456,7 +408,7 @@
       "publishedAt": "2026-12-31T19:49:00.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -612,30 +564,6 @@
       }
     },
     {
-      "fingerprint": "7e30e33b472841873ebc49451a01d7a11ea34e5f",
-      "storyKey": "2c5e0e9d7395a546f2a4e742518c6fc3765c1186",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "COSCO rounds off year with $1bn boxship order",
-      "url": "https://splash247.com/cosco-rounds-off-year-with-1bn-boxship-order/",
-      "summary": "China's COSCO Shipping is closing out a bumper year of containership contracting with a $1bn order for 12 newbuilds at compatriot Huangpu Wenchong Shipbuilding. The Shanghai- and Hong Kong-listed liner heavyweight has approved the construction of a dozen 6,000 teu vessels through wholly owned subsidiary COSCO Asset Management. The contracts, signed with the CSSC-controlled shipyard",
-      "publishedAt": "2026-12-31T10:07:46.000Z",
-      "score": 39,
-      "scores": {
-        "recency": 0.42,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "bbfa128f41c171ab5b909242040e03f4a194665c",
       "storyKey": "297b0b244a67b7b55dc9fbf53d888f48709973f4",
       "sourceId": "marineinsight",
@@ -654,30 +582,6 @@
         "educationalValue": 0,
         "seafarerValue": 0.5,
         "shareability": 1,
-        "visualPotential": 0.5,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "f098e31173b57b76a6a030bc3dee7bf05a95abfe",
-      "storyKey": "22aa73229639b9bc33c0d06931019e4f1750e776",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "South Korea Moves Naval Unit Closer To Strait Of Hormuz As Iran Warns Of Consequences",
-      "url": "https://www.marineinsight.com/south-korea-cheonghae-unit-hormuz-expansion/?utm_source=rss utm_medium=rss utm_campaign=south-korea-cheonghae-unit-hormuz-expansion",
-      "summary": "South Korea expands its Cheonghae anti-piracy unit's operating area to waters south of Oman near the Strait of Hormuz, drawing strong criticism from Iran.",
-      "publishedAt": "2026-12-31T11:55:05.000Z",
-      "score": 39,
-      "scores": {
-        "recency": 0.44,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 0,
         "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -756,6 +660,30 @@
       }
     },
     {
+      "fingerprint": "f098e31173b57b76a6a030bc3dee7bf05a95abfe",
+      "storyKey": "22aa73229639b9bc33c0d06931019e4f1750e776",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "South Korea Moves Naval Unit Closer To Strait Of Hormuz As Iran Warns Of Consequences",
+      "url": "https://www.marineinsight.com/south-korea-cheonghae-unit-hormuz-expansion/?utm_source=rss utm_medium=rss utm_campaign=south-korea-cheonghae-unit-hormuz-expansion",
+      "summary": "South Korea expands its Cheonghae anti-piracy unit's operating area to waters south of Oman near the Strait of Hormuz, drawing strong criticism from Iran.",
+      "publishedAt": "2026-12-31T11:55:05.000Z",
+      "score": 38,
+      "scores": {
+        "recency": 0.44,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0.5,
+        "shareability": 0,
+        "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "3ad850efd1e0aa4eac9f41bb4308ea34626f235c",
       "storyKey": "8ae5b9438b35fa8d0c5c9d1de1fa623599d8a575",
       "sourceId": "gcaptain",
@@ -768,7 +696,7 @@
       "publishedAt": "2026-12-30T20:16:30.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.31,
+        "recency": 0.3,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -840,7 +768,7 @@
       "publishedAt": "2026-12-30T17:24:00.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.29,
+        "recency": 0.28,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -876,54 +804,6 @@
       }
     },
     {
-      "fingerprint": "56cf6416ce6d5b18abc4303ab5e9dbb176526e39",
-      "storyKey": "b51a57e5d517296750f6b49b73326eca1c205176",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "CDB Leasing puts GasLog LNG carrier up for auction",
-      "url": "https://splash247.com/cdb-leasing-puts-gaslog-lng-carrier-up-for-auction/",
-      "summary": "China Development Bank Financial Leasing is looking to offload an LNG carrier acquired from Peter Livanos-led GasLog nearly five years ago, with the ship heading for auction in January. The 2013-built GasLog Skagen has been put up for sale through the Guangzhou Shipping Exchange with a starting price of $97.33m. Bidding for the 155,000 cu",
-      "publishedAt": "2026-12-30T10:30:00.000Z",
-      "score": 36,
-      "scores": {
-        "recency": 0.24,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "43edd3fc67a5ba197ec53b46d86994d329bbc15c",
-      "storyKey": "bbde455b6ba5420a44248e0418248855ac0f5eea",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Shipping Corp of India locks in five-year boxship charter",
-      "url": "https://splash247.com/shipping-corp-of-india-locks-in-five-year-boxship-charter/",
-      "summary": "State-owned Shipping Corporation of India (SCI) has turned to the charter market to secure containership capacity amid a broader multibillion-dollar fleet expansion drive. The Mumbai-listed owner has fixed a 1,800 teu boxship on a time charter of around five years, with the vessel expected to join its fleet in the second half of 2027. The",
-      "publishedAt": "2026-12-30T09:30:00.000Z",
-      "score": 36,
-      "scores": {
-        "recency": 0.24,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "977a0dcd2c8f705792c901ad79dd27bc5bca84b7",
       "storyKey": "c4fac7c83271ae15ae3286d0b0042be3f808d1cc",
       "sourceId": "marex",
@@ -936,7 +816,7 @@
       "publishedAt": "2026-12-31T21:21:39.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.55,
+        "recency": 0.54,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -960,7 +840,7 @@
       "publishedAt": "2026-12-31T19:44:00.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1032,7 +912,7 @@
       "publishedAt": "2026-12-31T19:50:30.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1054,30 +934,6 @@
       "url": "https://www.marineinsight.com/bulgaria-takes-over-kairos-tanker-removal/?utm_source=rss utm_medium=rss utm_campaign=bulgaria-takes-over-kairos-tanker-removal",
       "summary": "Tanker Kairos will be removed from the rocks off Bulgaria by the state after its Hong Kong owner missed a deadline, with an auction possible if costs go unpaid.",
       "publishedAt": "2026-12-31T11:56:40.000Z",
-      "score": 35,
-      "scores": {
-        "recency": 0.44,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "3e1861fb1d908921f4da87fa0adc8c801a616aca",
-      "storyKey": "9ec4563c608d4fc2f2131d4f452c480376ef63a2",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "India Launches First 2 Of 14 Coast Guard Fast Patrol Vessels With AI-Based Maintenance System",
-      "url": "https://www.marineinsight.com/india-coast-guard-fpv-parakram-prashast/?utm_source=rss utm_medium=rss utm_campaign=india-coast-guard-fpv-parakram-prashast",
-      "summary": "Indian Coast Guard fast patrol vessels Parakram and Prashast, the first of 14 FPVs and the first with AI-based maintenance, launched at Mazagon Dock in Mumbai.",
-      "publishedAt": "2026-12-31T11:52:55.000Z",
       "score": 35,
       "scores": {
         "recency": 0.44,
@@ -1140,25 +996,25 @@
       }
     },
     {
-      "fingerprint": "ba26fbf79281c5d5dcc4a3545ff73a28179bddc7",
-      "storyKey": "826ebaf6c6929b5f098efe41cfd47d46169293d3",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
+      "fingerprint": "3e1861fb1d908921f4da87fa0adc8c801a616aca",
+      "storyKey": "9ec4563c608d4fc2f2131d4f452c480376ef63a2",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
       "tier": "press",
       "reliability": 0.85,
-      "title": "Saipem lands $3bn offshore deal in Africa",
-      "url": "https://splash247.com/saipem-lands-3bn-offshore-deal-in-africa/",
-      "summary": "Italian offshore engineering and construction giant Saipem has landed a contract worth around $3bn in Sub-Saharan Africa from a company jointly controlled by compatriot energy major Eni. The Milan-listed contractor has received a limited notice to proceed covering up to $600m of engineering, procurement, construction and installation work. The balance of the contract, which is",
-      "publishedAt": "2026-12-31T10:00:00.000Z",
-      "score": 33,
+      "title": "India Launches First 2 Of 14 Coast Guard Fast Patrol Vessels With AI-Based Maintenance System",
+      "url": "https://www.marineinsight.com/india-coast-guard-fpv-parakram-prashast/?utm_source=rss utm_medium=rss utm_campaign=india-coast-guard-fpv-parakram-prashast",
+      "summary": "Indian Coast Guard fast patrol vessels Parakram and Prashast, the first of 14 FPVs and the first with AI-based maintenance, launched at Mazagon Dock in Mumbai.",
+      "publishedAt": "2026-12-31T11:52:55.000Z",
+      "score": 34,
       "scores": {
-        "recency": 0.42,
+        "recency": 0.44,
         "reliability": 0.85,
-        "maritimeRelevance": 0,
+        "maritimeRelevance": 0.33,
         "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 0,
-        "visualPotential": 0.5,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -1230,30 +1086,6 @@
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "2ec1e2d8a8d615807adb21a421660b917a40c5c2",
-      "storyKey": "c6cc1470199c01ce4c0e81be3a830944358986d9",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Evergreen promotes company veteran to president",
-      "url": "https://splash247.com/evergreen-promotes-company-veteran-to-president/",
-      "summary": "Taiwanese liner giant Evergreen Marine has named company veteran Lin Wen-kuei as its next president, succeeding the retiring Wu Kuang-hui. Lin, currently chief executive vice president, will take over at the world’s seventh-largest containerline on February 1 next year, following board approval this week. He will also assume the role of company spokesman. Lin joined",
-      "publishedAt": "2026-12-30T11:00:00.000Z",
-      "score": 31,
-      "scores": {
-        "recency": 0.25,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -1392,7 +1224,7 @@
       "publishedAt": "2026-12-31T19:37:00.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1560,7 +1392,7 @@
       "publishedAt": "2026-12-31T04:06:00.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.37,
+        "recency": 0.36,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1608,7 +1440,7 @@
       "publishedAt": "2027-01-01T01:15:00.000Z",
       "score": 26,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1632,7 +1464,7 @@
       "publishedAt": "2026-12-31T19:48:00.000Z",
       "score": 25,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1656,7 +1488,7 @@
       "publishedAt": "2026-12-31T19:45:00.000Z",
       "score": 25,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1680,7 +1512,7 @@
       "publishedAt": "2026-12-31T19:43:00.000Z",
       "score": 25,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1872,7 +1704,7 @@
       "publishedAt": "2026-12-31T00:15:54.000Z",
       "score": 21,
       "scores": {
-        "recency": 0.34,
+        "recency": 0.33,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
