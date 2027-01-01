@@ -4318,6 +4318,72 @@
      "at": "2027-01-01T13:30Z"
     }
    ]
+  },
+  "HM-2027-010104": {
+   "eventId": "HM-2027-010104",
+   "slug": "fishing-boat-capsizes-off-arraial-do-cabo",
+   "type": "incident",
+   "title": "Fishing Boat Capsizes Off Brazil, Three Missing",
+   "location": "OFF ARRAIAL DO CABO, BRAZIL",
+   "eventDate": "2026-12-31 (afternoon local)",
+   "reportDate": "2027-01-01",
+   "effectiveDate": null,
+   "sources": [
+    {
+     "title": "Embarcação pesqueira naufraga em Cabo Frio (RJ) e deixa três pessoas desaparecidas",
+     "publisher": "CNN Brasil (citing Brazilian Navy)",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/embarcacao-pesqueira-naufraga-em-cabo-frio-rj-e-deixa-tres-pessoas-desaparecidas/",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "Bombeiros seguem buscas por três desaparecidos após barco virar em Arraial do Cabo",
+     "publisher": "O São Gonçalo (citing Brazilian Navy and RJ Fire Department)",
+     "url": "https://www.osaogoncalo.com.br/geral/181486/bombeiros-seguem-buscas-por-tres-desaparecidos-apos-barco-virar-em-arraial-do-cabo",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "Seguem buscas por três desaparecidos após naufrágio em Arraial do Cabo (RJ)",
+     "publisher": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/seguem-buscar-por-tres-desapacidos-apos-naufragio-em-arraial-do-cabo-rj",
+     "date": "2027-01-01"
+    }
+   ],
+   "verifiedFacts": [
+    "Fishing boat A Marca da Promessa (Macaé) capsized afternoon 31 Dec ~10 km off Arraial do Cabo, RJ (Navy via CNN Brasil, O São Gonçalo)",
+    "MSC Virtuosa diverted by SALVAMAR; its rescue boat took two survivors from a life raft (Navy, MSC statement)",
+    "Three crew missing per Navy; air and sea search resumed 1 Jan (Navy aircraft, LSAR, Fire Dept helicopters, divers, drones)",
+    "Navy suspended Arraial do Cabo boat tours 30-31 Dec for strong winds and rough seas"
+   ],
+   "unverifiedClaims": [
+    "Cause",
+    "Exact number aboard (5 implied)",
+    "Survivor account that some missing swam toward Ilha do Farol"
+   ],
+   "conflicts": [
+    "Headlines place it off Cabo Frio vs Arraial do Cabo (used Arraial do Cabo, per article bodies)"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 64,
+   "scoreBreakdown": {
+    "recency": 19,
+    "safety": 16,
+    "operational": 7,
+    "regulatory": 2,
+    "human": 9,
+    "industry": 3,
+    "source": 8
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2027-01-01T16:10Z",
+   "notes": "Update only if missing crew found or Navy inquiry finding.",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2027-01-01T1822-fishing-boat-capsizes-off-arraial-do-cabo.json",
+     "at": "2027-01-01T16:10Z"
+    }
+   ]
   }
  }
 }

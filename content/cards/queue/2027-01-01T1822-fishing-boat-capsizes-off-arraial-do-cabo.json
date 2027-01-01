@@ -1,0 +1,72 @@
+{
+  "id": "fishing-boat-capsizes-off-arraial-do-cabo",
+  "type": "incident",
+  "headline": "Fishing Boat Capsizes Off Brazil, Three Missing",
+  "headlineAccent": "Three Missing",
+  "subheadline": "Could your crew get clear of a capsizing hull?",
+  "location": "OFF ARRAIAL DO CABO, BRAZIL",
+  "dateLabel": "31 DEC 2026",
+  "insight": "Fishing boat A Marca da Promessa capsized 10 km off Arraial do Cabo. Cruise ship MSC Virtuosa, sent by Navy SAR, took two survivors from a raft; three crew are missing.",
+  "eventId": "HM-2027-010104",
+  "priorityScore": 64,
+  "publishAtUtc": "2027-01-01T18:22:00Z",
+  "pillar": "news",
+  "audience": [
+    "Fishing Vessel Crew",
+    "Search and Rescue",
+    "Cruise Ship Officers",
+    "Seafarers"
+  ],
+  "sources": [
+    {
+      "title": "Embarcação pesqueira naufraga em Cabo Frio (RJ) e deixa três pessoas desaparecidas",
+      "publisher": "CNN Brasil (citing Brazilian Navy)",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/embarcacao-pesqueira-naufraga-em-cabo-frio-rj-e-deixa-tres-pessoas-desaparecidas/",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Bombeiros seguem buscas por três desaparecidos após barco virar em Arraial do Cabo",
+      "publisher": "O São Gonçalo (citing Brazilian Navy and RJ Fire Department)",
+      "url": "https://www.osaogoncalo.com.br/geral/181486/bombeiros-seguem-buscas-por-tres-desaparecidos-apos-barco-virar-em-arraial-do-cabo",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Seguem buscas por três desaparecidos após naufrágio em Arraial do Cabo (RJ)",
+      "publisher": "SBT News",
+      "url": "https://sbtnews.sbt.com.br/noticia/brasil/seguem-buscar-por-tres-desapacidos-apos-naufragio-em-arraial-do-cabo-rj",
+      "date": "2027-01-01"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2027-01-01T16:10:00Z",
+    "notes": "CORROBORATED (CNN Brasil, O São Gonçalo, SBT News, all citing the Brazilian Navy; MSC Cruzeiros statement; 1 Jan 2027): wooden fishing boat A Marca da Promessa (from Macaé) capsized on the afternoon of 31 Dec 2026 about 10 km off Arraial do Cabo, RJ; Military Police aircraft spotted the overturned hull; SALVAMAR Sueste/Sudeste diverted cruise ship MSC Virtuosa, whose rescue boat took two survivors from a life raft; Navy says three crew missing; Navy aircraft from São Pedro da Aldeia and an LSAR launch, RJ Fire Department helicopters, inflatables, divers and drones searching, resumed at first light 1 Jan; Navy had suspended boat tours at Arraial do Cabo on 30-31 Dec for strong winds and rough seas. UNCONFIRMED: cause (Navy inquiry to follow), exact number aboard (2 rescued + 3 missing implies 5), vessel size. No bodies reported found as of 1 Jan ~15:00 UTC. Event 31 Dec, reports 1 Jan: current. Photo: public-domain USCG photo of the Ecuadorian fishing vessel Marujita capsizing in the Eastern Pacific (2019), not this boat, labelled representative."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1908/5657026/2000w_q95.jpg",
+    "credit": "Courtesy Photo, U.S. Coast Guard Southwest / DVIDS",
+    "license": "Public domain (U.S. government work)",
+    "representative": true
+  },
+  "meta": {
+    "description": "The wooden fishing boat A Marca da Promessa, from Macaé, capsized on the afternoon of 31 December 2026 about 10 km off Arraial do Cabo, Rio de Janeiro state, Brazil. At the request of the Navy's SALVAMAR search-and-rescue service, the cruise ship MSC Virtuosa diverted and its rescue boat picked up two survivors from a life raft; the Navy says three crew members are missing. Navy aircraft and a SAR launch, Fire Department helicopters, boats, divers and drones resumed the search on 1 January; the Navy had suspended local boat tours on 30-31 December because of strong winds and rough seas. The cause is not yet known and the Navy will open an inquiry.",
+    "keywords": [
+      "Arraial do Cabo",
+      "fishing vessel capsize",
+      "MSC Virtuosa",
+      "Brazilian Navy",
+      "search and rescue",
+      "life raft"
+    ],
+    "hashtags": [
+      "#FishingVessel",
+      "#SearchAndRescue",
+      "#MaritimeSafety",
+      "#Brazil",
+      "#Seafarers"
+    ],
+    "question": "If your boat rolled over in seconds, would every crew member know the fastest way out?",
+    "altText": "Public-domain U.S. Coast Guard photo of a fishing vessel capsizing with an orange life raft and a rescue boat alongside, used as a representative image, with HeyMariner card text: fishing boat capsizes off Arraial do Cabo, Brazil, three missing."
+  }
+}
