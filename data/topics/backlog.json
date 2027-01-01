@@ -251,7 +251,9 @@
         "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
       ],
       "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "open"
+      "status": "used",
+      "usedBy": "2027-01-01-colreg-rule-5-look-out-sight-hearing-all-available-means",
+      "usedAt": "2027-01-01"
     },
     {
       "id": "colreg-rule-6-safe-speed",
@@ -713,9 +715,11 @@
         "https://www.imo.org/en/About/Conventions/Pages/International-Convention-for-the-Safety-of-Life-at-Sea-(SOLAS),-1974.aspx"
       ],
       "origin": "Everyday knowledge every officer and rating uses at sea (owner core syllabus, 31 Dec 2026)",
-      "status": "open",
+      "status": "used",
       "addedAt": "2026-12-31",
-      "addedBy": "core-syllabus"
+      "addedBy": "core-syllabus",
+      "usedBy": "2027-01-01-general-emergency-alarm-seven-short-one-long",
+      "usedAt": "2027-01-01"
     },
     {
       "id": "muster-list-your-duties-in-an-emergency",
@@ -1400,9 +1404,11 @@
         "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
       ],
       "origin": "Everyday knowledge every officer and rating uses at sea (owner core syllabus, 31 Dec 2026)",
-      "status": "open",
+      "status": "used",
       "addedAt": "2026-12-31",
-      "addedBy": "core-syllabus"
+      "addedBy": "core-syllabus",
+      "usedBy": "2027-01-01-colreg-rule-5-look-out-sight-hearing-all-available-means",
+      "usedAt": "2027-01-01"
     },
     {
       "id": "rule-6-safe-speed-the-factors-you-must-consider",
@@ -1675,6 +1681,57 @@
       "addedBy": "core-syllabus"
     },
     {
+      "id": "false-vhf-dsc-alert-how-to-cancel",
+      "title": "You pressed the red button by mistake: cancelling a false VHF DSC distress alert",
+      "stream": "deck",
+      "pillar": "J GMDSS & Communication",
+      "domain": "GMDSS",
+      "category": "False alerts",
+      "subcategory": "VHF DSC",
+      "concept": "Switch off, switch on, channel 16, all stations cancellation with name, call sign and MMSI",
+      "contentType": "What Would You Do?",
+      "level": "L1",
+      "priority": 94,
+      "tags": [
+        "critical",
+        "exam",
+        "psc",
+        "faq"
+      ],
+      "series": "GMDSS false alerts",
+      "episode": 1,
+      "startFrom": [
+        "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.814(19).pdf",
+        "https://www.navcen.uscg.gov/node/219"
+      ],
+      "origin": "False alerts tie up rescue centres; the cancellation drill is asked at orals and PSC",
+      "status": "used",
+      "addedAt": "2026-12-27",
+      "addedBy": "weekly-discovery",
+      "usedBy": "2026-12-28-false-vhf-dsc-distress-alert-cancel",
+      "usedAt": "2026-12-28"
+    },
+    {
+      "id": "fire-alarm-vs-general-alarm-how-to-tell-them-apart",
+      "title": "Fire alarm vs general emergency alarm: how to tell them apart",
+      "stream": "safety",
+      "pillar": "I Safety & Emergency",
+      "level": "L1",
+      "priority": 94,
+      "tags": [
+        "core",
+        "critical",
+        "faq"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/About/Conventions/Pages/International-Convention-for-the-Safety-of-Life-at-Sea-(SOLAS),-1974.aspx"
+      ],
+      "origin": "chained from 2027-01-01-general-emergency-alarm-seven-short-one-long",
+      "status": "open",
+      "addedAt": "2027-01-01",
+      "addedBy": "daily-video-desk"
+    },
+    {
       "id": "anchored-in-fog-bell-and-gong-signals-under-rule-35-g",
       "title": "Anchored in fog: bell and gong signals under Rule 35(g)",
       "stream": "deck",
@@ -1904,6 +1961,51 @@
       "status": "open",
       "addedAt": "2026-11-15",
       "addedBy": "weekly-scout"
+    },
+    {
+      "id": "ecdis-safety-contour-vs-safety-depth",
+      "title": "ECDIS safety contour vs safety depth",
+      "stream": "deck",
+      "pillar": "equipment",
+      "level": "L2",
+      "priority": 88,
+      "tags": [
+        "exam",
+        "critical",
+        "psc",
+        "visual"
+      ],
+      "startFrom": [
+        "https://www.admiralty.co.uk/guide-enc-symbology-used-ecdis",
+        "https://www.admiralty.co.uk/publications/publications-and-reference-guides/ECDIS-and-ENC-reference-publications"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "ecdis-safety-contour",
+      "usedAt": "2026-11-13"
+    },
+    {
+      "id": "navigating-without-gnss-backup-position-fixing",
+      "title": "GNSS lost: backup position fixing a watchkeeper must be ready for",
+      "stream": "deck",
+      "pillar": "navigation",
+      "level": "L2",
+      "priority": 88,
+      "tags": [
+        "critical",
+        "exam",
+        "new",
+        "visual"
+      ],
+      "startFrom": [
+        "https://imo.org/en/MediaCentre/PressBriefings/Pages/Joint-IMO-ICAO-ITU-statement-satellite-interference.aspx"
+      ],
+      "origin": "IMO/ICAO/ITU warn of rising jamming and spoofing; SOLAS V/19 requires position at all times",
+      "status": "used",
+      "addedAt": "2026-11-15",
+      "addedBy": "weekly-scout",
+      "usedBy": "2026-11-16-gnss-spoofing-position-check",
+      "usedAt": "2026-11-16"
     },
     {
       "id": "admiralty-list-of-lights-reading-a-light-entry",
@@ -2634,9 +2736,11 @@
         "https://www.iala.int/product/maritime-buoyage-system/"
       ],
       "origin": "Everyday knowledge every officer and rating uses at sea (owner core syllabus, 31 Dec 2026)",
-      "status": "open",
+      "status": "used",
       "addedAt": "2026-12-31",
-      "addedBy": "core-syllabus"
+      "addedBy": "core-syllabus",
+      "usedBy": "2027-01-01-iala-region-a-and-region-b-red-buoy-which-side",
+      "usedAt": "2027-01-01"
     },
     {
       "id": "port-hand-lateral-mark-red-can-red-light",
@@ -2963,6 +3067,88 @@
       "addedBy": "core-syllabus"
     },
     {
+      "id": "pilot-boarding-ladder-rigging-rules",
+      "title": "Pilot boarding: ladder rigging rules",
+      "stream": "deck",
+      "pillar": "deck",
+      "level": "L2",
+      "priority": 86,
+      "tags": [
+        "psc",
+        "critical",
+        "accident",
+        "visual"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "2026-11-14-pilot-ladder-rigging",
+      "usedAt": "2026-11-14"
+    },
+    {
+      "id": "lifeboat-on-load-release-hooks",
+      "title": "Lifeboat on-load release hooks",
+      "stream": "safety",
+      "pillar": "equipment",
+      "level": "L2",
+      "priority": 86,
+      "tags": [
+        "psc",
+        "accident",
+        "critical",
+        "visual"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "2026-11-14-lifeboat-on-load-release-hooks",
+      "usedAt": "2026-11-14"
+    },
+    {
+      "id": "scavenge-air-why-a-two-stroke-needs-a-turbocharger-and-blower",
+      "title": "Scavenge air: why a two-stroke needs a turbocharger and an auxiliary blower",
+      "stream": "engine",
+      "pillar": "F Engineering",
+      "level": "L2",
+      "priority": 86,
+      "tags": [
+        "core",
+        "exam",
+        "visual"
+      ],
+      "startFrom": [
+        "https://gard.no/en/insights/marine-diesel-engines-a-bluffers-guide"
+      ],
+      "origin": "chained from 2027-01-01-two-stroke-vs-four-stroke-marine-diesel-engine",
+      "status": "open",
+      "addedAt": "2027-01-01",
+      "addedBy": "daily-video-desk"
+    },
+    {
+      "id": "sea-clutter-why-small-targets-disappear-on-radar",
+      "title": "Sea clutter: why small targets disappear on radar",
+      "stream": "deck",
+      "pillar": "D Navigation",
+      "level": "L2",
+      "priority": 86,
+      "tags": [
+        "core",
+        "exam",
+        "visual"
+      ],
+      "startFrom": [
+        "https://www.gov.uk/government/publications/mgn-369-mf-amendment-1-navigation-safety-navigation-practices-relevant-to-restricted-visibility/mgn-369-mf-amendment-1-navigation-safety-navigation-practices-relevant-to-restricted-visibility"
+      ],
+      "origin": "chained from 2027-01-01-colreg-rule-5-look-out-sight-hearing-all-available-means",
+      "status": "open",
+      "addedAt": "2027-01-01",
+      "addedBy": "daily-video-desk"
+    },
+    {
       "id": "epirb-registration-after-flag-or-name-change",
       "title": "Flag, name or owner change: why the EPIRB registration must be updated",
       "stream": "deck",
@@ -2991,6 +3177,191 @@
       "addedBy": "weekly-discovery"
     },
     {
+      "id": "fuel-changeover-for-eca-safe-procedure",
+      "title": "Fuel changeover for ECA: safe procedure",
+      "stream": "engine",
+      "pillar": "engine",
+      "level": "L3",
+      "priority": 84,
+      "tags": [
+        "psc",
+        "new",
+        "critical"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/OurWork/Environment/Pages/Default.aspx"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "2026-11-14-eca-fuel-changeover",
+      "usedAt": "2026-11-14"
+    },
+    {
+      "id": "cargo-securing-manual-what-psc-checks",
+      "title": "Cargo Securing Manual: what PSC checks in the 2026 CIC",
+      "stream": "deck",
+      "pillar": "cargo",
+      "level": "L3",
+      "priority": 84,
+      "tags": [
+        "psc",
+        "new",
+        "critical"
+      ],
+      "startFrom": [
+        "https://parismou.org/2026/08/concentrated-inspection-campaign-cargo-securing",
+        "https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-default.aspx"
+      ],
+      "origin": "Paris/Tokyo MoU CIC on cargo securing, 1 Sep - 30 Nov 2026",
+      "status": "used",
+      "addedAt": "2026-11-15",
+      "addedBy": "weekly-scout",
+      "usedBy": "2026-12-27-cargo-securing-manual-what-psc-checks",
+      "usedAt": "2026-12-27"
+    },
+    {
+      "id": "co2-cylinder-hydrostatic-test-and-weighing",
+      "title": "CO2 cylinders: weighing, level checks and hydrostatic test dates",
+      "stream": "engine",
+      "pillar": "fire",
+      "level": "L3",
+      "priority": 84,
+      "tags": [
+        "psc",
+        "new",
+        "critical"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-default.aspx",
+        "https://www.dnv.com/news/2026/imo-sub-committee-on-ship-systems-and-equipment-sse-12/"
+      ],
+      "origin": "SSE 12 draft changes to MSC.1/Circ.1318 go to MSC 112 (Dec 2026)",
+      "status": "used",
+      "addedAt": "2026-11-15",
+      "addedBy": "weekly-scout",
+      "usedBy": "2026-12-27-co2-cylinder-weighing-90-percent-charge",
+      "usedAt": "2026-12-27"
+    },
+    {
+      "id": "lifting-appliances-solas-ii-1-3-13",
+      "title": "Cranes and anchor handling winches: SOLAS II-1/3-13 tests and marking",
+      "stream": "safety",
+      "pillar": "equipment",
+      "level": "L2",
+      "priority": 84,
+      "tags": [
+        "psc",
+        "new",
+        "critical"
+      ],
+      "startFrom": [
+        "https://www.ukpandi.com/news-and-resources/news/article/imo-regulatory-update-2026/",
+        "https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-default.aspx"
+      ],
+      "origin": "New SOLAS rule in force 1 January 2026; PSC now checks test records",
+      "status": "used",
+      "addedAt": "2026-11-15",
+      "addedBy": "weekly-scout",
+      "usedBy": "2026-11-16-lifting-appliances-solas-ii-1-3-13",
+      "usedAt": "2026-11-16"
+    },
+    {
+      "id": "squat-calculation-at-planned-speed",
+      "title": "Squat calculation at planned speed",
+      "stream": "deck",
+      "pillar": "navigation",
+      "level": "L3",
+      "priority": 84,
+      "tags": [
+        "exam",
+        "calc",
+        "critical",
+        "visual"
+      ],
+      "startFrom": [
+        "https://www.admiralty.co.uk/understanding-ecdis-beyond-default-30m-safety-contour"
+      ],
+      "origin": "chained from 2026-11-16-ecdis-safety-depth-calculation",
+      "status": "used",
+      "addedAt": "2026-11-16",
+      "addedBy": "daily-video-desk",
+      "usedBy": "2026-11-17-squat-calculation-at-planned-speed",
+      "usedAt": "2026-11-17"
+    },
+    {
+      "id": "crankcase-explosion-causes-and-relief-doors",
+      "title": "Crankcase explosion: causes and relief doors",
+      "stream": "engine",
+      "pillar": "engine",
+      "level": "L3",
+      "priority": 82,
+      "tags": [
+        "exam",
+        "critical",
+        "accident",
+        "visual"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "2026-11-15-crankcase-explosion",
+      "usedAt": "2026-11-15"
+    },
+    {
+      "id": "scavenge-fire-symptoms-and-actions",
+      "title": "Scavenge fire: symptoms and actions",
+      "stream": "engine",
+      "pillar": "engine",
+      "level": "L3",
+      "priority": 82,
+      "tags": [
+        "exam",
+        "critical",
+        "accident",
+        "visual"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "2026-11-16-scavenge-fire-actions",
+      "usedAt": "2026-11-16"
+    },
+    {
+      "id": "imsbc-amendment-08-25-mandatory-1-january-2027",
+      "title": "IMSBC Amendment 08-25 becomes mandatory on 1 January 2027: what changes for bulk carriers",
+      "stream": "deck",
+      "pillar": "H Cargo",
+      "domain": "Cargo",
+      "category": "Solid bulk",
+      "subcategory": "IMSBC Code",
+      "concept": "12 new schedules, 11 amended, fumigation and segregation updates",
+      "contentType": "Regulation Explained",
+      "level": "L3",
+      "priority": 82,
+      "tags": [
+        "new",
+        "psc",
+        "exam"
+      ],
+      "series": "IMSBC Amendment 08-25",
+      "episode": 1,
+      "startFrom": [
+        "https://www.westpandi.com/News-and-Resources/News/October-2025/SOLAS-Amendments-to-the-IMSBC-Code-(Amendment-08-2/",
+        "https://www.gov.uk/government/publications/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026",
+        "https://www.ukpandi.com/news-and-resources/news/article/imo-regulatory-update-2026/"
+      ],
+      "origin": "Ships must carry and apply the 2025 edition from 1 January 2027",
+      "status": "used",
+      "addedAt": "2026-12-27",
+      "addedBy": "weekly-discovery",
+      "usedBy": "2026-12-30-dri-a-briquettes-certificate-limits-imsbc-08-25",
+      "usedAt": "2026-12-30"
+    },
+    {
       "id": "bilge-soundings-and-cargo-surface-checks-on-passage",
       "title": "Bilge soundings and cargo surface checks on passage",
       "stream": "deck",
@@ -3008,6 +3379,240 @@
       "status": "open",
       "addedAt": "2026-12-29",
       "addedBy": "daily-video-desk"
+    },
+    {
+      "id": "ecdis-route-check-how-to-run-it-properly",
+      "title": "ECDIS route check: how to run it properly",
+      "stream": "deck",
+      "pillar": "equipment",
+      "level": "L3",
+      "priority": 80,
+      "tags": [
+        "psc",
+        "critical",
+        "exam"
+      ],
+      "startFrom": [
+        "https://www.admiralty.co.uk/publications/publications-and-reference-guides/ECDIS-and-ENC-reference-publications"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "2026-11-15-ecdis-route-check",
+      "usedAt": "2026-11-15"
+    },
+    {
+      "id": "passage-planning-appraisal-planning-execution-monitoring",
+      "title": "Passage planning: appraisal, planning, execution, monitoring",
+      "stream": "deck",
+      "pillar": "deck",
+      "level": "L2",
+      "priority": 80,
+      "tags": [
+        "exam",
+        "psc",
+        "critical"
+      ],
+      "startFrom": [
+        "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-mariners-handbook",
+        "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-sailing-directions"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "2026-12-27-passage-planning-appraisal-stage",
+      "usedAt": "2026-12-27"
+    },
+    {
+      "id": "preferential-tripping-and-blackout-recovery",
+      "title": "Preferential tripping and blackout recovery",
+      "stream": "engine",
+      "pillar": "engine",
+      "level": "L3",
+      "priority": 80,
+      "tags": [
+        "exam",
+        "critical",
+        "psc"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "2026-12-27-preferential-tripping-generator-overload",
+      "usedAt": "2026-12-27"
+    },
+    {
+      "id": "steering-gear-testing-and-emergency-steering-drill",
+      "title": "Steering gear: testing and emergency steering drill",
+      "stream": "engine",
+      "pillar": "engine",
+      "level": "L2",
+      "priority": 80,
+      "tags": [
+        "psc",
+        "exam",
+        "critical"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "2026-11-17-steering-gear-test-before-departure",
+      "usedAt": "2026-11-17"
+    },
+    {
+      "id": "calculating-safety-depth-draught-ukc-squat-tide",
+      "title": "Calculating your ECDIS safety depth: draught + UKC + squat - tide",
+      "stream": "deck",
+      "pillar": "navigation",
+      "level": "L3",
+      "priority": 80,
+      "tags": [
+        "exam",
+        "critical",
+        "visual",
+        "faq"
+      ],
+      "startFrom": [
+        "https://www.admiralty.co.uk/understanding-ecdis-beyond-default-30m-safety-contour"
+      ],
+      "origin": "Over two-thirds of bridge teams leave the 30 m default; worked example on ADMIRALTY",
+      "status": "used",
+      "addedAt": "2026-11-15",
+      "addedBy": "weekly-scout",
+      "usedBy": "2026-11-16-ecdis-safety-depth-calculation",
+      "usedAt": "2026-11-16"
+    },
+    {
+      "id": "emergency-steering-drill-every-three-months",
+      "title": "Emergency steering drill every three months",
+      "stream": "engine",
+      "pillar": "engine",
+      "level": "L2",
+      "priority": 80,
+      "tags": [
+        "psc",
+        "exam",
+        "critical"
+      ],
+      "startFrom": [
+        "https://www.nautinst.org/static/095339d6-8534-4630-a725c69f502dd9b5/HE01195-SOLAS-onboard-drill-requirements.pdf"
+      ],
+      "origin": "chained from 2026-11-17-steering-gear-test-before-departure",
+      "status": "used",
+      "addedAt": "2026-11-17",
+      "addedBy": "daily-video-desk",
+      "usedBy": "2026-12-27-emergency-steering-drill-every-three-months",
+      "usedAt": "2026-12-27"
+    },
+    {
+      "id": "blackout-recovery-sequence",
+      "title": "Blackout recovery sequence",
+      "stream": "engine",
+      "pillar": "engine",
+      "level": "L3",
+      "priority": 80,
+      "tags": [
+        "exam",
+        "critical",
+        "psc"
+      ],
+      "startFrom": [
+        "https://legislation.gov.uk/uksi/1998/2514/regulation/54/data.html"
+      ],
+      "origin": "chained from 2026-12-27-preferential-tripping-generator-overload",
+      "status": "used",
+      "usedBy": "2026-12-28-blackout-recovery-sequence",
+      "usedAt": "2026-12-28"
+    },
+    {
+      "id": "gmdss-reserve-source-of-energy",
+      "title": "GMDSS reserve source of energy: why the radio batteries must work after a blackout",
+      "stream": "deck",
+      "pillar": "J GMDSS & Communication",
+      "domain": "GMDSS",
+      "category": "Power supply",
+      "subcategory": "Reserve source of energy",
+      "concept": "Batteries sized to run the radios on distress load; checked and logged",
+      "contentType": "Equipment Explained",
+      "level": "L2",
+      "priority": 80,
+      "tags": [
+        "psc",
+        "exam",
+        "critical"
+      ],
+      "series": "GMDSS on the bridge",
+      "episode": 3,
+      "startFrom": [
+        "https://gov.uk/government/publications/mgn-641-amendment-1-m-guidance-on-radiocommunications-under-chapter-iv-of-solas/mgn-641-amendment-1"
+      ],
+      "origin": "A distress at blackout is exactly when the batteries are needed; PSC tests them",
+      "status": "used",
+      "addedAt": "2026-12-27",
+      "addedBy": "weekly-discovery",
+      "usedBy": "2026-12-29-gmdss-reserve-source-of-energy-batteries",
+      "usedAt": "2026-12-29"
+    },
+    {
+      "id": "in-transit-fumigation-of-bulk-cargo",
+      "title": "Holds fumigated in transit: keeping the crew safe while the gas works",
+      "stream": "safety",
+      "pillar": "H Cargo",
+      "domain": "Cargo",
+      "category": "Solid bulk",
+      "subcategory": "Fumigation",
+      "concept": "Sealing, gas monitoring and no entry until cleared; updated IMSBC section 3",
+      "contentType": "Safety Lesson",
+      "level": "L3",
+      "priority": 80,
+      "tags": [
+        "critical",
+        "exam",
+        "new"
+      ],
+      "series": "IMSBC Amendment 08-25",
+      "episode": 5,
+      "startFrom": [
+        "https://www.westpandi.com/News-and-Resources/News/October-2025/SOLAS-Amendments-to-the-IMSBC-Code-(Amendment-08-2/"
+      ],
+      "origin": "Fumigant leaks into accommodation have caused crew deaths",
+      "status": "used",
+      "addedAt": "2026-12-27",
+      "addedBy": "weekly-discovery",
+      "usedBy": "2026-12-28-in-transit-fumigation-crew-safety",
+      "usedAt": "2026-12-28"
+    },
+    {
+      "id": "shipper-cargo-declaration-what-master-checks",
+      "title": "Before loading bulk: the documents the master must have from the shipper",
+      "stream": "deck",
+      "pillar": "H Cargo",
+      "domain": "Cargo",
+      "category": "Solid bulk",
+      "subcategory": "Cargo information",
+      "concept": "BCSN, group, moisture content and TML certificates, signed declaration",
+      "contentType": "Pre-Cargo Checklist Concept",
+      "level": "L2",
+      "priority": 80,
+      "tags": [
+        "psc",
+        "exam",
+        "critical"
+      ],
+      "series": "IMSBC Amendment 08-25",
+      "episode": 8,
+      "startFrom": [
+        "https://www.westpandi.com/News-and-Resources/News/October-2025/SOLAS-Amendments-to-the-IMSBC-Code-(Amendment-08-2/",
+        "https://assets.publishing.service.gov.uk/media/69e78c96d36883a64473b7ce/MIN_653_Deck_Oral_Exam_Syllabus_-_Amendment_1__April_2026_.pdf"
+      ],
+      "origin": "Liquefaction casualties start with missing or doubtful shipper certificates",
+      "status": "used",
+      "addedAt": "2026-12-27",
+      "addedBy": "weekly-discovery",
+      "usedBy": "2026-12-29-imsbc-shipper-declaration-before-loading-bulk",
+      "usedAt": "2026-12-29"
     },
     {
       "id": "steering-gear-changeover-block-diagram",
@@ -3695,9 +4300,11 @@
         "https://www.imo.org/en/About/Conventions/Pages/International-Convention-for-the-Safety-of-Life-at-Sea-(SOLAS),-1974.aspx"
       ],
       "origin": "Everyday knowledge every officer and rating uses at sea (owner core syllabus, 31 Dec 2026)",
-      "status": "open",
+      "status": "used",
       "addedAt": "2026-12-31",
-      "addedBy": "core-syllabus"
+      "addedBy": "core-syllabus",
+      "usedBy": "2027-01-01-two-stroke-vs-four-stroke-marine-diesel-engine",
+      "usedAt": "2027-01-01"
     },
     {
       "id": "preparing-the-main-engine-for-departure",
@@ -3721,9 +4328,11 @@
         "https://www.imo.org/en/About/Conventions/Pages/International-Convention-for-the-Safety-of-Life-at-Sea-(SOLAS),-1974.aspx"
       ],
       "origin": "Everyday knowledge every officer and rating uses at sea (owner core syllabus, 31 Dec 2026)",
-      "status": "open",
+      "status": "used",
       "addedAt": "2026-12-31",
-      "addedBy": "core-syllabus"
+      "addedBy": "core-syllabus",
+      "usedBy": "2027-01-01-preparing-main-engine-for-departure-blow-through",
+      "usedAt": "2027-01-01"
     },
     {
       "id": "turning-gear-interlock-why-the-engine-will-not-start",
@@ -4456,6 +5065,187 @@
       "addedBy": "core-syllabus"
     },
     {
+      "id": "solid-bulk-cargo-liquefaction-imsbc",
+      "title": "Solid bulk cargo liquefaction (IMSBC)",
+      "stream": "deck",
+      "pillar": "deck",
+      "level": "L3",
+      "priority": 78,
+      "tags": [
+        "accident",
+        "critical",
+        "new"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "2026-11-17-solid-bulk-cargo-liquefaction-tml",
+      "usedAt": "2026-11-17"
+    },
+    {
+      "id": "enclosed-space-rescue-drills",
+      "title": "Enclosed space rescue drills",
+      "stream": "safety",
+      "pillar": "safety",
+      "level": "L3",
+      "priority": 78,
+      "tags": [
+        "accident",
+        "critical",
+        "psc"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "2026-11-15-enclosed-space-rescue-drills",
+      "usedAt": "2026-11-15"
+    },
+    {
+      "id": "purifier-room-fires-and-hot-surfaces",
+      "title": "Purifier room fires: leaks, hot surfaces and quick closing",
+      "stream": "engine",
+      "pillar": "fire",
+      "level": "L2",
+      "priority": 78,
+      "tags": [
+        "accident",
+        "critical",
+        "psc"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-default.aspx",
+        "https://www.iims.org.uk/rising-detention-rates-and-recurring-areas-of-concern-in-paris-mou-annual-report-2025/",
+        "https://www.ntsb.gov/news/press-releases/Pages/NR20260915.aspx"
+      ],
+      "origin": "Fire safety is the top Paris MoU deficiency area (16.8%)",
+      "status": "used",
+      "addedAt": "2026-11-15",
+      "addedBy": "weekly-scout",
+      "usedBy": "2026-12-29-fuel-spray-hot-surfaces-220-degrees",
+      "usedAt": "2026-12-29"
+    },
+    {
+      "id": "lithium-ion-battery-fire-on-board",
+      "title": "Lithium-ion battery fires on board: thermal runaway and first actions",
+      "stream": "safety",
+      "pillar": "fire",
+      "level": "L2",
+      "priority": 78,
+      "tags": [
+        "critical",
+        "new",
+        "accident"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-default.aspx",
+        "https://www.ntsb.gov/news/press-releases/Pages/NR20260915.aspx",
+        "https://www.dnv.com/news/2026/imo-sub-committee-on-ship-systems-and-equipment-sse-12/"
+      ],
+      "origin": "NTSB lesson: secure and monitor lithium-ion batteries; IMO BESS guidelines due 2028",
+      "status": "used",
+      "addedAt": "2026-11-15",
+      "addedBy": "weekly-scout",
+      "usedBy": "2026-12-27-lithium-ion-battery-fire-in-a-cabin",
+      "usedAt": "2026-12-27"
+    },
+    {
+      "id": "watertight-doors-and-integrity",
+      "title": "Watertight doors: why open doors sink ships",
+      "stream": "safety",
+      "pillar": "stability",
+      "level": "L2",
+      "priority": 78,
+      "tags": [
+        "psc",
+        "accident",
+        "critical"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-default.aspx",
+        "https://www.ntsb.gov/news/press-releases/Pages/NR20260915.aspx"
+      ],
+      "origin": "NTSB lesson: maintain watertight integrity",
+      "status": "used",
+      "addedAt": "2026-11-15",
+      "addedBy": "weekly-scout",
+      "usedBy": "2026-12-30-watertight-doors-closed-at-sea-solas-ii-1-22",
+      "usedAt": "2026-12-30"
+    },
+    {
+      "id": "co2-system-accidental-release-prevention",
+      "title": "CO2 system accidental release prevention",
+      "stream": "engine",
+      "pillar": "fire",
+      "level": "L3",
+      "priority": 78,
+      "tags": [
+        "critical",
+        "accident",
+        "psc"
+      ],
+      "startFrom": [
+        "https://www.mardep.gov.hk/en/msnote/pdf/msin2136anx1.pdf",
+        "https://gov.uk/government/publications/safety-bulletin-12-accidental-carbon-dioxide-releases-onboard-uk-merchant-vessels/safety-bulletin-12-accidental-co2-releases-onboard-2-uk-merchant-vessels"
+      ],
+      "origin": "chained from 2026-12-27-co2-cylinder-weighing-90-percent-charge",
+      "status": "used",
+      "usedBy": "2026-12-30-co2-room-leak-single-cylinder-valve",
+      "usedAt": "2026-12-30"
+    },
+    {
+      "id": "dri-apparent-density-and-self-heating",
+      "title": "Direct reduced iron: why apparent density now matters for fines, hydrogen and self-heating",
+      "stream": "deck",
+      "pillar": "H Cargo",
+      "domain": "Cargo",
+      "category": "Solid bulk",
+      "subcategory": "DRI",
+      "concept": "Poor briquettes break into fines that self-heat and evolve hydrogen",
+      "contentType": "Cargo Hazard",
+      "level": "L4",
+      "priority": 78,
+      "tags": [
+        "new",
+        "critical",
+        "accident"
+      ],
+      "series": "IMSBC Amendment 08-25",
+      "episode": 3,
+      "startFrom": [
+        "https://www.gov.uk/government/publications/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026",
+        "https://www.westpandi.com/News-and-Resources/News/October-2025/SOLAS-Amendments-to-the-IMSBC-Code-(Amendment-08-2/"
+      ],
+      "origin": "DRI fires and explosions have destroyed bulk carriers",
+      "status": "used",
+      "addedAt": "2026-12-27",
+      "addedBy": "weekly-discovery",
+      "usedBy": "2026-12-30-dri-a-briquettes-certificate-limits-imsbc-08-25",
+      "usedAt": "2026-12-30"
+    },
+    {
+      "id": "crosshead-vs-trunk-piston-engine",
+      "title": "Crosshead vs trunk piston engine: what the crosshead is for",
+      "stream": "engine",
+      "pillar": "F Engineering",
+      "level": "L2",
+      "priority": 78,
+      "tags": [
+        "core",
+        "exam"
+      ],
+      "startFrom": [
+        "https://gard.no/en/insights/marine-diesel-engines-a-bluffers-guide"
+      ],
+      "origin": "chained from 2027-01-01-two-stroke-vs-four-stroke-marine-diesel-engine",
+      "status": "open",
+      "addedAt": "2027-01-01",
+      "addedBy": "daily-video-desk"
+    },
+    {
       "id": "power-driven-vessel-in-fog-one-prolonged-blast-every-2-minutes",
       "title": "Power-driven vessel in fog: one prolonged blast every 2 minutes",
       "stream": "deck",
@@ -4481,6 +5271,302 @@
       "status": "open",
       "addedAt": "2026-12-31",
       "addedBy": "core-syllabus"
+    },
+    {
+      "id": "not-all-encs-include-t-and-p-notices",
+      "title": "Not every ENC carries T&P notices: how to check yours",
+      "stream": "deck",
+      "pillar": "charts",
+      "level": "L3",
+      "priority": 76,
+      "tags": [
+        "psc",
+        "critical",
+        "faq"
+      ],
+      "startFrom": [
+        "https://www.admiralty.co.uk/charts/digital-charts/admiralty-vector-chart-service/updates-support"
+      ],
+      "origin": "UKHO warns some ENC producers omit T&P NMs; PSC checks chart corrections",
+      "status": "used",
+      "addedAt": "2026-11-15",
+      "addedBy": "weekly-scout",
+      "usedBy": "2026-12-28-enc-t-and-p-notices-admiralty-information-overlay",
+      "usedAt": "2026-12-28"
+    },
+    {
+      "id": "fishing-vessels-in-a-tss-rule-10-i",
+      "title": "Fishing vessels in a TSS: Rule 10(i)",
+      "stream": "deck",
+      "pillar": "colreg",
+      "level": "L2",
+      "priority": 76,
+      "tags": [
+        "exam",
+        "critical",
+        "colreg"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+      ],
+      "origin": "chained from 2026-11-16-trawler-vs-fishing-vessel-lights",
+      "status": "used",
+      "addedAt": "2026-11-16",
+      "addedBy": "daily-video-desk",
+      "usedBy": "2026-11-17-fishing-vessel-in-tss-rule-10-i",
+      "usedAt": "2026-11-17"
+    },
+    {
+      "id": "stab-calc-free-surface-virtual-loss-of-gm",
+      "title": "One slack tank: calculating the virtual loss of GM from its free surface moment",
+      "stream": "deck",
+      "pillar": "E Maritime Calculations",
+      "domain": "Ship stability",
+      "category": "Free surface",
+      "subcategory": "Free surface correction",
+      "concept": "FSC = sum of free surface moments / displacement",
+      "contentType": "Practical Calculation",
+      "level": "L3",
+      "priority": 76,
+      "tags": [
+        "exam",
+        "calc",
+        "critical"
+      ],
+      "series": "Stability calculations",
+      "episode": 3,
+      "startFrom": [
+        "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.267(85).pdf",
+        "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+      ],
+      "origin": "Slack tanks have capsized ships with apparently good solid GM",
+      "status": "used",
+      "addedAt": "2026-12-27",
+      "addedBy": "weekly-discovery",
+      "usedBy": "2026-12-28-free-surface-correction-virtual-loss-of-gm",
+      "usedAt": "2026-12-28"
+    },
+    {
+      "id": "stab-calc-heavy-lift-suspended-weight",
+      "title": "Why the list starts the moment the derrick lifts: the weight acts at the derrick head",
+      "stream": "deck",
+      "pillar": "E Maritime Calculations",
+      "domain": "Ship stability",
+      "category": "Heavy lifts",
+      "subcategory": "Suspended weight",
+      "concept": "A suspended load acts at the point of suspension, raising G and causing list",
+      "contentType": "Practical Calculation",
+      "level": "L3",
+      "priority": 76,
+      "tags": [
+        "exam",
+        "calc",
+        "critical"
+      ],
+      "series": "Stability calculations",
+      "episode": 5,
+      "startFrom": [
+        "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations",
+        "https://assets.publishing.service.gov.uk/media/6441189f22ef3b000f66f5dc/MSIS43_Intact_Stability_R05.23.pdf"
+      ],
+      "origin": "Heavy-lift lists catch crews out on multipurpose ships; the syllabus requires list from cargo gear",
+      "status": "used",
+      "addedAt": "2026-12-27",
+      "addedBy": "weekly-discovery",
+      "usedBy": "2026-12-29-heavy-lift-list-suspended-weight-calculation",
+      "usedAt": "2026-12-29"
+    },
+    {
+      "id": "tidal-window-for-a-deep-draught-bar-crossing",
+      "title": "Tidal window: earliest and latest time to cross a bar with the required UKC",
+      "stream": "deck",
+      "pillar": "E Maritime Calculations",
+      "domain": "Navigation",
+      "category": "Tides",
+      "subcategory": "Tidal window",
+      "concept": "Required height of tide = draught + squat + UKC - charted depth; read times off the curve",
+      "contentType": "Practical Calculation",
+      "level": "L3",
+      "priority": 76,
+      "tags": [
+        "exam",
+        "calc",
+        "critical"
+      ],
+      "series": "Navigation calculations",
+      "episode": 10,
+      "startFrom": [
+        "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-tide-tables",
+        "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+      ],
+      "origin": "Deep-draught groundings happen when the window is assumed, not calculated",
+      "status": "used",
+      "addedAt": "2026-12-27",
+      "addedBy": "weekly-discovery",
+      "usedBy": "2026-12-30-tidal-window-bar-crossing-calculation",
+      "usedAt": "2026-12-30"
+    },
+    {
+      "id": "narrow-channel-rule-9-do-not-impede-a-vessel-that-can-only-navigate-wi",
+      "title": "Narrow channel Rule 9: do not impede a vessel that can only navigate within it",
+      "stream": "deck",
+      "pillar": "colreg",
+      "level": "L2",
+      "priority": 76,
+      "tags": [
+        "exam",
+        "critical",
+        "colreg"
+      ],
+      "startFrom": [
+        "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf"
+      ],
+      "origin": "chained from 2026-12-29-constrained-by-draught-three-red-lights",
+      "status": "used",
+      "addedAt": "2026-12-29",
+      "addedBy": "daily-video-desk",
+      "usedBy": "2026-12-29-narrow-channel-rule-9-sailing-yacht-not-impede",
+      "usedAt": "2026-12-29"
+    },
+    {
+      "id": "approaching-a-bend-in-a-narrow-channel-one-prolonged-blast-rule-34-e",
+      "title": "Approaching a bend in a narrow channel: one prolonged blast (Rule 34(e))",
+      "stream": "deck",
+      "pillar": "colreg",
+      "level": "L2",
+      "priority": 76,
+      "tags": [
+        "exam",
+        "critical",
+        "colreg"
+      ],
+      "startFrom": [
+        "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf"
+      ],
+      "origin": "chained from 2026-12-29-narrow-channel-rule-9-sailing-yacht-not-impede",
+      "status": "used",
+      "addedAt": "2026-12-29",
+      "addedBy": "daily-video-desk",
+      "usedBy": "2026-12-30-bend-signal-one-prolonged-blast-rule-34e",
+      "usedAt": "2026-12-30"
+    },
+    {
+      "id": "doubt-signal-at-least-five-short-and-rapid-blasts-rule-34-d",
+      "title": "Doubt signal: at least five short and rapid blasts (Rule 34(d))",
+      "stream": "deck",
+      "pillar": "B COLREG",
+      "level": "L1",
+      "priority": 76,
+      "tags": [
+        "exam",
+        "colreg",
+        "critical"
+      ],
+      "startFrom": [
+        "https://www.law.cornell.edu/cfr/text/33/83.34"
+      ],
+      "origin": "chained from 2026-12-30-bend-signal-one-prolonged-blast-rule-34e",
+      "status": "used",
+      "addedAt": "2026-12-30",
+      "addedBy": "daily-video-desk",
+      "usedBy": "2026-12-30-doubt-signal-five-short-blasts-rule-34d",
+      "usedAt": "2026-12-30"
+    },
+    {
+      "id": "restricted-visibility-sound-signals-for-a-vessel-making-way-rule-35-a",
+      "title": "Restricted visibility sound signals for a vessel making way (Rule 35(a))",
+      "stream": "deck",
+      "pillar": "B COLREG",
+      "level": "L2",
+      "priority": 76,
+      "tags": [
+        "exam",
+        "colreg",
+        "critical"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+      ],
+      "origin": "chained from 2026-12-30-bend-signal-one-prolonged-blast-rule-34e",
+      "status": "used",
+      "addedAt": "2026-12-30",
+      "addedBy": "daily-video-desk",
+      "usedBy": "2026-12-31-fog-signal-engines-stopped-still-making-way-rule-35",
+      "usedAt": "2026-12-31"
+    },
+    {
+      "id": "rule-17-c-why-the-stand-on-vessel-avoids-turning-to-port",
+      "title": "Rule 17(c): why the stand-on vessel avoids turning to port",
+      "stream": "deck",
+      "pillar": "B COLREG",
+      "level": "L2",
+      "priority": 76,
+      "tags": [
+        "exam",
+        "colreg",
+        "critical"
+      ],
+      "startFrom": [
+        "https://www.law.cornell.edu/cfr/text/33/83.17"
+      ],
+      "origin": "chained from 2026-12-30-doubt-signal-five-short-blasts-rule-34d",
+      "status": "used",
+      "addedAt": "2026-12-30",
+      "addedBy": "daily-video-desk",
+      "usedBy": "2026-12-31-rule-17c-stand-on-vessel-no-port-turn",
+      "usedAt": "2026-12-31"
+    },
+    {
+      "id": "correcting-an-angle-of-loll-safely",
+      "title": "Correcting an angle of loll: why you fill the low-side double bottom first",
+      "stream": "safety",
+      "pillar": "E Maritime Calculations",
+      "domain": "Ship stability",
+      "category": "Loll and list",
+      "subcategory": "Loll correction",
+      "concept": "Lower G by filling low, divided tanks one at a time starting on the low side",
+      "contentType": "What Would You Do?",
+      "level": "L4",
+      "priority": 74,
+      "tags": [
+        "exam",
+        "critical",
+        "accident"
+      ],
+      "series": "Stability calculations",
+      "episode": 8,
+      "startFrom": [
+        "https://assets.publishing.service.gov.uk/media/69e78c96d36883a64473b7ce/MIN_653_Deck_Oral_Exam_Syllabus_-_Amendment_1__April_2026_.pdf",
+        "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
+      ],
+      "origin": "Wrong sequence (high-side tanks, slack tanks) adds free surface and can tip the ship over",
+      "status": "used",
+      "addedAt": "2026-12-27",
+      "addedBy": "weekly-discovery",
+      "usedBy": "2026-12-31-correcting-angle-of-loll-low-side-tank-first",
+      "usedAt": "2026-12-31"
+    },
+    {
+      "id": "air-draught-under-a-bridge-at-high-water",
+      "title": "Air draught under a bridge at high water",
+      "stream": "deck",
+      "pillar": "E Maritime Calculations",
+      "level": "L3",
+      "priority": 74,
+      "tags": [
+        "calc",
+        "critical",
+        "accident"
+      ],
+      "startFrom": [
+        "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-tide-tables"
+      ],
+      "origin": "chained from 2026-12-30-tidal-window-bar-crossing-calculation",
+      "status": "used",
+      "addedAt": "2026-12-30",
+      "addedBy": "daily-video-desk",
+      "usedBy": "2026-12-31-air-draught-bridge-clearance-at-high-water-calculation",
+      "usedAt": "2026-12-31"
     },
     {
       "id": "vessel-towing-who-gives-way",
@@ -4567,6 +5653,60 @@
       "status": "open",
       "addedAt": "2026-12-31",
       "addedBy": "daily-video-desk"
+    },
+    {
+      "id": "dead-ship-condition-what-it-means",
+      "title": "Dead ship condition: what it means and how you start from it",
+      "stream": "engine",
+      "pillar": "electrical",
+      "level": "L2",
+      "priority": 72,
+      "tags": [
+        "exam",
+        "critical",
+        "faq"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-default.aspx",
+        "https://www.glasgowmaritimeacademy.com/new-mca-engineer-orals-syllabus-what-you-need-to-know-min-654-amendment-1-april-2026/",
+        "https://www.ntsb.gov/news/press-releases/Pages/NR20260915.aspx"
+      ],
+      "origin": "Classic oral question; NTSB lesson on loss of electrical power",
+      "status": "used",
+      "addedAt": "2026-11-15",
+      "addedBy": "weekly-scout",
+      "usedBy": "2026-12-31-dead-ship-condition-versus-blackout-restart",
+      "usedAt": "2026-12-31"
+    },
+    {
+      "id": "mayday-pan-pan-securite-choosing-the-priority",
+      "title": "MAYDAY, PAN PAN or SECURITE: choosing the right priority for the situation",
+      "stream": "deck",
+      "pillar": "J GMDSS & Communication",
+      "domain": "GMDSS",
+      "category": "Radiotelephony",
+      "subcategory": "Message priority",
+      "concept": "Distress = grave and imminent danger; urgency = safety of ship or person; safety = navigational or met",
+      "contentType": "Cadet Question",
+      "level": "L1",
+      "priority": 72,
+      "tags": [
+        "exam",
+        "critical",
+        "faq"
+      ],
+      "series": "GMDSS on the bridge",
+      "episode": 11,
+      "startFrom": [
+        "https://admiralty.co.uk/publications/paper-publications/admiralty-list-of-radio-signals",
+        "https://www.imo.org/en/OurWork/Safety/Pages/RadioCommunications-Default.aspx"
+      ],
+      "origin": "Using the wrong priority either delays help or wastes SAR resources",
+      "status": "used",
+      "addedAt": "2026-12-27",
+      "addedBy": "weekly-discovery",
+      "usedBy": "2026-12-31-mayday-pan-pan-securite-engine-failure-drifting",
+      "usedAt": "2026-12-31"
     },
     {
       "id": "rule-8-f-not-to-impede-explained",
@@ -4724,6 +5864,26 @@
       "status": "open",
       "addedAt": "2026-12-27",
       "addedBy": "weekly-discovery"
+    },
+    {
+      "id": "liferaft-hydrostatic-release-unit",
+      "title": "Liferaft: hydrostatic release unit",
+      "stream": "safety",
+      "pillar": "equipment",
+      "level": "L2",
+      "priority": 68,
+      "tags": [
+        "psc",
+        "exam",
+        "visual"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "2026-11-17-liferaft-hydrostatic-release-unit",
+      "usedAt": "2026-11-17"
     },
     {
       "id": "over-scale-and-under-scale-enc-warnings",
@@ -4971,9 +6131,91 @@
         "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
       ],
       "origin": "Everyday knowledge every officer and rating uses at sea (owner core syllabus, 31 Dec 2026)",
-      "status": "open",
+      "status": "used",
       "addedAt": "2026-12-31",
-      "addedBy": "core-syllabus"
+      "addedBy": "core-syllabus",
+      "usedBy": "2027-01-01-power-driven-vessel-underway-lights-masthead-sidelights-sternlight",
+      "usedAt": "2027-01-01"
+    },
+    {
+      "id": "colreg-rule-24-towing-and-pushing-lights",
+      "title": "COLREG Rule 24: Towing and pushing lights",
+      "stream": "deck",
+      "pillar": "colreg",
+      "level": "L2",
+      "priority": 66,
+      "tags": [
+        "exam",
+        "critical",
+        "visual"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "2026-12-27-towing-lights-tow-over-200-metres",
+      "usedAt": "2026-12-27"
+    },
+    {
+      "id": "colreg-rule-26-fishing-vessel-lights",
+      "title": "COLREG Rule 26: Fishing vessel lights",
+      "stream": "deck",
+      "pillar": "colreg",
+      "level": "L2",
+      "priority": 66,
+      "tags": [
+        "exam",
+        "critical",
+        "visual"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "2026-11-16-trawler-vs-fishing-vessel-lights",
+      "usedAt": "2026-11-16"
+    },
+    {
+      "id": "colreg-rule-28-constrained-by-draught",
+      "title": "COLREG Rule 28: Constrained by draught",
+      "stream": "deck",
+      "pillar": "colreg",
+      "level": "L2",
+      "priority": 66,
+      "tags": [
+        "exam",
+        "critical",
+        "visual"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "2026-12-29-constrained-by-draught-three-red-lights",
+      "usedAt": "2026-12-29"
+    },
+    {
+      "id": "man-overboard-williamson-turn",
+      "title": "Man overboard: Williamson turn",
+      "stream": "safety",
+      "pillar": "safety",
+      "level": "L2",
+      "priority": 66,
+      "tags": [
+        "exam",
+        "critical",
+        "visual"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "2026-12-27-williamson-turn-man-overboard",
+      "usedAt": "2026-12-27"
     },
     {
       "id": "running-fix-by-radar-ranges",
@@ -5139,6 +6381,67 @@
       "addedBy": "daily-video-desk"
     },
     {
+      "id": "mooring-line-snap-back-reading-the-danger-zone",
+      "title": "Mooring line snap-back: reading the danger zone",
+      "stream": "deck",
+      "pillar": "deck",
+      "level": "L2",
+      "priority": 64,
+      "tags": [
+        "accident",
+        "critical",
+        "visual"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "2026-11-13-mooring-snap-back-zones",
+      "usedAt": "2026-11-13"
+    },
+    {
+      "id": "marpol-annex-vi-sulphur-limits-and-ecas",
+      "title": "MARPOL Annex VI sulphur limits and ECAs",
+      "stream": "safety",
+      "pillar": "regulation",
+      "level": "L3",
+      "priority": 64,
+      "tags": [
+        "psc",
+        "new"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/OurWork/Environment/Pages/Default.aspx"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "eca-canadian-arctic-norwegian-sea-2027",
+      "usedAt": "2026-11-13"
+    },
+    {
+      "id": "pilot-vessel-lights-rule-29",
+      "title": "Pilot vessel lights (Rule 29)",
+      "stream": "deck",
+      "pillar": "colreg",
+      "level": "L1",
+      "priority": 64,
+      "tags": [
+        "exam",
+        "visual",
+        "colreg"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+      ],
+      "origin": "chained from 2026-11-16-trawler-vs-fishing-vessel-lights",
+      "status": "used",
+      "addedAt": "2026-11-16",
+      "addedBy": "daily-video-desk",
+      "usedBy": "2026-12-28-pilot-vessel-lights-white-over-red",
+      "usedAt": "2026-12-28"
+    },
+    {
       "id": "gmdss-daily-weekly-and-monthly-tests",
       "title": "GMDSS daily, weekly and monthly tests",
       "stream": "safety",
@@ -5197,6 +6500,25 @@
       "status": "open",
       "addedAt": "2026-11-17",
       "addedBy": "daily-video-desk"
+    },
+    {
+      "id": "emergency-generator-starting-and-load-test",
+      "title": "Emergency generator: starting and load test",
+      "stream": "engine",
+      "pillar": "engine",
+      "level": "L2",
+      "priority": 62,
+      "tags": [
+        "psc",
+        "critical"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "2026-11-13-emergency-generator-starting",
+      "usedAt": "2026-11-13"
     },
     {
       "id": "enc-vs-raster-charts-what-ecdis-really-shows",
@@ -5750,6 +7072,25 @@
       "status": "open",
       "addedAt": "2026-12-29",
       "addedBy": "daily-video-desk"
+    },
+    {
+      "id": "bilge-alarms-and-15-ppm-monitoring-tampering",
+      "title": "Bilge alarms and 15 ppm monitoring tampering",
+      "stream": "engine",
+      "pillar": "engine",
+      "level": "L3",
+      "priority": 58,
+      "tags": [
+        "psc",
+        "accident"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/OurWork/Environment/Pages/Default.aspx"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "oily-water-separator-15ppm",
+      "usedAt": "2026-11-13"
     },
     {
       "id": "loose-gear-proof-test-and-certificates",
@@ -7781,6 +9122,25 @@
       "addedBy": "daily-video-desk"
     },
     {
+      "id": "water-leaking-into-a-cylinder-how-to-find-the-cause",
+      "title": "Water sprays from an indicator cock: finding the leak before start",
+      "stream": "engine",
+      "pillar": "F Engineering",
+      "level": "L3",
+      "priority": 48,
+      "tags": [
+        "exam",
+        "accident"
+      ],
+      "startFrom": [
+        "https://www.marineinsight.com/main-engine/10-extremely-important-checks-starting-marine-engine/"
+      ],
+      "origin": "chained from 2027-01-01-preparing-main-engine-for-departure-blow-through",
+      "status": "open",
+      "addedAt": "2027-01-01",
+      "addedBy": "daily-video-desk"
+    },
+    {
       "id": "colreg-rule-23-power-driven-vessel-lights",
       "title": "COLREG Rule 23: Power-driven vessel lights",
       "stream": "deck",
@@ -8441,6 +9801,25 @@
       "status": "open",
       "addedAt": "2026-12-31",
       "addedBy": "daily-video-desk"
+    },
+    {
+      "id": "radar-cpa-tcpa-and-trial-manoeuvre",
+      "title": "Radar: CPA/TCPA and trial manoeuvre",
+      "stream": "deck",
+      "pillar": "deck",
+      "level": "L3",
+      "priority": 46,
+      "tags": [
+        "exam",
+        "visual"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
+      ],
+      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
+      "status": "used",
+      "usedBy": "cpa-tcpa-explained",
+      "usedAt": "2026-11-13"
     },
     {
       "id": "fuel-flashpoint-and-the-bdn-solas-ii-2-4",
@@ -10997,1273 +12376,6 @@
       "status": "open",
       "addedAt": "2026-12-27",
       "addedBy": "weekly-discovery"
-    },
-    {
-      "id": "false-vhf-dsc-alert-how-to-cancel",
-      "title": "You pressed the red button by mistake: cancelling a false VHF DSC distress alert",
-      "stream": "deck",
-      "pillar": "J GMDSS & Communication",
-      "domain": "GMDSS",
-      "category": "False alerts",
-      "subcategory": "VHF DSC",
-      "concept": "Switch off, switch on, channel 16, all stations cancellation with name, call sign and MMSI",
-      "contentType": "What Would You Do?",
-      "level": "L1",
-      "priority": 94,
-      "tags": [
-        "critical",
-        "exam",
-        "psc",
-        "faq"
-      ],
-      "series": "GMDSS false alerts",
-      "episode": 1,
-      "startFrom": [
-        "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.814(19).pdf",
-        "https://www.navcen.uscg.gov/node/219"
-      ],
-      "origin": "False alerts tie up rescue centres; the cancellation drill is asked at orals and PSC",
-      "status": "used",
-      "addedAt": "2026-12-27",
-      "addedBy": "weekly-discovery",
-      "usedBy": "2026-12-28-false-vhf-dsc-distress-alert-cancel",
-      "usedAt": "2026-12-28"
-    },
-    {
-      "id": "ecdis-safety-contour-vs-safety-depth",
-      "title": "ECDIS safety contour vs safety depth",
-      "stream": "deck",
-      "pillar": "equipment",
-      "level": "L2",
-      "priority": 88,
-      "tags": [
-        "exam",
-        "critical",
-        "psc",
-        "visual"
-      ],
-      "startFrom": [
-        "https://www.admiralty.co.uk/guide-enc-symbology-used-ecdis",
-        "https://www.admiralty.co.uk/publications/publications-and-reference-guides/ECDIS-and-ENC-reference-publications"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "ecdis-safety-contour",
-      "usedAt": "2026-11-13"
-    },
-    {
-      "id": "navigating-without-gnss-backup-position-fixing",
-      "title": "GNSS lost: backup position fixing a watchkeeper must be ready for",
-      "stream": "deck",
-      "pillar": "navigation",
-      "level": "L2",
-      "priority": 88,
-      "tags": [
-        "critical",
-        "exam",
-        "new",
-        "visual"
-      ],
-      "startFrom": [
-        "https://imo.org/en/MediaCentre/PressBriefings/Pages/Joint-IMO-ICAO-ITU-statement-satellite-interference.aspx"
-      ],
-      "origin": "IMO/ICAO/ITU warn of rising jamming and spoofing; SOLAS V/19 requires position at all times",
-      "status": "used",
-      "addedAt": "2026-11-15",
-      "addedBy": "weekly-scout",
-      "usedBy": "2026-11-16-gnss-spoofing-position-check",
-      "usedAt": "2026-11-16"
-    },
-    {
-      "id": "pilot-boarding-ladder-rigging-rules",
-      "title": "Pilot boarding: ladder rigging rules",
-      "stream": "deck",
-      "pillar": "deck",
-      "level": "L2",
-      "priority": 86,
-      "tags": [
-        "psc",
-        "critical",
-        "accident",
-        "visual"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "2026-11-14-pilot-ladder-rigging",
-      "usedAt": "2026-11-14"
-    },
-    {
-      "id": "lifeboat-on-load-release-hooks",
-      "title": "Lifeboat on-load release hooks",
-      "stream": "safety",
-      "pillar": "equipment",
-      "level": "L2",
-      "priority": 86,
-      "tags": [
-        "psc",
-        "accident",
-        "critical",
-        "visual"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "2026-11-14-lifeboat-on-load-release-hooks",
-      "usedAt": "2026-11-14"
-    },
-    {
-      "id": "fuel-changeover-for-eca-safe-procedure",
-      "title": "Fuel changeover for ECA: safe procedure",
-      "stream": "engine",
-      "pillar": "engine",
-      "level": "L3",
-      "priority": 84,
-      "tags": [
-        "psc",
-        "new",
-        "critical"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/OurWork/Environment/Pages/Default.aspx"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "2026-11-14-eca-fuel-changeover",
-      "usedAt": "2026-11-14"
-    },
-    {
-      "id": "cargo-securing-manual-what-psc-checks",
-      "title": "Cargo Securing Manual: what PSC checks in the 2026 CIC",
-      "stream": "deck",
-      "pillar": "cargo",
-      "level": "L3",
-      "priority": 84,
-      "tags": [
-        "psc",
-        "new",
-        "critical"
-      ],
-      "startFrom": [
-        "https://parismou.org/2026/08/concentrated-inspection-campaign-cargo-securing",
-        "https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-default.aspx"
-      ],
-      "origin": "Paris/Tokyo MoU CIC on cargo securing, 1 Sep - 30 Nov 2026",
-      "status": "used",
-      "addedAt": "2026-11-15",
-      "addedBy": "weekly-scout",
-      "usedBy": "2026-12-27-cargo-securing-manual-what-psc-checks",
-      "usedAt": "2026-12-27"
-    },
-    {
-      "id": "co2-cylinder-hydrostatic-test-and-weighing",
-      "title": "CO2 cylinders: weighing, level checks and hydrostatic test dates",
-      "stream": "engine",
-      "pillar": "fire",
-      "level": "L3",
-      "priority": 84,
-      "tags": [
-        "psc",
-        "new",
-        "critical"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-default.aspx",
-        "https://www.dnv.com/news/2026/imo-sub-committee-on-ship-systems-and-equipment-sse-12/"
-      ],
-      "origin": "SSE 12 draft changes to MSC.1/Circ.1318 go to MSC 112 (Dec 2026)",
-      "status": "used",
-      "addedAt": "2026-11-15",
-      "addedBy": "weekly-scout",
-      "usedBy": "2026-12-27-co2-cylinder-weighing-90-percent-charge",
-      "usedAt": "2026-12-27"
-    },
-    {
-      "id": "lifting-appliances-solas-ii-1-3-13",
-      "title": "Cranes and anchor handling winches: SOLAS II-1/3-13 tests and marking",
-      "stream": "safety",
-      "pillar": "equipment",
-      "level": "L2",
-      "priority": 84,
-      "tags": [
-        "psc",
-        "new",
-        "critical"
-      ],
-      "startFrom": [
-        "https://www.ukpandi.com/news-and-resources/news/article/imo-regulatory-update-2026/",
-        "https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-default.aspx"
-      ],
-      "origin": "New SOLAS rule in force 1 January 2026; PSC now checks test records",
-      "status": "used",
-      "addedAt": "2026-11-15",
-      "addedBy": "weekly-scout",
-      "usedBy": "2026-11-16-lifting-appliances-solas-ii-1-3-13",
-      "usedAt": "2026-11-16"
-    },
-    {
-      "id": "squat-calculation-at-planned-speed",
-      "title": "Squat calculation at planned speed",
-      "stream": "deck",
-      "pillar": "navigation",
-      "level": "L3",
-      "priority": 84,
-      "tags": [
-        "exam",
-        "calc",
-        "critical",
-        "visual"
-      ],
-      "startFrom": [
-        "https://www.admiralty.co.uk/understanding-ecdis-beyond-default-30m-safety-contour"
-      ],
-      "origin": "chained from 2026-11-16-ecdis-safety-depth-calculation",
-      "status": "used",
-      "addedAt": "2026-11-16",
-      "addedBy": "daily-video-desk",
-      "usedBy": "2026-11-17-squat-calculation-at-planned-speed",
-      "usedAt": "2026-11-17"
-    },
-    {
-      "id": "crankcase-explosion-causes-and-relief-doors",
-      "title": "Crankcase explosion: causes and relief doors",
-      "stream": "engine",
-      "pillar": "engine",
-      "level": "L3",
-      "priority": 82,
-      "tags": [
-        "exam",
-        "critical",
-        "accident",
-        "visual"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "2026-11-15-crankcase-explosion",
-      "usedAt": "2026-11-15"
-    },
-    {
-      "id": "scavenge-fire-symptoms-and-actions",
-      "title": "Scavenge fire: symptoms and actions",
-      "stream": "engine",
-      "pillar": "engine",
-      "level": "L3",
-      "priority": 82,
-      "tags": [
-        "exam",
-        "critical",
-        "accident",
-        "visual"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "2026-11-16-scavenge-fire-actions",
-      "usedAt": "2026-11-16"
-    },
-    {
-      "id": "imsbc-amendment-08-25-mandatory-1-january-2027",
-      "title": "IMSBC Amendment 08-25 becomes mandatory on 1 January 2027: what changes for bulk carriers",
-      "stream": "deck",
-      "pillar": "H Cargo",
-      "domain": "Cargo",
-      "category": "Solid bulk",
-      "subcategory": "IMSBC Code",
-      "concept": "12 new schedules, 11 amended, fumigation and segregation updates",
-      "contentType": "Regulation Explained",
-      "level": "L3",
-      "priority": 82,
-      "tags": [
-        "new",
-        "psc",
-        "exam"
-      ],
-      "series": "IMSBC Amendment 08-25",
-      "episode": 1,
-      "startFrom": [
-        "https://www.westpandi.com/News-and-Resources/News/October-2025/SOLAS-Amendments-to-the-IMSBC-Code-(Amendment-08-2/",
-        "https://www.gov.uk/government/publications/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026",
-        "https://www.ukpandi.com/news-and-resources/news/article/imo-regulatory-update-2026/"
-      ],
-      "origin": "Ships must carry and apply the 2025 edition from 1 January 2027",
-      "status": "used",
-      "addedAt": "2026-12-27",
-      "addedBy": "weekly-discovery",
-      "usedBy": "2026-12-30-dri-a-briquettes-certificate-limits-imsbc-08-25",
-      "usedAt": "2026-12-30"
-    },
-    {
-      "id": "ecdis-route-check-how-to-run-it-properly",
-      "title": "ECDIS route check: how to run it properly",
-      "stream": "deck",
-      "pillar": "equipment",
-      "level": "L3",
-      "priority": 80,
-      "tags": [
-        "psc",
-        "critical",
-        "exam"
-      ],
-      "startFrom": [
-        "https://www.admiralty.co.uk/publications/publications-and-reference-guides/ECDIS-and-ENC-reference-publications"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "2026-11-15-ecdis-route-check",
-      "usedAt": "2026-11-15"
-    },
-    {
-      "id": "passage-planning-appraisal-planning-execution-monitoring",
-      "title": "Passage planning: appraisal, planning, execution, monitoring",
-      "stream": "deck",
-      "pillar": "deck",
-      "level": "L2",
-      "priority": 80,
-      "tags": [
-        "exam",
-        "psc",
-        "critical"
-      ],
-      "startFrom": [
-        "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-mariners-handbook",
-        "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-sailing-directions"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "2026-12-27-passage-planning-appraisal-stage",
-      "usedAt": "2026-12-27"
-    },
-    {
-      "id": "preferential-tripping-and-blackout-recovery",
-      "title": "Preferential tripping and blackout recovery",
-      "stream": "engine",
-      "pillar": "engine",
-      "level": "L3",
-      "priority": 80,
-      "tags": [
-        "exam",
-        "critical",
-        "psc"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "2026-12-27-preferential-tripping-generator-overload",
-      "usedAt": "2026-12-27"
-    },
-    {
-      "id": "steering-gear-testing-and-emergency-steering-drill",
-      "title": "Steering gear: testing and emergency steering drill",
-      "stream": "engine",
-      "pillar": "engine",
-      "level": "L2",
-      "priority": 80,
-      "tags": [
-        "psc",
-        "exam",
-        "critical"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "2026-11-17-steering-gear-test-before-departure",
-      "usedAt": "2026-11-17"
-    },
-    {
-      "id": "calculating-safety-depth-draught-ukc-squat-tide",
-      "title": "Calculating your ECDIS safety depth: draught + UKC + squat - tide",
-      "stream": "deck",
-      "pillar": "navigation",
-      "level": "L3",
-      "priority": 80,
-      "tags": [
-        "exam",
-        "critical",
-        "visual",
-        "faq"
-      ],
-      "startFrom": [
-        "https://www.admiralty.co.uk/understanding-ecdis-beyond-default-30m-safety-contour"
-      ],
-      "origin": "Over two-thirds of bridge teams leave the 30 m default; worked example on ADMIRALTY",
-      "status": "used",
-      "addedAt": "2026-11-15",
-      "addedBy": "weekly-scout",
-      "usedBy": "2026-11-16-ecdis-safety-depth-calculation",
-      "usedAt": "2026-11-16"
-    },
-    {
-      "id": "emergency-steering-drill-every-three-months",
-      "title": "Emergency steering drill every three months",
-      "stream": "engine",
-      "pillar": "engine",
-      "level": "L2",
-      "priority": 80,
-      "tags": [
-        "psc",
-        "exam",
-        "critical"
-      ],
-      "startFrom": [
-        "https://www.nautinst.org/static/095339d6-8534-4630-a725c69f502dd9b5/HE01195-SOLAS-onboard-drill-requirements.pdf"
-      ],
-      "origin": "chained from 2026-11-17-steering-gear-test-before-departure",
-      "status": "used",
-      "addedAt": "2026-11-17",
-      "addedBy": "daily-video-desk",
-      "usedBy": "2026-12-27-emergency-steering-drill-every-three-months",
-      "usedAt": "2026-12-27"
-    },
-    {
-      "id": "blackout-recovery-sequence",
-      "title": "Blackout recovery sequence",
-      "stream": "engine",
-      "pillar": "engine",
-      "level": "L3",
-      "priority": 80,
-      "tags": [
-        "exam",
-        "critical",
-        "psc"
-      ],
-      "startFrom": [
-        "https://legislation.gov.uk/uksi/1998/2514/regulation/54/data.html"
-      ],
-      "origin": "chained from 2026-12-27-preferential-tripping-generator-overload",
-      "status": "used",
-      "usedBy": "2026-12-28-blackout-recovery-sequence",
-      "usedAt": "2026-12-28"
-    },
-    {
-      "id": "gmdss-reserve-source-of-energy",
-      "title": "GMDSS reserve source of energy: why the radio batteries must work after a blackout",
-      "stream": "deck",
-      "pillar": "J GMDSS & Communication",
-      "domain": "GMDSS",
-      "category": "Power supply",
-      "subcategory": "Reserve source of energy",
-      "concept": "Batteries sized to run the radios on distress load; checked and logged",
-      "contentType": "Equipment Explained",
-      "level": "L2",
-      "priority": 80,
-      "tags": [
-        "psc",
-        "exam",
-        "critical"
-      ],
-      "series": "GMDSS on the bridge",
-      "episode": 3,
-      "startFrom": [
-        "https://gov.uk/government/publications/mgn-641-amendment-1-m-guidance-on-radiocommunications-under-chapter-iv-of-solas/mgn-641-amendment-1"
-      ],
-      "origin": "A distress at blackout is exactly when the batteries are needed; PSC tests them",
-      "status": "used",
-      "addedAt": "2026-12-27",
-      "addedBy": "weekly-discovery",
-      "usedBy": "2026-12-29-gmdss-reserve-source-of-energy-batteries",
-      "usedAt": "2026-12-29"
-    },
-    {
-      "id": "in-transit-fumigation-of-bulk-cargo",
-      "title": "Holds fumigated in transit: keeping the crew safe while the gas works",
-      "stream": "safety",
-      "pillar": "H Cargo",
-      "domain": "Cargo",
-      "category": "Solid bulk",
-      "subcategory": "Fumigation",
-      "concept": "Sealing, gas monitoring and no entry until cleared; updated IMSBC section 3",
-      "contentType": "Safety Lesson",
-      "level": "L3",
-      "priority": 80,
-      "tags": [
-        "critical",
-        "exam",
-        "new"
-      ],
-      "series": "IMSBC Amendment 08-25",
-      "episode": 5,
-      "startFrom": [
-        "https://www.westpandi.com/News-and-Resources/News/October-2025/SOLAS-Amendments-to-the-IMSBC-Code-(Amendment-08-2/"
-      ],
-      "origin": "Fumigant leaks into accommodation have caused crew deaths",
-      "status": "used",
-      "addedAt": "2026-12-27",
-      "addedBy": "weekly-discovery",
-      "usedBy": "2026-12-28-in-transit-fumigation-crew-safety",
-      "usedAt": "2026-12-28"
-    },
-    {
-      "id": "shipper-cargo-declaration-what-master-checks",
-      "title": "Before loading bulk: the documents the master must have from the shipper",
-      "stream": "deck",
-      "pillar": "H Cargo",
-      "domain": "Cargo",
-      "category": "Solid bulk",
-      "subcategory": "Cargo information",
-      "concept": "BCSN, group, moisture content and TML certificates, signed declaration",
-      "contentType": "Pre-Cargo Checklist Concept",
-      "level": "L2",
-      "priority": 80,
-      "tags": [
-        "psc",
-        "exam",
-        "critical"
-      ],
-      "series": "IMSBC Amendment 08-25",
-      "episode": 8,
-      "startFrom": [
-        "https://www.westpandi.com/News-and-Resources/News/October-2025/SOLAS-Amendments-to-the-IMSBC-Code-(Amendment-08-2/",
-        "https://assets.publishing.service.gov.uk/media/69e78c96d36883a64473b7ce/MIN_653_Deck_Oral_Exam_Syllabus_-_Amendment_1__April_2026_.pdf"
-      ],
-      "origin": "Liquefaction casualties start with missing or doubtful shipper certificates",
-      "status": "used",
-      "addedAt": "2026-12-27",
-      "addedBy": "weekly-discovery",
-      "usedBy": "2026-12-29-imsbc-shipper-declaration-before-loading-bulk",
-      "usedAt": "2026-12-29"
-    },
-    {
-      "id": "solid-bulk-cargo-liquefaction-imsbc",
-      "title": "Solid bulk cargo liquefaction (IMSBC)",
-      "stream": "deck",
-      "pillar": "deck",
-      "level": "L3",
-      "priority": 78,
-      "tags": [
-        "accident",
-        "critical",
-        "new"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "2026-11-17-solid-bulk-cargo-liquefaction-tml",
-      "usedAt": "2026-11-17"
-    },
-    {
-      "id": "enclosed-space-rescue-drills",
-      "title": "Enclosed space rescue drills",
-      "stream": "safety",
-      "pillar": "safety",
-      "level": "L3",
-      "priority": 78,
-      "tags": [
-        "accident",
-        "critical",
-        "psc"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "2026-11-15-enclosed-space-rescue-drills",
-      "usedAt": "2026-11-15"
-    },
-    {
-      "id": "purifier-room-fires-and-hot-surfaces",
-      "title": "Purifier room fires: leaks, hot surfaces and quick closing",
-      "stream": "engine",
-      "pillar": "fire",
-      "level": "L2",
-      "priority": 78,
-      "tags": [
-        "accident",
-        "critical",
-        "psc"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-default.aspx",
-        "https://www.iims.org.uk/rising-detention-rates-and-recurring-areas-of-concern-in-paris-mou-annual-report-2025/",
-        "https://www.ntsb.gov/news/press-releases/Pages/NR20260915.aspx"
-      ],
-      "origin": "Fire safety is the top Paris MoU deficiency area (16.8%)",
-      "status": "used",
-      "addedAt": "2026-11-15",
-      "addedBy": "weekly-scout",
-      "usedBy": "2026-12-29-fuel-spray-hot-surfaces-220-degrees",
-      "usedAt": "2026-12-29"
-    },
-    {
-      "id": "lithium-ion-battery-fire-on-board",
-      "title": "Lithium-ion battery fires on board: thermal runaway and first actions",
-      "stream": "safety",
-      "pillar": "fire",
-      "level": "L2",
-      "priority": 78,
-      "tags": [
-        "critical",
-        "new",
-        "accident"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-default.aspx",
-        "https://www.ntsb.gov/news/press-releases/Pages/NR20260915.aspx",
-        "https://www.dnv.com/news/2026/imo-sub-committee-on-ship-systems-and-equipment-sse-12/"
-      ],
-      "origin": "NTSB lesson: secure and monitor lithium-ion batteries; IMO BESS guidelines due 2028",
-      "status": "used",
-      "addedAt": "2026-11-15",
-      "addedBy": "weekly-scout",
-      "usedBy": "2026-12-27-lithium-ion-battery-fire-in-a-cabin",
-      "usedAt": "2026-12-27"
-    },
-    {
-      "id": "watertight-doors-and-integrity",
-      "title": "Watertight doors: why open doors sink ships",
-      "stream": "safety",
-      "pillar": "stability",
-      "level": "L2",
-      "priority": 78,
-      "tags": [
-        "psc",
-        "accident",
-        "critical"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-default.aspx",
-        "https://www.ntsb.gov/news/press-releases/Pages/NR20260915.aspx"
-      ],
-      "origin": "NTSB lesson: maintain watertight integrity",
-      "status": "used",
-      "addedAt": "2026-11-15",
-      "addedBy": "weekly-scout",
-      "usedBy": "2026-12-30-watertight-doors-closed-at-sea-solas-ii-1-22",
-      "usedAt": "2026-12-30"
-    },
-    {
-      "id": "co2-system-accidental-release-prevention",
-      "title": "CO2 system accidental release prevention",
-      "stream": "engine",
-      "pillar": "fire",
-      "level": "L3",
-      "priority": 78,
-      "tags": [
-        "critical",
-        "accident",
-        "psc"
-      ],
-      "startFrom": [
-        "https://www.mardep.gov.hk/en/msnote/pdf/msin2136anx1.pdf",
-        "https://gov.uk/government/publications/safety-bulletin-12-accidental-carbon-dioxide-releases-onboard-uk-merchant-vessels/safety-bulletin-12-accidental-co2-releases-onboard-2-uk-merchant-vessels"
-      ],
-      "origin": "chained from 2026-12-27-co2-cylinder-weighing-90-percent-charge",
-      "status": "used",
-      "usedBy": "2026-12-30-co2-room-leak-single-cylinder-valve",
-      "usedAt": "2026-12-30"
-    },
-    {
-      "id": "dri-apparent-density-and-self-heating",
-      "title": "Direct reduced iron: why apparent density now matters for fines, hydrogen and self-heating",
-      "stream": "deck",
-      "pillar": "H Cargo",
-      "domain": "Cargo",
-      "category": "Solid bulk",
-      "subcategory": "DRI",
-      "concept": "Poor briquettes break into fines that self-heat and evolve hydrogen",
-      "contentType": "Cargo Hazard",
-      "level": "L4",
-      "priority": 78,
-      "tags": [
-        "new",
-        "critical",
-        "accident"
-      ],
-      "series": "IMSBC Amendment 08-25",
-      "episode": 3,
-      "startFrom": [
-        "https://www.gov.uk/government/publications/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026/min-730-m-carriage-of-cargoes-amendments-to-mandatory-international-instruments-2026",
-        "https://www.westpandi.com/News-and-Resources/News/October-2025/SOLAS-Amendments-to-the-IMSBC-Code-(Amendment-08-2/"
-      ],
-      "origin": "DRI fires and explosions have destroyed bulk carriers",
-      "status": "used",
-      "addedAt": "2026-12-27",
-      "addedBy": "weekly-discovery",
-      "usedBy": "2026-12-30-dri-a-briquettes-certificate-limits-imsbc-08-25",
-      "usedAt": "2026-12-30"
-    },
-    {
-      "id": "not-all-encs-include-t-and-p-notices",
-      "title": "Not every ENC carries T&P notices: how to check yours",
-      "stream": "deck",
-      "pillar": "charts",
-      "level": "L3",
-      "priority": 76,
-      "tags": [
-        "psc",
-        "critical",
-        "faq"
-      ],
-      "startFrom": [
-        "https://www.admiralty.co.uk/charts/digital-charts/admiralty-vector-chart-service/updates-support"
-      ],
-      "origin": "UKHO warns some ENC producers omit T&P NMs; PSC checks chart corrections",
-      "status": "used",
-      "addedAt": "2026-11-15",
-      "addedBy": "weekly-scout",
-      "usedBy": "2026-12-28-enc-t-and-p-notices-admiralty-information-overlay",
-      "usedAt": "2026-12-28"
-    },
-    {
-      "id": "fishing-vessels-in-a-tss-rule-10-i",
-      "title": "Fishing vessels in a TSS: Rule 10(i)",
-      "stream": "deck",
-      "pillar": "colreg",
-      "level": "L2",
-      "priority": 76,
-      "tags": [
-        "exam",
-        "critical",
-        "colreg"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
-      ],
-      "origin": "chained from 2026-11-16-trawler-vs-fishing-vessel-lights",
-      "status": "used",
-      "addedAt": "2026-11-16",
-      "addedBy": "daily-video-desk",
-      "usedBy": "2026-11-17-fishing-vessel-in-tss-rule-10-i",
-      "usedAt": "2026-11-17"
-    },
-    {
-      "id": "stab-calc-free-surface-virtual-loss-of-gm",
-      "title": "One slack tank: calculating the virtual loss of GM from its free surface moment",
-      "stream": "deck",
-      "pillar": "E Maritime Calculations",
-      "domain": "Ship stability",
-      "category": "Free surface",
-      "subcategory": "Free surface correction",
-      "concept": "FSC = sum of free surface moments / displacement",
-      "contentType": "Practical Calculation",
-      "level": "L3",
-      "priority": 76,
-      "tags": [
-        "exam",
-        "calc",
-        "critical"
-      ],
-      "series": "Stability calculations",
-      "episode": 3,
-      "startFrom": [
-        "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.267(85).pdf",
-        "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
-      ],
-      "origin": "Slack tanks have capsized ships with apparently good solid GM",
-      "status": "used",
-      "addedAt": "2026-12-27",
-      "addedBy": "weekly-discovery",
-      "usedBy": "2026-12-28-free-surface-correction-virtual-loss-of-gm",
-      "usedAt": "2026-12-28"
-    },
-    {
-      "id": "stab-calc-heavy-lift-suspended-weight",
-      "title": "Why the list starts the moment the derrick lifts: the weight acts at the derrick head",
-      "stream": "deck",
-      "pillar": "E Maritime Calculations",
-      "domain": "Ship stability",
-      "category": "Heavy lifts",
-      "subcategory": "Suspended weight",
-      "concept": "A suspended load acts at the point of suspension, raising G and causing list",
-      "contentType": "Practical Calculation",
-      "level": "L3",
-      "priority": 76,
-      "tags": [
-        "exam",
-        "calc",
-        "critical"
-      ],
-      "series": "Stability calculations",
-      "episode": 5,
-      "startFrom": [
-        "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations",
-        "https://assets.publishing.service.gov.uk/media/6441189f22ef3b000f66f5dc/MSIS43_Intact_Stability_R05.23.pdf"
-      ],
-      "origin": "Heavy-lift lists catch crews out on multipurpose ships; the syllabus requires list from cargo gear",
-      "status": "used",
-      "addedAt": "2026-12-27",
-      "addedBy": "weekly-discovery",
-      "usedBy": "2026-12-29-heavy-lift-list-suspended-weight-calculation",
-      "usedAt": "2026-12-29"
-    },
-    {
-      "id": "tidal-window-for-a-deep-draught-bar-crossing",
-      "title": "Tidal window: earliest and latest time to cross a bar with the required UKC",
-      "stream": "deck",
-      "pillar": "E Maritime Calculations",
-      "domain": "Navigation",
-      "category": "Tides",
-      "subcategory": "Tidal window",
-      "concept": "Required height of tide = draught + squat + UKC - charted depth; read times off the curve",
-      "contentType": "Practical Calculation",
-      "level": "L3",
-      "priority": 76,
-      "tags": [
-        "exam",
-        "calc",
-        "critical"
-      ],
-      "series": "Navigation calculations",
-      "episode": 10,
-      "startFrom": [
-        "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-tide-tables",
-        "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
-      ],
-      "origin": "Deep-draught groundings happen when the window is assumed, not calculated",
-      "status": "used",
-      "addedAt": "2026-12-27",
-      "addedBy": "weekly-discovery",
-      "usedBy": "2026-12-30-tidal-window-bar-crossing-calculation",
-      "usedAt": "2026-12-30"
-    },
-    {
-      "id": "narrow-channel-rule-9-do-not-impede-a-vessel-that-can-only-navigate-wi",
-      "title": "Narrow channel Rule 9: do not impede a vessel that can only navigate within it",
-      "stream": "deck",
-      "pillar": "colreg",
-      "level": "L2",
-      "priority": 76,
-      "tags": [
-        "exam",
-        "critical",
-        "colreg"
-      ],
-      "startFrom": [
-        "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf"
-      ],
-      "origin": "chained from 2026-12-29-constrained-by-draught-three-red-lights",
-      "status": "used",
-      "addedAt": "2026-12-29",
-      "addedBy": "daily-video-desk",
-      "usedBy": "2026-12-29-narrow-channel-rule-9-sailing-yacht-not-impede",
-      "usedAt": "2026-12-29"
-    },
-    {
-      "id": "approaching-a-bend-in-a-narrow-channel-one-prolonged-blast-rule-34-e",
-      "title": "Approaching a bend in a narrow channel: one prolonged blast (Rule 34(e))",
-      "stream": "deck",
-      "pillar": "colreg",
-      "level": "L2",
-      "priority": 76,
-      "tags": [
-        "exam",
-        "critical",
-        "colreg"
-      ],
-      "startFrom": [
-        "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf"
-      ],
-      "origin": "chained from 2026-12-29-narrow-channel-rule-9-sailing-yacht-not-impede",
-      "status": "used",
-      "addedAt": "2026-12-29",
-      "addedBy": "daily-video-desk",
-      "usedBy": "2026-12-30-bend-signal-one-prolonged-blast-rule-34e",
-      "usedAt": "2026-12-30"
-    },
-    {
-      "id": "doubt-signal-at-least-five-short-and-rapid-blasts-rule-34-d",
-      "title": "Doubt signal: at least five short and rapid blasts (Rule 34(d))",
-      "stream": "deck",
-      "pillar": "B COLREG",
-      "level": "L1",
-      "priority": 76,
-      "tags": [
-        "exam",
-        "colreg",
-        "critical"
-      ],
-      "startFrom": [
-        "https://www.law.cornell.edu/cfr/text/33/83.34"
-      ],
-      "origin": "chained from 2026-12-30-bend-signal-one-prolonged-blast-rule-34e",
-      "status": "used",
-      "addedAt": "2026-12-30",
-      "addedBy": "daily-video-desk",
-      "usedBy": "2026-12-30-doubt-signal-five-short-blasts-rule-34d",
-      "usedAt": "2026-12-30"
-    },
-    {
-      "id": "restricted-visibility-sound-signals-for-a-vessel-making-way-rule-35-a",
-      "title": "Restricted visibility sound signals for a vessel making way (Rule 35(a))",
-      "stream": "deck",
-      "pillar": "B COLREG",
-      "level": "L2",
-      "priority": 76,
-      "tags": [
-        "exam",
-        "colreg",
-        "critical"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
-      ],
-      "origin": "chained from 2026-12-30-bend-signal-one-prolonged-blast-rule-34e",
-      "status": "used",
-      "addedAt": "2026-12-30",
-      "addedBy": "daily-video-desk",
-      "usedBy": "2026-12-31-fog-signal-engines-stopped-still-making-way-rule-35",
-      "usedAt": "2026-12-31"
-    },
-    {
-      "id": "rule-17-c-why-the-stand-on-vessel-avoids-turning-to-port",
-      "title": "Rule 17(c): why the stand-on vessel avoids turning to port",
-      "stream": "deck",
-      "pillar": "B COLREG",
-      "level": "L2",
-      "priority": 76,
-      "tags": [
-        "exam",
-        "colreg",
-        "critical"
-      ],
-      "startFrom": [
-        "https://www.law.cornell.edu/cfr/text/33/83.17"
-      ],
-      "origin": "chained from 2026-12-30-doubt-signal-five-short-blasts-rule-34d",
-      "status": "used",
-      "addedAt": "2026-12-30",
-      "addedBy": "daily-video-desk",
-      "usedBy": "2026-12-31-rule-17c-stand-on-vessel-no-port-turn",
-      "usedAt": "2026-12-31"
-    },
-    {
-      "id": "correcting-an-angle-of-loll-safely",
-      "title": "Correcting an angle of loll: why you fill the low-side double bottom first",
-      "stream": "safety",
-      "pillar": "E Maritime Calculations",
-      "domain": "Ship stability",
-      "category": "Loll and list",
-      "subcategory": "Loll correction",
-      "concept": "Lower G by filling low, divided tanks one at a time starting on the low side",
-      "contentType": "What Would You Do?",
-      "level": "L4",
-      "priority": 74,
-      "tags": [
-        "exam",
-        "critical",
-        "accident"
-      ],
-      "series": "Stability calculations",
-      "episode": 8,
-      "startFrom": [
-        "https://assets.publishing.service.gov.uk/media/69e78c96d36883a64473b7ce/MIN_653_Deck_Oral_Exam_Syllabus_-_Amendment_1__April_2026_.pdf",
-        "https://www.gov.uk/government/publications/mca-deck-digital-assessment-syllabuses/officer-of-the-watch-unlimited-mca-digital-assessment-syllabus-operational-navigation-stability-and-operations"
-      ],
-      "origin": "Wrong sequence (high-side tanks, slack tanks) adds free surface and can tip the ship over",
-      "status": "used",
-      "addedAt": "2026-12-27",
-      "addedBy": "weekly-discovery",
-      "usedBy": "2026-12-31-correcting-angle-of-loll-low-side-tank-first",
-      "usedAt": "2026-12-31"
-    },
-    {
-      "id": "air-draught-under-a-bridge-at-high-water",
-      "title": "Air draught under a bridge at high water",
-      "stream": "deck",
-      "pillar": "E Maritime Calculations",
-      "level": "L3",
-      "priority": 74,
-      "tags": [
-        "calc",
-        "critical",
-        "accident"
-      ],
-      "startFrom": [
-        "https://www.admiralty.co.uk/publications/publications-and-reference-guides/admiralty-tide-tables"
-      ],
-      "origin": "chained from 2026-12-30-tidal-window-bar-crossing-calculation",
-      "status": "used",
-      "addedAt": "2026-12-30",
-      "addedBy": "daily-video-desk",
-      "usedBy": "2026-12-31-air-draught-bridge-clearance-at-high-water-calculation",
-      "usedAt": "2026-12-31"
-    },
-    {
-      "id": "dead-ship-condition-what-it-means",
-      "title": "Dead ship condition: what it means and how you start from it",
-      "stream": "engine",
-      "pillar": "electrical",
-      "level": "L2",
-      "priority": 72,
-      "tags": [
-        "exam",
-        "critical",
-        "faq"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-default.aspx",
-        "https://www.glasgowmaritimeacademy.com/new-mca-engineer-orals-syllabus-what-you-need-to-know-min-654-amendment-1-april-2026/",
-        "https://www.ntsb.gov/news/press-releases/Pages/NR20260915.aspx"
-      ],
-      "origin": "Classic oral question; NTSB lesson on loss of electrical power",
-      "status": "used",
-      "addedAt": "2026-11-15",
-      "addedBy": "weekly-scout",
-      "usedBy": "2026-12-31-dead-ship-condition-versus-blackout-restart",
-      "usedAt": "2026-12-31"
-    },
-    {
-      "id": "mayday-pan-pan-securite-choosing-the-priority",
-      "title": "MAYDAY, PAN PAN or SECURITE: choosing the right priority for the situation",
-      "stream": "deck",
-      "pillar": "J GMDSS & Communication",
-      "domain": "GMDSS",
-      "category": "Radiotelephony",
-      "subcategory": "Message priority",
-      "concept": "Distress = grave and imminent danger; urgency = safety of ship or person; safety = navigational or met",
-      "contentType": "Cadet Question",
-      "level": "L1",
-      "priority": 72,
-      "tags": [
-        "exam",
-        "critical",
-        "faq"
-      ],
-      "series": "GMDSS on the bridge",
-      "episode": 11,
-      "startFrom": [
-        "https://admiralty.co.uk/publications/paper-publications/admiralty-list-of-radio-signals",
-        "https://www.imo.org/en/OurWork/Safety/Pages/RadioCommunications-Default.aspx"
-      ],
-      "origin": "Using the wrong priority either delays help or wastes SAR resources",
-      "status": "used",
-      "addedAt": "2026-12-27",
-      "addedBy": "weekly-discovery",
-      "usedBy": "2026-12-31-mayday-pan-pan-securite-engine-failure-drifting",
-      "usedAt": "2026-12-31"
-    },
-    {
-      "id": "liferaft-hydrostatic-release-unit",
-      "title": "Liferaft: hydrostatic release unit",
-      "stream": "safety",
-      "pillar": "equipment",
-      "level": "L2",
-      "priority": 68,
-      "tags": [
-        "psc",
-        "exam",
-        "visual"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "2026-11-17-liferaft-hydrostatic-release-unit",
-      "usedAt": "2026-11-17"
-    },
-    {
-      "id": "colreg-rule-24-towing-and-pushing-lights",
-      "title": "COLREG Rule 24: Towing and pushing lights",
-      "stream": "deck",
-      "pillar": "colreg",
-      "level": "L2",
-      "priority": 66,
-      "tags": [
-        "exam",
-        "critical",
-        "visual"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "2026-12-27-towing-lights-tow-over-200-metres",
-      "usedAt": "2026-12-27"
-    },
-    {
-      "id": "colreg-rule-26-fishing-vessel-lights",
-      "title": "COLREG Rule 26: Fishing vessel lights",
-      "stream": "deck",
-      "pillar": "colreg",
-      "level": "L2",
-      "priority": 66,
-      "tags": [
-        "exam",
-        "critical",
-        "visual"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "2026-11-16-trawler-vs-fishing-vessel-lights",
-      "usedAt": "2026-11-16"
-    },
-    {
-      "id": "colreg-rule-28-constrained-by-draught",
-      "title": "COLREG Rule 28: Constrained by draught",
-      "stream": "deck",
-      "pillar": "colreg",
-      "level": "L2",
-      "priority": 66,
-      "tags": [
-        "exam",
-        "critical",
-        "visual"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "2026-12-29-constrained-by-draught-three-red-lights",
-      "usedAt": "2026-12-29"
-    },
-    {
-      "id": "man-overboard-williamson-turn",
-      "title": "Man overboard: Williamson turn",
-      "stream": "safety",
-      "pillar": "safety",
-      "level": "L2",
-      "priority": 66,
-      "tags": [
-        "exam",
-        "critical",
-        "visual"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "2026-12-27-williamson-turn-man-overboard",
-      "usedAt": "2026-12-27"
-    },
-    {
-      "id": "mooring-line-snap-back-reading-the-danger-zone",
-      "title": "Mooring line snap-back: reading the danger zone",
-      "stream": "deck",
-      "pillar": "deck",
-      "level": "L2",
-      "priority": 64,
-      "tags": [
-        "accident",
-        "critical",
-        "visual"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "2026-11-13-mooring-snap-back-zones",
-      "usedAt": "2026-11-13"
-    },
-    {
-      "id": "marpol-annex-vi-sulphur-limits-and-ecas",
-      "title": "MARPOL Annex VI sulphur limits and ECAs",
-      "stream": "safety",
-      "pillar": "regulation",
-      "level": "L3",
-      "priority": 64,
-      "tags": [
-        "psc",
-        "new"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/OurWork/Environment/Pages/Default.aspx"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "eca-canadian-arctic-norwegian-sea-2027",
-      "usedAt": "2026-11-13"
-    },
-    {
-      "id": "pilot-vessel-lights-rule-29",
-      "title": "Pilot vessel lights (Rule 29)",
-      "stream": "deck",
-      "pillar": "colreg",
-      "level": "L1",
-      "priority": 64,
-      "tags": [
-        "exam",
-        "visual",
-        "colreg"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
-      ],
-      "origin": "chained from 2026-11-16-trawler-vs-fishing-vessel-lights",
-      "status": "used",
-      "addedAt": "2026-11-16",
-      "addedBy": "daily-video-desk",
-      "usedBy": "2026-12-28-pilot-vessel-lights-white-over-red",
-      "usedAt": "2026-12-28"
-    },
-    {
-      "id": "emergency-generator-starting-and-load-test",
-      "title": "Emergency generator: starting and load test",
-      "stream": "engine",
-      "pillar": "engine",
-      "level": "L2",
-      "priority": 62,
-      "tags": [
-        "psc",
-        "critical"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "2026-11-13-emergency-generator-starting",
-      "usedAt": "2026-11-13"
-    },
-    {
-      "id": "bilge-alarms-and-15-ppm-monitoring-tampering",
-      "title": "Bilge alarms and 15 ppm monitoring tampering",
-      "stream": "engine",
-      "pillar": "engine",
-      "level": "L3",
-      "priority": 58,
-      "tags": [
-        "psc",
-        "accident"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/OurWork/Environment/Pages/Default.aspx"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "oily-water-separator-15ppm",
-      "usedAt": "2026-11-13"
-    },
-    {
-      "id": "radar-cpa-tcpa-and-trial-manoeuvre",
-      "title": "Radar: CPA/TCPA and trial manoeuvre",
-      "stream": "deck",
-      "pillar": "deck",
-      "level": "L3",
-      "priority": 46,
-      "tags": [
-        "exam",
-        "visual"
-      ],
-      "startFrom": [
-        "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
-      ],
-      "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "used",
-      "usedBy": "cpa-tcpa-explained",
-      "usedAt": "2026-11-13"
     }
   ],
   "coreRule": "Owner 31 Dec 2026: the Shorts are mostly common, basic, regularly needed topics (COLREG lights/shapes/sound signals/rules, IALA buoyage, watch duties, everyday deck and engine-room work, routine safety). Tag \"core\" weighs most; at least 5 of every 6 Shorts are core; niche news and amendments at most 1 a day."

@@ -1,0 +1,410 @@
+{
+  "template": "educational-explainer",
+  "pillar": "engine",
+  "series": "Engine room basics",
+  "level": "L2",
+  "audience": [
+    "Engine Cadet",
+    "Junior Engineer",
+    "Fourth Engineer",
+    "Third Engineer"
+  ],
+  "title": "Preparing the main engine for departure: oil, heat, air and the blow-through",
+  "thumbnailText": "STANDBY IN ONE HOUR",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "me-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "motif": "generator",
+      "label": "BEFORE DEPARTURE",
+      "heading": "Standby in one hour. What comes first?",
+      "narration": "Standby engine in one hour, says the bridge. What must happen before the engine turns on air?",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 400,
+            "y": 560
+          },
+          {
+            "type": "cylinder",
+            "x": 830,
+            "y": 738,
+            "cells": 1,
+            "h": 300,
+            "text": "AIR"
+          }
+        ]
+      }
+    },
+    {
+      "id": "me-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "motif": "clock",
+      "label": "IN PORT",
+      "heading": "Stopped for days: follow the checklist",
+      "narration": "You are the duty engineer in port; the main engine has been stopped for days. The maker's manual and company checklist give the exact steps. Here is the logic.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 400,
+            "y": 560
+          },
+          {
+            "type": "clock",
+            "x": 820,
+            "y": 220,
+            "value": 0.5,
+            "on": "days"
+          },
+          {
+            "type": "doc",
+            "x": 820,
+            "y": 520,
+            "text": "CHECKLIST",
+            "on": "checklist"
+          },
+          {
+            "type": "tick",
+            "x": 920,
+            "y": 430,
+            "on": "steps"
+          }
+        ]
+      }
+    },
+    {
+      "id": "me-oil",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "pump",
+      "label": "OIL AND HEAT",
+      "heading": "Lube oil on, jacket water warm",
+      "narration": "First, oil and heat: lube oil pumps running well ahead, jacket cooling water kept warm, so she never starts cold.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 560,
+            "y": 560
+          },
+          {
+            "type": "pump",
+            "x": 150,
+            "y": 700,
+            "on": "lube"
+          },
+          {
+            "type": "pipe",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                210,
+                640
+              ],
+              [
+                380,
+                640
+              ]
+            ],
+            "flow": true,
+            "color": "#F59E0B",
+            "on": "pumps"
+          },
+          {
+            "type": "gauge",
+            "x": 150,
+            "y": 300,
+            "value": 0.6,
+            "text": "JCW °C",
+            "on": "jacket"
+          },
+          {
+            "type": "tick",
+            "x": 150,
+            "y": 170,
+            "on": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "id": "me-air",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "engine",
+      "label": "AIR AND TURNING GEAR",
+      "heading": "Drain, charge, turn, disengage",
+      "narration": "Then air. Drain the starting air receivers and check full pressure. Turn the engine on the turning gear, then disengage it and check locally.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 650,
+            "y": 560,
+            "s": 0.85
+          },
+          {
+            "type": "cylinder",
+            "x": 180,
+            "y": 738,
+            "cells": 2,
+            "h": 300,
+            "text": "AIR"
+          },
+          {
+            "type": "pipe",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                180,
+                738
+              ],
+              [
+                180,
+                760
+              ]
+            ],
+            "flow": true,
+            "color": "#38BDF8",
+            "on": "Drain"
+          },
+          {
+            "type": "gauge",
+            "x": 180,
+            "y": 260,
+            "value": 0.9,
+            "text": "BAR",
+            "on": "pressure"
+          },
+          {
+            "type": "label",
+            "x": 650,
+            "y": 160,
+            "text": "TURNING GEAR",
+            "on": "turning"
+          },
+          {
+            "type": "badge",
+            "x": 650,
+            "y": 250,
+            "text": "OUT",
+            "color": "#22E06B",
+            "on": "disengage"
+          }
+        ]
+      }
+    },
+    {
+      "id": "me-ex",
+      "kind": "diagram",
+      "beat": "example",
+      "motif": "fire",
+      "label": "BLOW-THROUGH",
+      "heading": "Cocks open, a few turns on air",
+      "narration": "Now the blow-through: indicator cocks open, a few turns on air. Water sprays from a cock? Stop and find the leak. All clear: close the cocks and try ahead and astern with the bridge.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 500,
+            "y": 560
+          },
+          {
+            "type": "label",
+            "x": 250,
+            "y": 150,
+            "text": "INDICATOR COCKS",
+            "to": [
+              450,
+              300
+            ],
+            "on": "indicator"
+          },
+          {
+            "type": "value",
+            "x": 800,
+            "y": 160,
+            "from": 0,
+            "to2": 2,
+            "unit": "TURNS",
+            "decimals": 0,
+            "on": "turns"
+          },
+          {
+            "type": "smoke",
+            "x": 520,
+            "y": 290,
+            "s": 0.5,
+            "on": "sprays"
+          },
+          {
+            "type": "cross",
+            "x": 650,
+            "y": 300,
+            "on": "Stop"
+          },
+          {
+            "type": "tick",
+            "x": 800,
+            "y": 300,
+            "on": "clear"
+          }
+        ]
+      }
+    },
+    {
+      "id": "me-mis",
+      "kind": "diagram",
+      "beat": "mistake",
+      "motif": "inspection",
+      "label": "COMMON MISTAKE",
+      "heading": "Skipping the blow-through",
+      "narration": "The common mistake: skipping it. Water cannot be compressed; trapped above a piston, it can bend a connecting rod on start.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 650,
+            "y": 580,
+            "s": 0.9
+          },
+          {
+            "type": "cross",
+            "x": 250,
+            "y": 220,
+            "on": "skipping"
+          },
+          {
+            "type": "tank",
+            "x": 160,
+            "y": 330,
+            "w": 180,
+            "h": 160,
+            "level": 0.5,
+            "color": "#38BDF8",
+            "on": "Water"
+          },
+          {
+            "type": "label",
+            "x": 250,
+            "y": 560,
+            "text": "NOT COMPRESSIBLE",
+            "on": "compressed"
+          },
+          {
+            "type": "ring",
+            "x": 650,
+            "y": 450,
+            "r2": 80,
+            "color": "#EF4444",
+            "on": "connecting"
+          }
+        ]
+      }
+    },
+    {
+      "id": "me-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "motif": "anchor",
+      "label": "KEY TAKEAWAY",
+      "heading": "Oil, heat, air, turn, blow through, test",
+      "narration": "Oil, heat, air, turn, blow through, test. Never start a cold, wet engine."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "10 extremely important checks before starting marine engines on ships",
+      "publisher": "Marine Insight",
+      "url": "https://www.marineinsight.com/main-engine/10-extremely-important-checks-starting-marine-engine/"
+    },
+    {
+      "title": "Marine engine operations: starting, running, stopping",
+      "publisher": "Marine Insight",
+      "url": "https://www.marineinsight.com/marine-engine-operations-starting-running-stopping/"
+    },
+    {
+      "title": "Marine diesel engines: a bluffer's guide",
+      "publisher": "Gard",
+      "url": "https://gard.no/en/insights/marine-diesel-engines-a-bluffers-guide"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2027-01-01",
+    "notes": "Generic preparation sequence checked against Marine Insight checklists: pre-lubrication well before start; jacket cooling water kept preheated (temperature set by maker, not stated); starting and control air pressure checked, receivers drained of water; engine turned on turning gear to lubricate, then turning gear disengaged and confirmed locally (start interlock); indicator cocks opened and engine blown through on air to expel water/oil and avoid hydraulic damage; cocks closed; trial ahead and astern in coordination with the bridge. Water is incompressible: hydraulic lock can bend a connecting rod or damage the cylinder cover. Exact steps, times and temperatures depend on the engine maker and company SMS, stated in narration. 'One hour' standby notice and 'two turns' are illustrative."
+  },
+  "meta": {
+    "description": "How to prepare a ship's main engine for departure: lube oil and jacket water first, then starting air, turning gear and the blow-through with indicator cocks open. Learn why skipping the blow-through can bend a connecting rod.",
+    "keywords": [
+      "preparing main engine for departure",
+      "main engine blow through",
+      "indicator cocks",
+      "turning gear interlock",
+      "starting air receiver",
+      "ship engine standby",
+      "marine engineering basics",
+      "engine cadet"
+    ],
+    "hashtags": [
+      "#MarineEngineering",
+      "#EngineRoom",
+      "#MainEngine",
+      "#EngineCadet",
+      "#ShipLife"
+    ],
+    "question": "How long before standby does your ship start pre-lubrication?"
+  },
+  "concept": {
+    "domain": "Engineering",
+    "category": "Main engine",
+    "subcategory": "Start-up preparation",
+    "concept": "Preparing the main engine for departure",
+    "microConcept": "Lube oil and jacket water warm-up, starting air, turning gear, blow-through with indicator cocks open, trial with the bridge",
+    "contentType": "Before Departure",
+    "audience": "Engine cadet / junior engineer",
+    "department": "engine",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All (two-stroke main engine)",
+    "regulation": "Maker's instructions and company SMS",
+    "equipment": "Main engine, lube oil pumps, starting air receivers, turning gear, indicator cocks",
+    "calculation": "None",
+    "operationalStage": "Port departure",
+    "safetyCriticality": "high",
+    "series": "Engine room basics",
+    "episode": 2,
+    "keyTakeaway": "Oil, heat, air, turn, blow through, test. Never start a cold, wet engine.",
+    "commonMistake": "Skipping the blow-through, so water above a piston causes hydraulic lock and damage on start.",
+    "relatedTopics": [
+      "Turning gear interlock: why the engine will not start",
+      "Starting air system: receivers, main valve and distributor",
+      "Jacket cooling water preheating",
+      "Water leaking into a cylinder: how to find the cause"
+    ]
+  },
+  "id": "2027-01-01-preparing-main-engine-for-departure-blow-through",
+  "aspect": "9:16",
+  "origin": {
+    "type": "queue"
+  }
+}

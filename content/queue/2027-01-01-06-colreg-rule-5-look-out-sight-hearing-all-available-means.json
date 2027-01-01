@@ -1,0 +1,408 @@
+{
+  "template": "colreg-scenario",
+  "pillar": "colreg",
+  "series": "COLREG rules made simple",
+  "level": "L1",
+  "audience": [
+    "Deck Cadet",
+    "OOW",
+    "Lookout rating"
+  ],
+  "title": "COLREG Rule 5 look-out: why radar and AIS do not replace your eyes",
+  "thumbnailText": "SCREENS ARE NOT LOOK-OUT",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "r5-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "motif": "radar",
+      "label": "COLREG RULES MADE SIMPLE",
+      "heading": "Radar, AIS, ECDIS on. Sit down all watch?",
+      "narration": "Radar on, AIS on, ECDIS on. Can the OOW keep the look-out from the screens all watch? Rule 5 says no.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "radar",
+            "x": 330,
+            "y": 420,
+            "s": 1.5
+          },
+          {
+            "type": "ecdis",
+            "x": 720,
+            "y": 430
+          }
+        ]
+      }
+    },
+    {
+      "id": "r5-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "motif": "bridge",
+      "label": "THE SITUATION",
+      "heading": "Three echoes, one boat missing",
+      "narration": "You are the OOW on a clear night in busy coastal water. The radar shows three targets. A small fishing boat is not one of them.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 700,
+            "y": 600,
+            "bearing": 100,
+            "status": "fishing",
+            "makingWay": true,
+            "len": 220
+          },
+          {
+            "type": "radar",
+            "x": 280,
+            "y": 400,
+            "s": 1.3
+          },
+          {
+            "type": "value",
+            "x": 280,
+            "y": 170,
+            "from": 0,
+            "to2": 3,
+            "unit": "TARGETS",
+            "decimals": 0,
+            "on": "three"
+          },
+          {
+            "type": "ring",
+            "x": 700,
+            "y": 470,
+            "r2": 90,
+            "on": "fishing"
+          },
+          {
+            "type": "cross",
+            "x": 280,
+            "y": 560,
+            "on": "not"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r5-rule",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "lighthouse",
+      "label": "RULE 5",
+      "heading": "Sight, hearing, all available means",
+      "narration": "Rule 5: every vessel shall at all times keep a proper look-out by sight and hearing, and by all available means, to judge the situation and the risk of collision.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 590,
+            "view": "side",
+            "variant": "container",
+            "len": 800
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 150,
+            "text": "AT ALL TIMES",
+            "on": "times"
+          },
+          {
+            "type": "label",
+            "x": 220,
+            "y": 260,
+            "text": "SIGHT",
+            "to": [
+              300,
+              420
+            ],
+            "on": "sight"
+          },
+          {
+            "type": "label",
+            "x": 420,
+            "y": 260,
+            "text": "HEARING",
+            "to": [
+              310,
+              430
+            ],
+            "on": "hearing"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 260,
+            "text": "ALL MEANS",
+            "on": "available"
+          },
+          {
+            "type": "tick",
+            "x": 760,
+            "y": 360,
+            "on": "risk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r5-means",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "chart",
+      "label": "EYES FIRST",
+      "heading": "Screens back up the look-out",
+      "narration": "Eyes out of the window, ears open for sound signals. Radar, AIS and binoculars are the all available means that back them up.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "radar",
+            "x": 280,
+            "y": 450,
+            "s": 1.2
+          },
+          {
+            "type": "ecdis",
+            "x": 720,
+            "y": 450
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 160,
+            "text": "EYES AND EARS",
+            "on": "Eyes"
+          },
+          {
+            "type": "tick",
+            "x": 500,
+            "y": 260,
+            "on": "ears"
+          },
+          {
+            "type": "label",
+            "x": 280,
+            "y": 680,
+            "text": "RADAR",
+            "on": "Radar"
+          },
+          {
+            "type": "label",
+            "x": 720,
+            "y": 680,
+            "text": "AIS",
+            "on": "AIS"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r5-ex",
+      "kind": "diagram",
+      "beat": "example",
+      "motif": "voyage",
+      "label": "ON THE BOW",
+      "heading": "Seen by eye, acted on early",
+      "narration": "The fishing boat has no AIS and her echo is lost in sea clutter. You see her lights fine on your bow with your own eyes, and alter course early.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 560,
+            "y": 600,
+            "bearing": 80,
+            "status": "fishing",
+            "makingWay": true,
+            "len": 260
+          },
+          {
+            "type": "cross",
+            "x": 200,
+            "y": 200,
+            "on": "AIS"
+          },
+          {
+            "type": "label",
+            "x": 250,
+            "y": 320,
+            "text": "LOST IN CLUTTER",
+            "on": "clutter"
+          },
+          {
+            "type": "ring",
+            "x": 560,
+            "y": 450,
+            "r2": 90,
+            "on": "see"
+          },
+          {
+            "type": "arrow",
+            "x": 760,
+            "y": 300,
+            "to": [
+              900,
+              200
+            ],
+            "color": "#22E06B",
+            "on": "alter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r5-mis",
+      "kind": "diagram",
+      "beat": "mistake",
+      "motif": "weather",
+      "label": "COMMON MISTAKE",
+      "heading": "Keeping the look-out on the screens",
+      "narration": "The common mistake: keeping the look-out on the screens. A small craft, a person in the water or an unlit object may never show on radar or AIS.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "radar",
+            "x": 250,
+            "y": 430,
+            "s": 1.2
+          },
+          {
+            "type": "cross",
+            "x": 250,
+            "y": 250,
+            "on": "screens"
+          },
+          {
+            "type": "ship",
+            "x": 760,
+            "y": 580,
+            "view": "side",
+            "variant": "pilotboat",
+            "len": 200,
+            "on": "craft"
+          },
+          {
+            "type": "lifebuoy",
+            "x": 560,
+            "y": 560,
+            "s": 0.6,
+            "on": "person"
+          },
+          {
+            "type": "label",
+            "x": 650,
+            "y": 200,
+            "text": "NOT ON RADAR",
+            "on": "never"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r5-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "motif": "anchor",
+      "label": "KEY TAKEAWAY",
+      "heading": "Screens support; eyes and ears keep watch",
+      "narration": "Screens support the look-out. Your eyes and ears are the look-out."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Convention on the International Regulations for Preventing Collisions at Sea, 1972 (COLREGs)",
+      "publisher": "IMO",
+      "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+    },
+    {
+      "title": "Navigation Rules, Rules 20-31 (lights and shapes)",
+      "publisher": "US Coast Guard Navigation Center",
+      "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/Rules20-31.pdf"
+    },
+    {
+      "title": "COLREGS Rule 5: Look-out",
+      "publisher": "Steamship Mutual",
+      "url": "https://www.steamshipmutual.com/colregs-rule-5-look-out"
+    },
+    {
+      "title": "MGN 369 Amendment 1: navigation practices relevant to restricted visibility",
+      "publisher": "Maritime and Coastguard Agency",
+      "url": "https://www.gov.uk/government/publications/mgn-369-mf-amendment-1-navigation-safety-navigation-practices-relevant-to-restricted-visibility/mgn-369-mf-amendment-1-navigation-safety-navigation-practices-relevant-to-restricted-visibility"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2027-01-01",
+    "notes": "Rule 5 text: 'Every vessel shall at all times maintain a proper look-out by sight and hearing as well as by all available means appropriate in the prevailing circumstances and conditions so as to make a full appraisal of the situation and of the risk of collision.' Narration paraphrases it faithfully. Small craft, persons in the water and unlit objects can give weak or no radar echoes (sea clutter) and many small craft carry no AIS: general navigation safety guidance (MGN 369, P&I loss prevention). Scenario (three targets, fishing boat) is illustrative."
+  },
+  "meta": {
+    "description": "What does COLREG Rule 5 look-out really require? A proper look-out by sight and hearing at all times, with radar, AIS and binoculars as all available means that support it. Small boats, a person in the water or unlit objects may never appear on a screen.",
+    "keywords": [
+      "COLREG Rule 5",
+      "proper look-out",
+      "look-out by sight and hearing",
+      "all available means",
+      "radar and AIS look-out",
+      "OOW watchkeeping",
+      "COLREG rules explained",
+      "deck cadet"
+    ],
+    "hashtags": [
+      "#COLREG",
+      "#Lookout",
+      "#BridgeWatch",
+      "#DeckOfficer",
+      "#Seamanship"
+    ],
+    "question": "What did you first spot by eye that the radar missed?"
+  },
+  "concept": {
+    "domain": "Navigation",
+    "category": "COLREG",
+    "subcategory": "Steering and sailing rules",
+    "concept": "Rule 5 proper look-out",
+    "microConcept": "Sight and hearing first at all times; radar, AIS, binoculars as all available means that support, not replace, the look-out",
+    "contentType": "Common Mistake",
+    "audience": "Cadet / OOW",
+    "department": "deck",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "COLREG Rule 5",
+    "equipment": "Radar, AIS, ECDIS, binoculars",
+    "calculation": "None",
+    "operationalStage": "Navigation watch",
+    "safetyCriticality": "critical",
+    "series": "COLREG rules made simple",
+    "episode": 1,
+    "keyTakeaway": "Screens support the look-out. Your eyes and ears are the look-out.",
+    "commonMistake": "Keeping the look-out on radar, AIS and ECDIS screens instead of by sight and hearing.",
+    "relatedTopics": [
+      "Rule 6: safe speed, the factors you must consider",
+      "Rule 7: risk of collision and the steady compass bearing",
+      "Look-out at night: who, where and the 6-minute rule",
+      "Sea clutter: why small targets disappear on radar"
+    ]
+  },
+  "id": "2027-01-01-colreg-rule-5-look-out-sight-hearing-all-available-means",
+  "aspect": "9:16",
+  "origin": {
+    "type": "queue"
+  }
+}

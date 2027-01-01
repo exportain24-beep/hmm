@@ -1,0 +1,442 @@
+{
+  "template": "educational-explainer",
+  "pillar": "deck",
+  "series": "IALA buoyage",
+  "level": "L1",
+  "audience": [
+    "Deck Cadet",
+    "OOW",
+    "Yacht crew"
+  ],
+  "title": "IALA buoyage Region A and Region B: which side is the red buoy?",
+  "thumbnailText": "RED BUOY: PORT OR STBD?",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "ia-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "motif": "lighthouse",
+      "label": "IALA BUOYAGE",
+      "heading": "Red buoy ahead. Port or starboard?",
+      "narration": "Entering port, a red buoy ahead. Leave it to port, or to starboard? It depends where in the world you are.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "buoy",
+            "x": 500,
+            "y": 560,
+            "variant": "port",
+            "s": 1.8
+          },
+          {
+            "type": "ship",
+            "x": 820,
+            "y": 600,
+            "view": "side",
+            "variant": "container",
+            "len": 300
+          }
+        ]
+      }
+    },
+    {
+      "id": "ia-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "motif": "bridge",
+      "label": "TWO SYSTEMS",
+      "heading": "Lateral marks: Region A and Region B",
+      "narration": "You are the OOW approaching a harbour from seaward. The world uses two systems of lateral marks: IALA Region A and Region B.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 140,
+            "y": 400,
+            "view": "top",
+            "variant": "container",
+            "len": 130,
+            "r": 0,
+            "move": {
+              "to": [
+                330,
+                400
+              ],
+              "on": "approaching"
+            }
+          },
+          {
+            "type": "buoy",
+            "x": 300,
+            "y": 330,
+            "variant": "port",
+            "s": 0.6,
+            "on": "lateral"
+          },
+          {
+            "type": "buoy",
+            "x": 300,
+            "y": 470,
+            "variant": "starboard",
+            "s": 0.6,
+            "on": "lateral"
+          },
+          {
+            "type": "badge",
+            "x": 250,
+            "y": 160,
+            "text": "REGION A",
+            "on": "A"
+          },
+          {
+            "type": "badge",
+            "x": 250,
+            "y": 680,
+            "text": "REGION B",
+            "on": "B"
+          }
+        ],
+        "coast": "harbour"
+      }
+    },
+    {
+      "id": "ia-a",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "voyage",
+      "label": "REGION A",
+      "heading": "Inbound: red to port, green to starboard",
+      "narration": "In Region A, coming in from seaward, red marks are to port and green to starboard. Europe, Africa, Australia and most of Asia use it.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 120,
+            "y": 400,
+            "view": "top",
+            "variant": "container",
+            "len": 130,
+            "r": 0,
+            "move": {
+              "to": [
+                300,
+                400
+              ],
+              "on": "coming"
+            }
+          },
+          {
+            "type": "buoy",
+            "x": 250,
+            "y": 330,
+            "variant": "port",
+            "s": 0.6,
+            "on": "red"
+          },
+          {
+            "type": "buoy",
+            "x": 420,
+            "y": 345,
+            "variant": "port",
+            "s": 0.6,
+            "on": "port"
+          },
+          {
+            "type": "buoy",
+            "x": 250,
+            "y": 470,
+            "variant": "starboard",
+            "s": 0.6,
+            "on": "green"
+          },
+          {
+            "type": "buoy",
+            "x": 420,
+            "y": 455,
+            "variant": "starboard",
+            "s": 0.6,
+            "on": "starboard"
+          },
+          {
+            "type": "badge",
+            "x": 230,
+            "y": 160,
+            "text": "EUROPE, AFRICA, ASIA",
+            "on": "Europe"
+          }
+        ],
+        "coast": "harbour"
+      }
+    },
+    {
+      "id": "ia-b",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "globe",
+      "label": "REGION B",
+      "heading": "The colours swap: red to starboard",
+      "narration": "Region B swaps the colours: red to starboard, green to port, with lights to match. The Americas, Japan, Korea and the Philippines use it.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 120,
+            "y": 400,
+            "view": "top",
+            "variant": "container",
+            "len": 130,
+            "r": 0,
+            "move": {
+              "to": [
+                300,
+                400
+              ],
+              "on": "swaps"
+            }
+          },
+          {
+            "type": "light",
+            "x": 250,
+            "y": 470,
+            "color": "#EF4444",
+            "on": "red"
+          },
+          {
+            "type": "light",
+            "x": 420,
+            "y": 455,
+            "color": "#EF4444",
+            "on": "starboard"
+          },
+          {
+            "type": "light",
+            "x": 250,
+            "y": 330,
+            "color": "#22E06B",
+            "on": "green"
+          },
+          {
+            "type": "light",
+            "x": 420,
+            "y": 345,
+            "color": "#22E06B",
+            "on": "port"
+          },
+          {
+            "type": "badge",
+            "x": 230,
+            "y": 160,
+            "text": "AMERICAS, JAPAN",
+            "on": "Americas"
+          }
+        ],
+        "coast": "harbour"
+      }
+    },
+    {
+      "id": "ia-ex",
+      "kind": "diagram",
+      "beat": "example",
+      "motif": "radar",
+      "label": "ROTTERDAM TO HOUSTON",
+      "heading": "Red right returning",
+      "narration": "Rotterdam to Houston: coming in to Houston at night, the red lights are on your starboard hand. Red, right, returning.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 120,
+            "y": 400,
+            "view": "top",
+            "variant": "container",
+            "len": 130,
+            "r": 0,
+            "move": {
+              "to": [
+                380,
+                400
+              ],
+              "on": "coming"
+            }
+          },
+          {
+            "type": "light",
+            "x": 250,
+            "y": 470,
+            "color": "#EF4444",
+            "on": "red"
+          },
+          {
+            "type": "light",
+            "x": 420,
+            "y": 455,
+            "color": "#EF4444",
+            "on": "starboard"
+          },
+          {
+            "type": "light",
+            "x": 250,
+            "y": 330,
+            "color": "#22E06B"
+          },
+          {
+            "type": "label",
+            "x": 230,
+            "y": 680,
+            "text": "RED RIGHT RETURNING",
+            "on": "returning"
+          }
+        ],
+        "coast": "harbour"
+      }
+    },
+    {
+      "id": "ia-mis",
+      "kind": "diagram",
+      "beat": "mistake",
+      "motif": "weather",
+      "label": "COMMON MISTAKE",
+      "heading": "Colours change, shapes and cardinals do not",
+      "narration": "The common mistake: thinking everything changes. Cans stay port-hand, cones stay starboard-hand, in both regions, and cardinal marks are the same everywhere.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "buoy",
+            "x": 220,
+            "y": 560,
+            "variant": "port",
+            "s": 1.3
+          },
+          {
+            "type": "buoy",
+            "x": 500,
+            "y": 560,
+            "variant": "starboard",
+            "s": 1.3
+          },
+          {
+            "type": "buoy",
+            "x": 780,
+            "y": 560,
+            "variant": "north",
+            "s": 1.3
+          },
+          {
+            "type": "label",
+            "x": 220,
+            "y": 220,
+            "text": "CAN = PORT",
+            "on": "Cans"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 320,
+            "text": "CONE = STBD",
+            "on": "cones"
+          },
+          {
+            "type": "badge",
+            "x": 780,
+            "y": 220,
+            "text": "SAME IN A AND B",
+            "on": "cardinal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ia-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "motif": "anchor",
+      "label": "KEY TAKEAWAY",
+      "heading": "Know your region before you go in",
+      "narration": "Colours change with the region. Shapes and cardinals never do. Know your region before you go in."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IALA Recommendation R1001 Ed 2.0: The IALA Maritime Buoyage System (June 2022)",
+      "publisher": "IALA",
+      "url": "https://iala.int/content/uploads/2022/05/C75-10.3.7-Revised-Recommendation-R1001-Ed2.0-The-IALA-Maritime-Buoyage-System-June-2022.pdf"
+    },
+    {
+      "title": "33 CFR 62.25 Lateral marks (US aids to navigation system, Region B)",
+      "publisher": "Legal Information Institute, Cornell Law School",
+      "url": "https://www.law.cornell.edu/cfr/text/33/62.25"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2027-01-01",
+    "notes": "IALA R1001: Region A port-hand lateral marks red, starboard-hand green; Region B reversed (port green, starboard red), light colours to match. Shapes in both regions: port-hand can (cylindrical), pillar or spar; starboard-hand conical, pillar or spar. Cardinal marks identical in both regions. Conventional direction of buoyage: approaching a harbour from seaward, or as set by the authority. Region B: the Americas, Japan, Korea, the Philippines; Region A: Europe, Africa, Australia, New Zealand, the Gulf and most of Asia (R1001 text and map). Rotterdam (Netherlands) is Region A, Houston (USA) Region B; 'red right returning' is the US mnemonic for Region B. Region B scenes drawn with lights only because the renderer ties buoy colour to shape."
+  },
+  "meta": {
+    "description": "IALA buoyage Region A and Region B explained: entering from seaward, Region A has red lateral marks to port and Region B has red to starboard. Shapes and cardinal marks stay the same in both regions.",
+    "keywords": [
+      "IALA buoyage system",
+      "IALA Region A and B",
+      "red buoy which side",
+      "lateral marks",
+      "red right returning",
+      "buoys navigation",
+      "port hand buoy",
+      "deck cadet navigation"
+    ],
+    "hashtags": [
+      "#IALA",
+      "#Buoyage",
+      "#Navigation",
+      "#DeckCadet",
+      "#Seamanship"
+    ],
+    "question": "Which region were you in on your last voyage?"
+  },
+  "concept": {
+    "domain": "Navigation",
+    "category": "Aids to navigation",
+    "subcategory": "IALA Maritime Buoyage System",
+    "concept": "IALA Region A and Region B",
+    "microConcept": "Lateral mark colours swap between regions; shapes, direction of buoyage principle and cardinal marks do not",
+    "contentType": "Concept Explainer",
+    "audience": "Cadet / OOW",
+    "department": "deck",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "IALA Maritime Buoyage System (R1001)",
+    "equipment": "Buoys, charts",
+    "calculation": "None",
+    "operationalStage": "Port approach / pilotage",
+    "safetyCriticality": "high",
+    "series": "IALA buoyage",
+    "episode": 1,
+    "keyTakeaway": "Colours change with the region. Shapes and cardinals never do.",
+    "commonMistake": "Thinking the shapes and cardinal marks also change between Region A and Region B.",
+    "relatedTopics": [
+      "Port-hand lateral mark: red can, red light",
+      "Starboard-hand lateral mark: green cone, green light",
+      "Direction of buoyage: entering harbour from seaward",
+      "North cardinal mark: pass to the north"
+    ]
+  },
+  "id": "2027-01-01-iala-region-a-and-region-b-red-buoy-which-side",
+  "aspect": "9:16",
+  "origin": {
+    "type": "queue"
+  }
+}

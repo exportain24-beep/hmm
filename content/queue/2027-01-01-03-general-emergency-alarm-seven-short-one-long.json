@@ -1,0 +1,398 @@
+{
+  "template": "safety-alert",
+  "pillar": "safety",
+  "series": "Safety basics on board",
+  "level": "L1",
+  "audience": [
+    "Deck Cadet",
+    "Engine Cadet",
+    "Rating",
+    "All crew"
+  ],
+  "title": "General emergency alarm: seven short blasts and one long, what to do",
+  "thumbnailText": "7 SHORT, 1 LONG: GO WHERE?",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "ga-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "motif": "clock",
+      "label": "SAFETY BASICS",
+      "heading": "Seven short, one long, at 0300. Now what?",
+      "narration": "Seven short blasts and one long, in the middle of the night. Where do you go, and what do you take?",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 590,
+            "view": "side",
+            "variant": "general",
+            "len": 760
+          },
+          {
+            "type": "light",
+            "x": 330,
+            "y": 300,
+            "color": "#EF4444",
+            "pulse": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "ga-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "motif": "bridge",
+      "label": "THE SIGNAL",
+      "heading": "At least seven short, then one long",
+      "narration": "You are off watch, asleep in your cabin. The whistle and the alarm bells sound: at least seven short blasts, then one long blast.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 590,
+            "view": "side",
+            "variant": "general",
+            "len": 760
+          },
+          {
+            "type": "light",
+            "x": 330,
+            "y": 330,
+            "color": "#EF4444",
+            "pulse": true,
+            "on": "alarm"
+          },
+          {
+            "type": "value",
+            "x": 700,
+            "y": 170,
+            "from": 0,
+            "to2": 7,
+            "unit": "SHORT",
+            "decimals": 0,
+            "on": "seven"
+          },
+          {
+            "type": "badge",
+            "x": 700,
+            "y": 280,
+            "text": "+ 1 LONG",
+            "on": "long"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ga-mean",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "lifeboat",
+      "label": "WHAT IT MEANS",
+      "heading": "Go to your muster station",
+      "narration": "This is the general emergency alarm. It calls everyone to their muster stations. It is not yet the order to abandon ship.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 480,
+            "y": 590,
+            "view": "side",
+            "variant": "general",
+            "len": 760
+          },
+          {
+            "type": "lifeboat",
+            "x": 300,
+            "y": 420,
+            "s": 0.8,
+            "on": "muster"
+          },
+          {
+            "type": "label",
+            "x": 300,
+            "y": 250,
+            "text": "MUSTER STATION",
+            "to": [
+              300,
+              400
+            ],
+            "on": "stations"
+          },
+          {
+            "type": "badge",
+            "x": 700,
+            "y": 200,
+            "text": "NOT ABANDON SHIP",
+            "color": "#EF4444",
+            "on": "abandon"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ga-list",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "inspection",
+      "label": "THE MUSTER LIST",
+      "heading": "Your station, your duty, your gear",
+      "narration": "Your muster list tells you where to go and what your duty is. Dress warmly, take your lifejacket, and your immersion suit if your ship's list says so.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 300,
+            "y": 400,
+            "text": "MUSTER LIST"
+          },
+          {
+            "type": "tick",
+            "x": 470,
+            "y": 330,
+            "on": "where"
+          },
+          {
+            "type": "tick",
+            "x": 470,
+            "y": 420,
+            "on": "duty"
+          },
+          {
+            "type": "person",
+            "x": 700,
+            "y": 520,
+            "on": "Dress"
+          },
+          {
+            "type": "label",
+            "x": 700,
+            "y": 250,
+            "text": "LIFEJACKET",
+            "to": [
+              700,
+              430
+            ],
+            "on": "lifejacket"
+          },
+          {
+            "type": "label",
+            "x": 700,
+            "y": 700,
+            "text": "IMMERSION SUIT",
+            "on": "immersion"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ga-ex",
+      "kind": "diagram",
+      "beat": "example",
+      "motif": "voyage",
+      "label": "A NIGHT DRILL",
+      "heading": "Dress, lifejacket, muster, report",
+      "narration": "A drill at three in the morning: you dress, grab your lifejacket, walk to your station and report to the officer in charge. Then you wait for orders.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 590,
+            "view": "side",
+            "variant": "general",
+            "len": 760
+          },
+          {
+            "type": "lifeboat",
+            "x": 620,
+            "y": 430,
+            "s": 0.7
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                250,
+                470
+              ],
+              [
+                420,
+                470
+              ],
+              [
+                580,
+                450
+              ]
+            ],
+            "mover": "dot",
+            "color": "#FDE047",
+            "on": "walk"
+          },
+          {
+            "type": "tick",
+            "x": 620,
+            "y": 330,
+            "on": "report"
+          },
+          {
+            "type": "label",
+            "x": 620,
+            "y": 200,
+            "text": "WAIT FOR ORDERS",
+            "on": "wait"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ga-mis",
+      "kind": "diagram",
+      "beat": "mistake",
+      "motif": "fire",
+      "label": "COMMON MISTAKE",
+      "heading": "The Master orders abandon ship",
+      "narration": "The common mistake: running straight to the lifeboat and starting to launch it. Only the Master gives the order to abandon ship.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 590,
+            "view": "side",
+            "variant": "general",
+            "len": 760
+          },
+          {
+            "type": "davit",
+            "x": 640,
+            "y": 400
+          },
+          {
+            "type": "lifeboat",
+            "x": 640,
+            "y": 450,
+            "s": 0.7,
+            "on": "lifeboat"
+          },
+          {
+            "type": "cross",
+            "x": 640,
+            "y": 280,
+            "on": "launch"
+          },
+          {
+            "type": "badge",
+            "x": 330,
+            "y": 200,
+            "text": "MASTER DECIDES",
+            "on": "Master"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ga-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "motif": "anchor",
+      "label": "KEY TAKEAWAY",
+      "heading": "Seven short, one long: muster and report",
+      "narration": "Seven short, one long: dress, lifejacket, muster, report."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "International Convention for the Safety of Life at Sea (SOLAS), 1974",
+      "publisher": "IMO",
+      "url": "https://www.imo.org/en/About/Conventions/Pages/International-Convention-for-the-Safety-of-Life-at-Sea-(SOLAS),-1974.aspx"
+    },
+    {
+      "title": "The Merchant Shipping (Musters, Training and Decision Support Systems) Regulations 1999, regulation 6",
+      "publisher": "UK legislation",
+      "url": "https://legislation.gov.uk/uksi/1999/2722/regulation/6/made"
+    },
+    {
+      "title": "MGN 71 Amendment 1: musters, drills, on-board training and instructions",
+      "publisher": "Maritime and Coastguard Agency",
+      "url": "https://gov.uk/government/publications/mgn-71-mf-amendment-1-musters-drills-on-board-training-and-instructions-and-decision-support-systems/mgn-71-amendment-1-annex"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2027-01-01",
+    "notes": "General emergency alarm signal: seven or more short blasts followed by one long blast on the ship's whistle or siren, and additionally on the electrically operated bell or klaxon (SOLAS III/6.4.2 and LSA Code 7.2.1; UK SI 1999/2722 reg 6: 'at least seven short blasts followed by one long blast', for summoning passengers and crew to muster stations and initiating the actions in the muster list). SOLAS III/37: muster list gives each crew member's station and duties and the signals; the abandon-ship decision rests with the Master. Whether immersion suits are taken to muster depends on the ship's muster list / SMS, stated as such. Drill time is illustrative."
+  },
+  "meta": {
+    "description": "What to do when you hear the general emergency alarm on a ship: at least seven short blasts and one long blast call everyone to the muster stations. Dress warmly, take your lifejacket, go to your station from the muster list and report; only the Master orders abandon ship.",
+    "keywords": [
+      "general emergency alarm",
+      "seven short one long",
+      "ship alarm signals",
+      "muster station",
+      "muster list duties",
+      "SOLAS emergency alarm",
+      "abandon ship order",
+      "seafarer safety basics"
+    ],
+    "hashtags": [
+      "#MaritimeSafety",
+      "#SOLAS",
+      "#Seafarer",
+      "#ShipLife",
+      "#CadetLife"
+    ],
+    "question": "What is your duty on your ship's muster list?"
+  },
+  "concept": {
+    "domain": "Safety",
+    "category": "Emergency preparedness",
+    "subcategory": "Alarms and musters",
+    "concept": "General emergency alarm",
+    "microConcept": "Seven or more short plus one long: go to the muster station with lifejacket and report; not the abandon-ship order",
+    "contentType": "What Would You Do?",
+    "audience": "All crew / cadet",
+    "department": "all",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "SOLAS III/6.4.2, III/37; LSA Code 7.2.1",
+    "equipment": "General alarm, ship's whistle, lifejacket",
+    "calculation": "None",
+    "operationalStage": "Emergency / drill",
+    "safetyCriticality": "critical",
+    "series": "Safety basics on board",
+    "episode": 1,
+    "keyTakeaway": "Seven short, one long: dress, lifejacket, muster, report.",
+    "commonMistake": "Taking the general alarm as the order to abandon ship and starting to launch a lifeboat.",
+    "relatedTopics": [
+      "Muster list: your duties in an emergency",
+      "Abandon ship drill: what happens step by step",
+      "Lifejacket: how to put it on and jump",
+      "Fire alarm vs general alarm: how to tell them apart"
+    ]
+  },
+  "id": "2027-01-01-general-emergency-alarm-seven-short-one-long",
+  "aspect": "9:16",
+  "origin": {
+    "type": "queue"
+  }
+}
