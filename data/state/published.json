@@ -3119,5 +3119,38 @@
         "at": "2027-01-01T13:02:35.452Z"
       }
     }
+  },
+  "ad-2027-01-01-buoy-which-side": {
+    "title": "Name a buoy and the side to pass it, in three steps",
+    "fingerprint": "ad-buoy-which-side",
+    "producedAt": "2027-01-01T13:58:19.763Z",
+    "platforms": {
+      "youtube": {
+        "id": "9Ea4BIKAMoQ",
+        "url": "https://www.youtube.com/watch?v=9Ea4BIKAMoQ",
+        "at": "2027-01-01T13:58:29.766Z"
+      },
+      "facebook": {
+        "id": "1201486599060682",
+        "url": "https://www.facebook.com/reel/1201486599060682",
+        "at": "2027-01-01T13:58:49.689Z"
+      },
+      "instagram": {
+        "id": "18438879475150396",
+        "at": "2027-01-01T14:00:18.842Z"
+      },
+      "tiktok": {
+        "id": "6b37b17e85d68a419c390d00",
+        "at": "2027-01-01T14:00:47.635Z"
+      },
+      "linkedin": {
+        "id": "6b37b19f5491fab3502ac245",
+        "at": "2027-01-01T14:01:18.292Z"
+      },
+      "x": {
+        "id": "6b37b1b37dc5efb2733fb293",
+        "at": "2027-01-01T14:01:30.694Z"
+      }
+    }
   }
 }
