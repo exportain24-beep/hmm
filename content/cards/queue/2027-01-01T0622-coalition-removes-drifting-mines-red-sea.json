@@ -1,0 +1,73 @@
+{
+  "id": "coalition-removes-drifting-mines-red-sea",
+  "type": "security",
+  "headline": "Coalition Removes 26 Drifting Mines in Red Sea",
+  "headlineAccent": "Drifting Mines in Red Sea",
+  "subheadline": "Is your bridge team briefed to report floating objects?",
+  "location": "SOUTHERN RED SEA",
+  "dateLabel": "31 DEC 2026",
+  "insight": "The Saudi-led coalition says its navy detected and removed 26 drifting naval mines on shipping routes in the southern Red Sea, and blames the Houthis.",
+  "eventId": "HM-2027-010101",
+  "priorityScore": 75,
+  "publishAtUtc": "2027-01-01T06:22:00Z",
+  "pillar": "news",
+  "audience": [
+    "Master",
+    "OOW",
+    "CSO",
+    "DPA",
+    "Ship Operator"
+  ],
+  "sources": [
+    {
+      "title": "Saudi-led coalition warns of Houthi naval mines in southern Red Sea (Reuters)",
+      "publisher": "The Jerusalem Post / Reuters",
+      "url": "https://www.jpost.com/middle-east/article-919967",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Coalition accuses Houthis of planting naval mines in southern Red Sea",
+      "publisher": "Arab News",
+      "url": "https://arabnews.com/saudi-arabia/coalition-accuses-houthis-of-planting-naval-mines-in-southern-red-sea-3018425",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Saudi Forces Accuse Houthis of Setting Mines Adrift in Red Sea",
+      "publisher": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/saudi-forces-accuse-houthis-of-setting-mines-adrift-in-red-sea",
+      "date": "2026-12-31"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2027-01-01T04:10:00Z",
+    "notes": "VERIFIED as an official statement (Coalition to Restore Legitimacy in Yemen, spokesman Maj. Gen. Turki Al-Maliki, 31 Dec 2026, reported by Reuters, Arab News and MarEx): coalition naval forces detected and removed 26 drifting naval mines along international shipping routes in the southern Red Sea; the coalition says the Houthis laid them deliberately and will continue clearance. Card attributes the claim to the coalition. UNCONFIRMED, not used as fact: that the Houthis laid the mines (party-to-conflict claim, no independent confirmation, no Houthi response); MarEx mention of mines washing ashore. No ship reported struck; no UKMTO/JMIC mine warning found at time of writing. Event and reports 31 Dec vs card 1 Jan: current. Photo: public-domain U.S. Navy (DVIDS) photo of a CTF 56 floating mine response exercise in the Arabian Gulf, 22 Jul 2020; not this event, labelled representative."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2007/6286657/2000w_q95.jpg",
+    "credit": "U.S. Navy photo by MC1 Maddelin Hamm / DVIDS",
+    "license": "Public domain (U.S. government work)",
+    "representative": true
+  },
+  "meta": {
+    "description": "The Saudi-led coalition in Yemen said on 31 December 2026 that its naval forces had detected and removed 26 drifting naval mines laid along international shipping routes in the southern Red Sea. Coalition spokesman Maj. Gen. Turki Al-Maliki blamed the Houthis and called it maritime terrorism; the Houthi role has not been independently confirmed. No ship has been reported struck, and the coalition says clearance operations will continue.",
+    "keywords": [
+      "drifting mines",
+      "Red Sea",
+      "maritime security",
+      "Bab el-Mandeb",
+      "lookout",
+      "Houthis"
+    ],
+    "hashtags": [
+      "#RedSea",
+      "#MaritimeSecurity",
+      "#Navigation",
+      "#Seafarers",
+      "#Shipping"
+    ],
+    "question": "Does your Red Sea transit plan cover sighting and reporting a floating mine?",
+    "altText": "Public-domain U.S. Navy photo of an explosive ordnance disposal technician on a rubber raiding craft during a floating mine response exercise, used as a representative image, with HeyMariner card text: coalition removes 26 drifting mines in the southern Red Sea, 31 December 2026."
+  }
+}

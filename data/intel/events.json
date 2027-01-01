@@ -4125,6 +4125,67 @@
      "at": "2026-12-31T22:15Z"
     }
    ]
+  },
+  "HM-2027-010101": {
+   "eventId": "HM-2027-010101",
+   "slug": "coalition-removes-drifting-mines-red-sea",
+   "type": "security",
+   "title": "Coalition Removes 26 Drifting Mines in Red Sea",
+   "location": "SOUTHERN RED SEA",
+   "eventDate": "2026-12-31",
+   "reportDate": "2026-12-31",
+   "effectiveDate": null,
+   "sources": [
+    {
+     "title": "Saudi-led coalition warns of Houthi naval mines in southern Red Sea (Reuters)",
+     "publisher": "The Jerusalem Post / Reuters",
+     "url": "https://www.jpost.com/middle-east/article-919967",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Coalition accuses Houthis of planting naval mines in southern Red Sea",
+     "publisher": "Arab News",
+     "url": "https://arabnews.com/saudi-arabia/coalition-accuses-houthis-of-planting-naval-mines-in-southern-red-sea-3018425",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Saudi Forces Accuse Houthis of Setting Mines Adrift in Red Sea",
+     "publisher": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/saudi-forces-accuse-houthis-of-setting-mines-adrift-in-red-sea",
+     "date": "2026-12-31"
+    }
+   ],
+   "verifiedFacts": [
+    "Coalition spokesman Al-Maliki stated 31 Dec that coalition naval forces detected and removed 26 drifting naval mines on international shipping routes in the southern Red Sea (Reuters, Arab News, MarEx)",
+    "No ship reported struck"
+   ],
+   "unverifiedClaims": [
+    "Houthis deliberately laid the mines (coalition claim, party to conflict)",
+    "Some mines washed ashore (MarEx, unattributed)"
+   ],
+   "conflicts": [],
+   "verificationStatus": "VERIFIED",
+   "priorityScore": 75,
+   "scoreBreakdown": {
+    "recency": 19,
+    "safety": 18,
+    "operational": 14,
+    "regulatory": 3,
+    "human": 5,
+    "industry": 8,
+    "source": 8
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2027-01-01T04:10Z",
+   "notes": "Navigational hazard; attributed to coalition. Separate from Jazan tanker strikes (HM-2026-123103). Scheduled 06:22 UTC 1 Jan.",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2027-01-01T0622-coalition-removes-drifting-mines-red-sea.json",
+     "at": "2027-01-01T04:10Z"
+    }
+   ]
   }
  }
 }
