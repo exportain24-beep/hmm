@@ -3185,5 +3185,37 @@
         "at": "2027-01-01T16:02:11.473Z"
       }
     }
+  },
+  "2027-01-01-preparing-main-engine-for-departure-blow-through": {
+    "title": "Preparing the main engine for departure: oil, heat, air and the blow-through",
+    "producedAt": "2027-01-01T15:59:34.910Z",
+    "platforms": {
+      "youtube": {
+        "id": "jRd-KB6ywE0",
+        "url": "https://www.youtube.com/watch?v=jRd-KB6ywE0",
+        "at": "2027-01-01T17:00:14.904Z"
+      },
+      "facebook": {
+        "id": "1658927598786660",
+        "url": "https://www.facebook.com/reel/1658927598786660",
+        "at": "2027-01-01T17:00:28.212Z"
+      },
+      "instagram": {
+        "id": "18174392203480164",
+        "at": "2027-01-01T17:02:06.915Z"
+      },
+      "tiktok": {
+        "id": "6b37dc10392b2fb2d3cc1755",
+        "at": "2027-01-01T17:02:18.486Z"
+      },
+      "linkedin": {
+        "id": "6b37dc2157624d7ef7d8cc52",
+        "at": "2027-01-01T17:02:38.283Z"
+      },
+      "x": {
+        "id": "6b37dc2f7dc5efb273545132",
+        "at": "2027-01-01T17:02:47.793Z"
+      }
+    }
   }
 }
