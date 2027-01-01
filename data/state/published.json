@@ -3152,5 +3152,38 @@
         "at": "2027-01-01T14:01:30.694Z"
       }
     }
+  },
+  "ad-2027-01-01-pilot-flag-g-or-h": {
+    "title": "I require a pilot, or pilot on board? Find any flag in seconds",
+    "fingerprint": "ad-pilot-flag-g-or-h",
+    "producedAt": "2027-01-01T14:35:39.652Z",
+    "platforms": {
+      "youtube": {
+        "id": "ZswJ_8mNKA4",
+        "url": "https://www.youtube.com/watch?v=ZswJ_8mNKA4",
+        "at": "2027-01-01T16:00:09.306Z"
+      },
+      "facebook": {
+        "id": "1157017817157594",
+        "url": "https://www.facebook.com/reel/1157017817157594",
+        "at": "2027-01-01T16:00:25.816Z"
+      },
+      "instagram": {
+        "id": "18112399841346115",
+        "at": "2027-01-01T16:01:40.125Z"
+      },
+      "tiktok": {
+        "id": "6b37cde55871fb99d57d4ce4",
+        "at": "2027-01-01T16:01:51.807Z"
+      },
+      "linkedin": {
+        "id": "6b37cdf0bb0f54f22d81b650",
+        "at": "2027-01-01T16:02:03.185Z"
+      },
+      "x": {
+        "id": "6b37cdfd57624d7ef7d15044",
+        "at": "2027-01-01T16:02:11.473Z"
+      }
+    }
   }
 }
