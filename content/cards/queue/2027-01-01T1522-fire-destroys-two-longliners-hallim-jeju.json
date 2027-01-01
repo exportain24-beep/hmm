@@ -1,0 +1,66 @@
+{
+  "id": "fire-destroys-two-longliners-hallim-jeju",
+  "type": "incident",
+  "headline": "Fire Destroys Two Moored Longliners in Jeju",
+  "headlineAccent": "Longliners in Jeju",
+  "subheadline": "Would your moorings hold a burning neighbour off?",
+  "location": "HALLIM PORT, JEJU",
+  "dateLabel": "1 JAN 2027",
+  "insight": "Fire on a 32-ton longliner at Hallim Port spread to the 31-ton boat alongside. Its burnt mooring line parted in 20 m/s winds; coast guard crew anchored it as it drifted.",
+  "eventId": "HM-2027-010103",
+  "priorityScore": 59,
+  "publishAtUtc": "2027-01-01T15:22:00Z",
+  "pillar": "news",
+  "audience": [
+    "Fishing Vessel Crew",
+    "Port Authority",
+    "Harbour Master",
+    "Seafarers"
+  ],
+  "sources": [
+    {
+      "title": "Jeju Coast Guard Anchors Burning 31-Ton Boat as Winds Drive It Toward Harbor",
+      "publisher": "Financial News (citing Jeju Coast Guard and Jeju Fire Safety Headquarters)",
+      "url": "https://en.fnnews.com/news/202701011606495411",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Fishing Boats Burn, Spires Collapse: Strong Winds and Cold Wave Trigger Accidents Nationwide",
+      "publisher": "SBS News",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008919788",
+      "date": "2027-01-01"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2027-01-01T13:30:00Z",
+    "notes": "CORROBORATED (two national outlets citing Jeju Coast Guard and Jeju Fire Safety Headquarters, 1 Jan 2027): fire reported ~09:54 KST 1 Jan on a 32-ton offshore longliner moored at Hallim Port, Jeju; spread to a 31-ton longliner moored alongside; the mooring rope joining them burned through and the 31-ton boat drifted toward the inner harbour; a coast guard rescue crew member threw an anchor to catch it and secured it to shore; high wind warning, ~20 m/s; nobody aboard, no casualties; main fire under control ~13:50 KST; both boats burned out (SBS); Level 1 response; province text alert at 10:48 told residents to stay indoors. UNCONFIRMED: cause (under investigation), damage figures. Event 1 Jan, reports 1 Jan: current. Photo: public-domain USCG photo of the 60-ft fishing vessel Portlock on fire off Washington (2009), not these boats, labelled representative."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/0909/200298/2000w_q95.jpg",
+    "credit": "PO2 Katrina Parker, U.S. Coast Guard / DVIDS",
+    "license": "Public domain (U.S. government work)",
+    "representative": true
+  },
+  "meta": {
+    "description": "Fire broke out at about 09:54 local time on 1 January 2027 on a 32-ton offshore longline fishing boat moored at Hallim Port, Jeju, South Korea, and spread to a 31-ton longliner moored alongside. The mooring line joining the boats burned through and the second boat drifted toward the crowded inner harbour in winds of about 20 m/s under a high wind warning, until a Jeju Coast Guard rescue crew member caught it with a thrown anchor and secured it to shore. Nobody was aboard and no one was hurt; the main fire was brought under control about four hours later, and both boats burned out. The cause is under investigation.",
+    "keywords": [
+      "Hallim Port",
+      "Jeju",
+      "fishing vessel fire",
+      "longliner",
+      "mooring",
+      "Korea Coast Guard"
+    ],
+    "hashtags": [
+      "#FishingVessel",
+      "#FireSafety",
+      "#Jeju",
+      "#MaritimeSafety",
+      "#Seafarers"
+    ],
+    "question": "When boats lie rafted together, how fast could your crew cut a burning neighbour loose?",
+    "altText": "Public-domain U.S. Coast Guard photo of a fishing vessel burning at sea with thick black smoke, used as a representative image, with HeyMariner card text: fire destroys two moored longliners at Hallim Port, Jeju, 1 January 2027."
+  }
+}

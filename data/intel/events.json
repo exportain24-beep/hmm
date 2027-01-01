@@ -4258,6 +4258,66 @@
      "at": "2027-01-01T10:40Z"
     }
    ]
+  },
+  "HM-2027-010103": {
+   "eventId": "HM-2027-010103",
+   "slug": "fire-destroys-two-longliners-hallim-jeju",
+   "type": "incident",
+   "title": "Fire Destroys Two Moored Longliners in Jeju",
+   "location": "HALLIM PORT, JEJU",
+   "eventDate": "2027-01-01 (~09:54 KST)",
+   "reportDate": "2027-01-01",
+   "effectiveDate": null,
+   "sources": [
+    {
+     "title": "Jeju Coast Guard Anchors Burning 31-Ton Boat as Winds Drive It Toward Harbor",
+     "publisher": "Financial News (citing Jeju Coast Guard and Jeju Fire Safety Headquarters)",
+     "url": "https://en.fnnews.com/news/202701011606495411",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "Fishing Boats Burn, Spires Collapse: Strong Winds and Cold Wave Trigger Accidents Nationwide",
+     "publisher": "SBS News",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008919788",
+     "date": "2027-01-01"
+    }
+   ],
+   "verifiedFacts": [
+    "Fire reported ~09:54 KST 1 Jan on a 32-ton offshore longliner moored at Hallim Port, Jeju (fnnews, SBS)",
+    "Fire spread to a 31-ton longliner moored alongside; connecting mooring rope burned through and the boat drifted toward the inner harbour (fnnews)",
+    "Coast guard rescue crew member threw an anchor, caught the drifting boat and secured it to shore (fnnews, citing Jeju Coast Guard)",
+    "High wind warning, ~20 m/s at scene; nobody aboard, no casualties; main fire under control ~13:50 KST; both boats burned out",
+    "Level 1 fire response; Jeju province text alert 10:48 told residents to stay indoors"
+   ],
+   "unverifiedClaims": [
+    "Cause of fire",
+    "Damage figures"
+   ],
+   "conflicts": [
+    "SBS: fire under control after ~4.5 h; fnnews: 3 h 56 min (used: about four hours)"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 59,
+   "scoreBreakdown": {
+    "recency": 20,
+    "safety": 13,
+    "operational": 9,
+    "regulatory": 2,
+    "human": 4,
+    "industry": 3,
+    "source": 8
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2027-01-01T13:30Z",
+   "notes": "Harbour fire spread between rafted boats; earlier Hallim fires 2018 and 2022 (3 dead) per fnnews. Update only if cause found or casualty.",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2027-01-01T1522-fire-destroys-two-longliners-hallim-jeju.json",
+     "at": "2027-01-01T13:30Z"
+    }
+   ]
   }
  }
 }
