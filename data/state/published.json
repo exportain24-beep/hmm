@@ -3087,5 +3087,37 @@
         "at": "2027-01-01T12:02:29.435Z"
       }
     }
+  },
+  "2027-01-01-iala-region-a-and-region-b-red-buoy-which-side": {
+    "title": "IALA buoyage Region A and Region B: which side is the red buoy?",
+    "producedAt": "2027-01-01T12:30:39.466Z",
+    "platforms": {
+      "youtube": {
+        "id": "zd4ST0w-Jgc",
+        "url": "https://www.youtube.com/watch?v=zd4ST0w-Jgc",
+        "at": "2027-01-01T13:00:09.463Z"
+      },
+      "facebook": {
+        "id": "1735860351542015",
+        "url": "https://www.facebook.com/reel/1735860351542015",
+        "at": "2027-01-01T13:00:23.242Z"
+      },
+      "instagram": {
+        "id": "18044923661849474",
+        "at": "2027-01-01T13:02:01.697Z"
+      },
+      "tiktok": {
+        "id": "6b37a3cb85d68a419c32a323",
+        "at": "2027-01-01T13:02:13.618Z"
+      },
+      "linkedin": {
+        "id": "6b37a3d757624d7ef7bd5a21",
+        "at": "2027-01-01T13:02:26.193Z"
+      },
+      "x": {
+        "id": "6b37a3e3bb0f54f22d6d5dc6",
+        "at": "2027-01-01T13:02:35.452Z"
+      }
+    }
   }
 }
