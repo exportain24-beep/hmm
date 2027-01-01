@@ -825,9 +825,11 @@
         "https://www.imo.org/en/About/Conventions/Pages/International-Convention-for-the-Safety-of-Life-at-Sea-(SOLAS),-1974.aspx"
       ],
       "origin": "Everyday knowledge every officer and rating uses at sea (owner core syllabus, 31 Dec 2026)",
-      "status": "open",
+      "status": "used",
       "addedAt": "2026-12-31",
-      "addedBy": "core-syllabus"
+      "addedBy": "core-syllabus",
+      "usedBy": "2027-01-01-portable-fire-extinguishers-water-foam-co2-powder",
+      "usedAt": "2027-01-01"
     },
     {
       "id": "lifejacket-how-to-put-it-on-and-jump",
@@ -1233,6 +1235,26 @@
       "status": "open",
       "addedAt": "2026-12-31",
       "addedBy": "core-syllabus"
+    },
+    {
+      "id": "how-to-use-a-portable-extinguisher-pass",
+      "title": "How to use a portable extinguisher: pull, aim, squeeze, sweep",
+      "stream": "safety",
+      "pillar": "Core basics",
+      "level": "L1",
+      "priority": 98,
+      "tags": [
+        "core",
+        "critical",
+        "exam"
+      ],
+      "startFrom": [
+        "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.951(23).pdf"
+      ],
+      "origin": "chained from 2027-01-01-portable-fire-extinguishers-water-foam-co2-powder",
+      "status": "open",
+      "addedAt": "2027-01-01",
+      "addedBy": "daily-video-desk"
     },
     {
       "id": "steering-gear-change-over-block-diagram",
@@ -5241,6 +5263,25 @@
         "https://gard.no/en/insights/marine-diesel-engines-a-bluffers-guide"
       ],
       "origin": "chained from 2027-01-01-two-stroke-vs-four-stroke-marine-diesel-engine",
+      "status": "open",
+      "addedAt": "2027-01-01",
+      "addedBy": "daily-video-desk"
+    },
+    {
+      "id": "why-co2-extinguishers-are-not-kept-in-accommodation",
+      "title": "Why CO2 extinguishers are not kept in accommodation spaces",
+      "stream": "safety",
+      "pillar": "Core basics",
+      "level": "L1",
+      "priority": 78,
+      "tags": [
+        "core",
+        "exam"
+      ],
+      "startFrom": [
+        "https://assets.publishing.service.gov.uk/media/5a7f91bde5274a2e8ab4cf90/Regulation_10_-_Fire-Fighting.pdf"
+      ],
+      "origin": "chained from 2027-01-01-portable-fire-extinguishers-water-foam-co2-powder",
       "status": "open",
       "addedAt": "2027-01-01",
       "addedBy": "daily-video-desk"

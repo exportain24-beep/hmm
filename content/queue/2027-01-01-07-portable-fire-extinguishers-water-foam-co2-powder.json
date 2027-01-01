@@ -1,0 +1,533 @@
+{
+  "id": "2027-01-01-portable-fire-extinguishers-water-foam-co2-powder",
+  "template": "educational-explainer",
+  "pillar": "safety",
+  "series": "Safety basics on board",
+  "level": "L1",
+  "audience": [
+    "Engine Cadet",
+    "Deck Cadet",
+    "Rating",
+    "Junior Engineer"
+  ],
+  "title": "Which fire extinguisher for which fire? Water, foam, CO2 and powder on a ship",
+  "thumbnailText": "WHICH ONE DO YOU GRAB?",
+  "aspect": "9:16",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "fx-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "motif": "fire",
+      "label": "SAFETY BASICS",
+      "heading": "Switchboard smoking. Four extinguishers. Which one?",
+      "narration": "Smoke from the switchboard in the engine control room. Four red extinguishers on the bulkhead. Which one do you grab?",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "smoke",
+            "x": 330,
+            "y": 520
+          },
+          {
+            "type": "gauge",
+            "x": 330,
+            "y": 400,
+            "value": 0.8,
+            "danger": 0.75
+          },
+          {
+            "type": "extinguisher",
+            "x": 560,
+            "y": 600,
+            "s": 1.3
+          },
+          {
+            "type": "extinguisher",
+            "x": 660,
+            "y": 600,
+            "s": 1.3
+          },
+          {
+            "type": "extinguisher",
+            "x": 760,
+            "y": 600,
+            "s": 1.3
+          },
+          {
+            "type": "extinguisher",
+            "x": 860,
+            "y": 600,
+            "s": 1.3
+          }
+        ]
+      }
+    },
+    {
+      "id": "fx-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "motif": "engine",
+      "label": "ENGINE ROOM WATCH",
+      "heading": "Each extinguisher is built for certain fires",
+      "narration": "You are the duty engineer. Each portable extinguisher is built for certain fires. The wrong one makes things worse.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 340,
+            "y": 730,
+            "s": 1.1
+          },
+          {
+            "type": "extinguisher",
+            "x": 790,
+            "y": 730,
+            "s": 1.6,
+            "on": "portable"
+          },
+          {
+            "type": "ring",
+            "x": 790,
+            "y": 640,
+            "r2": 120,
+            "on": "built"
+          },
+          {
+            "type": "fire",
+            "x": 470,
+            "y": 560,
+            "size": 70,
+            "on": "certain"
+          },
+          {
+            "type": "badge",
+            "x": 720,
+            "y": 260,
+            "text": "WRONG = WORSE",
+            "color": "#EF4444",
+            "on": "wrong"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fx-water-foam",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "pump",
+      "label": "WATER AND FOAM",
+      "heading": "Water cools solids. Foam also smothers oil",
+      "narration": "Water cools burning wood, paper and cloth. Foam does that too, and it also blankets burning oil so the fire cannot breathe.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "extinguisher",
+            "x": 180,
+            "y": 730,
+            "s": 1.5
+          },
+          {
+            "type": "badge",
+            "x": 180,
+            "y": 480,
+            "text": "WATER",
+            "color": "#2563EB",
+            "on": "Water"
+          },
+          {
+            "type": "arrow",
+            "x": 240,
+            "y": 620,
+            "to": [
+              360,
+              660
+            ],
+            "on": "cools"
+          },
+          {
+            "type": "fire",
+            "x": 420,
+            "y": 720,
+            "size": 80,
+            "on": "burning"
+          },
+          {
+            "type": "label",
+            "x": 420,
+            "y": 470,
+            "text": "SOLIDS",
+            "to": [
+              420,
+              620
+            ],
+            "on": "wood"
+          },
+          {
+            "type": "extinguisher",
+            "x": 600,
+            "y": 730,
+            "s": 1.5,
+            "on": "Foam"
+          },
+          {
+            "type": "badge",
+            "x": 600,
+            "y": 480,
+            "text": "FOAM",
+            "color": "#D4A017",
+            "on": "does"
+          },
+          {
+            "type": "tank",
+            "x": 720,
+            "y": 650,
+            "w": 220,
+            "h": 80,
+            "level": 0.5,
+            "color": "#4B3A1E",
+            "on": "blankets"
+          },
+          {
+            "type": "fire",
+            "x": 830,
+            "y": 650,
+            "size": 70,
+            "on": "burning",
+            "off": "breathe"
+          },
+          {
+            "type": "label",
+            "x": 830,
+            "y": 420,
+            "text": "FOAM BLANKET",
+            "to": [
+              830,
+              640
+            ],
+            "on": "breathe"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fx-co2-powder",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "generator",
+      "label": "CO2 AND POWDER",
+      "heading": "CO2: no residue. Powder: fast but messy",
+      "narration": "CO2 pushes the oxygen away and leaves no residue, so it suits electrical fires. Dry powder knocks down oil, gas and electrical fires fast, but leaves a mess.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "extinguisher",
+            "x": 250,
+            "y": 730,
+            "s": 1.6
+          },
+          {
+            "type": "badge",
+            "x": 250,
+            "y": 470,
+            "text": "CO2",
+            "color": "#111827",
+            "on": "CO2"
+          },
+          {
+            "type": "detector",
+            "x": 450,
+            "y": 420,
+            "text": "O2 LOW",
+            "color": "#EF4444",
+            "on": "oxygen"
+          },
+          {
+            "type": "tick",
+            "x": 250,
+            "y": 340,
+            "on": "electrical"
+          },
+          {
+            "type": "extinguisher",
+            "x": 720,
+            "y": 730,
+            "s": 1.6,
+            "on": "Dry"
+          },
+          {
+            "type": "badge",
+            "x": 720,
+            "y": 470,
+            "text": "POWDER",
+            "color": "#2563EB",
+            "on": "powder"
+          },
+          {
+            "type": "tick",
+            "x": 720,
+            "y": 340,
+            "on": "fast"
+          },
+          {
+            "type": "smoke",
+            "x": 860,
+            "y": 700,
+            "color": "#E5E7EB",
+            "on": "mess"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fx-example",
+      "kind": "diagram",
+      "beat": "example",
+      "motif": "bridge",
+      "label": "BACK AT THE SWITCHBOARD",
+      "heading": "Alarm, power off, CO2 at the source",
+      "narration": "Back at the switchboard: raise the alarm, isolate the power if you can, then use CO2 aimed at the source. Stay and watch, because it can flare up again.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "gauge",
+            "x": 240,
+            "y": 380,
+            "value": 0.5
+          },
+          {
+            "type": "gauge",
+            "x": 380,
+            "y": 380,
+            "value": 0.5
+          },
+          {
+            "type": "gauge",
+            "x": 520,
+            "y": 380,
+            "value": 0.5
+          },
+          {
+            "type": "label",
+            "x": 380,
+            "y": 220,
+            "text": "SWITCHBOARD",
+            "to": [
+              380,
+              320
+            ]
+          },
+          {
+            "type": "smoke",
+            "x": 380,
+            "y": 560,
+            "off": "Stay"
+          },
+          {
+            "type": "badge",
+            "x": 200,
+            "y": 620,
+            "text": "ALARM",
+            "color": "#EF4444",
+            "on": "alarm"
+          },
+          {
+            "type": "badge",
+            "x": 470,
+            "y": 620,
+            "text": "POWER OFF",
+            "color": "#D4A017",
+            "on": "isolate"
+          },
+          {
+            "type": "extinguisher",
+            "x": 800,
+            "y": 730,
+            "s": 1.6,
+            "on": "CO2"
+          },
+          {
+            "type": "arrow",
+            "x": 740,
+            "y": 560,
+            "to": [
+              560,
+              470
+            ],
+            "on": "source"
+          },
+          {
+            "type": "ring",
+            "x": 380,
+            "y": 420,
+            "r2": 110,
+            "on": "watch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fx-mistake",
+      "kind": "diagram",
+      "beat": "mistake",
+      "motif": "inspection",
+      "label": "COMMON MISTAKE",
+      "heading": "Never water or foam on live electrics",
+      "narration": "The common mistake: water or foam on live electrics. Both conduct, and the current can reach you.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 360,
+            "y": 730
+          },
+          {
+            "type": "extinguisher",
+            "x": 820,
+            "y": 730,
+            "s": 1.6
+          },
+          {
+            "type": "badge",
+            "x": 820,
+            "y": 470,
+            "text": "WATER OR FOAM",
+            "color": "#2563EB",
+            "on": "water"
+          },
+          {
+            "type": "arrow",
+            "x": 760,
+            "y": 620,
+            "to": [
+              560,
+              560
+            ],
+            "on": "live"
+          },
+          {
+            "type": "cross",
+            "x": 660,
+            "y": 380,
+            "on": "conduct"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                560,
+                560
+              ],
+              [
+                760,
+                620
+              ]
+            ],
+            "mover": "dot",
+            "color": "#FACC15",
+            "on": "current"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fx-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "motif": "lifeboat",
+      "label": "KEY TAKEAWAY",
+      "heading": "Read the label before you pull the pin",
+      "narration": "Read the label before you pull the pin: the right extinguisher for the right fire."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Resolution A.951(23): Improved guidelines for marine portable fire extinguishers",
+      "publisher": "IMO",
+      "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.951(23).pdf"
+    },
+    {
+      "title": "MSIS 12 Regulation 10: Fire-fighting (portable fire extinguishers arrangement)",
+      "publisher": "Maritime and Coastguard Agency",
+      "url": "https://assets.publishing.service.gov.uk/media/5a7f91bde5274a2e8ab4cf90/Regulation_10_-_Fire-Fighting.pdf"
+    },
+    {
+      "title": "MGN 276 Amendment 1: Fire protection - maintenance of portable fire extinguishers",
+      "publisher": "Maritime and Coastguard Agency",
+      "url": "https://www.gov.uk/government/publications/mgn-276-mf-amendment-1-fire-protection-maintenance-of-portable-fire-extinguishers/mgn-276-mf-amendment-1-fire-protection-maintenance-of-portable-fire-extinguishers"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2027-01-01",
+    "notes": "IMO A.951(23) 3.1: water for wood, paper, textiles; foam for those and flammable liquids; dry powder (B,C) for flammable liquids, electrical equipment and gases (ABC also solids); CO2 for flammable liquids and electrical equipment. Appendix: electrical resistance of discharged water and foam very low, CO2 very high; CO2 limited effect in open or ventilated spaces and may be suffocating. SOLAS II-2/10.3 (MSIS 12 reg 10 text): extinguishers comply with FSS Code, one stowed near the entrance to each space, CO2 extinguishers not in accommodation spaces. Colour coding differs by standard and flag, so the script says read the label. Isolating power and watching for re-ignition is general fire-fighting practice; the switchboard scenario is illustrative and the ship's SMS/fire plan governs."
+  },
+  "meta": {
+    "description": "Which portable fire extinguisher should you use on a ship? Water cools solids, foam also smothers burning oil, CO2 and dry powder are for electrical and liquid fires. See why water and foam must never go on live electrics and how to tackle a switchboard fire.",
+    "keywords": [
+      "which fire extinguisher to use",
+      "types of fire extinguishers on ships",
+      "CO2 extinguisher electrical fire",
+      "foam extinguisher oil fire",
+      "dry powder extinguisher",
+      "portable fire extinguisher SOLAS",
+      "engine room fire",
+      "marine fire safety basics"
+    ],
+    "hashtags": [
+      "#FireSafety",
+      "#MaritimeSafety",
+      "#MarineEngineering",
+      "#Seafarer",
+      "#SOLAS"
+    ],
+    "question": "Which extinguisher stands nearest your switchboard, and what does its label say?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Safety",
+    "category": "Fire fighting",
+    "subcategory": "Portable fire extinguishers",
+    "concept": "Choosing the right portable extinguisher",
+    "microConcept": "Water for solids, foam for solids and oil, CO2 and powder for electrical and liquid fires; never water or foam on live electrics",
+    "contentType": "Equipment Explained",
+    "audience": "Cadet / rating / junior engineer",
+    "department": "both",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "SOLAS II-2/10.3; FSS Code ch.4; IMO A.951(23)",
+    "equipment": "Portable fire extinguishers (water, foam, CO2, dry powder)",
+    "calculation": "None",
+    "operationalStage": "Emergency / watchkeeping",
+    "safetyCriticality": "critical",
+    "series": "Safety basics on board",
+    "episode": 2,
+    "keyTakeaway": "Read the label before you pull the pin: the right extinguisher for the right fire.",
+    "commonMistake": "Using a water or foam extinguisher on live electrical equipment.",
+    "relatedTopics": [
+      "Fire triangle: heat, fuel, oxygen",
+      "Classes of fire and the right extinguisher",
+      "How to use a portable extinguisher: PASS method",
+      "Why CO2 extinguishers are not kept in accommodation",
+      "Fixed CO2 system release in the engine room"
+    ]
+  }
+}
