@@ -3217,5 +3217,38 @@
         "at": "2027-01-01T17:02:47.793Z"
       }
     }
+  },
+  "ad-2027-01-02-rtz-version-refused": {
+    "title": "Import failed? Your RTZ route may be fine, the version may not be",
+    "fingerprint": "ad-rtz-version-refused",
+    "producedAt": "2027-01-01T17:49:55.463Z",
+    "platforms": {
+      "youtube": {
+        "id": "F0j9AEFOjJg",
+        "url": "https://www.youtube.com/watch?v=F0j9AEFOjJg",
+        "at": "2027-01-01T17:50:02.974Z"
+      },
+      "facebook": {
+        "id": "29917447181184464",
+        "url": "https://www.facebook.com/reel/29917447181184464",
+        "at": "2027-01-01T17:50:23.243Z"
+      },
+      "instagram": {
+        "id": "18153197242570563",
+        "at": "2027-01-01T17:52:00.494Z"
+      },
+      "tiktok": {
+        "id": "6b37e7c15871fb99d58a7768",
+        "at": "2027-01-01T17:52:11.863Z"
+      },
+      "linkedin": {
+        "id": "6b37e7cc5871fb99d58a79f3",
+        "at": "2027-01-01T17:52:22.846Z"
+      },
+      "x": {
+        "id": "6b37e7d757624d7ef7df71ea",
+        "at": "2027-01-01T17:52:29.584Z"
+      }
+    }
   }
 }
