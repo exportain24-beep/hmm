@@ -2925,5 +2925,37 @@
         "at": "2027-01-01T02:02:26.501Z"
       }
     }
+  },
+  "2027-01-01-power-driven-vessel-underway-lights-masthead-sidelights-sternlight": {
+    "title": "Power-driven vessel underway at night: masthead lights, sidelights, sternlight (Rule 23)",
+    "producedAt": "2027-01-01T02:51:50.942Z",
+    "platforms": {
+      "youtube": {
+        "id": "VEgMWjq-7xY",
+        "url": "https://www.youtube.com/watch?v=VEgMWjq-7xY",
+        "at": "2027-01-01T04:00:09.117Z"
+      },
+      "facebook": {
+        "id": "1320286086967720",
+        "url": "https://www.facebook.com/reel/1320286086967720",
+        "at": "2027-01-01T04:00:21.710Z"
+      },
+      "instagram": {
+        "id": "18139190830839310",
+        "at": "2027-01-01T04:01:52.228Z"
+      },
+      "tiktok": {
+        "id": "6b372531392b2fb2d37fd93a",
+        "at": "2027-01-01T04:02:03.731Z"
+      },
+      "linkedin": {
+        "id": "6b37253c392b2fb2d37fdc52",
+        "at": "2027-01-01T04:02:14.920Z"
+      },
+      "x": {
+        "id": "6b3725475871fb99d5380653",
+        "at": "2027-01-01T04:02:22.006Z"
+      }
+    }
   }
 }
