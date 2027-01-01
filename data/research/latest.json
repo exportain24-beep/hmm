@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:24:53.688Z",
+  "updatedAt": "2027-01-01T16:24:53.458Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -48,7 +48,7 @@
       "publishedAt": "2026-12-31T16:05:21.000Z",
       "score": 57,
       "scores": {
-        "recency": 0.58,
+        "recency": 0.57,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -72,7 +72,7 @@
       "publishedAt": "2026-12-31T18:34:49.000Z",
       "score": 53,
       "scores": {
-        "recency": 0.62,
+        "recency": 0.6,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -96,7 +96,7 @@
       "publishedAt": "2026-12-30T12:53:10.000Z",
       "score": 53,
       "scores": {
-        "recency": 0.31,
+        "recency": 0.3,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -120,7 +120,7 @@
       "publishedAt": "2026-12-31T11:57:29.000Z",
       "score": 51,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -142,9 +142,33 @@
       "url": "https://maritime-executive.com/article/cosco-makes-final-1b-addition-to-already-record-containership-orderbook",
       "summary": "On the next-to-last day of the year, COSCO Shipping announced it has placed yet another order for containerships, adding to the sector’s already recor...",
       "publishedAt": "2026-12-31T22:49:08.000Z",
-      "score": 50,
+      "score": 49,
       "scores": {
-        "recency": 0.68,
+        "recency": 0.67,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "3d2a9e661c8db5c54f49ba9384ab13eea8b4a024",
+      "storyKey": "533078773a821c4769028047b5a22489d9b59f01",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Arctic LNG Tanker Heads to Africa for Unprecedented Cargo Transfer Hours Before EU Ban",
+      "url": "https://gcaptain.com/arctic-lng-tanker-heads-to-africa-for-unprecedented-cargo-transfer-hours-before-eu-ban/",
+      "summary": "A Russian Arctic icebreaking LNG tanker is preparing for an apparent ship-to-ship cargo transfer off the coast of Morocco, opening a potential new chapter in Moscow’s global liquefied natural gas trade just hours before a European Union import ban takes full effect.",
+      "publishedAt": "2026-12-31T13:09:26.000Z",
+      "score": 47,
+      "scores": {
+        "recency": 0.53,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -166,9 +190,9 @@
       "url": "https://maritime-executive.com/article/sanctioned-russian-cargo-ship-heads-into-the-med",
       "summary": "The Russian military cargo vessel Mikhail Britnev (IMO 9081370), which is owned by Arkhangelsk-based Eko Shipping, has been sanctioned by the US, UK,...",
       "publishedAt": "2026-12-31T15:18:11.000Z",
-      "score": 48,
+      "score": 47,
       "scores": {
-        "recency": 0.57,
+        "recency": 0.56,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -176,30 +200,6 @@
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0.5,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "3d2a9e661c8db5c54f49ba9384ab13eea8b4a024",
-      "storyKey": "533078773a821c4769028047b5a22489d9b59f01",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Arctic LNG Tanker Heads to Africa for Unprecedented Cargo Transfer Hours Before EU Ban",
-      "url": "https://gcaptain.com/arctic-lng-tanker-heads-to-africa-for-unprecedented-cargo-transfer-hours-before-eu-ban/",
-      "summary": "A Russian Arctic icebreaking LNG tanker is preparing for an apparent ship-to-ship cargo transfer off the coast of Morocco, opening a potential new chapter in Moscow’s global liquefied natural gas trade just hours before a European Union import ban takes full effect.",
-      "publishedAt": "2026-12-31T13:09:26.000Z",
-      "score": 47,
-      "scores": {
-        "recency": 0.55,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
     },
@@ -216,7 +216,7 @@
       "publishedAt": "2026-12-30T15:41:39.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.33,
+        "recency": 0.32,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -240,59 +240,11 @@
       "publishedAt": "2026-12-30T21:38:20.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0.5,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "b90bef05bc72e5cd0c1225e6caad9fefdf260a24",
-      "storyKey": "f774078f3d7e61fb27d6cb21266d61b8cc3f04a4",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Singapore's Fully Electric Supply Vessel Sinks After Incident Involving Bunker Barge",
-      "url": "https://www.marineinsight.com/electric-supply-vessel-hydromover-002-sinks-singapore/?utm_source=rss utm_medium=rss utm_campaign=electric-supply-vessel-hydromover-002-sinks-singapore",
-      "summary": "Fully electric supply vessel Hydromover 002 sank off Singapore after an incident involving a bunker barge, with all crew brought to safety and no injuries.",
-      "publishedAt": "2026-12-30T12:52:33.000Z",
-      "score": 44,
-      "scores": {
-        "recency": 0.31,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 1,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "038b7f6a4aa7c2891ad8f4ec4c0d9efdea5896cc",
-      "storyKey": "9e527e44db8f0ce85f52272302b67ef601ebdf6f",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Houthis demand evacuation of Saudi Red Sea ports",
-      "url": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
-      "summary": "Yemen’s Houthis have demanded the immediate evacuation of seven Saudi Arabian ports on the Red Sea, warning shipowners to cancel voyages to the kingdom’s western seaboard or risk having their vessels targeted. In a notice circulated to the shipping industry on Wednesday, the Houthi-run Humanitarian Operations Coordination Center (HOCC) warned that the ports would become",
-      "publishedAt": "2026-12-30T09:44:25.000Z",
-      "score": 43,
-      "scores": {
-        "recency": 0.29,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
         "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
@@ -312,7 +264,7 @@
       "publishedAt": "2026-12-31T20:30:00.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.65,
+        "recency": 0.63,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -336,12 +288,36 @@
       "publishedAt": "2026-12-31T19:49:00.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "b90bef05bc72e5cd0c1225e6caad9fefdf260a24",
+      "storyKey": "f774078f3d7e61fb27d6cb21266d61b8cc3f04a4",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Singapore's Fully Electric Supply Vessel Sinks After Incident Involving Bunker Barge",
+      "url": "https://www.marineinsight.com/electric-supply-vessel-hydromover-002-sinks-singapore/?utm_source=rss utm_medium=rss utm_campaign=electric-supply-vessel-hydromover-002-sinks-singapore",
+      "summary": "Fully electric supply vessel Hydromover 002 sank off Singapore after an incident involving a bunker barge, with all crew brought to safety and no injuries.",
+      "publishedAt": "2026-12-30T12:52:33.000Z",
+      "score": 43,
+      "scores": {
+        "recency": 0.3,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 1,
+        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -391,6 +367,30 @@
         "seafarerValue": 0.5,
         "shareability": 1,
         "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "038b7f6a4aa7c2891ad8f4ec4c0d9efdea5896cc",
+      "storyKey": "9e527e44db8f0ce85f52272302b67ef601ebdf6f",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Houthis demand evacuation of Saudi Red Sea ports",
+      "url": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
+      "summary": "Yemen’s Houthis have demanded the immediate evacuation of seven Saudi Arabian ports on the Red Sea, warning shipowners to cancel voyages to the kingdom’s western seaboard or risk having their vessels targeted. In a notice circulated to the shipping industry on Wednesday, the Houthi-run Humanitarian Operations Coordination Center (HOCC) warned that the ports would become",
+      "publishedAt": "2026-12-30T09:44:25.000Z",
+      "score": 42,
+      "scores": {
+        "recency": 0.28,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -504,7 +504,7 @@
       "publishedAt": "2026-12-31T12:07:59.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -600,7 +600,7 @@
       "publishedAt": "2026-12-31T10:07:46.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -624,7 +624,7 @@
       "publishedAt": "2026-12-29T16:40:28.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.2,
+        "recency": 0.19,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -648,7 +648,7 @@
       "publishedAt": "2026-12-31T11:55:05.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -684,30 +684,6 @@
       }
     },
     {
-      "fingerprint": "638060a02e2f3b007fde95ab2168c03553cb2d42",
-      "storyKey": "d36c9d728cf6c0c81b54f164720b43c1260b9337",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "China Deploys World's First Methanol Dual-Fuel Car Carrier Equipped With Wind Sails",
-      "url": "https://gcaptain.com/china-deploys-worlds-first-methanol-dual-fuel-car-carrier-equipped-with-wind-sails/",
-      "summary": "China Merchants Energy Shipping (CMES) has deployed what it describes as the world's first car carrier combining methanol dual-fuel propulsion with wind-assisted technology, marking another milestone in China's rapidly expanding...",
-      "publishedAt": "2026-12-30T19:52:36.000Z",
-      "score": 39,
-      "scores": {
-        "recency": 0.37,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "16a1b56a7383da9aba311a1791c7caa00585b517",
       "storyKey": "956e675453089b5c8261600c0d52c1f0f4e84ec9",
       "sourceId": "marex",
@@ -720,7 +696,7 @@
       "publishedAt": "2027-01-01T03:26:00.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.76,
+        "recency": 0.74,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -744,31 +720,7 @@
       "publishedAt": "2026-12-30T23:27:52.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.4,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "7d43f186aa1e2bfe3dfe0364f0361c4da43cd671",
-      "storyKey": "5f7fac8b3d6131200daec333c6b1b1cd58afe257",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Bulgaria Will Remove Derelict Tanker After Chinese Owner Fails to Act",
-      "url": "https://maritime-executive.com/article/bulgaria-will-remove-derelict-tanker-after-chinese-owner-fails-to-act",
-      "summary": "Bulgaria’s deadline for the owner of the derelict tanker Kairos (150,000 dwt) to remove the vessel from the coast has passed without action, as expect...",
-      "publishedAt": "2026-12-30T20:12:56.000Z",
-      "score": 39,
-      "scores": {
-        "recency": 0.37,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -792,7 +744,7 @@
       "publishedAt": "2026-12-31T12:03:51.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -816,7 +768,7 @@
       "publishedAt": "2026-12-30T20:16:30.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.37,
+        "recency": 0.36,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -828,24 +780,24 @@
       }
     },
     {
-      "fingerprint": "0672fee891a94cd33ecace92238c7feff4e25ddb",
-      "storyKey": "f19fae34b446b0573eadca4b94d9dfe179cf363f",
+      "fingerprint": "638060a02e2f3b007fde95ab2168c03553cb2d42",
+      "storyKey": "d36c9d728cf6c0c81b54f164720b43c1260b9337",
       "sourceId": "gcaptain",
       "sourceName": "gCaptain",
       "tier": "press",
       "reliability": 0.85,
-      "title": "U.S. Navy Assesses Threat to Merchant Shipping Near Cuba as ‘Low’",
-      "url": "https://gcaptain.com/u-s-navy-assesses-threat-to-merchant-shipping-near-cuba-as-low/",
-      "summary": "The U.S. Navy is assessing the threat to commercial shipping near Cuba as “low” following Monday’s U.S. military strikes in Havana, even as the Trump administration continues to invoke maritime...",
-      "publishedAt": "2026-12-30T17:24:00.000Z",
+      "title": "China Deploys World's First Methanol Dual-Fuel Car Carrier Equipped With Wind Sails",
+      "url": "https://gcaptain.com/china-deploys-worlds-first-methanol-dual-fuel-car-carrier-equipped-with-wind-sails/",
+      "summary": "China Merchants Energy Shipping (CMES) has deployed what it describes as the world's first car carrier combining methanol dual-fuel propulsion with wind-assisted technology, marking another milestone in China's rapidly expanding...",
+      "publishedAt": "2026-12-30T19:52:36.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.35,
+        "recency": 0.36,
         "reliability": 0.85,
-        "maritimeRelevance": 1,
+        "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
-        "shareability": 0,
+        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -864,7 +816,7 @@
       "publishedAt": "2026-12-31T21:21:39.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.66,
+        "recency": 0.64,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -888,7 +840,7 @@
       "publishedAt": "2026-12-31T19:44:00.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.63,
+        "recency": 0.62,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -900,19 +852,43 @@
       }
     },
     {
-      "fingerprint": "4fd6503f095695fcdc47382de3ce0b447fe6b0f3",
-      "storyKey": "62631e8a132f576a4285e2e028a97fe17f311733",
+      "fingerprint": "7d43f186aa1e2bfe3dfe0364f0361c4da43cd671",
+      "storyKey": "5f7fac8b3d6131200daec333c6b1b1cd58afe257",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Bulgaria Will Remove Derelict Tanker After Chinese Owner Fails to Act",
+      "url": "https://maritime-executive.com/article/bulgaria-will-remove-derelict-tanker-after-chinese-owner-fails-to-act",
+      "summary": "Bulgaria’s deadline for the owner of the derelict tanker Kairos (150,000 dwt) to remove the vessel from the coast has passed without action, as expect...",
+      "publishedAt": "2026-12-30T20:12:56.000Z",
+      "score": 38,
+      "scores": {
+        "recency": 0.36,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "0672fee891a94cd33ecace92238c7feff4e25ddb",
+      "storyKey": "f19fae34b446b0573eadca4b94d9dfe179cf363f",
       "sourceId": "gcaptain",
       "sourceName": "gCaptain",
       "tier": "press",
       "reliability": 0.85,
-      "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
-      "url": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/",
-      "summary": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
-      "publishedAt": "2026-12-30T09:59:04.000Z",
+      "title": "U.S. Navy Assesses Threat to Merchant Shipping Near Cuba as ‘Low’",
+      "url": "https://gcaptain.com/u-s-navy-assesses-threat-to-merchant-shipping-near-cuba-as-low/",
+      "summary": "The U.S. Navy is assessing the threat to commercial shipping near Cuba as “low” following Monday’s U.S. military strikes in Havana, even as the Trump administration continues to invoke maritime...",
+      "publishedAt": "2026-12-30T17:24:00.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.29,
+        "recency": 0.34,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -960,7 +936,7 @@
       "publishedAt": "2026-12-31T19:50:30.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -984,7 +960,7 @@
       "publishedAt": "2026-12-30T12:53:48.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.31,
+        "recency": 0.3,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -992,6 +968,30 @@
         "shareability": 1,
         "visualPotential": 0.5,
         "regulatoryImportance": 0.5,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "4fd6503f095695fcdc47382de3ce0b447fe6b0f3",
+      "storyKey": "62631e8a132f576a4285e2e028a97fe17f311733",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
+      "url": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/",
+      "summary": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
+      "publishedAt": "2026-12-30T09:59:04.000Z",
+      "score": 36,
+      "scores": {
+        "recency": 0.28,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
     },
@@ -1008,7 +1008,7 @@
       "publishedAt": "2026-12-30T09:30:00.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.29,
+        "recency": 0.28,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -1032,7 +1032,7 @@
       "publishedAt": "2026-12-31T11:56:40.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1056,7 +1056,7 @@
       "publishedAt": "2026-12-31T11:52:55.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1104,7 +1104,7 @@
       "publishedAt": "2026-12-31T12:50:41.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.54,
+        "recency": 0.53,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -1176,7 +1176,7 @@
       "publishedAt": "2026-12-31T10:00:00.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1212,30 +1212,6 @@
       }
     },
     {
-      "fingerprint": "7ded04f6915fa747a3669089dcacae814c6f795a",
-      "storyKey": "ec42f585ab5d295c0cb42ef86e38cdbac7aca081",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Historic Great Lakes Steamer Needs to Find a New Berth",
-      "url": "https://maritime-executive.com/article/historic-great-lakes-steamer-needs-to-find-a-new-berth",
-      "summary": "One of the Great Lakes’ most famous vessels is facing an uncertain future after the owner of the berth where she has been since 1979 asked the non-pro...",
-      "publishedAt": "2026-12-31T21:50:50.000Z",
-      "score": 33,
-      "scores": {
-        "recency": 0.67,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "672da3b44d6a76f643d1e430576b1859e99876a5",
       "storyKey": "ff8bcbaa12c836dbf7e4729c78a2160d193c4c80",
       "sourceId": "marex",
@@ -1248,7 +1224,7 @@
       "publishedAt": "2026-12-30T22:41:41.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1272,7 +1248,7 @@
       "publishedAt": "2026-12-30T22:28:00.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1296,7 +1272,7 @@
       "publishedAt": "2026-12-30T17:47:13.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.35,
+        "recency": 0.34,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1320,12 +1296,36 @@
       "publishedAt": "2026-12-30T11:00:00.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.3,
+        "recency": 0.29,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "7ded04f6915fa747a3669089dcacae814c6f795a",
+      "storyKey": "ec42f585ab5d295c0cb42ef86e38cdbac7aca081",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Historic Great Lakes Steamer Needs to Find a New Berth",
+      "url": "https://maritime-executive.com/article/historic-great-lakes-steamer-needs-to-find-a-new-berth",
+      "summary": "One of the Great Lakes’ most famous vessels is facing an uncertain future after the owner of the berth where she has been since 1979 asked the non-pro...",
+      "publishedAt": "2026-12-31T21:50:50.000Z",
+      "score": 32,
+      "scores": {
+        "recency": 0.65,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -1344,7 +1344,7 @@
       "publishedAt": "2026-12-31T19:37:00.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.63,
+        "recency": 0.62,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1368,7 +1368,7 @@
       "publishedAt": "2026-12-31T01:10:33.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.41,
+        "recency": 0.4,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1392,7 +1392,7 @@
       "publishedAt": "2026-12-30T12:51:53.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.31,
+        "recency": 0.3,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1464,7 +1464,7 @@
       "publishedAt": "2026-12-31T12:04:48.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1560,7 +1560,7 @@
       "publishedAt": "2026-12-31T12:48:12.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.54,
+        "recency": 0.53,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1584,34 +1584,10 @@
       "publishedAt": "2026-12-31T11:52:09.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0.5,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "4805b24d30d4a3390952f6192247d5faacf3f44f",
-      "storyKey": "2f97a2f8b9756b32ffb4fd21579e178aa6421cc7",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Bridge Over Parana River Takes Third Barge Hit in Three Months",
-      "url": "https://maritime-executive.com/article/bridge-over-argentina-s-parana-river-takes-third-barge-hit-in-three-months",
-      "summary": "At the riverine port of Corrientes, Argentina, a barge has hit a highway bridge spanning the Parana River for the third time since October - this time...",
-      "publishedAt": "2026-12-31T04:06:00.000Z",
-      "score": 29,
-      "scores": {
-        "recency": 0.44,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
@@ -1632,9 +1608,33 @@
       "publishedAt": "2027-01-01T01:15:00.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.72,
+        "recency": 0.7,
         "reliability": 0.85,
         "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "4805b24d30d4a3390952f6192247d5faacf3f44f",
+      "storyKey": "2f97a2f8b9756b32ffb4fd21579e178aa6421cc7",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Bridge Over Parana River Takes Third Barge Hit in Three Months",
+      "url": "https://maritime-executive.com/article/bridge-over-argentina-s-parana-river-takes-third-barge-hit-in-three-months",
+      "summary": "At the riverine port of Corrientes, Argentina, a barge has hit a highway bridge spanning the Parana River for the third time since October - this time...",
+      "publishedAt": "2026-12-31T04:06:00.000Z",
+      "score": 28,
+      "scores": {
+        "recency": 0.43,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -1656,7 +1656,7 @@
       "publishedAt": "2026-12-31T02:10:00.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.42,
+        "recency": 0.41,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1678,9 +1678,9 @@
       "url": "https://maritime-executive.com/article/tisg-asia-looks-beyond-its-bid-for-the-italian-sea-group",
       "summary": "TISG Asia Investment Holding Limited (\"TISG Asia\") reflects on its six-month involvement in the proposed acquisition of The Italian Sea Group S.p.A.,...",
       "publishedAt": "2026-12-31T19:48:00.000Z",
-      "score": 27,
+      "score": 26,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1702,9 +1702,9 @@
       "url": "https://maritime-executive.com/article/navicork-launches-fd02-a-peel-and-stick-cork-decking-for-boat-builders",
       "summary": "Navicork, the marine brand of Amorim Cork Solutions, has launched FD02, a cork composite decking supplied with the adhesive already integrated. Instal...",
       "publishedAt": "2026-12-31T19:45:00.000Z",
-      "score": 27,
+      "score": 26,
       "scores": {
-        "recency": 0.63,
+        "recency": 0.62,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1726,9 +1726,9 @@
       "url": "https://maritime-executive.com/article/block-energy-signs-farm-out-agreement-on-project-iii-in-georgia",
       "summary": "Block Energy plc (AIM: BLOE), the international oil and gas company with assets in Georgia and interests offshore Gabon, is pleased to announce that i...",
       "publishedAt": "2026-12-31T19:43:00.000Z",
-      "score": 27,
+      "score": 26,
       "scores": {
-        "recency": 0.63,
+        "recency": 0.62,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1752,7 +1752,7 @@
       "publishedAt": "2026-12-30T20:32:00.000Z",
       "score": 26,
       "scores": {
-        "recency": 0.37,
+        "recency": 0.36,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1896,7 +1896,7 @@
       "publishedAt": "2026-12-31T12:03:02.000Z",
       "score": 25,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1920,7 +1920,7 @@
       "publishedAt": "2026-12-31T11:59:23.000Z",
       "score": 25,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1942,7 +1942,7 @@
       "url": "https://maritime-executive.com/article/fsru-deal-set-to-supply-colombia-s-puerto-bahia-lng-regasification-project",
       "summary": "A charter to supply an FSRU has been completed to enable Colombia’s Puerto Bahia to begin operations in February 2027. It will expand LNG operation in...",
       "publishedAt": "2026-12-31T00:15:54.000Z",
-      "score": 23,
+      "score": 22,
       "scores": {
         "recency": 0.4,
         "reliability": 0.85,
