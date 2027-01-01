@@ -1,0 +1,169 @@
+{
+  "id": "ad-2027-01-02-bulbous-bow-why",
+  "template": "site-teaser",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "Deck Cadet",
+    "Engine Cadet",
+    "Deck Rating",
+    "Seafarer families"
+  ],
+  "title": "That round nose under the bow: what is it for?",
+  "thumbnailText": "WHY THE ROUND NOSE?",
+  "aspect": "9:16",
+  "mood": "curious",
+  "promo": {
+    "service": "Parts of a ship",
+    "guide": "parts-of-a-ship",
+    "page": "https://heymariner.com/ships/parts-of-a-ship",
+    "guideUrl": "https://heymariner.com/guide/parts-of-a-ship",
+    "style": "teaser",
+    "hook": "That round nose under the bow. Do you know what it is for?",
+    "safety": "For learning. Your ship's own documents and procedures come first.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-31.37e545a0",
+    "facts": [
+      {
+        "fact": "The bulbous bow makes a wave that partly cancels the bow wave",
+        "source": "brief 6.19b"
+      },
+      {
+        "fact": "Touch a number on the drawing; the page goes to the name of that part and tells what it is for",
+        "source": "guide parts-of-a-ship, step 1"
+      },
+      {
+        "fact": "Drawings of a cargo ship with every part named and explained, and a quiz",
+        "source": "brief 6.19b; guide parts-of-a-ship, step 3"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "bulb-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "UNDER THE BOW",
+      "motif": "voyage",
+      "heading": "What is it for?",
+      "narration": "That round nose under the bow. Do you know what it is for?",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 430,
+            "y": 600,
+            "variant": "bulk",
+            "len": 600,
+            "view": "side",
+            "on": "that"
+          },
+          {
+            "type": "ring",
+            "x": 715,
+            "y": 575,
+            "r2": 55,
+            "color": "#C2410C",
+            "on": "nose"
+          },
+          {
+            "type": "arrow",
+            "x": 780,
+            "y": 470,
+            "to": [
+              920,
+              470
+            ],
+            "color": "#0B7482",
+            "on": "bow"
+          },
+          {
+            "type": "badge",
+            "x": 780,
+            "y": 220,
+            "text": "WHAT FOR?",
+            "color": "#C2410C",
+            "on": "what"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bulb-tool",
+      "kind": "screen",
+      "beat": "example",
+      "label": "PARTS OF A SHIP",
+      "motif": "bridge",
+      "heading": "Touch a number, learn the part",
+      "narration": "On HeyMariner, touch its number on the drawing. The bulbous bow makes a wave that partly cancels the bow wave. Every part of the ship, named and explained.",
+      "screen": {
+        "src": "kit/screens/parts-of-a-ship-1.webp",
+        "style": "tilt",
+        "tone": "light",
+        "focus": {
+          "x": 455,
+          "y": 560,
+          "zoom": 1.5,
+          "on": "touch"
+        },
+        "marks": [
+          {
+            "on": "touch",
+            "x": 425,
+            "y": 512,
+            "w": 80,
+            "h": 118,
+            "label": "Touch a number",
+            "step": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bulb-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Parts of a ship. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: learn the parts of a ship",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/parts-of-a-ship"
+    },
+    {
+      "title": "HeyMariner video brief",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/video-brief.md"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2027-01-01",
+    "notes": "Brief 6.19b and guide parts-of-a-ship steps 1 and 3. No live figures. Brief 6.19b has no safety line; the learning line of the desk is used. The number on the drawing is not read out."
+  },
+  "meta": {
+    "description": "The round nose under the bow makes a wave that partly cancels the bow wave. Touch any number on HeyMariner's drawing of a cargo ship and read what that part is for.",
+    "keywords": [
+      "parts of a ship",
+      "bulbous bow",
+      "ship construction",
+      "deck cadet",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#ShipParts",
+      "#DeckCadet",
+      "#Seamanship"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-bulbous-bow-why"
+  }
+}

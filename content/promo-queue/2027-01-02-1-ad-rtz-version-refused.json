@@ -1,0 +1,322 @@
+{
+  "id": "ad-2027-01-02-rtz-version-refused",
+  "template": "site-lesson",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "OOW",
+    "Second Officer",
+    "Master",
+    "Deck Cadet"
+  ],
+  "title": "Import failed? Your RTZ route may be fine, the version may not be",
+  "thumbnailText": "IMPORT FAILED?",
+  "aspect": "9:16",
+  "mood": "tense",
+  "promo": {
+    "service": "ECDIS makers",
+    "guide": "ecdis",
+    "page": "https://heymariner.com/route-exchange/ecdis",
+    "guideUrl": "https://heymariner.com/guide/ecdis",
+    "style": "lesson-to-tool",
+    "hook": "Your ECDIS says: import failed. The route may be fine. The version may not be.",
+    "safety": "Your ECDIS manual says which formats it reads. Check every leg on your own charts.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-31.37e545a0",
+    "facts": [
+      {
+        "fact": "RTZ is the common route format, in versions 1.0, 1.1 and 1.2",
+        "source": "brief 6.4"
+      },
+      {
+        "fact": "An older ECDIS may refuse a newer version or a file with another maker's additions",
+        "source": "brief 6.4"
+      },
+      {
+        "fact": "Open the RTZ guide and go to \"When the import fails\"; it lists the usual causes and what to do",
+        "source": "guide ecdis, step 3"
+      },
+      {
+        "fact": "\"Invalid format\": the software may be older than the RTZ version of the file, try RTZ 1.0",
+        "source": "guide ecdis, step 3 (RTZ guide section shown in picture ecdis-3)"
+      },
+      {
+        "fact": "Fails only with files from another ship: use a clean RTZ that holds the standard fields only",
+        "source": "guide ecdis, step 3 (picture ecdis-3); brief 6.3"
+      },
+      {
+        "fact": "The manual of your ECDIS says which formats it reads",
+        "source": "guide ecdis, when it does not work"
+      },
+      {
+        "fact": "A shared route is a reference; check every leg on your own charts",
+        "source": "brief 6.3 safety line"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "rtz-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "ROUTE IMPORT",
+      "motif": "bridge",
+      "heading": "Import failed",
+      "narration": "Your ECDIS says: import failed. The route may be fine. The version may not be.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "ecdis",
+            "x": 500,
+            "y": 360,
+            "s": 1.2,
+            "on": "ecdis"
+          },
+          {
+            "type": "cross",
+            "x": 780,
+            "y": 220,
+            "color": "#C2410C",
+            "on": "failed"
+          },
+          {
+            "type": "doc",
+            "x": 220,
+            "y": 600,
+            "text": "ROUTE.RTZ",
+            "on": "route"
+          },
+          {
+            "type": "tick",
+            "x": 220,
+            "y": 440,
+            "color": "#047857",
+            "on": "fine"
+          },
+          {
+            "type": "badge",
+            "x": 780,
+            "y": 600,
+            "text": "VERSION?",
+            "color": "#C2410C",
+            "on": "version"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rtz-versions",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "RTZ VERSIONS",
+      "motif": "bridge",
+      "heading": "One format, three versions",
+      "narration": "RTZ is the common route format. It comes in versions one point zero, one point one and one point two. An older ECDIS may refuse a newer version.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 200,
+            "y": 240,
+            "text": "RTZ 1.0",
+            "on": "zero"
+          },
+          {
+            "type": "doc",
+            "x": 500,
+            "y": 240,
+            "text": "RTZ 1.1",
+            "on": "one"
+          },
+          {
+            "type": "doc",
+            "x": 800,
+            "y": 240,
+            "text": "RTZ 1.2",
+            "on": "two"
+          },
+          {
+            "type": "ecdis",
+            "x": 300,
+            "y": 560,
+            "s": 0.9,
+            "on": "older"
+          },
+          {
+            "type": "arrow",
+            "x": 760,
+            "y": 360,
+            "to": [
+              440,
+              520
+            ],
+            "color": "#0B7482",
+            "on": "refuse"
+          },
+          {
+            "type": "cross",
+            "x": 560,
+            "y": 470,
+            "color": "#C2410C",
+            "on": "newer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rtz-clean",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "MAKER DATA",
+      "motif": "bridge",
+      "heading": "Extra data can block it",
+      "narration": "It may also refuse a file with another maker's additions. A clean RTZ, with the standard fields only, goes in.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 220,
+            "y": 260,
+            "text": "RTZ + MAKER DATA",
+            "on": "file"
+          },
+          {
+            "type": "cross",
+            "x": 220,
+            "y": 440,
+            "color": "#B3126E",
+            "on": "additions"
+          },
+          {
+            "type": "doc",
+            "x": 560,
+            "y": 260,
+            "text": "CLEAN RTZ",
+            "on": "clean"
+          },
+          {
+            "type": "arrow",
+            "x": 560,
+            "y": 380,
+            "to": [
+              760,
+              500
+            ],
+            "color": "#0B7482",
+            "on": "standard"
+          },
+          {
+            "type": "ecdis",
+            "x": 800,
+            "y": 580,
+            "s": 0.8
+          },
+          {
+            "type": "tick",
+            "x": 640,
+            "y": 600,
+            "color": "#047857",
+            "on": "goes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rtz-tool",
+      "kind": "screen",
+      "beat": "example",
+      "label": "WHEN THE IMPORT FAILS",
+      "motif": "bridge",
+      "heading": "Causes, and what to do",
+      "narration": "On HeyMariner's ECDIS makers page, open the RTZ guide at When the import fails. Invalid format? The software may be older than the file: try RTZ one point zero. It fails only with files from another ship? Use a clean RTZ.",
+      "screen": {
+        "src": "kit/screens/ecdis-3.webp",
+        "style": "phone",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 470,
+          "zoom": 1.15,
+          "on": "open"
+        },
+        "marks": [
+          {
+            "on": "fails",
+            "x": 14,
+            "y": 32,
+            "w": 556,
+            "h": 64,
+            "label": "When the import fails",
+            "step": 1
+          },
+          {
+            "on": "invalid",
+            "x": 18,
+            "y": 368,
+            "w": 549,
+            "h": 182,
+            "label": "Invalid format",
+            "step": 2
+          },
+          {
+            "on": "another",
+            "x": 18,
+            "y": 598,
+            "w": 549,
+            "h": 182,
+            "label": "Files from another ship",
+            "step": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "rtz-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "ECDIS makers. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: find the right route file for your ECDIS",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/ecdis"
+    },
+    {
+      "title": "HeyMariner video brief",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/video-brief.md"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2027-01-01",
+    "notes": "Brief 6.4 (RTZ versions, maker additions), guide ecdis step 3 and its note, brief 6.3. No live figures. Brief 6.4 has no safety line; the desk line follows guide ecdis (manual) and brief 6.3 (check every leg). No maker logo drawn."
+  },
+  "meta": {
+    "description": "Your ECDIS refuses a route? RTZ comes in versions 1.0, 1.1 and 1.2, and an older ECDIS may refuse a newer one or a file with another maker's data. HeyMariner lists the usual causes and what to do.",
+    "keywords": [
+      "RTZ route file",
+      "ECDIS route import",
+      "ECDIS makers",
+      "passage planning",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#ECDIS",
+      "#PassagePlanning",
+      "#DeckOfficer"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-rtz-version-refused"
+  }
+}

@@ -32,3 +32,6 @@ date,service,guide,hook,format,main picture,file
 2026-12-31,Navigation lights,navigation-lights,"Night watch. Two lights in the dark, red over white. What is she doing?",new-feature,navigation-lights-2,2027-01-01-1-ad-red-over-white.json
 2026-12-31,Buoys and lights,buoys,"A buoy ahead in the dark. Which mark is it, and which side do you pass?",walkthrough,buoys-2,2027-01-01-2-ad-buoy-which-side.json
 2026-12-31,Flags and signals,flags,"Pilot station ahead. One flag says I require a pilot. Another says pilot on board. Which is which?",problem-solution,flags-3,2027-01-01-3-ad-pilot-flag-g-or-h.json
+2027-01-01,ECDIS makers,ecdis,Your ECDIS says: import failed. The route may be fine. The version may not be.,lesson-to-tool,ecdis-3,2027-01-02-1-ad-rtz-version-refused.json
+2027-01-01,My ships,my-ships,"Three ships you care about. Three searches, every time. Or one page?",comparison,my-ships-1,2027-01-02-2-ad-ships-one-page.json
+2027-01-01,Parts of a ship,parts-of-a-ship,That round nose under the bow. Do you know what it is for?,teaser,parts-of-a-ship-1,2027-01-02-3-ad-bulbous-bow-why.json

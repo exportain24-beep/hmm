@@ -1,0 +1,243 @@
+{
+  "id": "ad-2027-01-02-ships-one-page",
+  "template": "site-compare",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "Seafarer families",
+    "Office staff",
+    "Master",
+    "OOW"
+  ],
+  "title": "The ships you care about, on one page: position and weather, no account",
+  "thumbnailText": "THREE SHIPS, ONE PAGE",
+  "aspect": "9:16",
+  "mood": "calm",
+  "promo": {
+    "service": "My ships",
+    "guide": "my-ships",
+    "page": "https://heymariner.com/my-ships",
+    "guideUrl": "https://heymariner.com/guide/my-ships",
+    "style": "comparison",
+    "hook": "Three ships you care about. Three searches, every time. Or one page?",
+    "safety": "For information, not for collision avoidance.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2026-12-31.37e545a0",
+    "facts": [
+      {
+        "fact": "Type her name, IMO or MMSI and press Find; you can keep 30",
+        "source": "guide my-ships, step 1"
+      },
+      {
+        "fact": "Each ship with position, speed, destination, the weather where she is and storms near her",
+        "source": "brief 6.14; feed services My ships"
+      },
+      {
+        "fact": "The list stays in your browser; no account",
+        "source": "brief 6.14; guide my-ships, when it does not work"
+      },
+      {
+        "fact": "The page brings the newest position and weather by itself",
+        "source": "guide my-ships, step 2"
+      },
+      {
+        "fact": "Safety line for AIS positions: for information, not for collision avoidance",
+        "source": "brief 6.13"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "ship-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "YOUR SHIPS",
+      "motif": "voyage",
+      "heading": "Three ships, three searches",
+      "narration": "Three ships you care about. Three searches, every time. Or one page?",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 200,
+            "y": 600,
+            "variant": "general",
+            "len": 260,
+            "view": "side",
+            "on": "three"
+          },
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 600,
+            "variant": "tanker",
+            "len": 260,
+            "view": "side",
+            "on": "ships"
+          },
+          {
+            "type": "ship",
+            "x": 800,
+            "y": 600,
+            "variant": "container",
+            "len": 260,
+            "view": "side",
+            "on": "care"
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 220,
+            "text": "ONE PAGE?",
+            "color": "#C2410C",
+            "on": "page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ship-old",
+      "kind": "diagram",
+      "beat": "context",
+      "label": "THE OLD WAY",
+      "motif": "inspection",
+      "heading": "Tab after tab",
+      "narration": "The old way: search each ship by name, open another tab for the weather where she is, and do it all again tomorrow.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 200,
+            "y": 260,
+            "text": "SEARCH",
+            "on": "search"
+          },
+          {
+            "type": "doc",
+            "x": 500,
+            "y": 260,
+            "text": "SHIP PAGE",
+            "on": "ship"
+          },
+          {
+            "type": "doc",
+            "x": 800,
+            "y": 260,
+            "text": "WEATHER",
+            "on": "weather"
+          },
+          {
+            "type": "clock",
+            "x": 350,
+            "y": 560,
+            "value": 0.5,
+            "on": "again"
+          },
+          {
+            "type": "cross",
+            "x": 650,
+            "y": 560,
+            "color": "#B3126E",
+            "on": "tomorrow"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ship-tool",
+      "kind": "screen",
+      "beat": "example",
+      "label": "ONE PAGE",
+      "motif": "bridge",
+      "heading": "Find, add, follow",
+      "narration": "On HeyMariner's My ships, type her name, IMO or MMSI and press Find. Keep up to thirty. Each comes with position, speed, destination, the weather round her and storms near. The list stays in your browser. No account.",
+      "screen": {
+        "src": "kit/screens/my-ships-1.webp",
+        "style": "float",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 470,
+          "zoom": 1.2,
+          "on": "type"
+        },
+        "marks": [
+          {
+            "on": "type",
+            "x": 20,
+            "y": 378,
+            "w": 420,
+            "h": 82,
+            "label": "Name, IMO or MMSI",
+            "step": 1
+          },
+          {
+            "on": "find",
+            "x": 443,
+            "y": 376,
+            "w": 124,
+            "h": 86,
+            "label": "Find",
+            "step": 2
+          },
+          {
+            "on": "list",
+            "x": 22,
+            "y": 503,
+            "w": 541,
+            "h": 174,
+            "label": "Up to 30, in this browser",
+            "step": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "ship-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "My ships. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: follow your ships on one page",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/my-ships"
+    },
+    {
+      "title": "HeyMariner video brief",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/video-brief.md"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2027-01-01",
+    "notes": "Brief 6.14 and 6.13 (safety line), guide my-ships steps 1-2 and its note. No live figures. The example name on the screenshot is not read out and no real ship is named."
+  },
+  "meta": {
+    "description": "Follow the ships you care about on one page: position, speed, destination, the weather round each and storms near. Up to 30 ships, the list stays in your browser.",
+    "keywords": [
+      "follow a ship",
+      "ship position",
+      "AIS",
+      "seafarer family",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#AIS",
+      "#ShipTracking",
+      "#SeafarerFamily"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-ships-one-page"
+  }
+}
