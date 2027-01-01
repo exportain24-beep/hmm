@@ -3022,5 +3022,37 @@
         "at": "2027-01-01T08:48:28.984Z"
       }
     }
+  },
+  "2027-01-01-general-emergency-alarm-seven-short-one-long": {
+    "title": "General emergency alarm: seven short blasts and one long, what to do",
+    "producedAt": "2027-01-01T10:37:05.173Z",
+    "platforms": {
+      "youtube": {
+        "id": "PoBAN4HDoLY",
+        "url": "https://www.youtube.com/watch?v=PoBAN4HDoLY",
+        "at": "2027-01-01T10:37:13.505Z"
+      },
+      "facebook": {
+        "id": "1210049861716747",
+        "url": "https://www.facebook.com/reel/1210049861716747",
+        "at": "2027-01-01T10:37:26.085Z"
+      },
+      "instagram": {
+        "id": "18438406864154757",
+        "at": "2027-01-01T10:38:16.857Z"
+      },
+      "tiktok": {
+        "id": "6b3782197dc5efb273299ce8",
+        "at": "2027-01-01T10:38:27.912Z"
+      },
+      "linkedin": {
+        "id": "6b37822457624d7ef7ade2a9",
+        "at": "2027-01-01T10:38:39.030Z"
+      },
+      "x": {
+        "id": "6b37822f7dc5efb27329aa7c",
+        "at": "2027-01-01T10:38:46.838Z"
+      }
+    }
   }
 }
