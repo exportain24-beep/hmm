@@ -2957,5 +2957,38 @@
         "at": "2027-01-01T04:02:22.006Z"
       }
     }
+  },
+  "ad-2026-12-31-next-rank-one-path": {
+    "title": "Next rank: piles of books, or short lessons in the order you need them?",
+    "fingerprint": "ad-next-rank-one-path",
+    "producedAt": "2027-01-01T04:45:19.906Z",
+    "platforms": {
+      "youtube": {
+        "id": "epLHKErF-sk",
+        "url": "https://www.youtube.com/watch?v=epLHKErF-sk",
+        "at": "2027-01-01T06:00:08.052Z"
+      },
+      "facebook": {
+        "id": "2445154956257862",
+        "url": "https://www.facebook.com/reel/2445154956257862",
+        "at": "2027-01-01T06:00:26.634Z"
+      },
+      "instagram": {
+        "id": "18129838307318387",
+        "at": "2027-01-01T06:01:15.849Z"
+      },
+      "tiktok": {
+        "id": "6b37412d392b2fb2d3894106",
+        "at": "2027-01-01T06:01:27.880Z"
+      },
+      "linkedin": {
+        "id": "6b374138392b2fb2d3894cf1",
+        "at": "2027-01-01T06:01:38.900Z"
+      },
+      "x": {
+        "id": "6b374143392b2fb2d3894f23",
+        "at": "2027-01-01T06:01:45.792Z"
+      }
+    }
   }
 }
