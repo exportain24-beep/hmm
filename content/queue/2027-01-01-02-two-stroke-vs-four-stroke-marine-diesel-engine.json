@@ -1,0 +1,432 @@
+{
+  "template": "educational-explainer",
+  "pillar": "engine",
+  "series": "Engine room basics",
+  "level": "L1",
+  "audience": [
+    "Engine Cadet",
+    "Engine Rating",
+    "Junior Engineer"
+  ],
+  "title": "Two-stroke vs four-stroke marine diesel: the main difference explained",
+  "thumbnailText": "2 STROKES OR 4?",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "ts-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "motif": "engine",
+      "label": "ENGINE ROOM BASICS",
+      "heading": "Both are diesels. Why so different?",
+      "narration": "The main engine turns slowly, the generators fast. Both are diesels, so why so different?",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 330,
+            "y": 560
+          },
+          {
+            "type": "engine",
+            "x": 770,
+            "y": 600,
+            "s": 0.6
+          }
+        ]
+      }
+    },
+    {
+      "id": "ts-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "motif": "generator",
+      "label": "YOUR FIRST ROUNDS",
+      "heading": "Two-stroke main, four-stroke generators",
+      "narration": "You are an engine cadet on your first rounds. On most large cargo ships, a two-stroke main engine drives the ship, and four-stroke engines drive the generators.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 330,
+            "y": 560
+          },
+          {
+            "type": "engine",
+            "x": 780,
+            "y": 600,
+            "s": 0.6
+          },
+          {
+            "type": "label",
+            "x": 330,
+            "y": 150,
+            "text": "2-STROKE MAIN",
+            "on": "two-stroke"
+          },
+          {
+            "type": "tick",
+            "x": 330,
+            "y": 250,
+            "on": "drives"
+          },
+          {
+            "type": "label",
+            "x": 780,
+            "y": 300,
+            "text": "4-STROKE GENSET",
+            "on": "four-stroke"
+          },
+          {
+            "type": "tick",
+            "x": 780,
+            "y": 390,
+            "on": "generators"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ts-four",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "pump",
+      "label": "FOUR-STROKE CYCLE",
+      "heading": "Four strokes, two crankshaft turns",
+      "narration": "A four-stroke needs four piston strokes: intake, compression, power, exhaust. That takes two turns of the crankshaft for one power stroke.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 500,
+            "y": 580,
+            "s": 0.9
+          },
+          {
+            "type": "label",
+            "x": 180,
+            "y": 170,
+            "text": "1 INTAKE",
+            "on": "intake"
+          },
+          {
+            "type": "label",
+            "x": 420,
+            "y": 170,
+            "text": "2 COMPRESSION",
+            "on": "compression"
+          },
+          {
+            "type": "label",
+            "x": 180,
+            "y": 270,
+            "text": "3 POWER",
+            "on": "power"
+          },
+          {
+            "type": "label",
+            "x": 420,
+            "y": 270,
+            "text": "4 EXHAUST",
+            "on": "exhaust"
+          },
+          {
+            "type": "value",
+            "x": 800,
+            "y": 200,
+            "from": 0,
+            "to2": 2,
+            "unit": "TURNS",
+            "decimals": 0,
+            "on": "two"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ts-two",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "weather",
+      "label": "TWO-STROKE CYCLE",
+      "heading": "Ports below, valve on top: one turn",
+      "narration": "A two-stroke does it in two. Scavenge air enters through liner ports, exhaust leaves through the valve on top: one power stroke every turn.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 500,
+            "y": 580,
+            "s": 0.9
+          },
+          {
+            "type": "pipe",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                120,
+                520
+              ],
+              [
+                380,
+                520
+              ]
+            ],
+            "flow": true,
+            "color": "#38BDF8",
+            "on": "Scavenge"
+          },
+          {
+            "type": "label",
+            "x": 200,
+            "y": 440,
+            "text": "SCAVENGE PORTS",
+            "on": "ports"
+          },
+          {
+            "type": "pipe",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                500,
+                260
+              ],
+              [
+                500,
+                120
+              ],
+              [
+                760,
+                120
+              ]
+            ],
+            "flow": true,
+            "color": "#94A3B8",
+            "on": "exhaust"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 220,
+            "text": "EXHAUST VALVE",
+            "on": "valve"
+          },
+          {
+            "type": "value",
+            "x": 820,
+            "y": 380,
+            "from": 0,
+            "to2": 1,
+            "unit": "TURN",
+            "decimals": 0,
+            "on": "every"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ts-ex",
+      "kind": "diagram",
+      "beat": "example",
+      "motif": "voyage",
+      "label": "ON BOARD",
+      "heading": "Slow and direct, or fast with an alternator",
+      "narration": "The big, slow two-stroke turns the propeller shaft directly, no gearbox. The faster four-strokes turn alternators.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 300,
+            "y": 560,
+            "s": 0.9
+          },
+          {
+            "type": "engine",
+            "x": 790,
+            "y": 610,
+            "s": 0.55
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                470,
+                650
+              ],
+              [
+                640,
+                650
+              ]
+            ],
+            "color": "#CBD5E1",
+            "on": "propeller"
+          },
+          {
+            "type": "label",
+            "x": 300,
+            "y": 150,
+            "text": "DIRECT DRIVE",
+            "on": "shaft"
+          },
+          {
+            "type": "label",
+            "x": 790,
+            "y": 330,
+            "text": "ALTERNATOR",
+            "on": "alternators"
+          },
+          {
+            "type": "tick",
+            "x": 790,
+            "y": 420,
+            "on": "alternators"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ts-mis",
+      "kind": "diagram",
+      "beat": "mistake",
+      "motif": "inspection",
+      "label": "COMMON MISTAKE",
+      "heading": "Four strokes is not four turns",
+      "narration": "The common mistake: thinking four-stroke means four turns per cycle. Four strokes take two turns. Two strokes take one turn.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 780,
+            "y": 600,
+            "s": 0.6
+          },
+          {
+            "type": "eq",
+            "x": 330,
+            "y": 260,
+            "text": "4 TURNS?",
+            "on": "four turns"
+          },
+          {
+            "type": "cross",
+            "x": 560,
+            "y": 260,
+            "on": "four turns"
+          },
+          {
+            "type": "eq",
+            "x": 330,
+            "y": 400,
+            "text": "4 STROKES = 2 TURNS",
+            "variant": "result",
+            "on": "Four strokes"
+          },
+          {
+            "type": "eq",
+            "x": 330,
+            "y": 520,
+            "text": "2 STROKES = 1 TURN",
+            "variant": "result",
+            "on": "Two strokes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ts-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "motif": "lighthouse",
+      "label": "KEY TAKEAWAY",
+      "heading": "Count the power strokes per turn",
+      "narration": "Four strokes, two turns. Two strokes, one turn. Count the power strokes."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Marine diesel engines: a bluffer's guide",
+      "publisher": "Gard",
+      "url": "https://gard.no/en/insights/marine-diesel-engines-a-bluffers-guide"
+    },
+    {
+      "title": "Two-stroke diesel engine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Two-stroke_diesel_engine"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2027-01-01",
+    "notes": "Gard: a two-stroke gets one power stroke per crankshaft revolution, a four-stroke one every other revolution (crankshaft rotates twice per combustion). Most low-speed engines (about 100-120 rpm) are two-stroke crosshead engines coupled directly to the propeller shaft; medium-speed engines are usually four-stroke. In a two-stroke the piston uncovers inlet (scavenge) ports in the liner and the exhaust valve is usually in the cylinder cover (uniflow); a four-stroke has inlet and exhaust valves in the head. Four-stroke gensets driving alternators is the common large-cargo-ship arrangement ('most large cargo ships'); some ships use other layouts (diesel-electric, geared medium-speed propulsion). No rpm figures stated in narration."
+  },
+  "meta": {
+    "description": "What is the difference between a two-stroke and a four-stroke marine diesel engine? A four-stroke needs two crankshaft turns for one power stroke, a two-stroke gives one power stroke every turn. See why the slow two-stroke drives the propeller directly and four-strokes drive the generators.",
+    "keywords": [
+      "two-stroke vs four-stroke",
+      "marine diesel engine",
+      "ship engine basics",
+      "two-stroke marine engine",
+      "four-stroke generator",
+      "scavenge ports",
+      "engine cadet",
+      "marine engineering"
+    ],
+    "hashtags": [
+      "#MarineEngineering",
+      "#EngineRoom",
+      "#ShipEngine",
+      "#EngineCadet",
+      "#Seafarer"
+    ],
+    "question": "What kind of engine drives the generators on your ship?"
+  },
+  "concept": {
+    "domain": "Engineering",
+    "category": "Diesel engines",
+    "subcategory": "Working cycles",
+    "concept": "Two-stroke vs four-stroke cycle",
+    "microConcept": "Power strokes per crankshaft revolution and why the slow two-stroke is direct-coupled",
+    "contentType": "Difference Between Two Things",
+    "audience": "Engine cadet / rating",
+    "department": "engine",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "None",
+    "equipment": "Main engine, generator engines",
+    "calculation": "None",
+    "operationalStage": "Engine room watch",
+    "safetyCriticality": "low",
+    "series": "Engine room basics",
+    "episode": 1,
+    "keyTakeaway": "Four strokes, two turns. Two strokes, one turn.",
+    "commonMistake": "Thinking a four-stroke engine needs four crankshaft turns per cycle.",
+    "relatedTopics": [
+      "Preparing the main engine for departure",
+      "Scavenge air: why the two-stroke needs a turbocharger and blower",
+      "Crosshead vs trunk piston engine",
+      "Why generators share the load"
+    ]
+  },
+  "id": "2027-01-01-two-stroke-vs-four-stroke-marine-diesel-engine",
+  "aspect": "9:16",
+  "origin": {
+    "type": "queue"
+  }
+}

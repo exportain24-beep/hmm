@@ -1,0 +1,415 @@
+{
+  "template": "colreg-scenario",
+  "pillar": "colreg",
+  "series": "COLREG lights at night",
+  "level": "L1",
+  "audience": [
+    "Deck Cadet",
+    "OOW",
+    "Second Officer"
+  ],
+  "title": "Power-driven vessel underway at night: masthead lights, sidelights, sternlight (Rule 23)",
+  "thumbnailText": "5 LIGHTS, NEVER ALL AT ONCE",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "pd-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "motif": "lighthouse",
+      "label": "NIGHT NAVIGATION",
+      "heading": "Two whites and a red. What is she doing?",
+      "narration": "Two white lights, one higher than the other, and a red light below them. What is that ship doing?",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 500,
+            "y": 600,
+            "bearing": 300,
+            "status": "power",
+            "makingWay": true,
+            "len": 600
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "motif": "bridge",
+      "label": "RULE 23",
+      "heading": "Five lights, never all at once",
+      "narration": "You are the OOW on a clear night. A power-driven vessel over 50 metres carries five lights. You never see all five at once.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 500,
+            "y": 600,
+            "bearing": 40,
+            "status": "power",
+            "makingWay": true,
+            "len": 560
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 170,
+            "text": "OVER 50 M",
+            "on": "50"
+          },
+          {
+            "type": "value",
+            "x": 820,
+            "y": 270,
+            "from": 0,
+            "to2": 5,
+            "unit": "LIGHTS",
+            "decimals": 0,
+            "on": "five"
+          },
+          {
+            "type": "cross",
+            "x": 180,
+            "y": 200,
+            "on": "never"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd-mast",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "voyage",
+      "label": "MASTHEAD LIGHTS",
+      "heading": "White, 225 degrees, aft one higher",
+      "narration": "Masthead lights are white, shining forward over 225 degrees. Over 50 metres she needs two, the after one higher.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 500,
+            "y": 600,
+            "bearing": 90,
+            "status": "power",
+            "makingWay": true,
+            "len": 600
+          },
+          {
+            "type": "ring",
+            "x": 635,
+            "y": 452,
+            "r2": 40,
+            "on": "Masthead"
+          },
+          {
+            "type": "label",
+            "x": 800,
+            "y": 300,
+            "text": "225° FORWARD",
+            "to": [
+              640,
+              445
+            ],
+            "on": "225"
+          },
+          {
+            "type": "ring",
+            "x": 425,
+            "y": 402,
+            "r2": 40,
+            "on": "two"
+          },
+          {
+            "type": "label",
+            "x": 230,
+            "y": 250,
+            "text": "AFT: HIGHER",
+            "to": [
+              420,
+              395
+            ],
+            "on": "higher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd-arcs",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "chart",
+      "label": "SIDELIGHTS AND STERNLIGHT",
+      "heading": "112.5° each side, 135° astern",
+      "narration": "Sidelights: green to starboard, red to port, each over 112.5 degrees from right ahead. The white sternlight covers the 135 degrees astern.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 420,
+            "view": "top",
+            "variant": "container",
+            "len": 240,
+            "r": -90
+          },
+          {
+            "type": "sector",
+            "x": 500,
+            "y": 420,
+            "from": 0,
+            "to": 112.5,
+            "r2": 300,
+            "color": "#22E06B",
+            "on": "green"
+          },
+          {
+            "type": "sector",
+            "x": 500,
+            "y": 420,
+            "from": -112.5,
+            "to": 0,
+            "r2": 300,
+            "color": "#EF4444",
+            "on": "red"
+          },
+          {
+            "type": "label",
+            "x": 800,
+            "y": 160,
+            "text": "112.5° EACH",
+            "on": "112.5"
+          },
+          {
+            "type": "sector",
+            "x": 500,
+            "y": 420,
+            "from": 112.5,
+            "to": 247.5,
+            "r2": 300,
+            "color": "#F8FAFC",
+            "on": "sternlight"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 760,
+            "text": "STERN 135°",
+            "on": "135"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd-ex",
+      "kind": "diagram",
+      "beat": "example",
+      "motif": "radar",
+      "label": "READ HER HEADING",
+      "heading": "Red and two whites: she crosses right to left",
+      "narration": "She is on your starboard bow: red, two whites, the higher one to the right. Her bow points left, she is crossing ahead. Steady bearing? You give way.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 500,
+            "y": 600,
+            "bearing": 300,
+            "status": "power",
+            "makingWay": true,
+            "len": 600
+          },
+          {
+            "type": "ring",
+            "x": 590,
+            "y": 502,
+            "r2": 36,
+            "color": "#EF4444",
+            "on": "Red"
+          },
+          {
+            "type": "arrow",
+            "x": 360,
+            "y": 300,
+            "to": [
+              180,
+              300
+            ],
+            "color": "#FDE047",
+            "on": "left"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 210,
+            "text": "HER PORT SIDE",
+            "to": [
+              590,
+              495
+            ],
+            "on": "crossing"
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 740,
+            "text": "YOU GIVE WAY",
+            "on": "give"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd-mis",
+      "kind": "diagram",
+      "beat": "mistake",
+      "motif": "weather",
+      "label": "COMMON MISTAKE",
+      "heading": "Two masthead lights are not a tow",
+      "narration": "The common mistake: taking two masthead lights for a towing vessel. A tug shows them in a vertical line. Hers are fore and aft, the aft one higher.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 270,
+            "y": 600,
+            "bearing": 80,
+            "status": "power",
+            "makingWay": true,
+            "len": 340
+          },
+          {
+            "type": "nightvessel",
+            "x": 740,
+            "y": 600,
+            "bearing": 80,
+            "status": "towing",
+            "makingWay": true,
+            "len": 320,
+            "on": "towing"
+          },
+          {
+            "type": "label",
+            "x": 740,
+            "y": 190,
+            "text": "TOWING: VERTICAL",
+            "on": "vertical"
+          },
+          {
+            "type": "label",
+            "x": 270,
+            "y": 190,
+            "text": "POWER: FORE AND AFT",
+            "on": "fore"
+          },
+          {
+            "type": "tick",
+            "x": 270,
+            "y": 290,
+            "on": "higher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "motif": "anchor",
+      "label": "KEY TAKEAWAY",
+      "heading": "Whites show heading, sidelight shows side",
+      "narration": "The whites show her heading, the sidelight shows her side. Read them together."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Convention on the International Regulations for Preventing Collisions at Sea, 1972 (COLREGs)",
+      "publisher": "IMO",
+      "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+    },
+    {
+      "title": "Navigation Rules, Rules 20-31 (lights and shapes)",
+      "publisher": "US Coast Guard Navigation Center",
+      "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/Rules20-31.pdf"
+    },
+    {
+      "title": "COLREG Rule 23, Power-driven vessels underway",
+      "publisher": "IALA COLREG",
+      "url": "https://www.ialacolreg.com/en/colreg/rule-23"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2027-01-01",
+    "notes": "Rule 23(a): power-driven vessel underway shows a masthead light forward; a second masthead light abaft of and higher than the forward one (not obligatory for vessels under 50 m); sidelights; a sternlight. That is five lights for a vessel of 50 m or more. Rule 21: masthead light 225 degrees (22.5 abaft the beam each side), sidelights 112.5 degrees each from right ahead, sternlight 135 degrees (67.5 each side from right aft). From any bearing at most one sidelight (both only right ahead) and either masthead lights or sternlight: never all five. Rule 24(a): towing vessel shows two (or three for tows over 200 m) masthead lights in a vertical line forward. Observer on her port bow (relative bearing 300 deg) sees red plus both masthead lights, the after (higher) light towards her stern, i.e. to the right when her bow points left. Give-way conclusion follows Rule 15 (crossing, she is on own starboard side) with Rule 7 steady bearing."
+  },
+  "meta": {
+    "description": "How to identify a power-driven vessel underway at night under COLREG Rule 23: two white masthead lights (the after one higher), red and green sidelights and a white sternlight. Learn the light arcs of Rule 21 and how to read her heading from the lights you can see.",
+    "keywords": [
+      "power-driven vessel lights",
+      "COLREG Rule 23",
+      "masthead light",
+      "sidelights and sternlight",
+      "navigation lights at night",
+      "COLREG Rule 21 arcs",
+      "how to identify a ship at night",
+      "deck cadet COLREG"
+    ],
+    "hashtags": [
+      "#COLREG",
+      "#NavigationLights",
+      "#DeckCadet",
+      "#Seamanship",
+      "#BridgeWatch"
+    ],
+    "question": "From which bearings would you see her sternlight only?"
+  },
+  "concept": {
+    "domain": "Navigation",
+    "category": "COLREG",
+    "subcategory": "Lights and shapes",
+    "concept": "Lights of a power-driven vessel underway",
+    "microConcept": "Two masthead lights (aft higher), sidelights and sternlight, and reading heading from the visible combination",
+    "contentType": "Identify the Vessel",
+    "audience": "Cadet / OOW",
+    "department": "deck",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "COLREG Rules 21, 23 (with 15, 24)",
+    "equipment": "Navigation lights",
+    "calculation": "None",
+    "operationalStage": "Navigation watch at night",
+    "safetyCriticality": "high",
+    "series": "COLREG lights at night",
+    "episode": 1,
+    "keyTakeaway": "The whites show her heading, the sidelight shows her side. Read them together.",
+    "commonMistake": "Reading two masthead lights (fore and aft) as the vertical masthead lights of a towing vessel.",
+    "relatedTopics": [
+      "Under 50 m or over 50 m: why a second masthead light",
+      "The arcs of navigation lights: 225, 112.5 and 135 degrees",
+      "Ranges of navigation lights by ship length",
+      "Seeing only a sternlight: you are the overtaking vessel"
+    ]
+  },
+  "id": "2027-01-01-power-driven-vessel-underway-lights-masthead-sidelights-sternlight",
+  "aspect": "9:16",
+  "origin": {
+    "type": "queue"
+  }
+}
