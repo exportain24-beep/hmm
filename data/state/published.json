@@ -3250,5 +3250,37 @@
         "at": "2027-01-01T17:52:29.584Z"
       }
     }
+  },
+  "2027-01-01-colreg-rule-5-look-out-sight-hearing-all-available-means": {
+    "title": "COLREG Rule 5 look-out: why radar and AIS do not replace your eyes",
+    "producedAt": "2027-01-01T18:53:14.096Z",
+    "platforms": {
+      "youtube": {
+        "id": "V39VTtfMVqs",
+        "url": "https://www.youtube.com/watch?v=V39VTtfMVqs",
+        "at": "2027-01-01T20:00:24.244Z"
+      },
+      "facebook": {
+        "id": "1568717378653301",
+        "url": "https://www.facebook.com/reel/1568717378653301",
+        "at": "2027-01-01T20:00:37.809Z"
+      },
+      "instagram": {
+        "id": "18202540642392087",
+        "at": "2027-01-01T20:02:15.522Z"
+      },
+      "tiktok": {
+        "id": "6b3806485491fab35053fdd1",
+        "at": "2027-01-01T20:02:27.663Z"
+      },
+      "linkedin": {
+        "id": "6b38065485d68a419c633ee7",
+        "at": "2027-01-01T20:02:39.075Z"
+      },
+      "x": {
+        "id": "6b38065f7dc5efb2736a844f",
+        "at": "2027-01-01T20:02:47.131Z"
+      }
+    }
   }
 }
