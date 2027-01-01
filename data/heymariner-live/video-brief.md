@@ -1,7 +1,7 @@
 # HeyMariner: complete brief for video making
 
 Newest version, with the live figures of this minute: https://heymariner.com/video-brief.md
-This copy was made on 1 Jan 2027, 12:24 UTC.
+This copy was made on 1 Jan 2027, 18:24 UTC.
 
 ## 0. How to use this file (read first)
 
@@ -37,12 +37,12 @@ You make explaining videos with graphics for HeyMariner, a free website for seaf
 
 ## 2. Live figures
 
-Read at 1 Jan 2027, 12:24 UTC. These figures change all day. Write the time on the picture when you use one.
+Read at 1 Jan 2027, 18:24 UTC. These figures change all day. Write the time on the picture when you use one.
 
-- Navigational warnings in force: 1,677, new in 24 hours: 19
+- Navigational warnings in force: 1,662, new in 24 hours: 6
 - Tropical storms now: none
-- Highest sea in our 14 seas (model): 7.8 m, Bay of Biscay
-- Bulletins: hurricane warnings in METAREA IV; storm warnings in METAREA I, XI, XII; gale warnings in METAREA II, III, V, VI, VII, X, XIV, XVII, XVIII, XIX, XX
+- Highest sea in our 14 seas (model): 7.4 m, Bay of Biscay
+- Bulletins: hurricane warnings in METAREA IV; storm warnings in METAREA I, XI, XII; gale warnings in METAREA II, III, VI, VII, X, XIV, XVII, XVIII, XIX, XX
 - **Service of the day for a video:** ECDIS makers (https://heymariner.com/route-exchange/ecdis)
 
 **All services on the site at this moment.** If one is not in section 6 yet, it is new: read its page and make a video about it.
@@ -54,7 +54,7 @@ Read at 1 Jan 2027, 12:24 UTC. These figures change all day. Write the time on t
 - [Tide tables](https://heymariner.com/tides): High and low water at more than 6,000 stations, set like a tide table book, with the curve, the height at any hour and the hours with enough water. The next 7 days are open to all; the free account opens any date and whole years. PDF to print. (Worked out for the minute you ask.)
 - [Separation schemes](https://heymariner.com/traffic-separation-schemes): Traffic lanes with their direction, separation zones and names on a live chart, and a list by sea area that says what each position was compared with.
 - [ECA map](https://heymariner.com/emission-control-areas): All emission control areas on a chart with their dates, and a sum that tells when to start the fuel change-over.
-- [Navigational warnings](https://heymariner.com/navigational-warnings): Warnings in force on a 3D chart, coloured by kind. Copy the text with one button, or download a whole area as a ZIP without an account. (Each list read every 20 to 30 minutes.)
+- [Navigational warnings](https://heymariner.com/navigational-warnings): Warnings in force on a 3D chart, coloured by kind. Copy the text with one button, or download a whole area as a PDF for the bridge file, without an account. (Each list read every 20 to 30 minutes.)
 - [Marine weather](https://heymariner.com/weather): Wind, gusts, waves, swell, pressure, rain, visibility and sea temperature on a turning globe, hour by hour for eight days, and as tables for 14 seas. (New model run four times a day.)
 - [Tropical storms](https://heymariner.com/weather/storms): Every live storm with its forecast track and gale field. Give your position, course and speed, and see how close you get and which courses keep clear. (Looked for every ten minutes.)
 - [METAREA bulletins](https://heymariner.com/weather/metarea): High seas forecasts, meteorological warnings and ice bulletins of the national weather services for all 21 METAREAs, in one place. (Looked for every 15 minutes.)
@@ -76,6 +76,8 @@ Read at 1 Jan 2027, 12:24 UTC. These figures change all day. Write the time on t
 
 **New on the site**, newest first:
 
+- 2027-01-01: [Weather and warnings as PDF, without an account](https://heymariner.com/weather). Each NAVAREA, each METAREA, each sea, any position, every storm and your route check come as an A4 sheet with a chart, ready to print and sign. Only the ZIP files need the free account.
+- 2027-01-01: [All our videos on the site](https://heymariner.com/vlogs). Every video has its own page with a player, a description and the sources. The newest twenty come first.
 - 2027-01-01: [When the tidal stream turns in French Pass and Tory Channel](https://heymariner.com/tides/tidal-streams). Two narrow passes of New Zealand with up to 7 knots of stream: which way it runs now, when it turns next, and the turns of the next seven days, from the official predictions of LINZ until 2029.
 - 2026-12-31: [Navigation lights from every angle](https://heymariner.com/navigation-lights). Choose one of 18 kinds of ships, walk around her with a slider and see only the lights that show from there. By day the same ship carries her black shapes. Saw a light at sea? Tap the pattern and get the ship. A quiz with ten ships closes the page.
 - 2026-12-30: [The lights of the United States on the chart](https://heymariner.com/weather). Over 23,000 lights and lit buoys from the Light List of the US Coast Guard, corrected every week: character, height, range, dayboard, racon, horn and the coloured sectors. The chart now has about 73,000 lights.
@@ -203,7 +205,7 @@ Each service has: what it is, the need, steps on the screen, facts, scenes, spok
 ### 6.1 Route check
 - **What it is:** Give your route file and see everything that lies along it, on one live chart.
 - **The need:** Before sailing, an officer looks for warnings, weather, ports and areas in many places and plots them by hand.
-- **On the screen:** 1. Choose a route file (RTZ, GPX, KML or CSV). 2. Write speed and departure time. 3. Choose how far from the track to look. 4. Press "Check my route". 5. Read the chart and the list, or save all as a ZIP.
+- **On the screen:** 1. Choose a route file (RTZ, GPX, KML or CSV). 2. Write speed and departure time. 3. Choose how far from the track to look. 4. Press "Check my route". 5. Read the chart and the list, or save all as a PDF.
 - **It looks at:** navigational warnings, wind and sea every six hours, tropical storms, emission control areas, NAVAREAs and METAREAs on the way, tides, VHF and pilotage at both ends, ports on the way, lights, buoy reports, ships around you.
 - **Facts:** files up to 2 MB and 3,000 waypoints. While the page is open it checks again by itself when something new comes. The server reads the file, answers and forgets it.
 - **Scenes:** A thin route line crosses an empty chart. A ship mark sails along it. As it moves, marks rise one by one: a firing area, a gale field, an ECA border, a pilot station. At the end they fold into one neat list.
@@ -287,7 +289,7 @@ Each service has: what it is, the need, steps on the screen, facts, scenes, spok
 ### 6.8 Navigational warnings
 - **What it is:** The warnings in force of all 21 NAVAREAs on one live 3D chart.
 - **The need:** Warnings come as long texts with positions. It takes time to see which one matters.
-- **On the screen:** 1. Open the chart. 2. Colours show the kind. 3. Touch a mark to read the full text. 4. Copy the text with one button, or save a whole area as a ZIP without an account.
+- **On the screen:** 1. Open the chart. 2. Colours show the kind. 3. Touch a mark to read the full text. 4. Copy the text with one button, or save a whole area as a PDF without an account (the ZIP needs the free account).
 - **Kinds:** mines and security, missing or in distress, firing and rockets and debris, adrift, closed or restricted, surveys and cables and rigs, depths and wrecks, lights and buoys, ice, radio and satellite.
 - **Facts:** Looked up every ten minutes. The world is divided into 21 NAVAREAs, and one country in each collects and sends the warnings. Coastal warnings are here only in part.
 - **Scenes:** A slow globe with glowing marks. A dense warning text falls from above and folds itself into one clear shape on the chart.

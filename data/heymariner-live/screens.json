@@ -1,6 +1,6 @@
 {
- "version": "2027-01-01.1134cb97",
- "readAt": "1 Jan 2027, 12:24 UTC",
+ "version": "2027-01-01.c8c8b726",
+ "readAt": "1 Jan 2027, 18:24 UTC",
  "screens": [
   {
    "src": "kit/screens/account-1.webp",
@@ -1242,7 +1242,7 @@
    "page": "https://heymariner.com/navigational-warnings/route-check",
    "step": 6,
    "title": "Take it with you",
-   "text": "“Report and warnings (ZIP)” saves the report and the full text of every warning on the track. “Print” makes a paper copy for the passage plan file."
+   "text": "“Report as PDF” saves the report, a chart and the full text of every warning on the track, without an account. “ZIP” adds text, GPX, KML and CSV files and needs the free account. “Print” makes a paper copy for the passage plan file."
   },
   {
    "src": "kit/screens/route-exchange-1.webp",
@@ -1755,7 +1755,7 @@
    "page": "https://heymariner.com/navigational-warnings",
    "step": 4,
    "title": "Take the whole list",
-   "text": "On the page of an area, “Download all” gives a ZIP with every warning of the area. It needs no account."
+   "text": "On the page of an area, “Navigational warnings, PDF” gives a sheet with a chart and every warning in full, and “Weather bulletins, PDF” the forecasts. Both need no account. “Everything as ZIP” needs the free account."
   },
   {
    "src": "kit/screens/warnings-5.webp",
@@ -1819,6 +1819,15 @@
    "step": 6,
    "title": "Read the weather along the track",
    "text": "The first line has the strongest wind and the highest sea. The table gives wind, gusts and sea for each time on the way."
+  },
+  {
+   "src": null,
+   "guide": "weather",
+   "service": "Marine weather",
+   "page": "https://heymariner.com/weather",
+   "step": 7,
+   "title": "Print it or keep it",
+   "text": "Under the chart, press “World weather, PDF”, choose a sea, or write your position for a sheet with curves and a table for eight days. In the table of a place on the chart, “Download this forecast, PDF” does the same. No account is needed."
   }
  ]
 }
