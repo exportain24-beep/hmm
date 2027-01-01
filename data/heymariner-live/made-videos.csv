@@ -35,3 +35,7 @@ date,service,guide,hook,format,main picture,file
 2027-01-01,ECDIS makers,ecdis,Your ECDIS says: import failed. The route may be fine. The version may not be.,lesson-to-tool,ecdis-3,2027-01-02-1-ad-rtz-version-refused.json
 2027-01-01,My ships,my-ships,"Three ships you care about. Three searches, every time. Or one page?",comparison,my-ships-1,2027-01-02-2-ad-ships-one-page.json
 2027-01-01,Parts of a ship,parts-of-a-ship,That round nose under the bow. Do you know what it is for?,teaser,parts-of-a-ship-1,2027-01-02-3-ad-bulbous-bow-why.json
+2027-01-02,Marine weather (weather and warnings as PDF),weather,"The forecast has to go in the passage plan file. On paper, ready to sign.",problem-solution,weather-3,2027-01-02-4-ad-forecast-on-paper.json
+2027-01-02,Live ship map,live-ships,"Which ship is that, and where is she going?",walkthrough,live-ships-1,2027-01-02-5-ad-which-ship-is-that.json
+2027-01-02,Ship calculators (Compass error),compass-error,You took an azimuth. Is the compass error east or west?,calculator,compass-error-1,2027-01-03-1-ad-compass-error-east-west.json
+2027-01-02,Route Exchange (share a route),share-route,Hours of careful work on one route. Then the next ship starts again from an empty chart.,problem-solution,share-route-1,2027-01-03-2-ad-route-made-twice.json

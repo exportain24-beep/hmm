@@ -1,0 +1,358 @@
+{
+  "id": "ad-2027-01-02-which-ship-is-that",
+  "template": "site-walkthrough",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "OOW",
+    "Master",
+    "Deck Cadet",
+    "Seafarer families"
+  ],
+  "title": "Find a ship on the live map: where she is, where she goes, how fast",
+  "thumbnailText": "WHICH SHIP IS THAT?",
+  "aspect": "9:16",
+  "mood": "hopeful",
+  "promo": {
+    "service": "Live ship map",
+    "guide": "live-ships",
+    "page": "https://heymariner.com/live-ships",
+    "guideUrl": "https://heymariner.com/guide/live-ships",
+    "style": "walkthrough",
+    "hook": "Which ship is that, and where is she going?",
+    "safety": "For information, not for collision avoidance.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2027-01-01.c8c8b726",
+    "facts": [
+      {
+        "fact": "Positions come from open receivers on the coast, so far from land there is little or nothing",
+        "source": "brief 6.13"
+      },
+      {
+        "fact": "The last position stays until the next receiver hears her",
+        "source": "guide live-ships, when it does not work"
+      },
+      {
+        "fact": "Type name, IMO, MMSI or call sign and press \"Find ship\"",
+        "source": "guide live-ships, step 1"
+      },
+      {
+        "fact": "Touch a ship on the map; \"Types\" shows or hides kinds of ships, such as tankers or fishing boats",
+        "source": "guide live-ships, step 2"
+      },
+      {
+        "fact": "Her page shows where she comes from and goes to, the latest position with its age, vessel particulars, speed and port calls",
+        "source": "guide live-ships, step 3"
+      },
+      {
+        "fact": "Families can follow a ship too. No account.",
+        "source": "brief 6.13 (spoken lines)"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "ls-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "ON THE BOW",
+      "motif": "lighthouse",
+      "heading": "Which ship is that?",
+      "narration": "Which ship is that, and where is she going?",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 700,
+            "view": "top",
+            "variant": "bulk",
+            "len": 220,
+            "on": "which"
+          },
+          {
+            "type": "ship",
+            "x": 640,
+            "y": 330,
+            "view": "top",
+            "variant": "container",
+            "len": 160,
+            "r": 120,
+            "on": "ship"
+          },
+          {
+            "type": "ring",
+            "x": 640,
+            "y": 330,
+            "r2": 120,
+            "color": "#C2410C",
+            "on": "that"
+          },
+          {
+            "type": "arrow",
+            "x": 640,
+            "y": 330,
+            "to": [
+              860,
+              420
+            ],
+            "color": "#0B7482",
+            "on": "going"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ls-problem",
+      "kind": "diagram",
+      "beat": "context",
+      "label": "HOW IT WORKS",
+      "motif": "chart",
+      "heading": "Receivers on the coast",
+      "narration": "Her position comes from open receivers on the coast. Far from land there is little or nothing, so the last position stays until the next receiver hears her.",
+      "diagram": {
+        "bg": "chart",
+        "coast": "channel",
+        "elements": [
+          {
+            "type": "label",
+            "x": 250,
+            "y": 120,
+            "text": "SHORE RECEIVER",
+            "to": [
+              330,
+              190
+            ],
+            "on": "receivers"
+          },
+          {
+            "type": "ring",
+            "x": 330,
+            "y": 190,
+            "r2": 200,
+            "color": "#0B7482",
+            "on": "coast"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                200,
+                400
+              ],
+              [
+                500,
+                420
+              ],
+              [
+                820,
+                400
+              ]
+            ],
+            "mover": "ship",
+            "on": "far"
+          },
+          {
+            "type": "ship",
+            "x": 820,
+            "y": 400,
+            "view": "top",
+            "variant": "general",
+            "len": 130,
+            "on": "nothing"
+          },
+          {
+            "type": "clock",
+            "x": 820,
+            "y": 520,
+            "s": 0.6,
+            "value": 0.2,
+            "color": "#C2410C",
+            "on": "stays"
+          },
+          {
+            "type": "badge",
+            "x": 560,
+            "y": 300,
+            "text": "LAST HEARD",
+            "on": "hears"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ls-s1",
+      "kind": "screen",
+      "beat": "explain",
+      "label": "STEP 1",
+      "heading": "Search the ship",
+      "narration": "Step one: on HeyMariner's live ship map, type her name, IMO, MMSI or call sign, and press Find ship.",
+      "screen": {
+        "src": "kit/screens/live-ships-1.webp",
+        "style": "tilt",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 450,
+          "zoom": 1.3,
+          "on": "type"
+        },
+        "marks": [
+          {
+            "on": "type",
+            "x": 22,
+            "y": 382,
+            "w": 541,
+            "h": 76,
+            "label": "Name, IMO, MMSI",
+            "step": 1
+          },
+          {
+            "on": "press",
+            "x": 22,
+            "y": 472,
+            "w": 166,
+            "h": 76,
+            "label": "Find ship",
+            "step": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "ls-s2",
+      "kind": "screen",
+      "beat": "explain",
+      "label": "STEP 2",
+      "heading": "Or touch her on the map",
+      "narration": "Step two: or look at the map and touch a ship. Types shows or hides kinds of ships, such as tankers or fishing boats.",
+      "screen": {
+        "src": "kit/screens/live-ships-2.webp",
+        "style": "phone",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 380,
+          "zoom": 1.2,
+          "on": "types"
+        },
+        "marks": [
+          {
+            "on": "types",
+            "x": 221,
+            "y": 152,
+            "w": 157,
+            "h": 74,
+            "label": "Types",
+            "step": 3
+          },
+          {
+            "on": "tankers",
+            "x": 0,
+            "y": 470,
+            "w": 585,
+            "h": 370,
+            "label": "Show on the map",
+            "step": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "ls-s3",
+      "kind": "screen",
+      "beat": "takeaway",
+      "label": "STEP 3",
+      "heading": "Read her voyage",
+      "narration": "Step three: read her voyage. Where she goes, her speed, and the latest position with its age.",
+      "screen": {
+        "src": "kit/screens/live-ships-3.webp",
+        "style": "float",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 420,
+          "zoom": 1.2,
+          "on": "goes"
+        },
+        "marks": [
+          {
+            "on": "goes",
+            "x": 50,
+            "y": 296,
+            "w": 488,
+            "h": 136,
+            "label": "From and next port",
+            "step": 5
+          },
+          {
+            "on": "speed",
+            "x": 50,
+            "y": 148,
+            "w": 488,
+            "h": 122,
+            "label": "Speed and course",
+            "step": 6
+          },
+          {
+            "on": "latest",
+            "x": 50,
+            "y": 700,
+            "w": 420,
+            "h": 86,
+            "label": "Latest position, age",
+            "step": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "ls-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Families can follow a ship too. Free, no account needed, on heymariner.com.",
+      "body": "Live ship map. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: find a ship on the live map",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/live-ships"
+    },
+    {
+      "title": "HeyMariner video brief",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/video-brief.md"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2027-01-02",
+    "notes": "Brief 6.13 (facts and spoken lines) and guide live-ships steps 1-3 with its note on receivers. No live figures, no ship name; the speed, course, ports and position on the screenshots are not read out."
+  },
+  "meta": {
+    "description": "Which ship is that, and where is she going? Search her by name, IMO, MMSI or call sign, or touch her on HeyMariner's live map, and read her voyage. Families can follow a ship too.",
+    "keywords": [
+      "live ship map",
+      "AIS",
+      "find a ship",
+      "vessel position",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#AIS",
+      "#ShipTracking",
+      "#SeafarerFamily"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-which-ship-is-that"
+  }
+}

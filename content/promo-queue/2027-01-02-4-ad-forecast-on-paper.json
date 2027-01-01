@@ -1,0 +1,311 @@
+{
+  "id": "ad-2027-01-02-forecast-on-paper",
+  "template": "site-problem",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "OOW",
+    "Second Officer",
+    "Master",
+    "Deck Cadet"
+  ],
+  "title": "Weather and warnings on one A4 sheet, ready to print and sign",
+  "thumbnailText": "FORECAST ON PAPER",
+  "aspect": "9:16",
+  "mood": "curious",
+  "promo": {
+    "service": "Marine weather (weather and warnings as PDF)",
+    "guide": "weather",
+    "page": "https://heymariner.com/weather",
+    "guideUrl": "https://heymariner.com/guide/weather",
+    "style": "problem-solution",
+    "hook": "The forecast has to go in the passage plan file. On paper, ready to sign.",
+    "safety": "A model forecast. Your METAREA bulletin is the official one.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2027-01-01.c8c8b726",
+    "facts": [
+      {
+        "fact": "Each NAVAREA, each METAREA, each sea, any position, every storm and your route check come as an A4 sheet with a chart, ready to print and sign. Only the ZIP files need the free account.",
+        "source": "live feed news 2027-01-01 (read 1 Jan 2027, 20:21 UTC)"
+      },
+      {
+        "fact": "Warnings are on one website, weather on another: every voyage begins with the same search",
+        "source": "brief 1 (The problem it solves)"
+      },
+      {
+        "fact": "Touch a place: you get the forecast for that place as a table: wind, gusts, sea, swell, rain and visibility",
+        "source": "guide weather, step 3"
+      },
+      {
+        "fact": "In the table of a place on the chart, \"Download this forecast, PDF\" gives a sheet with curves and a table for eight days. No account is needed.",
+        "source": "guide weather, step 7"
+      },
+      {
+        "fact": "On the page of an area, \"Navigational warnings, PDF\" gives a sheet with a chart and every warning in full; no account needed. \"Everything as ZIP\" needs the free account.",
+        "source": "guide warnings, step 4; brief 6.8"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "pdf-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "PASSAGE PLAN",
+      "motif": "bridge",
+      "heading": "The forecast, on paper",
+      "narration": "The forecast has to go in the passage plan file. On paper, ready to sign.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 380,
+            "y": 400,
+            "s": 1.3,
+            "on": "forecast"
+          },
+          {
+            "type": "doc",
+            "x": 620,
+            "y": 420,
+            "s": 1.1,
+            "on": "file"
+          },
+          {
+            "type": "ring",
+            "x": 380,
+            "y": 400,
+            "r2": 170,
+            "color": "#C2410C",
+            "on": "paper"
+          },
+          {
+            "type": "tick",
+            "x": 620,
+            "y": 600,
+            "color": "#047857",
+            "on": "sign"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pdf-search",
+      "kind": "diagram",
+      "beat": "context",
+      "label": "THE OLD WAY",
+      "motif": "globe",
+      "heading": "One site for weather, one for warnings",
+      "narration": "Weather on one website, warnings on another. Every voyage begins with the same search, and then the printing.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 250,
+            "y": 330,
+            "text": "WEATHER",
+            "on": "weather"
+          },
+          {
+            "type": "doc",
+            "x": 500,
+            "y": 330,
+            "text": "WARNINGS",
+            "on": "warnings"
+          },
+          {
+            "type": "doc",
+            "x": 750,
+            "y": 330,
+            "text": "BULLETIN",
+            "on": "another"
+          },
+          {
+            "type": "clock",
+            "x": 380,
+            "y": 600,
+            "s": 0.8,
+            "value": 0.3,
+            "color": "#C2410C",
+            "on": "search"
+          },
+          {
+            "type": "cross",
+            "x": 640,
+            "y": 600,
+            "on": "printing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pdf-place",
+      "kind": "screen",
+      "beat": "example",
+      "label": "ON HEYMARINER",
+      "heading": "Touch a place, take the sheet",
+      "narration": "On HeyMariner's weather chart, touch a place. Its forecast opens as a table: wind, gusts, sea and swell. Download this forecast, PDF, gives one sheet with curves and a table for eight days.",
+      "screen": {
+        "src": "kit/screens/weather-3.webp",
+        "style": "tilt",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 520,
+          "zoom": 1.2,
+          "on": "table"
+        },
+        "marks": [
+          {
+            "on": "touch",
+            "x": 30,
+            "y": 270,
+            "w": 182,
+            "h": 60,
+            "label": "Weather here",
+            "step": 1
+          },
+          {
+            "on": "wind",
+            "x": 28,
+            "y": 420,
+            "w": 530,
+            "h": 270,
+            "label": "Wind, gusts, sea, swell",
+            "step": 2
+          },
+          {
+            "on": "eight",
+            "x": 14,
+            "y": 716,
+            "w": 557,
+            "h": 124,
+            "label": "The forecast table",
+            "step": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "pdf-sheets",
+      "kind": "diagram",
+      "beat": "takeaway",
+      "label": "WARNINGS TOO",
+      "motif": "chart",
+      "heading": "Every area as an A4 sheet",
+      "narration": "The same for every NAVAREA, every METAREA, every storm and your route check: an A4 sheet with a chart, ready to print and sign. Only the ZIP files need the free account.",
+      "diagram": {
+        "bg": "chart",
+        "coast": "open",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 230,
+            "y": 300,
+            "text": "NAVAREA",
+            "on": "navarea"
+          },
+          {
+            "type": "doc",
+            "x": 420,
+            "y": 300,
+            "text": "METAREA",
+            "on": "metarea"
+          },
+          {
+            "type": "doc",
+            "x": 610,
+            "y": 300,
+            "text": "STORM",
+            "on": "storm"
+          },
+          {
+            "type": "doc",
+            "x": 800,
+            "y": 300,
+            "text": "ROUTE CHECK",
+            "on": "route"
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 520,
+            "text": "A4 PDF",
+            "color": "#C2410C",
+            "on": "sheet"
+          },
+          {
+            "type": "tick",
+            "x": 500,
+            "y": 640,
+            "color": "#047857",
+            "on": "print"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 640,
+            "text": "ZIP: FREE ACCOUNT",
+            "to": [
+              800,
+              380
+            ],
+            "on": "zip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pdf-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Weather and warnings as PDF. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: use the marine weather map",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/weather"
+    },
+    {
+      "title": "HeyMariner user guide: navigational warnings",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/warnings"
+    },
+    {
+      "title": "HeyMariner video brief",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/video-brief.md"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2027-01-02",
+    "notes": "Live feed news of 2027-01-01 (read 1 Jan 2027, 20:21 UTC), brief 1 and 6.8, guide weather steps 3 and 7, guide warnings step 4. No live figures. The kit has no screenshot of the new PDF buttons yet, so no PDF button is marked; the weather figures on the screenshot are not read out."
+  },
+  "meta": {
+    "description": "The forecast for the passage plan file, on paper. Touch a place on HeyMariner's weather chart and take an A4 sheet with curves and eight days of forecast. Warnings of every NAVAREA come as a PDF too.",
+    "keywords": [
+      "weather forecast PDF",
+      "passage plan",
+      "navigational warnings",
+      "NAVAREA",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#MarineWeather",
+      "#PassagePlanning",
+      "#DeckOfficer"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-forecast-on-paper"
+  }
+}

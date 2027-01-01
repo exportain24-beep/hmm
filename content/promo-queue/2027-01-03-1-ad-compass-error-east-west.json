@@ -1,0 +1,371 @@
+{
+  "id": "ad-2027-01-03-compass-error-east-west",
+  "template": "site-calculator",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "OOW",
+    "Second Officer",
+    "Deck Cadet",
+    "Master"
+  ],
+  "title": "Compass error: true bearing minus compass bearing, east or west",
+  "thumbnailText": "ERROR EAST OR WEST?",
+  "aspect": "9:16",
+  "mood": "curious",
+  "promo": {
+    "service": "Ship calculators (Compass error)",
+    "guide": "compass-error",
+    "page": "https://heymariner.com/tools/compass-error-calculator",
+    "guideUrl": "https://heymariner.com/guide/compass-error",
+    "style": "calculator",
+    "hook": "You took an azimuth. Is the compass error east or west?",
+    "safety": "To check your own sum and to study. The approved documents of your ship come first.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2027-01-01.c8c8b726",
+    "facts": [
+      {
+        "fact": "Compass error = true bearing minus compass bearing",
+        "source": "brief 6.16"
+      },
+      {
+        "fact": "The true bearing comes from the azimuth or a transit; the compass bearing is the one you read on the compass",
+        "source": "guide compass-error, step 1"
+      },
+      {
+        "fact": "Error west, compass best. Error east, compass least. Best means that the compass reads more than the true bearing.",
+        "source": "guide compass-error, when it does not work"
+      },
+      {
+        "fact": "Type the variation for the place and year, and choose East or West",
+        "source": "guide compass-error, step 2"
+      },
+      {
+        "fact": "The answer gives the error, the deviation, and the error if it was the gyro",
+        "source": "guide compass-error, step 2 and result"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "ce-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "AZIMUTH",
+      "motif": "bridge",
+      "heading": "Error east or west?",
+      "narration": "You took an azimuth. Is the compass error east or west?",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 660,
+            "view": "top",
+            "variant": "general",
+            "len": 200,
+            "on": "took"
+          },
+          {
+            "type": "compass",
+            "x": 500,
+            "y": 360,
+            "s": 1.4,
+            "on": "azimuth"
+          },
+          {
+            "type": "arrow",
+            "x": 500,
+            "y": 360,
+            "to": [
+              700,
+              250
+            ],
+            "color": "#0B7482",
+            "on": "error"
+          },
+          {
+            "type": "ring",
+            "x": 500,
+            "y": 360,
+            "r2": 200,
+            "color": "#C2410C",
+            "on": "east"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-sum",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "THE SUM",
+      "motif": "chart",
+      "heading": "Error = true - compass",
+      "narration": "The sum: compass error is the true bearing, from the azimuth or a transit, minus the bearing you read on the compass.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "compass",
+            "x": 280,
+            "y": 470,
+            "s": 1.1,
+            "on": "sum"
+          },
+          {
+            "type": "arrow",
+            "x": 280,
+            "y": 470,
+            "to": [
+              420,
+              300
+            ],
+            "color": "#047857",
+            "on": "true"
+          },
+          {
+            "type": "label",
+            "x": 470,
+            "y": 250,
+            "text": "TRUE BEARING",
+            "to": [
+              420,
+              300
+            ],
+            "on": "transit"
+          },
+          {
+            "type": "eq",
+            "x": 700,
+            "y": 560,
+            "text": "Error = true - compass",
+            "variant": "result",
+            "color": "#C2410C",
+            "s": 0.8,
+            "on": "minus"
+          },
+          {
+            "type": "arrow",
+            "x": 280,
+            "y": 470,
+            "to": [
+              440,
+              340
+            ],
+            "color": "#C2410C",
+            "on": "read"
+          },
+          {
+            "type": "label",
+            "x": 470,
+            "y": 400,
+            "text": "COMPASS BEARING",
+            "to": [
+              440,
+              340
+            ],
+            "on": "compass"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-rule",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "WHICH SIGN?",
+      "motif": "globe",
+      "heading": "Error west, compass best",
+      "narration": "Which sign? Error west, compass best. Error east, compass least. Best means the compass reads more than the true bearing.",
+      "diagram": {
+        "bg": "chart",
+        "coast": "open",
+        "elements": [
+          {
+            "type": "compass",
+            "x": 500,
+            "y": 560,
+            "s": 0.9,
+            "on": "sign"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 180,
+            "text": "Error WEST: compass best",
+            "s": 0.8,
+            "on": "west"
+          },
+          {
+            "type": "eq",
+            "x": 500,
+            "y": 270,
+            "text": "Error EAST: compass least",
+            "s": 0.8,
+            "on": "least"
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 380,
+            "text": "BEST = READS MORE",
+            "color": "#C2410C",
+            "on": "more"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-input",
+      "kind": "screen",
+      "beat": "example",
+      "label": "THE CALCULATOR",
+      "heading": "Both bearings, then variation",
+      "narration": "On HeyMariner's calculator, type both bearings, then the variation for the place and year, and choose its side.",
+      "screen": {
+        "src": "kit/screens/compass-error-1.webp",
+        "style": "phone",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 480,
+          "zoom": 1.15,
+          "on": "type"
+        },
+        "marks": [
+          {
+            "on": "type",
+            "x": 50,
+            "y": 266,
+            "w": 484,
+            "h": 80,
+            "label": "True bearing",
+            "step": 1
+          },
+          {
+            "on": "bearings",
+            "x": 52,
+            "y": 402,
+            "w": 480,
+            "h": 78,
+            "label": "Compass bearing",
+            "step": 2
+          },
+          {
+            "on": "variation",
+            "x": 52,
+            "y": 537,
+            "w": 480,
+            "h": 78,
+            "label": "Variation",
+            "step": 3
+          },
+          {
+            "on": "side",
+            "x": 52,
+            "y": 672,
+            "w": 480,
+            "h": 78,
+            "label": "Variation is East/West",
+            "step": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-result",
+      "kind": "screen",
+      "beat": "takeaway",
+      "label": "THE ANSWER",
+      "heading": "Error, deviation, gyro",
+      "narration": "The answer shows the error, the deviation, and the error if it was the gyro.",
+      "screen": {
+        "src": "kit/screens/compass-error-2.webp",
+        "style": "float",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 420,
+          "zoom": 1.2,
+          "on": "answer"
+        },
+        "marks": [
+          {
+            "on": "answer",
+            "x": 40,
+            "y": 280,
+            "w": 505,
+            "h": 110,
+            "label": "Compass error",
+            "step": 5
+          },
+          {
+            "on": "deviation",
+            "x": 40,
+            "y": 420,
+            "w": 505,
+            "h": 50,
+            "label": "Deviation",
+            "step": 6
+          },
+          {
+            "on": "gyro",
+            "x": 40,
+            "y": 474,
+            "w": 505,
+            "h": 50,
+            "label": "If this is the gyro",
+            "step": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Compass error calculator. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: find the compass error",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/compass-error"
+    },
+    {
+      "title": "HeyMariner video brief",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/video-brief.md"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2027-01-02",
+    "notes": "Brief 6.16 (formula) and guide compass-error steps 1-2, result and its note on the sign. The brief has no worked figures for compass error, so the sum is shown as the formula only; the example bearings and results on the screenshots are not read out."
+  },
+  "meta": {
+    "description": "Compass error is the true bearing minus the compass bearing. Error west, compass best; error east, compass least. HeyMariner's calculator gives the error, the deviation and the gyro error.",
+    "keywords": [
+      "compass error",
+      "azimuth",
+      "deviation",
+      "gyro error",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#CompassError",
+      "#Navigation",
+      "#DeckCadet"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-compass-error-east-west"
+  }
+}

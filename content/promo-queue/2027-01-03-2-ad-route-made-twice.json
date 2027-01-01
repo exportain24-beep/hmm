@@ -1,0 +1,289 @@
+{
+  "id": "ad-2027-01-03-route-made-twice",
+  "template": "site-problem",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "Second Officer",
+    "OOW",
+    "Master",
+    "Deck Cadet"
+  ],
+  "title": "Share your ECDIS route so the next ship does not start from nothing",
+  "thumbnailText": "THE SAME ROUTE TWICE?",
+  "aspect": "9:16",
+  "mood": "warm",
+  "promo": {
+    "service": "Route Exchange (share a route)",
+    "guide": "share-route",
+    "page": "https://heymariner.com/route-exchange",
+    "guideUrl": "https://heymariner.com/guide/share-route",
+    "style": "problem-solution",
+    "hook": "Hours of careful work on one route. Then the next ship starts again from an empty chart.",
+    "safety": "A shared route is a reference, not a passage plan. Check every leg on your own charts.",
+    "freeLine": "Free.",
+    "kitVersion": "2027-01-01.c8c8b726",
+    "facts": [
+      {
+        "fact": "An officer spends hours on a careful route. The next officer starts from an empty chart, because there was no place to share it.",
+        "source": "brief 1 (The problem it solves)"
+      },
+      {
+        "fact": "Mariners share ECDIS routes and user maps with each other. Share 2 routes, download 1. No payment. To download you need a free account. No account is needed to share.",
+        "source": "brief 6.3"
+      },
+      {
+        "fact": "Export the route from the ECDIS to a USB stick and choose the file; the waypoints are read and the ports are filled in",
+        "source": "guide share-route, step 1; brief 6.3"
+      },
+      {
+        "fact": "The ship's name, IMO number, MMSI, voyage and times are taken out of RTZ files",
+        "source": "guide share-route, step 5"
+      },
+      {
+        "fact": "Tick the box and press \"Share this route\"",
+        "source": "guide share-route, step 5"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "rx-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "PASSAGE PLANNING",
+      "motif": "chart",
+      "heading": "Hours of work. Then an empty chart.",
+      "narration": "Hours of careful work on one route. Then the next ship starts again from an empty chart.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "clock",
+            "x": 300,
+            "y": 640,
+            "s": 0.7,
+            "value": 0.6,
+            "color": "#C2410C",
+            "on": "hours"
+          },
+          {
+            "type": "ecdis",
+            "x": 300,
+            "y": 380,
+            "s": 1.1,
+            "on": "work"
+          },
+          {
+            "type": "ecdis",
+            "x": 720,
+            "y": 380,
+            "s": 1.1,
+            "on": "next"
+          },
+          {
+            "type": "cross",
+            "x": 720,
+            "y": 640,
+            "on": "empty"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rx-rule",
+      "kind": "diagram",
+      "beat": "context",
+      "label": "ROUTE EXCHANGE",
+      "motif": "voyage",
+      "heading": "Share two. Download one.",
+      "narration": "On HeyMariner's Route Exchange, mariners share their routes with each other. Share two, download one. No payment.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 250,
+            "y": 560,
+            "variant": "tanker",
+            "len": 320,
+            "on": "mariners"
+          },
+          {
+            "type": "ship",
+            "x": 760,
+            "y": 560,
+            "variant": "container",
+            "len": 320,
+            "on": "other"
+          },
+          {
+            "type": "doc",
+            "x": 330,
+            "y": 240,
+            "text": "RTZ",
+            "on": "two"
+          },
+          {
+            "type": "arrow",
+            "x": 420,
+            "y": 240,
+            "to": [
+              590,
+              240
+            ],
+            "color": "#0B7482",
+            "on": "download"
+          },
+          {
+            "type": "doc",
+            "x": 680,
+            "y": 240,
+            "text": "RTZ",
+            "on": "one"
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 380,
+            "text": "NO PAYMENT",
+            "color": "#C2410C",
+            "on": "payment"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rx-choose",
+      "kind": "screen",
+      "beat": "example",
+      "label": "SHARE A ROUTE",
+      "heading": "Choose the route file",
+      "narration": "Export the route from your ECDIS to a USB stick, and choose the file. The waypoints are read, and the ports are filled in. You need no account to share.",
+      "screen": {
+        "src": "kit/screens/share-route-1.webp",
+        "style": "phone",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 420,
+          "zoom": 1.2,
+          "on": "choose"
+        },
+        "marks": [
+          {
+            "on": "export",
+            "x": 132,
+            "y": 190,
+            "w": 410,
+            "h": 118,
+            "label": "Export from the ECDIS",
+            "step": 1
+          },
+          {
+            "on": "choose",
+            "x": 46,
+            "y": 332,
+            "w": 494,
+            "h": 292,
+            "label": "Choose the route file",
+            "step": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "rx-send",
+      "kind": "screen",
+      "beat": "takeaway",
+      "label": "SEND IT",
+      "heading": "The ship's name comes out",
+      "narration": "The ship's name, IMO number, MMSI, voyage and times are taken out of the R T Z file. Tick the box and press Share this route.",
+      "screen": {
+        "src": "kit/screens/share-route-5.webp",
+        "style": "tilt",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 560,
+          "zoom": 1.2,
+          "on": "name"
+        },
+        "marks": [
+          {
+            "on": "name",
+            "x": 48,
+            "y": 528,
+            "w": 490,
+            "h": 92,
+            "label": "Name and IMO taken out",
+            "step": 3
+          },
+          {
+            "on": "tick",
+            "x": 48,
+            "y": 222,
+            "w": 490,
+            "h": 122,
+            "label": "Tick the box",
+            "step": 4
+          },
+          {
+            "on": "press",
+            "x": 48,
+            "y": 646,
+            "w": 490,
+            "h": 86,
+            "label": "Share this route",
+            "step": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "rx-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "To download, take the free account. Free, on heymariner.com.",
+      "body": "Route Exchange. Share two, download one. Free."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner user guide: share a route or a user map",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/share-route"
+    },
+    {
+      "title": "HeyMariner video brief",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/video-brief.md"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2027-01-02",
+    "notes": "Brief 1 and 6.3, guide share-route steps 1 and 5. No live figures (the count of shared routes is left out), no named port-to-port route, no ship name."
+  },
+  "meta": {
+    "description": "A careful route takes hours, and the next ship often starts from nothing. Share yours on HeyMariner's Route Exchange: the ship's name and IMO number come out of the file. Share two, download one.",
+    "keywords": [
+      "ECDIS route",
+      "RTZ",
+      "route exchange",
+      "passage planning",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#ECDIS",
+      "#PassagePlanning",
+      "#DeckOfficer"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-route-made-twice"
+  }
+}
