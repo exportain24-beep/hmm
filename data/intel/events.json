@@ -4384,6 +4384,72 @@
      "at": "2027-01-01T16:10Z"
     }
    ]
+  },
+  "HM-2027-010105": {
+   "eventId": "HM-2027-010105",
+   "slug": "ferry-berlin-grounds-off-gedser",
+   "type": "incident",
+   "title": "Ferry Berlin Grounds Off Gedser With 290 Aboard",
+   "location": "OFF GEDSER, DENMARK",
+   "eventDate": "2027-01-01 (~13:30 local)",
+   "reportDate": "2027-01-01",
+   "effectiveDate": null,
+   "sources": [
+    {
+     "title": "Ferry travelling from Denmark runs aground as engine fails",
+     "publisher": "dpa via Yahoo News (citing Scandlines statement)",
+     "url": "https://www.yahoo.com/news/world/articles/ferry-travelling-denmark-runs-aground-180335179.html",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "Rostock-Fähre vor Gedser auf Grund gelaufen: rund 290 Menschen saßen fest",
+     "publisher": "Ostdeutsche Allgemeine (citing Scandlines and TV2 Øst)",
+     "url": "https://ostdeutscheallgemeine.com/article/rostock-faehre-vor-gedser-auf-grund-gelaufen-rund-290-menschen-sassen-fest-10751113",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "Scandlines-Fähre nach Rostock läuft vor Gedser in Dänemark auf Grund",
+     "publisher": "Land der Dänen (citing Scandlines, TV2 Øst, dpa, Folketidende)",
+     "url": "https://landderdaenen.de/aktuelles/reisen/scandlines-faehre-nach-rostock-laeuft-vor-gedser-in-daenemark-auf-grund/",
+     "date": "2027-01-01"
+    }
+   ],
+   "verifiedFacts": [
+    "Scandlines ferry Berlin (IMO 9587855) ran aground ~300 m off the coast shortly after leaving Gedser for Rostock on 1 Jan (Scandlines via dpa, TV2 Øst)",
+    "Scandlines: engines failed while the ship was turning after departure",
+    "About 290 aboard (~250 passengers, ~40 crew); no injuries reported",
+    "Refloated under own power after ~2.5 h and returned to Gedser; harbour entrance blocked meanwhile; Copenhagen took passengers; later Berlin sailings that day cancelled"
+   ],
+   "unverifiedClaims": [
+    "Cause of engine failure",
+    "Hull damage",
+    "Any authority investigation"
+   ],
+   "conflicts": [
+    "Duration reported as 'two hours' (dpa) vs ~2.5 h (Scandlines timeline); used ~2.5 h"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 62,
+   "scoreBreakdown": {
+    "recency": 20,
+    "safety": 14,
+    "operational": 10,
+    "regulatory": 2,
+    "human": 5,
+    "industry": 4,
+    "source": 7
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2027-01-01T19:20Z",
+   "notes": "Update only if damage, investigation (DMAIB/BSU) or cause is reported.",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2027-01-01T2022-ferry-berlin-grounds-off-gedser.json",
+     "at": "2027-01-01T19:20Z"
+    }
+   ]
   }
  }
 }

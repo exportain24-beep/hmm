@@ -1,0 +1,72 @@
+{
+  "id": "ferry-berlin-grounds-off-gedser",
+  "type": "incident",
+  "headline": "Ferry Berlin Grounds Off Gedser With 290 Aboard",
+  "headlineAccent": "With 290 Aboard",
+  "subheadline": "Is your crew ready for a blackout while manoeuvring?",
+  "location": "OFF GEDSER, DENMARK",
+  "dateLabel": "1 JAN 2027",
+  "insight": "Scandlines ferry Berlin lost propulsion while turning just after leaving Gedser and ran aground with about 290 aboard. She refloated on her own power about 2.5 h later.",
+  "eventId": "HM-2027-010105",
+  "priorityScore": 62,
+  "publishAtUtc": "2027-01-01T20:22:00Z",
+  "pillar": "news",
+  "audience": [
+    "Ferry Officers",
+    "Masters",
+    "Marine Engineers",
+    "Seafarers"
+  ],
+  "sources": [
+    {
+      "title": "Ferry travelling from Denmark runs aground as engine fails",
+      "publisher": "dpa via Yahoo News (citing Scandlines statement)",
+      "url": "https://www.yahoo.com/news/world/articles/ferry-travelling-denmark-runs-aground-180335179.html",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Rostock-Fähre vor Gedser auf Grund gelaufen: rund 290 Menschen saßen fest",
+      "publisher": "Ostdeutsche Allgemeine (citing Scandlines and TV2 Øst)",
+      "url": "https://ostdeutscheallgemeine.com/article/rostock-faehre-vor-gedser-auf-grund-gelaufen-rund-290-menschen-sassen-fest-10751113",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Scandlines-Fähre nach Rostock läuft vor Gedser in Dänemark auf Grund",
+      "publisher": "Land der Dänen (citing Scandlines, TV2 Øst, dpa, Folketidende)",
+      "url": "https://landderdaenen.de/aktuelles/reisen/scandlines-faehre-nach-rostock-laeuft-vor-gedser-in-daenemark-auf-grund/",
+      "date": "2027-01-01"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2027-01-01T19:20:00Z",
+    "notes": "CORROBORATED (dpa, Ostdeutsche Allgemeine, Land der Dänen, all citing Scandlines statements and TV2 Øst; 1 Jan 2027): German-flagged Scandlines hybrid ferry Berlin (IMO 9587855, Rostock-Gedser route), 13:30 local departure from Gedser on 1 Jan 2027; Scandlines says the engines failed shortly after departure while the ship was turning, and she ran aground about 300 m off the coast; about 290 aboard (250 passengers, ~40 crew per Scandlines via TV2 Øst); she freed herself under her own power (Scandlines, 16:12 local) after about 2.5 hours and returned to Gedser; harbour entrance blocked meanwhile, sister ship Copenhagen held at sea and later carried passengers; remaining Berlin sailings that day cancelled. No injuries reported. UNCONFIRMED: cause of the engine failure, any hull damage, any authority investigation. Event and reports same day: current. Photo: public-domain U.S. Coast Guard photo of a passenger ferry (Staten Island Ferry, New York, 2013), not the Berlin, labelled representative."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1304/908609/2000w_q95.jpg",
+    "credit": "PO2 Erik Swanson, U.S. Coast Guard / DVIDS",
+    "license": "Public domain (U.S. government work)",
+    "representative": true
+  },
+  "meta": {
+    "description": "The Scandlines hybrid ferry Berlin ran aground about 300 metres off the coast shortly after leaving Gedser, Denmark, for Rostock on 1 January 2027. Scandlines says her engines failed while she was turning after departure; about 290 people were aboard (around 250 passengers and 40 crew) and no injuries were reported. After about 2.5 hours she refloated under her own power and returned to Gedser, while her sister ship Copenhagen waited outside the blocked harbour entrance and later took the passengers. The cause of the engine failure and any damage are not yet known.",
+    "keywords": [
+      "Scandlines Berlin",
+      "ferry grounding",
+      "Gedser",
+      "loss of propulsion",
+      "Rostock-Gedser",
+      "ro-pax ferry"
+    ],
+    "hashtags": [
+      "#FerrySafety",
+      "#Grounding",
+      "#MaritimeSafety",
+      "#BalticSea",
+      "#Seafarers"
+    ],
+    "question": "How quickly could your bridge team get an anchor down if propulsion failed in a harbour turn?",
+    "altText": "Public-domain U.S. Coast Guard photo of a large passenger ferry underway in harbour with a small response boat ahead, used as a representative image, with HeyMariner card text: ferry Berlin grounds off Gedser, Denmark, with 290 aboard."
+  }
+}
