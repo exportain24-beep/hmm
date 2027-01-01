@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:24:47.151Z",
+  "updatedAt": "2027-01-01T14:24:46.479Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -24,7 +24,7 @@
       "publishedAt": "2026-12-30T22:00:41.000Z",
       "score": 59,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -48,7 +48,7 @@
       "publishedAt": "2026-12-31T16:05:21.000Z",
       "score": 58,
       "scores": {
-        "recency": 0.61,
+        "recency": 0.6,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -72,7 +72,7 @@
       "publishedAt": "2026-12-31T18:34:49.000Z",
       "score": 54,
       "scores": {
-        "recency": 0.65,
+        "recency": 0.63,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -96,7 +96,7 @@
       "publishedAt": "2026-12-30T12:53:10.000Z",
       "score": 53,
       "scores": {
-        "recency": 0.33,
+        "recency": 0.32,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -120,7 +120,7 @@
       "publishedAt": "2026-12-31T11:57:29.000Z",
       "score": 51,
       "scores": {
-        "recency": 0.56,
+        "recency": 0.54,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -144,31 +144,7 @@
       "publishedAt": "2026-12-31T22:49:08.000Z",
       "score": 50,
       "scores": {
-        "recency": 0.71,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "3d2a9e661c8db5c54f49ba9384ab13eea8b4a024",
-      "storyKey": "533078773a821c4769028047b5a22489d9b59f01",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Arctic LNG Tanker Heads to Africa for Unprecedented Cargo Transfer Hours Before EU Ban",
-      "url": "https://gcaptain.com/arctic-lng-tanker-heads-to-africa-for-unprecedented-cargo-transfer-hours-before-eu-ban/",
-      "summary": "A Russian Arctic icebreaking LNG tanker is preparing for an apparent ship-to-ship cargo transfer off the coast of Morocco, opening a potential new chapter in Moscow’s global liquefied natural gas trade just hours before a European Union import ban takes full effect.",
-      "publishedAt": "2026-12-31T13:09:26.000Z",
-      "score": 48,
-      "scores": {
-        "recency": 0.57,
+        "recency": 0.7,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -192,7 +168,7 @@
       "publishedAt": "2026-12-31T15:18:11.000Z",
       "score": 48,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -200,6 +176,30 @@
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0.5,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "3d2a9e661c8db5c54f49ba9384ab13eea8b4a024",
+      "storyKey": "533078773a821c4769028047b5a22489d9b59f01",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Arctic LNG Tanker Heads to Africa for Unprecedented Cargo Transfer Hours Before EU Ban",
+      "url": "https://gcaptain.com/arctic-lng-tanker-heads-to-africa-for-unprecedented-cargo-transfer-hours-before-eu-ban/",
+      "summary": "A Russian Arctic icebreaking LNG tanker is preparing for an apparent ship-to-ship cargo transfer off the coast of Morocco, opening a potential new chapter in Moscow’s global liquefied natural gas trade just hours before a European Union import ban takes full effect.",
+      "publishedAt": "2026-12-31T13:09:26.000Z",
+      "score": 47,
+      "scores": {
+        "recency": 0.56,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
     },
@@ -214,9 +214,9 @@
       "url": "https://gcaptain.com/vehicle-carrier-ablaze-after-attack-off-uae-coast/",
       "summary": "A vehicle carrier has reportedly been struck by an unidentified projectile in the Gulf of Oman, sparking an onboard fire in the latest attack on commercial shipping amid the ongoing...",
       "publishedAt": "2026-12-30T15:41:39.000Z",
-      "score": 47,
+      "score": 46,
       "scores": {
-        "recency": 0.35,
+        "recency": 0.34,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -240,7 +240,7 @@
       "publishedAt": "2026-12-30T21:38:20.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -264,7 +264,7 @@
       "publishedAt": "2026-12-31T19:49:00.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.67,
+        "recency": 0.65,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -288,7 +288,7 @@
       "publishedAt": "2026-12-30T12:52:33.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.33,
+        "recency": 0.32,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -336,7 +336,7 @@
       "publishedAt": "2026-12-31T20:30:00.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.68,
+        "recency": 0.66,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -360,7 +360,7 @@
       "publishedAt": "2026-12-30T22:00:58.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -384,7 +384,7 @@
       "publishedAt": "2026-12-30T22:00:35.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -408,7 +408,7 @@
       "publishedAt": "2026-12-30T10:06:55.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.31,
+        "recency": 0.3,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -432,7 +432,7 @@
       "publishedAt": "2026-12-30T10:08:00.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.31,
+        "recency": 0.3,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -456,7 +456,7 @@
       "publishedAt": "2026-12-30T22:00:59.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -480,7 +480,7 @@
       "publishedAt": "2026-12-30T22:00:45.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -504,7 +504,7 @@
       "publishedAt": "2026-12-30T22:00:37.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -528,7 +528,7 @@
       "publishedAt": "2026-12-30T22:00:33.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -552,7 +552,7 @@
       "publishedAt": "2026-12-31T10:07:46.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -600,36 +600,12 @@
       "publishedAt": "2026-12-31T12:07:59.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.56,
+        "recency": 0.54,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
         "seafarerValue": 0.5,
         "shareability": 1,
-        "visualPotential": 0.5,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "f098e31173b57b76a6a030bc3dee7bf05a95abfe",
-      "storyKey": "22aa73229639b9bc33c0d06931019e4f1750e776",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "South Korea Moves Naval Unit Closer To Strait Of Hormuz As Iran Warns Of Consequences",
-      "url": "https://www.marineinsight.com/south-korea-cheonghae-unit-hormuz-expansion/?utm_source=rss utm_medium=rss utm_campaign=south-korea-cheonghae-unit-hormuz-expansion",
-      "summary": "South Korea expands its Cheonghae anti-piracy unit's operating area to waters south of Oman near the Strait of Hormuz, drawing strong criticism from Iran.",
-      "publishedAt": "2026-12-31T11:55:05.000Z",
-      "score": 41,
-      "scores": {
-        "recency": 0.55,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 0,
         "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -648,7 +624,7 @@
       "publishedAt": "2026-12-30T22:00:49.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -684,47 +660,23 @@
       }
     },
     {
-      "fingerprint": "16a1b56a7383da9aba311a1791c7caa00585b517",
-      "storyKey": "956e675453089b5c8261600c0d52c1f0f4e84ec9",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "RINA Welcomes Permira and CDP Equity as New Strategic Partners",
-      "url": "https://maritime-executive.com/article/rina-welcomes-permira-and-cdp-equity-as-new-strategic-partners",
-      "summary": "RINA, a global inspection, certification and consulting engineering multinational group, has announced that funds advised by global investment firm Pe...",
-      "publishedAt": "2027-01-01T03:26:00.000Z",
-      "score": 40,
-      "scores": {
-        "recency": 0.79,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 0,
-        "visualPotential": 0.5,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "549e7ab0fed84c060b85775e06a96a76c26058c4",
-      "storyKey": "35d7ac94eb6c729d43ac88ca032406a222b7c742",
+      "fingerprint": "f098e31173b57b76a6a030bc3dee7bf05a95abfe",
+      "storyKey": "22aa73229639b9bc33c0d06931019e4f1750e776",
       "sourceId": "marineinsight",
       "sourceName": "Marine Insight",
       "tier": "press",
       "reliability": 0.85,
-      "title": "Car Carrier Loaded With 3,000 Cars Catches Fire After Projectile Strike Off UAE's Fujairah",
-      "url": "https://www.marineinsight.com/car-carrier-projectile-fire-fujairah/?utm_source=rss utm_medium=rss utm_campaign=car-carrier-projectile-fire-fujairah",
-      "summary": "A car carrier identified as the YT Victory caught fire after an unknown projectile struck it off Fujairah in the UAE on December 30, 2026, UKMTO reported.",
-      "publishedAt": "2026-12-31T12:03:51.000Z",
+      "title": "South Korea Moves Naval Unit Closer To Strait Of Hormuz As Iran Warns Of Consequences",
+      "url": "https://www.marineinsight.com/south-korea-cheonghae-unit-hormuz-expansion/?utm_source=rss utm_medium=rss utm_campaign=south-korea-cheonghae-unit-hormuz-expansion",
+      "summary": "South Korea expands its Cheonghae anti-piracy unit's operating area to waters south of Oman near the Strait of Hormuz, drawing strong criticism from Iran.",
+      "publishedAt": "2026-12-31T11:55:05.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.56,
+        "recency": 0.54,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
-        "educationalValue": 0.5,
-        "seafarerValue": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0.5,
         "shareability": 0,
         "visualPotential": 0.5,
         "regulatoryImportance": 0,
@@ -744,7 +696,7 @@
       "publishedAt": "2026-12-30T19:52:36.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -756,25 +708,25 @@
       }
     },
     {
-      "fingerprint": "71628d5fde43f254af7790150dbc833c01d16fd7",
-      "storyKey": "213447a41cf9b3958e57b8678e76c0621c726ad7",
+      "fingerprint": "16a1b56a7383da9aba311a1791c7caa00585b517",
+      "storyKey": "956e675453089b5c8261600c0d52c1f0f4e84ec9",
       "sourceId": "marex",
       "sourceName": "The Maritime Executive",
       "tier": "press",
       "reliability": 0.85,
-      "title": "Spanish Authorities Seize Cocaine Hidden in Banana Boxes at Málaga Port",
-      "url": "https://maritime-executive.com/article/spanish-authorities-seize-cocaine-hidden-in-banana-boxes-at-malaga-port",
-      "summary": "Authorities in Spain are intensifying the fight against narcotics originating from Latin America after seizing over a ton of cocaine that was conceale...",
-      "publishedAt": "2026-12-31T19:44:00.000Z",
+      "title": "RINA Welcomes Permira and CDP Equity as New Strategic Partners",
+      "url": "https://maritime-executive.com/article/rina-welcomes-permira-and-cdp-equity-as-new-strategic-partners",
+      "summary": "RINA, a global inspection, certification and consulting engineering multinational group, has announced that funds advised by global investment firm Pe...",
+      "publishedAt": "2027-01-01T03:26:00.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.66,
+        "recency": 0.78,
         "reliability": 0.85,
-        "maritimeRelevance": 0.33,
+        "maritimeRelevance": 0,
         "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
+        "seafarerValue": 0.5,
+        "shareability": 0,
+        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -792,7 +744,7 @@
       "publishedAt": "2026-12-30T23:27:52.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.42,
+        "recency": 0.41,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -816,13 +768,37 @@
       "publishedAt": "2026-12-30T20:12:56.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
         "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "549e7ab0fed84c060b85775e06a96a76c26058c4",
+      "storyKey": "35d7ac94eb6c729d43ac88ca032406a222b7c742",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Car Carrier Loaded With 3,000 Cars Catches Fire After Projectile Strike Off UAE's Fujairah",
+      "url": "https://www.marineinsight.com/car-carrier-projectile-fire-fujairah/?utm_source=rss utm_medium=rss utm_campaign=car-carrier-projectile-fire-fujairah",
+      "summary": "A car carrier identified as the YT Victory caught fire after an unknown projectile struck it off Fujairah in the UAE on December 30, 2026, UKMTO reported.",
+      "publishedAt": "2026-12-31T12:03:51.000Z",
+      "score": 39,
+      "scores": {
+        "recency": 0.54,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -840,7 +816,7 @@
       "publishedAt": "2026-12-30T20:16:30.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -864,36 +840,12 @@
       "publishedAt": "2026-12-30T17:24:00.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.36,
+        "recency": 0.35,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "56cf6416ce6d5b18abc4303ab5e9dbb176526e39",
-      "storyKey": "b51a57e5d517296750f6b49b73326eca1c205176",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "CDB Leasing puts GasLog LNG carrier up for auction",
-      "url": "https://splash247.com/cdb-leasing-puts-gaslog-lng-carrier-up-for-auction/",
-      "summary": "China Development Bank Financial Leasing is looking to offload an LNG carrier acquired from Peter Livanos-led GasLog nearly five years ago, with the ship heading for auction in January. The 2013-built GasLog Skagen has been put up for sale through the Guangzhou Shipping Exchange with a starting price of $97.33m. Bidding for the 155,000 cu",
-      "publishedAt": "2026-12-30T10:30:00.000Z",
-      "score": 38,
-      "scores": {
-        "recency": 0.31,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -912,7 +864,7 @@
       "publishedAt": "2026-12-31T21:21:39.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.69,
+        "recency": 0.67,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -936,12 +888,36 @@
       "publishedAt": "2026-12-31T19:50:30.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.67,
+        "recency": 0.65,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "71628d5fde43f254af7790150dbc833c01d16fd7",
+      "storyKey": "213447a41cf9b3958e57b8678e76c0621c726ad7",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Spanish Authorities Seize Cocaine Hidden in Banana Boxes at Málaga Port",
+      "url": "https://maritime-executive.com/article/spanish-authorities-seize-cocaine-hidden-in-banana-boxes-at-malaga-port",
+      "summary": "Authorities in Spain are intensifying the fight against narcotics originating from Latin America after seizing over a ton of cocaine that was conceale...",
+      "publishedAt": "2026-12-31T19:44:00.000Z",
+      "score": 38,
+      "scores": {
+        "recency": 0.65,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -972,6 +948,30 @@
       }
     },
     {
+      "fingerprint": "56cf6416ce6d5b18abc4303ab5e9dbb176526e39",
+      "storyKey": "b51a57e5d517296750f6b49b73326eca1c205176",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "CDB Leasing puts GasLog LNG carrier up for auction",
+      "url": "https://splash247.com/cdb-leasing-puts-gaslog-lng-carrier-up-for-auction/",
+      "summary": "China Development Bank Financial Leasing is looking to offload an LNG carrier acquired from Peter Livanos-led GasLog nearly five years ago, with the ship heading for auction in January. The 2013-built GasLog Skagen has been put up for sale through the Guangzhou Shipping Exchange with a starting price of $97.33m. Bidding for the 155,000 cu",
+      "publishedAt": "2026-12-30T10:30:00.000Z",
+      "score": 37,
+      "scores": {
+        "recency": 0.3,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "43edd3fc67a5ba197ec53b46d86994d329bbc15c",
       "storyKey": "bbde455b6ba5420a44248e0418248855ac0f5eea",
       "sourceId": "splash247",
@@ -984,60 +984,12 @@
       "publishedAt": "2026-12-30T09:30:00.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.3,
+        "recency": 0.29,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "cbce8727025f54e33a9803590b50b71290b9fb0e",
-      "storyKey": "302d79ed5bfb5b8216c8282b6bb36ff8e7a3ae5c",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Bulgaria Takes Over Removal Of 274-Metre Shadow Fleet Tanker After Hong Kong Owner Misses Deadline",
-      "url": "https://www.marineinsight.com/bulgaria-takes-over-kairos-tanker-removal/?utm_source=rss utm_medium=rss utm_campaign=bulgaria-takes-over-kairos-tanker-removal",
-      "summary": "Tanker Kairos will be removed from the rocks off Bulgaria by the state after its Hong Kong owner missed a deadline, with an auction possible if costs go unpaid.",
-      "publishedAt": "2026-12-31T11:56:40.000Z",
-      "score": 37,
-      "scores": {
-        "recency": 0.56,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "3e1861fb1d908921f4da87fa0adc8c801a616aca",
-      "storyKey": "9ec4563c608d4fc2f2131d4f452c480376ef63a2",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "India Launches First 2 Of 14 Coast Guard Fast Patrol Vessels With AI-Based Maintenance System",
-      "url": "https://www.marineinsight.com/india-coast-guard-fpv-parakram-prashast/?utm_source=rss utm_medium=rss utm_campaign=india-coast-guard-fpv-parakram-prashast",
-      "summary": "Indian Coast Guard fast patrol vessels Parakram and Prashast, the first of 14 FPVs and the first with AI-based maintenance, launched at Mazagon Dock in Mumbai.",
-      "publishedAt": "2026-12-31T11:52:55.000Z",
-      "score": 37,
-      "scores": {
-        "recency": 0.55,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -1056,7 +1008,7 @@
       "publishedAt": "2026-12-30T12:53:48.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.33,
+        "recency": 0.32,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1080,7 +1032,7 @@
       "publishedAt": "2026-12-30T22:00:47.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -1104,7 +1056,7 @@
       "publishedAt": "2026-12-31T12:50:41.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.57,
+        "recency": 0.55,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -1140,6 +1092,54 @@
       }
     },
     {
+      "fingerprint": "cbce8727025f54e33a9803590b50b71290b9fb0e",
+      "storyKey": "302d79ed5bfb5b8216c8282b6bb36ff8e7a3ae5c",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Bulgaria Takes Over Removal Of 274-Metre Shadow Fleet Tanker After Hong Kong Owner Misses Deadline",
+      "url": "https://www.marineinsight.com/bulgaria-takes-over-kairos-tanker-removal/?utm_source=rss utm_medium=rss utm_campaign=bulgaria-takes-over-kairos-tanker-removal",
+      "summary": "Tanker Kairos will be removed from the rocks off Bulgaria by the state after its Hong Kong owner missed a deadline, with an auction possible if costs go unpaid.",
+      "publishedAt": "2026-12-31T11:56:40.000Z",
+      "score": 36,
+      "scores": {
+        "recency": 0.54,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "3e1861fb1d908921f4da87fa0adc8c801a616aca",
+      "storyKey": "9ec4563c608d4fc2f2131d4f452c480376ef63a2",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "India Launches First 2 Of 14 Coast Guard Fast Patrol Vessels With AI-Based Maintenance System",
+      "url": "https://www.marineinsight.com/india-coast-guard-fpv-parakram-prashast/?utm_source=rss utm_medium=rss utm_campaign=india-coast-guard-fpv-parakram-prashast",
+      "summary": "Indian Coast Guard fast patrol vessels Parakram and Prashast, the first of 14 FPVs and the first with AI-based maintenance, launched at Mazagon Dock in Mumbai.",
+      "publishedAt": "2026-12-31T11:52:55.000Z",
+      "score": 36,
+      "scores": {
+        "recency": 0.54,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "ba26fbf79281c5d5dcc4a3545ff73a28179bddc7",
       "storyKey": "826ebaf6c6929b5f098efe41cfd47d46169293d3",
       "sourceId": "splash247",
@@ -1152,7 +1152,7 @@
       "publishedAt": "2026-12-31T10:00:00.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1198,38 +1198,14 @@
       "url": "https://gcaptain.com/cadeler-lands-major-offshore-wind-contract-as-scotlands-inch-cape-delivers-first-power/",
       "summary": "Offshore wind installation giant Cadeler has secured a major foundation transport and installation contract in Europe worth an estimated €200 million to €300 million, further expanding its business beyond its...",
       "publishedAt": "2026-12-30T19:46:38.000Z",
-      "score": 34,
+      "score": 33,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "5133eb284c08fb44d5eabd23aab1ca344d28a514",
-      "storyKey": "833e8eee6b53b9f5a00608d65efec916b80064bb",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
-      "url": "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks/",
-      "summary": "Covert cargo transfers for Middle Eastern oil are finding homes further across the region, as the crucial operation to keep barrels moving expands despite some of the heaviest Iranian attacks on tankers this month.",
-      "publishedAt": "2026-12-30T17:47:13.000Z",
-      "score": 33,
-      "scores": {
-        "recency": 0.36,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -1248,31 +1224,7 @@
       "publishedAt": "2026-12-31T21:50:50.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.7,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "85d2a794041d935002b0703b47e435dbb968375a",
-      "storyKey": "b004942001cd565cfde424a499ec772679b617bc",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Tug Capsizes at Uruguayan Ferry Terminal, Killing Skipper",
-      "url": "https://maritime-executive.com/article/tug-capsizes-at-uruguayan-ferry-terminal-killing-skipper",
-      "summary": "On Wednesday, a tugboat capsized at the Port of Colonia, Uruguay, killing the skipper and blocking one of the entrances to the port. The tug Alcion be...",
-      "publishedAt": "2026-12-31T19:37:00.000Z",
-      "score": 33,
-      "scores": {
-        "recency": 0.66,
+        "recency": 0.68,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1296,7 +1248,7 @@
       "publishedAt": "2026-12-30T22:41:41.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.41,
+        "recency": 0.4,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1320,7 +1272,31 @@
       "publishedAt": "2026-12-30T22:28:00.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.41,
+        "recency": 0.4,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "5133eb284c08fb44d5eabd23aab1ca344d28a514",
+      "storyKey": "833e8eee6b53b9f5a00608d65efec916b80064bb",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
+      "url": "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks/",
+      "summary": "Covert cargo transfers for Middle Eastern oil are finding homes further across the region, as the crucial operation to keep barrels moving expands despite some of the heaviest Iranian attacks on tankers this month.",
+      "publishedAt": "2026-12-30T17:47:13.000Z",
+      "score": 32,
+      "scores": {
+        "recency": 0.36,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1344,12 +1320,36 @@
       "publishedAt": "2026-12-30T11:00:00.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.31,
+        "recency": 0.3,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "85d2a794041d935002b0703b47e435dbb968375a",
+      "storyKey": "b004942001cd565cfde424a499ec772679b617bc",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Tug Capsizes at Uruguayan Ferry Terminal, Killing Skipper",
+      "url": "https://maritime-executive.com/article/tug-capsizes-at-uruguayan-ferry-terminal-killing-skipper",
+      "summary": "On Wednesday, a tugboat capsized at the Port of Colonia, Uruguay, killing the skipper and blocking one of the entrances to the port. The tug Alcion be...",
+      "publishedAt": "2026-12-31T19:37:00.000Z",
+      "score": 32,
+      "scores": {
+        "recency": 0.65,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -1368,7 +1368,7 @@
       "publishedAt": "2026-12-31T01:10:33.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.43,
+        "recency": 0.42,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1392,7 +1392,7 @@
       "publishedAt": "2026-12-30T12:51:53.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.33,
+        "recency": 0.32,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1416,7 +1416,7 @@
       "publishedAt": "2026-12-30T22:00:57.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1440,7 +1440,7 @@
       "publishedAt": "2026-12-30T22:00:43.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1464,7 +1464,7 @@
       "publishedAt": "2026-12-31T12:48:12.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.57,
+        "recency": 0.55,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1488,7 +1488,7 @@
       "publishedAt": "2026-12-31T12:04:48.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.56,
+        "recency": 0.54,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1512,7 +1512,7 @@
       "publishedAt": "2026-12-30T22:00:55.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1536,7 +1536,7 @@
       "publishedAt": "2026-12-30T22:00:53.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1560,7 +1560,7 @@
       "publishedAt": "2026-12-30T22:00:29.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -1584,7 +1584,7 @@
       "publishedAt": "2026-12-31T11:52:09.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.55,
+        "recency": 0.54,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0.5,
@@ -1608,7 +1608,7 @@
       "publishedAt": "2027-01-01T01:15:00.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.76,
+        "recency": 0.74,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1632,7 +1632,7 @@
       "publishedAt": "2026-12-31T04:06:00.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.46,
+        "recency": 0.45,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1654,9 +1654,9 @@
       "url": "https://maritime-executive.com/article/two-ferries-run-aground-off-south-sumatra-port-in-one-week",
       "summary": "In the span of less than a week, two ferries ran aground within a few nautical miles of the port of Bakau, Sumatra, requiring a reloat effort in each...",
       "publishedAt": "2026-12-31T02:10:00.000Z",
-      "score": 29,
+      "score": 28,
       "scores": {
-        "recency": 0.44,
+        "recency": 0.43,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1680,7 +1680,7 @@
       "publishedAt": "2026-12-31T19:48:00.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.67,
+        "recency": 0.65,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1704,7 +1704,7 @@
       "publishedAt": "2026-12-31T19:45:00.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.66,
+        "recency": 0.65,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1728,7 +1728,7 @@
       "publishedAt": "2026-12-31T19:43:00.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.66,
+        "recency": 0.65,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1752,7 +1752,7 @@
       "publishedAt": "2026-12-30T22:00:51.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1776,7 +1776,7 @@
       "publishedAt": "2026-12-30T22:00:39.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1800,7 +1800,7 @@
       "publishedAt": "2026-12-30T20:32:00.000Z",
       "score": 26,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1824,7 +1824,7 @@
       "publishedAt": "2026-12-30T22:00:31.000Z",
       "score": 26,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1848,7 +1848,7 @@
       "publishedAt": "2026-12-30T22:00:27.000Z",
       "score": 26,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1872,7 +1872,7 @@
       "publishedAt": "2026-12-30T22:00:25.000Z",
       "score": 26,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1896,7 +1896,7 @@
       "publishedAt": "2026-12-31T12:03:02.000Z",
       "score": 25,
       "scores": {
-        "recency": 0.56,
+        "recency": 0.54,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1920,7 +1920,7 @@
       "publishedAt": "2026-12-31T11:59:23.000Z",
       "score": 25,
       "scores": {
-        "recency": 0.56,
+        "recency": 0.54,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1944,7 +1944,7 @@
       "publishedAt": "2026-12-31T00:15:54.000Z",
       "score": 23,
       "scores": {
-        "recency": 0.42,
+        "recency": 0.41,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1968,7 +1968,7 @@
       "publishedAt": "2026-12-30T22:00:54.000Z",
       "score": 21,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0,
