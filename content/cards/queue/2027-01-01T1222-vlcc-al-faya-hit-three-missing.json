@@ -1,0 +1,79 @@
+{
+  "id": "vlcc-al-faya-hit-three-missing",
+  "type": "security",
+  "headline": "Three Missing After VLCC Al Faya Hit Near Hormuz",
+  "headlineAccent": "Hit Near Hormuz",
+  "subheadline": "Are your crew drilled for a hit above the waterline?",
+  "location": "STRAIT OF HORMUZ",
+  "dateLabel": "31 DEC 2026",
+  "insight": "Liberia-flagged VLCC Al Faya, bound for Fujairah, was struck by a projectile on 31 Dec. India says three crew, two of them Indian, are missing; firefighting is under way.",
+  "eventId": "HM-2027-010102",
+  "priorityScore": 83,
+  "publishAtUtc": "2027-01-01T12:22:00Z",
+  "pillar": "news",
+  "audience": [
+    "Master",
+    "Seafarers",
+    "CSO",
+    "DPA",
+    "Ship Operator"
+  ],
+  "sources": [
+    {
+      "title": "2 Indian seafarers missing after Liberia-flagged tanker attacked near Strait of Hormuz (Anadolu Agency)",
+      "publisher": "The Express Tribune / Anadolu Agency",
+      "url": "https://tribune.com.pk/story/2648403/2-indian-seafarers-missing-after-liberia-flagged-tanker-attacked-near-strait-of-hormuz",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Liberia-Flagged Oil Tanker Hit By Projectile Near Hormuz, 2 Indians Among 3 Crew Members Missing",
+      "publisher": "The Daily Jagran",
+      "url": "https://www.thedailyjagran.com/world/news/liberia-flagged-oil-tanker-hit-by-projectile-near-hormuz-2-indian-sailors-among-3-crew-members-missing-10342083",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Two Indian seafarers missing after projectile strikes oil tanker in Strait of Hormuz",
+      "publisher": "The Week",
+      "url": "https://www.theweek.in/news/middle-east/2027/01/01/two-indian-seafarers-missing-after-projectile-strikes-oil-tanker-in-strait-of-hormuz.html",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Tanker reports explosion caused by unknown projectile off Oman's Sohar (UKMTO via Reuters)",
+      "publisher": "The Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog_entry/tanker-reports-explosion-casued-by-unknown-projectile-off-omans-sohar",
+      "date": "2027-01-01"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2027-01-01T10:40:00Z",
+    "notes": "VERIFIED (official): India's Shipping Minister Sarbananda Sonowal stated on X that Liberia-flagged VLCC MT Al Faya, heading to Fujairah for transit of the Strait of Hormuz with 13 Indian seafarers aboard, was struck by a projectile; 3 personnel unaccounted for including 2 Indians; remaining crew aboard; firefighting and SAR under way. Consulate General of India in Dubai confirmed the incident. Reported by Anadolu, The Week, Daily Jagran (1 Jan). Separately VERIFIED: UKMTO advisory of a tanker reporting an explosion from an unknown projectile on its port side 9 nm north of Sohar, Oman, at 2256 GMT 31 Dec; damage unknown. UNCONFIRMED, not used as fact: that the UKMTO Sohar report is Al Faya (timing matches, no source links them); total crew number; attacker (no claim). Event 31 Dec, reports 1 Jan, card 1 Jan: current. Not the earlier Al Tarf (HM-2026-122703) or Ocean Freedom (HM-2026-122903) attacks. Photo: public-domain U.S. Navy photo of VLCC Sirius Star (2008), not this ship, labelled representative."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sirius_Star_2008e.jpg?width=1600",
+    "credit": "AWO2 William S. Stevens, U.S. Navy / Wikimedia Commons",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "The Liberia-flagged VLCC MT Al Faya, heading to Fujairah to transit the Strait of Hormuz with 13 Indian seafarers aboard, was struck by a projectile on 31 December 2026, India's Shipping Minister Sarbananda Sonowal said. Three crew members, including two Indian seafarers, are unaccounted for; the rest of the crew remain aboard while firefighting and search and rescue continue. Separately, UKMTO reported a tanker hit on its port side by an unknown projectile 9 nautical miles north of Sohar, Oman, at 2256 GMT that night; no party has claimed the attack.",
+    "keywords": [
+      "Al Faya",
+      "VLCC",
+      "Strait of Hormuz",
+      "tanker attack",
+      "missing seafarers",
+      "maritime security"
+    ],
+    "hashtags": [
+      "#StraitOfHormuz",
+      "#MaritimeSecurity",
+      "#Seafarers",
+      "#Tanker",
+      "#Shipping"
+    ],
+    "question": "Does your Hormuz transit plan set muster and headcount drills after an explosion?",
+    "altText": "Public-domain U.S. Navy photo of the very large crude carrier Sirius Star at sea, used as a representative image, with HeyMariner card text: three missing after VLCC Al Faya hit by a projectile near the Strait of Hormuz, 31 December 2026."
+  }
+}
