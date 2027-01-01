@@ -4450,6 +4450,70 @@
      "at": "2027-01-01T19:20Z"
     }
    ]
+  },
+  "HM-2027-010106": {
+   "eventId": "HM-2027-010106",
+   "slug": "projectile-lands-near-tanker-off-sohar",
+   "type": "security",
+   "title": "Projectile Lands Near Tanker Off Sohar",
+   "location": "10 NM NORTH OF SOHAR, OMAN",
+   "eventDate": "2027-01-01 (~1600 UTC)",
+   "reportDate": "2027-01-01",
+   "effectiveDate": null,
+   "sources": [
+    {
+     "title": "Two tanker incidents reported off Oman's Sohar, UKMTO says",
+     "publisher": "Arab News (citing UKMTO)",
+     "url": "https://www.arabnews.com/middle-east/two-tanker-incidents-reported-off-omans-sohar-ukmto-says-3018516",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "UKMTO: Projectile Reported Near Tanker North of Sohar, Oman",
+     "publisher": "DEFCON Level (reproducing UKMTO Warning 001-27)",
+     "url": "https://www.defconlevel.com/alert/2027-01-01-ukmto-projectile-reported-near-tanker-north-of-sohar-oman",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "Tanker reports explosion off Oman as UK issues maritime warning near Strait of Hormuz",
+     "publisher": "Gulf News",
+     "url": "https://gulfnews.com/world/gulf/oman/tanker-reports-explosion-off-oman-as-uk-issues-maritime-warning-near-strait-of-hormuz-1.500802186",
+     "date": "2027-01-01"
+    }
+   ],
+   "verifiedFacts": [
+    "UKMTO Warning 001-27 (third-party report): ~1600 UTC 1 Jan, unidentified projectile landed in the sea in close proximity to a tanker ~10 nm north of Sohar, Oman",
+    "All crew reported safe; vessel not damaged (UKMTO via Arab News, DEFCON Level)",
+    "Follows UKMTO 283-26: explosion from unknown projectile on a tanker's port side 9 nm north of Sohar, 2256 UTC 31 Dec (Al Faya, HM-2027-010102)"
+   ],
+   "unverifiedClaims": [
+    "Identity of the tanker",
+    "Origin of the projectile / attribution"
+   ],
+   "conflicts": [
+    "Arab News summary says damage assessments pending vs UKMTO 'no damage'; used UKMTO wording"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 64,
+   "scoreBreakdown": {
+    "recency": 20,
+    "safety": 14,
+    "operational": 12,
+    "regulatory": 2,
+    "human": 3,
+    "industry": 6,
+    "source": 7
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2027-01-01T22:00Z",
+   "notes": "Separate from Al Faya (HM-2027-010102) and Al Tarf (HM-2026-122703). Update only if vessel named, damage/casualties or attribution confirmed.",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2027-01-01T2222-projectile-lands-near-tanker-off-sohar.json",
+     "at": "2027-01-01T22:00Z"
+    }
+   ]
   }
  }
 }

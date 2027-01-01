@@ -1,0 +1,73 @@
+{
+  "id": "projectile-lands-near-tanker-off-sohar",
+  "type": "security",
+  "headline": "Projectile Lands Near Tanker Off Sohar",
+  "headlineAccent": "Off Sohar",
+  "subheadline": "Is your Gulf of Oman transit plan up to date?",
+  "location": "10 NM NORTH OF SOHAR, OMAN",
+  "dateLabel": "1 JAN 2027",
+  "insight": "UKMTO 001-27: an unidentified projectile landed close to a tanker 10 nm north of Sohar. Crew safe, no damage. VLCC Al Faya was hit 9 nm north of Sohar hours earlier.",
+  "eventId": "HM-2027-010106",
+  "priorityScore": 64,
+  "publishAtUtc": "2027-01-01T22:22:00Z",
+  "pillar": "news",
+  "audience": [
+    "Masters",
+    "Ship Security Officers",
+    "Company Security Officers",
+    "Tanker Officers",
+    "Seafarers"
+  ],
+  "sources": [
+    {
+      "title": "Two tanker incidents reported off Oman's Sohar, UKMTO says",
+      "publisher": "Arab News (citing UKMTO)",
+      "url": "https://www.arabnews.com/middle-east/two-tanker-incidents-reported-off-omans-sohar-ukmto-says-3018516",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "UKMTO: Projectile Reported Near Tanker North of Sohar, Oman",
+      "publisher": "DEFCON Level (reproducing UKMTO Warning 001-27)",
+      "url": "https://www.defconlevel.com/alert/2027-01-01-ukmto-projectile-reported-near-tanker-north-of-sohar-oman",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Tanker reports explosion off Oman as UK issues maritime warning near Strait of Hormuz",
+      "publisher": "Gulf News (UKMTO 283-26, the earlier Al Faya strike)",
+      "url": "https://gulfnews.com/world/gulf/oman/tanker-reports-explosion-off-oman-as-uk-issues-maritime-warning-near-strait-of-hormuz-1.500802186",
+      "date": "2027-01-01"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2027-01-01T22:00:00Z",
+    "notes": "CORROBORATED (Arab News citing UKMTO; UKMTO Warning 001-27 as reproduced by DEFCON Level; 1 Jan 2027): third-party report to UKMTO, ~1600 UTC 1 Jan 2027, an unidentified projectile landed in the sea in close proximity to a tanker about 10 nm north of Sohar, Oman; all crew reported safe, no damage to the vessel. Tanker not named. Separate from UKMTO 283-26 (2256 UTC 31 Dec, explosion from unknown projectile on a tanker's port side 9 nm north of Sohar), which Indian authorities identified as VLCC Al Faya (HM-2027-010102). UNCONFIRMED: tanker's identity, origin of the projectile, attribution. Event and reports same day: current. Photo: public-domain U.S. Navy photo of a tanker under escort in the Persian Gulf (1987), not the vessel involved, labelled representative."
+  },
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/USS_Hawes_(FFG-53),_USS_William_H._Standley_(CG-32)_and_USS_Guadalcanal_(LPH-7)_escort_tanker_Gas_King_in_the_Persian_Gullf_on_21_October_1987_(6432283).jpg?width=1600",
+    "credit": "PH2 Elliot, U.S. Navy / Wikimedia Commons",
+    "license": "Public domain",
+    "representative": true
+  },
+  "meta": {
+    "description": "UKMTO issued its first warning of 2027 (001-27) after a third party reported that an unidentified projectile landed in the sea close to a tanker about 10 nautical miles north of Sohar, Oman, at around 1600 UTC on 1 January. All crew were reported safe and the tanker was not damaged; the vessel has not been named. It came about 17 hours after UKMTO reported a tanker explosion from an unknown projectile 9 nm north of Sohar (2256 UTC, 31 December), the strike on VLCC Al Faya in which three crew are unaccounted for. UKMTO advises vessels in the area to transit with caution and report suspicious activity.",
+    "keywords": [
+      "UKMTO warning",
+      "Sohar",
+      "Gulf of Oman",
+      "tanker security",
+      "Strait of Hormuz",
+      "projectile attack"
+    ],
+    "hashtags": [
+      "#MaritimeSecurity",
+      "#UKMTO",
+      "#GulfOfOman",
+      "#TankerSafety",
+      "#Seafarers"
+    ],
+    "question": "What changes on your bridge watch when transiting a high-risk area like this?",
+    "altText": "Representative photo of a tanker escorted by warships in the Persian Gulf, with the headline Projectile Lands Near Tanker Off Sohar and details of UKMTO warning 001-27."
+  }
+}
