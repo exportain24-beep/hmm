@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T04:25:00.522Z",
+  "updatedAt": "2027-01-02T05:25:01.496Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -48,37 +48,13 @@
       "publishedAt": "2026-12-31T16:05:21.000Z",
       "score": 55,
       "scores": {
-        "recency": 0.43,
+        "recency": 0.42,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
         "seafarerValue": 1,
         "shareability": 0,
         "visualPotential": 0.5,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "a6cdd2b671b50dc4ae55d11ceaa76e25c83575e0",
-      "storyKey": "1d65f77b675b8e601010d659321bda7268d1447f",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "France Rescues Stranded Ship That Was Drifting Toward Offshore Wind Farm",
-      "url": "https://maritime-executive.com/article/france-rescues-stranded-ship-that-was-drifting-toward-offshore-wind-farm",
-      "summary": "French authorities reported they completed a challenging rescue of a small cargo ship that had blacked out on Wednesday morning, December 30, and was...",
-      "publishedAt": "2026-12-31T18:34:49.000Z",
-      "score": 51,
-      "scores": {
-        "recency": 0.46,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0.5,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -108,6 +84,30 @@
       }
     },
     {
+      "fingerprint": "a6cdd2b671b50dc4ae55d11ceaa76e25c83575e0",
+      "storyKey": "1d65f77b675b8e601010d659321bda7268d1447f",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "France Rescues Stranded Ship That Was Drifting Toward Offshore Wind Farm",
+      "url": "https://maritime-executive.com/article/france-rescues-stranded-ship-that-was-drifting-toward-offshore-wind-farm",
+      "summary": "French authorities reported they completed a challenging rescue of a small cargo ship that had blacked out on Wednesday morning, December 30, and was...",
+      "publishedAt": "2026-12-31T18:34:49.000Z",
+      "score": 50,
+      "scores": {
+        "recency": 0.45,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "22b895a9bf7e15dedb6954cf95a41dfb87c92f38",
       "storyKey": "dd01440c6158df494190e7646ad27f7f7a1211f6",
       "sourceId": "marineinsight",
@@ -120,7 +120,7 @@
       "publishedAt": "2026-12-31T11:57:29.000Z",
       "score": 48,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -144,34 +144,10 @@
       "publishedAt": "2027-01-01T18:51:13.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.8,
+        "recency": 0.78,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "24ddf420e3f0bb99da8fe1292f776356078e7db7",
-      "storyKey": "d6c2db8750ff1fefd8168f7f8934fb01d7de46e5",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Port of Troon Set to Welcome More Cruise Ships in 2027",
-      "url": "https://maritime-executive.com/article/port-of-troon-set-to-welcome-more-cruise-ships-in-2027",
-      "summary": "Associated British Ports (ABP), the UK's largest port operator, is preparing to welcome an increased number of cruise ships to the Port of Troon in 20...",
-      "publishedAt": "2027-01-01T16:21:56.000Z",
-      "score": 46,
-      "scores": {
-        "recency": 0.76,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
         "visualPotential": 0,
@@ -192,31 +168,7 @@
       "publishedAt": "2026-12-31T22:49:08.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.5,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "3d2a9e661c8db5c54f49ba9384ab13eea8b4a024",
-      "storyKey": "533078773a821c4769028047b5a22489d9b59f01",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Arctic LNG Tanker Heads to Africa for Unprecedented Cargo Transfer Hours Before EU Ban",
-      "url": "https://gcaptain.com/arctic-lng-tanker-heads-to-africa-for-unprecedented-cargo-transfer-hours-before-eu-ban/",
-      "summary": "A Russian Arctic icebreaking LNG tanker is preparing for an apparent ship-to-ship cargo transfer off the coast of Morocco, opening a potential new chapter in Moscow’s global liquefied natural gas trade just hours before a European Union import ban takes full effect.",
-      "publishedAt": "2026-12-31T13:09:26.000Z",
-      "score": 45,
-      "scores": {
-        "recency": 0.4,
+        "recency": 0.49,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -240,13 +192,37 @@
       "publishedAt": "2026-12-30T15:41:39.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.25,
+        "recency": 0.24,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "24ddf420e3f0bb99da8fe1292f776356078e7db7",
+      "storyKey": "d6c2db8750ff1fefd8168f7f8934fb01d7de46e5",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Port of Troon Set to Welcome More Cruise Ships in 2027",
+      "url": "https://maritime-executive.com/article/port-of-troon-set-to-welcome-more-cruise-ships-in-2027",
+      "summary": "Associated British Ports (ABP), the UK's largest port operator, is preparing to welcome an increased number of cruise ships to the Port of Troon in 20...",
+      "publishedAt": "2027-01-01T16:21:56.000Z",
+      "score": 45,
+      "scores": {
+        "recency": 0.74,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -264,7 +240,7 @@
       "publishedAt": "2026-12-31T15:18:11.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.42,
+        "recency": 0.41,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -272,6 +248,30 @@
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0.5,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "3d2a9e661c8db5c54f49ba9384ab13eea8b4a024",
+      "storyKey": "533078773a821c4769028047b5a22489d9b59f01",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Arctic LNG Tanker Heads to Africa for Unprecedented Cargo Transfer Hours Before EU Ban",
+      "url": "https://gcaptain.com/arctic-lng-tanker-heads-to-africa-for-unprecedented-cargo-transfer-hours-before-eu-ban/",
+      "summary": "A Russian Arctic icebreaking LNG tanker is preparing for an apparent ship-to-ship cargo transfer off the coast of Morocco, opening a potential new chapter in Moscow’s global liquefied natural gas trade just hours before a European Union import ban takes full effect.",
+      "publishedAt": "2026-12-31T13:09:26.000Z",
+      "score": 44,
+      "scores": {
+        "recency": 0.39,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
     },
@@ -312,37 +312,13 @@
       "publishedAt": "2026-12-30T10:06:55.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.22,
+        "recency": 0.21,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 1,
         "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "dbbcb82d2fccb3b05591807004f6ba925e0b8178",
-      "storyKey": "0cfe0e86c436981f0540d692bde57c1b2ac9004d",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Seatrium breaks into FLNG newbuild market with $2.3bn Mexican deal",
-      "url": "https://splash247.com/seatrium-breaks-into-flng-newbuild-market-with-2-3bn-mexican-deal/",
-      "summary": "Singapore’s Seatrium has secured its first floating LNG newbuilding contract, landing a deal worth more than S$3bn ($2.3bn) to build a pair of processing barges for Mexico’s Amigo LNG export project. The Singapore-listed yard group has been brought in by compatriot developer LNG Alliance through its subsidiary Amigo LNG Holdings to take over the engineering,",
-      "publishedAt": "2026-12-30T10:08:00.000Z",
-      "score": 41,
-      "scores": {
-        "recency": 0.22,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 1,
-        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -368,30 +344,6 @@
         "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "27ecaa1c9ebf0bae4e05d586447950f8f3d75097",
-      "storyKey": "7d561b4d241c6512ed8017b75a471a12c7498524",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Iran Ends 2026 With Spate of Claims of Attacks on Tankers",
-      "url": "https://maritime-executive.com/article/iran-ends-2026-with-spate-of-claims-of-attacks-on-tankers",
-      "summary": "Iranian officials ended 2026 and began 2027 with fresh claims of attacks, as December became the worst month since the start of the war. The pace of a...",
-      "publishedAt": "2027-01-01T17:14:04.000Z",
-      "score": 41,
-      "scores": {
-        "recency": 0.77,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0.5,
         "corroboratingOutlets": 1
       }
     },
@@ -444,6 +396,30 @@
       }
     },
     {
+      "fingerprint": "dbbcb82d2fccb3b05591807004f6ba925e0b8178",
+      "storyKey": "0cfe0e86c436981f0540d692bde57c1b2ac9004d",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Seatrium breaks into FLNG newbuild market with $2.3bn Mexican deal",
+      "url": "https://splash247.com/seatrium-breaks-into-flng-newbuild-market-with-2-3bn-mexican-deal/",
+      "summary": "Singapore’s Seatrium has secured its first floating LNG newbuilding contract, landing a deal worth more than S$3bn ($2.3bn) to build a pair of processing barges for Mexico’s Amigo LNG export project. The Singapore-listed yard group has been brought in by compatriot developer LNG Alliance through its subsidiary Amigo LNG Holdings to take over the engineering,",
+      "publishedAt": "2026-12-30T10:08:00.000Z",
+      "score": 40,
+      "scores": {
+        "recency": 0.21,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0.5,
+        "shareability": 1,
+        "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "41fa92b964f18cdebbd75a32aa98b1b56ac1dc22",
       "storyKey": "0e732bbc18396787fea61d492b512eb43f1bbb30",
       "sourceId": "marex",
@@ -456,7 +432,7 @@
       "publishedAt": "2027-01-01T18:59:02.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.8,
+        "recency": 0.79,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -480,7 +456,7 @@
       "publishedAt": "2027-01-01T18:03:55.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.79,
+        "recency": 0.77,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -492,26 +468,26 @@
       }
     },
     {
-      "fingerprint": "f94376606af643bbd24d24861fc901e0b6c59a13",
-      "storyKey": "3dedf1b9087e617b83dcd17faff232b2178e2033",
+      "fingerprint": "27ecaa1c9ebf0bae4e05d586447950f8f3d75097",
+      "storyKey": "7d561b4d241c6512ed8017b75a471a12c7498524",
       "sourceId": "marex",
       "sourceName": "The Maritime Executive",
       "tier": "press",
       "reliability": 0.85,
-      "title": "TT-Line Fully Replaces Fossil LNG with Bio-LNG on Two Vessels",
-      "url": "https://maritime-executive.com/article/tt-line-fully-replaces-fossil-lng-with-bio-lng-on-two-vessels",
-      "summary": "In 2026, TT-Line reached an important milestone in its transition to alternative marine fuels. Throughout the fourth quarter, TT-Line was able to full...",
-      "publishedAt": "2027-01-01T16:23:01.000Z",
+      "title": "Iran Ends 2026 With Spate of Claims of Attacks on Tankers",
+      "url": "https://maritime-executive.com/article/iran-ends-2026-with-spate-of-claims-of-attacks-on-tankers",
+      "summary": "Iranian officials ended 2026 and began 2027 with fresh claims of attacks, as December became the worst month since the start of the war. The pace of a...",
+      "publishedAt": "2027-01-01T17:14:04.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.76,
+        "recency": 0.75,
         "reliability": 0.85,
-        "maritimeRelevance": 0.67,
+        "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
-        "regulatoryImportance": 0,
+        "regulatoryImportance": 0.5,
         "corroboratingOutlets": 1
       }
     },
@@ -528,7 +504,7 @@
       "publishedAt": "2026-12-31T20:30:00.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.48,
+        "recency": 0.47,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -636,6 +612,30 @@
       }
     },
     {
+      "fingerprint": "f94376606af643bbd24d24861fc901e0b6c59a13",
+      "storyKey": "3dedf1b9087e617b83dcd17faff232b2178e2033",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "TT-Line Fully Replaces Fossil LNG with Bio-LNG on Two Vessels",
+      "url": "https://maritime-executive.com/article/tt-line-fully-replaces-fossil-lng-with-bio-lng-on-two-vessels",
+      "summary": "In 2026, TT-Line reached an important milestone in its transition to alternative marine fuels. Throughout the fourth quarter, TT-Line was able to full...",
+      "publishedAt": "2027-01-01T16:23:01.000Z",
+      "score": 39,
+      "scores": {
+        "recency": 0.74,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "16a1b56a7383da9aba311a1791c7caa00585b517",
       "storyKey": "956e675453089b5c8261600c0d52c1f0f4e84ec9",
       "sourceId": "marex",
@@ -648,7 +648,7 @@
       "publishedAt": "2027-01-01T16:21:10.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.76,
+        "recency": 0.74,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -696,7 +696,7 @@
       "publishedAt": "2026-12-31T10:07:46.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -744,7 +744,7 @@
       "publishedAt": "2026-12-31T11:55:05.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -768,7 +768,7 @@
       "publishedAt": "2026-12-30T19:52:36.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.27,
+        "recency": 0.26,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -816,7 +816,7 @@
       "publishedAt": "2026-12-31T12:03:51.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -864,7 +864,7 @@
       "publishedAt": "2026-12-30T17:24:00.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.26,
+        "recency": 0.25,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -888,7 +888,7 @@
       "publishedAt": "2026-12-30T10:30:00.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.22,
+        "recency": 0.21,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -912,7 +912,7 @@
       "publishedAt": "2026-12-30T09:59:04.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.22,
+        "recency": 0.21,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -960,7 +960,7 @@
       "publishedAt": "2026-12-31T21:21:39.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.49,
+        "recency": 0.48,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -984,7 +984,7 @@
       "publishedAt": "2026-12-31T19:44:00.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.47,
+        "recency": 0.46,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1056,7 +1056,7 @@
       "publishedAt": "2026-12-31T19:50:30.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.47,
+        "recency": 0.46,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1080,7 +1080,7 @@
       "publishedAt": "2026-12-31T11:56:40.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1104,7 +1104,7 @@
       "publishedAt": "2026-12-31T11:52:55.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1128,7 +1128,7 @@
       "publishedAt": "2026-12-31T12:50:41.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -1152,7 +1152,7 @@
       "publishedAt": "2026-12-31T10:00:00.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1176,7 +1176,7 @@
       "publishedAt": "2026-12-30T19:46:38.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.27,
+        "recency": 0.26,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1200,7 +1200,7 @@
       "publishedAt": "2026-12-30T17:47:13.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.26,
+        "recency": 0.25,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1260,30 +1260,6 @@
       }
     },
     {
-      "fingerprint": "7ded04f6915fa747a3669089dcacae814c6f795a",
-      "storyKey": "ec42f585ab5d295c0cb42ef86e38cdbac7aca081",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Historic Great Lakes Steamer Needs to Find a New Berth",
-      "url": "https://maritime-executive.com/article/historic-great-lakes-steamer-needs-to-find-a-new-berth",
-      "summary": "One of the Great Lakes’ most famous vessels is facing an uncertain future after the owner of the berth where she has been since 1979 asked the non-pro...",
-      "publishedAt": "2026-12-31T21:50:50.000Z",
-      "score": 30,
-      "scores": {
-        "recency": 0.49,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "c136541aa82ecc3075de5ea11a193f9d8ce64b46",
       "storyKey": "8e5fe693dff15ace5645999d4533723120687183",
       "sourceId": "marex",
@@ -1296,7 +1272,7 @@
       "publishedAt": "2026-12-31T01:10:33.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.31,
+        "recency": 0.3,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1356,6 +1332,30 @@
       }
     },
     {
+      "fingerprint": "7ded04f6915fa747a3669089dcacae814c6f795a",
+      "storyKey": "ec42f585ab5d295c0cb42ef86e38cdbac7aca081",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Historic Great Lakes Steamer Needs to Find a New Berth",
+      "url": "https://maritime-executive.com/article/historic-great-lakes-steamer-needs-to-find-a-new-berth",
+      "summary": "One of the Great Lakes’ most famous vessels is facing an uncertain future after the owner of the berth where she has been since 1979 asked the non-pro...",
+      "publishedAt": "2026-12-31T21:50:50.000Z",
+      "score": 29,
+      "scores": {
+        "recency": 0.48,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "85d2a794041d935002b0703b47e435dbb968375a",
       "storyKey": "b004942001cd565cfde424a499ec772679b617bc",
       "sourceId": "marex",
@@ -1368,7 +1368,7 @@
       "publishedAt": "2026-12-31T19:37:00.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.47,
+        "recency": 0.46,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1464,7 +1464,7 @@
       "publishedAt": "2026-12-31T12:48:12.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1488,36 +1488,12 @@
       "publishedAt": "2026-12-31T12:04:48.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "4805b24d30d4a3390952f6192247d5faacf3f44f",
-      "storyKey": "2f97a2f8b9756b32ffb4fd21579e178aa6421cc7",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Bridge Over Parana River Takes Third Barge Hit in Three Months",
-      "url": "https://maritime-executive.com/article/bridge-over-argentina-s-parana-river-takes-third-barge-hit-in-three-months",
-      "summary": "At the riverine port of Corrientes, Argentina, a barge has hit a highway bridge spanning the Parana River for the third time since October - this time...",
-      "publishedAt": "2026-12-31T04:06:00.000Z",
-      "score": 27,
-      "scores": {
-        "recency": 0.33,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -1536,10 +1512,34 @@
       "publishedAt": "2026-12-31T11:52:09.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "4805b24d30d4a3390952f6192247d5faacf3f44f",
+      "storyKey": "2f97a2f8b9756b32ffb4fd21579e178aa6421cc7",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Bridge Over Parana River Takes Third Barge Hit in Three Months",
+      "url": "https://maritime-executive.com/article/bridge-over-argentina-s-parana-river-takes-third-barge-hit-in-three-months",
+      "summary": "At the riverine port of Corrientes, Argentina, a barge has hit a highway bridge spanning the Parana River for the third time since October - this time...",
+      "publishedAt": "2026-12-31T04:06:00.000Z",
+      "score": 26,
+      "scores": {
+        "recency": 0.32,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
@@ -1584,7 +1584,7 @@
       "publishedAt": "2027-01-01T01:15:00.000Z",
       "score": 25,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1656,7 +1656,7 @@
       "publishedAt": "2026-12-31T19:48:00.000Z",
       "score": 24,
       "scores": {
-        "recency": 0.47,
+        "recency": 0.46,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1680,7 +1680,7 @@
       "publishedAt": "2026-12-31T19:45:00.000Z",
       "score": 24,
       "scores": {
-        "recency": 0.47,
+        "recency": 0.46,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1704,7 +1704,7 @@
       "publishedAt": "2026-12-31T19:43:00.000Z",
       "score": 24,
       "scores": {
-        "recency": 0.47,
+        "recency": 0.46,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1800,7 +1800,7 @@
       "publishedAt": "2026-12-31T12:03:02.000Z",
       "score": 22,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1824,7 +1824,7 @@
       "publishedAt": "2026-12-31T11:59:23.000Z",
       "score": 22,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1848,7 +1848,7 @@
       "publishedAt": "2026-12-31T00:15:54.000Z",
       "score": 21,
       "scores": {
-        "recency": 0.3,
+        "recency": 0.29,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
