@@ -1,0 +1,379 @@
+{
+  "id": "2027-01-02-not-under-command-two-all-round-red-lights-rule-27",
+  "template": "colreg-scenario",
+  "pillar": "colreg",
+  "series": "COLREG lights at night",
+  "level": "L1",
+  "audience": [
+    "Deck Cadet",
+    "OOW",
+    "Second Officer"
+  ],
+  "title": "Two red lights in a vertical line: vessel not under command (COLREG Rule 27)",
+  "thumbnailText": "RED OVER RED: KEEP CLEAR",
+  "aspect": "9:16",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "nuc-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "motif": "lighthouse",
+      "label": "NIGHT NAVIGATION",
+      "heading": "Two reds, no white lights. What is she?",
+      "narration": "Two red lights, one above the other, and no white lights at all. What is that ship telling you?",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 500,
+            "y": 600,
+            "bearing": 60,
+            "status": "nuc",
+            "makingWay": false,
+            "len": 620
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuc-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "motif": "bridge",
+      "label": "RULE 27",
+      "heading": "Two all-round reds: not under command",
+      "narration": "You are the OOW on a clear night. Two all-round red lights in a vertical line mean not under command: she cannot manoeuvre as the rules require.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 500,
+            "y": 600,
+            "bearing": 60,
+            "status": "nuc",
+            "makingWay": false,
+            "len": 620
+          },
+          {
+            "type": "ring",
+            "x": 500,
+            "y": 330,
+            "r2": 90,
+            "color": "#EF4444",
+            "on": "red"
+          },
+          {
+            "type": "label",
+            "x": 780,
+            "y": 180,
+            "text": "NOT UNDER COMMAND",
+            "on": "command"
+          },
+          {
+            "type": "badge",
+            "x": 230,
+            "y": 180,
+            "text": "RULE 27",
+            "on": "rules"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuc-why",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "engine",
+      "label": "WHY",
+      "heading": "Engine or steering failed",
+      "narration": "Why? Her engine has failed, or her steering is broken. She cannot keep out of your way. By day she shows two black balls.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 590,
+            "view": "side",
+            "variant": "bulk",
+            "len": 760
+          },
+          {
+            "type": "cross",
+            "x": 330,
+            "y": 420,
+            "on": "failed"
+          },
+          {
+            "type": "dayshape",
+            "x": 560,
+            "y": 250,
+            "shapes": [
+              "ball",
+              "ball"
+            ],
+            "on": "balls"
+          },
+          {
+            "type": "label",
+            "x": 800,
+            "y": 200,
+            "text": "TWO BALLS",
+            "to": [
+              580,
+              250
+            ],
+            "on": "black"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuc-way",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "voyage",
+      "label": "MAKING WAY OR NOT",
+      "heading": "Moving: add sidelights and sternlight",
+      "narration": "Stopped, she shows only the two reds. Making way through the water, she adds sidelights and a sternlight. No masthead lights.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 270,
+            "y": 600,
+            "bearing": 60,
+            "status": "nuc",
+            "makingWay": false,
+            "len": 360
+          },
+          {
+            "type": "label",
+            "x": 270,
+            "y": 180,
+            "text": "STOPPED",
+            "on": "Stopped"
+          },
+          {
+            "type": "nightvessel",
+            "x": 740,
+            "y": 600,
+            "bearing": 60,
+            "status": "nuc",
+            "makingWay": true,
+            "len": 360,
+            "on": "Making"
+          },
+          {
+            "type": "label",
+            "x": 740,
+            "y": 180,
+            "text": "+ SIDELIGHTS",
+            "on": "sidelights"
+          },
+          {
+            "type": "cross",
+            "x": 500,
+            "y": 300,
+            "on": "masthead"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuc-ex",
+      "kind": "diagram",
+      "beat": "example",
+      "motif": "radar",
+      "label": "YOUR MOVE",
+      "heading": "You keep out of her way",
+      "narration": "She is on your starboard bow: two reds and a green, drifting ahead of you. Rule 18 says you keep out of her way. Alter early and pass well clear.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 500,
+            "y": 600,
+            "bearing": 60,
+            "status": "nuc",
+            "makingWay": true,
+            "len": 600
+          },
+          {
+            "type": "ring",
+            "x": 650,
+            "y": 505,
+            "r2": 34,
+            "color": "#22E06B",
+            "on": "green"
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 170,
+            "text": "RULE 18",
+            "on": "Rule"
+          },
+          {
+            "type": "arrow",
+            "x": 300,
+            "y": 700,
+            "to": [
+              160,
+              560
+            ],
+            "color": "#FDE047",
+            "on": "Alter"
+          },
+          {
+            "type": "tick",
+            "x": 800,
+            "y": 250,
+            "on": "clear"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuc-mis",
+      "kind": "diagram",
+      "beat": "mistake",
+      "motif": "weather",
+      "label": "COMMON MISTAKE",
+      "heading": "Two reds is not three reds",
+      "narration": "The common mistake: mixing up two reds and three. Three reds in a vertical line is a vessel constrained by draught. Two reds: not under command.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 270,
+            "y": 600,
+            "bearing": 90,
+            "status": "nuc",
+            "makingWay": true,
+            "len": 340
+          },
+          {
+            "type": "nightvessel",
+            "x": 740,
+            "y": 600,
+            "bearing": 90,
+            "status": "cbd",
+            "makingWay": true,
+            "len": 340,
+            "on": "Three"
+          },
+          {
+            "type": "label",
+            "x": 740,
+            "y": 170,
+            "text": "3 REDS: CBD",
+            "on": "draught"
+          },
+          {
+            "type": "label",
+            "x": 270,
+            "y": 170,
+            "text": "2 REDS: NUC",
+            "on": "Two reds:"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuc-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "motif": "anchor",
+      "label": "KEY TAKEAWAY",
+      "heading": "Red over red: she cannot move for you",
+      "narration": "Red over red: she cannot move for you, so you move for her."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Convention on the International Regulations for Preventing Collisions at Sea, 1972 (COLREGs)",
+      "publisher": "IMO",
+      "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+    },
+    {
+      "title": "COLREG Rule 27, Vessels not under command or restricted in their ability to manoeuvre",
+      "publisher": "IALA COLREG",
+      "url": "https://ialacolreg.com/en/colreg/rule-27"
+    },
+    {
+      "title": "33 CFR 83.27 (Rule 27), text of the rule",
+      "publisher": "Cornell LII",
+      "url": "https://www.law.cornell.edu/cfr/text/33/83.27"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2027-01-02",
+    "notes": "Rule 27(a): a vessel not under command shows (i) two all-round red lights in a vertical line, (ii) two balls or similar shapes in a vertical line, (iii) when making way through the water, in addition sidelights and a sternlight; no masthead lights are listed. Rule 3(f): NUC = through some exceptional circumstance unable to manoeuvre as required by the Rules and therefore unable to keep out of the way (engine or steering failure are the usual examples). Rule 18(a)(i): a power-driven vessel underway keeps out of the way of a vessel not under command. Rule 28: vessel constrained by draught may show three all-round red lights in a vertical line. Observer at relative bearing 60 (her starboard bow) sees her green sidelight when she makes way. Mnemonic 'red over red, the captain is dead' is a common teaching aid, not rule text."
+  },
+  "meta": {
+    "description": "What two all-round red lights in a vertical line mean under COLREG Rule 27: a vessel not under command, unable to manoeuvre as the rules require. Learn when she adds sidelights and a sternlight, her day signal of two black balls, and why Rule 18 makes you keep out of her way.",
+    "keywords": [
+      "not under command lights",
+      "COLREG Rule 27",
+      "two red lights vertical",
+      "NUC vessel",
+      "two black balls day shape",
+      "navigation lights at night",
+      "COLREG Rule 18",
+      "deck cadet COLREG"
+    ],
+    "hashtags": [
+      "#COLREG",
+      "#NavigationLights",
+      "#DeckCadet",
+      "#BridgeWatch",
+      "#Seamanship"
+    ],
+    "question": "Which lights does a NUC vessel show when she is making way through the water?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Navigation",
+    "category": "COLREG",
+    "subcategory": "Lights and shapes",
+    "concept": "Lights of a vessel not under command",
+    "microConcept": "Two all-round reds in a vertical line, plus sidelights and sternlight only when making way; two balls by day",
+    "contentType": "Identify the Vessel",
+    "audience": "Cadet / OOW",
+    "department": "deck",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "COLREG Rules 3(f), 18, 27(a)",
+    "equipment": "Navigation lights, day shapes",
+    "calculation": "None",
+    "operationalStage": "Navigation watch at night",
+    "safetyCriticality": "high",
+    "series": "COLREG lights at night",
+    "episode": 2,
+    "keyTakeaway": "Red over red: she cannot move for you, so you move for her.",
+    "commonMistake": "Confusing two all-round reds (not under command) with three all-round reds (constrained by draught).",
+    "relatedTopics": [
+      "Restricted in ability to manoeuvre: red-white-red",
+      "Two black balls by day: NUC day shapes",
+      "Vessel aground: anchor lights plus two reds",
+      "Rule 18 responsibilities between vessels"
+    ]
+  }
+}

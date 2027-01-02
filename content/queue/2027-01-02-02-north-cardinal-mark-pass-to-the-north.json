@@ -1,0 +1,503 @@
+{
+  "id": "2027-01-02-north-cardinal-mark-pass-to-the-north",
+  "template": "educational-explainer",
+  "pillar": "deck",
+  "series": "IALA buoyage",
+  "level": "L1",
+  "audience": [
+    "Deck Cadet",
+    "OOW",
+    "Yacht Skipper"
+  ],
+  "title": "North cardinal mark: what it means and which side to pass (IALA buoyage)",
+  "thumbnailText": "CONES UP: PASS NORTH",
+  "aspect": "9:16",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "nc-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "motif": "chart",
+      "label": "IALA BUOYAGE",
+      "heading": "Black over yellow, cones up. Which side?",
+      "narration": "A black and yellow buoy, two cones on top, both pointing up. Which side do you pass it?",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "buoy",
+            "x": 500,
+            "y": 560,
+            "variant": "north",
+            "s": 1.9
+          },
+          {
+            "type": "ship",
+            "x": 840,
+            "y": 600,
+            "view": "side",
+            "variant": "general",
+            "len": 260
+          }
+        ]
+      }
+    },
+    {
+      "id": "nc-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "motif": "bridge",
+      "label": "CARDINAL MARKS",
+      "heading": "Safe water by compass direction",
+      "narration": "You are the OOW, a shoal ahead on the chart. Cardinal marks show the safe water by compass direction, not by your heading.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 180,
+            "y": 600,
+            "view": "top",
+            "variant": "general",
+            "len": 120,
+            "r": -45,
+            "move": {
+              "to": [
+                300,
+                480
+              ],
+              "on": "OOW"
+            }
+          },
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                430,
+                430
+              ],
+              [
+                640,
+                420
+              ],
+              [
+                700,
+                520
+              ],
+              [
+                560,
+                600
+              ],
+              [
+                420,
+                560
+              ]
+            ],
+            "color": "#EF4444",
+            "on": "shoal"
+          },
+          {
+            "type": "label",
+            "x": 560,
+            "y": 690,
+            "text": "SHOAL",
+            "on": "chart"
+          },
+          {
+            "type": "compass",
+            "x": 820,
+            "y": 200,
+            "on": "compass"
+          }
+        ],
+        "coast": "open"
+      }
+    },
+    {
+      "id": "nc-side",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "voyage",
+      "label": "NORTH CARDINAL",
+      "heading": "Placed north of the danger: pass north",
+      "narration": "A north cardinal is laid to the north of the danger. The safe water lies to the north of the mark, so you pass north of it.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                430,
+                470
+              ],
+              [
+                640,
+                460
+              ],
+              [
+                700,
+                560
+              ],
+              [
+                560,
+                640
+              ],
+              [
+                420,
+                600
+              ]
+            ],
+            "color": "#EF4444"
+          },
+          {
+            "type": "buoy",
+            "x": 560,
+            "y": 360,
+            "variant": "north",
+            "s": 0.8,
+            "on": "north"
+          },
+          {
+            "type": "arrow",
+            "x": 560,
+            "y": 300,
+            "to": [
+              560,
+              150
+            ],
+            "color": "#22E06B",
+            "on": "safe"
+          },
+          {
+            "type": "label",
+            "x": 800,
+            "y": 160,
+            "text": "SAFE WATER",
+            "on": "water"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                150,
+                250
+              ],
+              [
+                850,
+                250
+              ]
+            ],
+            "color": "#FDE047",
+            "mover": "ship",
+            "on": "pass"
+          }
+        ],
+        "coast": "open"
+      }
+    },
+    {
+      "id": "nc-look",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "lighthouse",
+      "label": "HOW TO RECOGNISE IT",
+      "heading": "Cones up, black on top, quick white",
+      "narration": "To recognise it: two black cones pointing up, like an arrow to north. Black above yellow. At night, a white light, quick or very quick, never stopping.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "buoy",
+            "x": 500,
+            "y": 560,
+            "variant": "north",
+            "s": 1.9
+          },
+          {
+            "type": "ring",
+            "x": 500,
+            "y": 230,
+            "r2": 70,
+            "on": "cones"
+          },
+          {
+            "type": "label",
+            "x": 800,
+            "y": 200,
+            "text": "CONES UP",
+            "to": [
+              540,
+              230
+            ],
+            "on": "arrow"
+          },
+          {
+            "type": "label",
+            "x": 200,
+            "y": 420,
+            "text": "BLACK OVER YELLOW",
+            "to": [
+              470,
+              420
+            ],
+            "on": "above"
+          },
+          {
+            "type": "badge",
+            "x": 800,
+            "y": 360,
+            "text": "Q OR VQ WHITE",
+            "on": "quick"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nc-ex",
+      "kind": "diagram",
+      "beat": "example",
+      "motif": "radar",
+      "label": "ON THE BRIDGE",
+      "heading": "Your track passes south: alter",
+      "narration": "Approaching port, one lies ahead, the shoal south of it. Your track passes south of the buoy, over the shoal. Alter and pass north of the mark.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "zone",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                430,
+                470
+              ],
+              [
+                640,
+                460
+              ],
+              [
+                700,
+                560
+              ],
+              [
+                560,
+                640
+              ],
+              [
+                420,
+                600
+              ]
+            ],
+            "color": "#EF4444"
+          },
+          {
+            "type": "buoy",
+            "x": 560,
+            "y": 360,
+            "variant": "north",
+            "s": 0.8
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                150,
+                540
+              ],
+              [
+                850,
+                540
+              ]
+            ],
+            "color": "#EF4444",
+            "on": "track"
+          },
+          {
+            "type": "cross",
+            "x": 300,
+            "y": 480,
+            "on": "over"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                150,
+                540
+              ],
+              [
+                330,
+                260
+              ],
+              [
+                850,
+                260
+              ]
+            ],
+            "color": "#22E06B",
+            "mover": "ship",
+            "on": "Alter"
+          },
+          {
+            "type": "tick",
+            "x": 760,
+            "y": 180,
+            "on": "north of"
+          }
+        ],
+        "coast": "open"
+      }
+    },
+    {
+      "id": "nc-mis",
+      "kind": "diagram",
+      "beat": "mistake",
+      "motif": "weather",
+      "label": "COMMON MISTAKE",
+      "heading": "It is not a lateral mark",
+      "narration": "The common mistake: treating it like a lateral buoy, passed by your heading. A cardinal ignores your heading: north mark, north side.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "buoy",
+            "x": 280,
+            "y": 560,
+            "variant": "port",
+            "s": 1.4
+          },
+          {
+            "type": "buoy",
+            "x": 720,
+            "y": 560,
+            "variant": "north",
+            "s": 1.4
+          },
+          {
+            "type": "label",
+            "x": 280,
+            "y": 230,
+            "text": "BY HEADING",
+            "on": "lateral"
+          },
+          {
+            "type": "cross",
+            "x": 280,
+            "y": 340,
+            "on": "buoy"
+          },
+          {
+            "type": "badge",
+            "x": 720,
+            "y": 220,
+            "text": "NORTH SIDE",
+            "color": "#22E06B",
+            "on": "north side"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nc-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "motif": "anchor",
+      "label": "KEY TAKEAWAY",
+      "heading": "Cones up: pass to the north",
+      "narration": "Cones up: north. Always pass on the side the mark is named after."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IALA Maritime Buoyage System",
+      "publisher": "Trinity House",
+      "url": "https://trinityhouse.co.uk/mariners-information/navigation-buoys/iala-buoyage-system"
+    },
+    {
+      "title": "Chart 1, Section Q: IALA Maritime Buoyage System",
+      "publisher": "Canadian Hydrographic Service",
+      "url": "https://cartes.gc.ca/publications/chart1-carte1/sections/q-buoys/iala-eng.html"
+    },
+    {
+      "title": "Cardinal mark",
+      "publisher": "Wikipedia (IALA MBS summary)",
+      "url": "https://en.wikipedia.org/wiki/Cardinal_mark"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2027-01-02",
+    "notes": "IALA MBS: cardinal marks indicate that the navigable water lies to the named side of the mark; the quadrant is by compass bearing from the danger, independent of the vessel's heading (unlike lateral marks, which depend on the direction of buoyage). North cardinal: two black cones, both points up; black above yellow; light (when fitted) white, continuous quick (Q) or very quick (VQ). Cardinal marks are the same in IALA Region A and B. Example track is illustrative."
+  },
+  "meta": {
+    "description": "How to recognise a north cardinal mark in the IALA buoyage system: two black cones pointing up, black above yellow, and a continuous quick or very quick white light. The safe water lies to the north, so you pass north of it, whatever your heading.",
+    "keywords": [
+      "north cardinal mark",
+      "cardinal buoys",
+      "IALA buoyage system",
+      "which side to pass cardinal mark",
+      "cardinal mark topmark",
+      "buoy light characteristics",
+      "navigation buoys explained",
+      "deck cadet navigation"
+    ],
+    "hashtags": [
+      "#IALA",
+      "#Buoyage",
+      "#Navigation",
+      "#DeckCadet",
+      "#Seamanship"
+    ],
+    "question": "What topmark does a south cardinal mark carry?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Navigation",
+    "category": "Aids to navigation",
+    "subcategory": "IALA cardinal marks",
+    "concept": "North cardinal mark",
+    "microConcept": "Safe water lies to the named side; cones up, black over yellow, Q or VQ white",
+    "contentType": "Concept Explainer",
+    "audience": "Cadet / OOW",
+    "department": "deck",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "IALA Maritime Buoyage System",
+    "equipment": "Buoys and beacons",
+    "calculation": "None",
+    "operationalStage": "Coastal navigation",
+    "safetyCriticality": "high",
+    "series": "IALA buoyage",
+    "episode": 2,
+    "keyTakeaway": "Cones up: north. Always pass on the side the mark is named after.",
+    "commonMistake": "Treating a cardinal mark like a lateral mark and passing it by heading instead of by compass direction.",
+    "relatedTopics": [
+      "South cardinal mark: topmarks pointing down",
+      "East and west cardinal marks: the egg and the wine glass",
+      "Cardinal mark lights: think of a clock face",
+      "Isolated danger mark: two black balls"
+    ]
+  }
+}
