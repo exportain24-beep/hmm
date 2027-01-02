@@ -3315,5 +3315,38 @@
         "at": "2027-01-01T22:01:34.586Z"
       }
     }
+  },
+  "ad-2027-01-02-bulbous-bow-why": {
+    "title": "That round nose under the bow: what is it for?",
+    "fingerprint": "ad-bulbous-bow-why",
+    "producedAt": "2027-01-02T00:37:25.724Z",
+    "platforms": {
+      "youtube": {
+        "id": "pohvOz4ZtuM",
+        "url": "https://www.youtube.com/watch?v=pohvOz4ZtuM",
+        "at": "2027-01-02T02:00:08.862Z"
+      },
+      "facebook": {
+        "id": "4595823553967923",
+        "url": "https://www.facebook.com/reel/4595823553967923",
+        "at": "2027-01-02T02:00:31.019Z"
+      },
+      "instagram": {
+        "id": "17971877382253633",
+        "at": "2027-01-02T02:01:20.089Z"
+      },
+      "tiktok": {
+        "id": "6b385a716f411e80c7cddc89",
+        "at": "2027-01-02T02:01:31.353Z"
+      },
+      "linkedin": {
+        "id": "6b385a7c7dc5efb2738e781f",
+        "at": "2027-01-02T02:01:42.593Z"
+      },
+      "x": {
+        "id": "6b385a875871fb99d5bdfbaf",
+        "at": "2027-01-02T02:01:48.737Z"
+      }
+    }
   }
 }
