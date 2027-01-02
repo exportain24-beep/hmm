@@ -1,0 +1,268 @@
+{
+  "id": "ad-2027-01-02-two-lists-one-search",
+  "template": "site-compare",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "Master",
+    "Chief Officer",
+    "OOW",
+    "Ship Manager"
+  ],
+  "title": "Two sanctions lists, two websites. Or one search by IMO number",
+  "thumbnailText": "ONE SEARCH, TWO LISTS",
+  "aspect": "9:16",
+  "mood": "calm",
+  "promo": {
+    "service": "Sanctions check",
+    "guide": "sanctions-check",
+    "page": "https://heymariner.com/sanctions-check",
+    "guideUrl": "https://heymariner.com/guide/sanctions-check",
+    "style": "comparison",
+    "hook": "One ship. Two sanctions lists, on two websites. Or one search?",
+    "safety": "A first look, not legal advice.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2027-01-01.187932e3",
+    "facts": [
+      {
+        "fact": "One search in the sanctions lists of the United States (OFAC SDN) and the United Kingdom",
+        "source": "brief 6.17; live feed services.sanctions-check (2 Jan 2027, 06:58 UTC)"
+      },
+      {
+        "fact": "Type the IMO number: the safest search, because names change; then press Check",
+        "source": "guide sanctions-check, step 1"
+      },
+      {
+        "fact": "The IMO number stays with the hull, the name can change",
+        "source": "brief 6.17"
+      },
+      {
+        "fact": "No entry is not a clearance; a ship can be linked to a listed owner; for charter and bunker decisions ask the company's compliance office",
+        "source": "guide sanctions-check, step 3"
+      },
+      {
+        "fact": "Sanctions check is the service of the day",
+        "source": "live feed serviceOfTheDay (2 Jan 2027, 06:58 UTC)"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "sc-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "SANCTIONS",
+      "motif": "voyage",
+      "heading": "Two lists. Or one search?",
+      "narration": "One ship. Two sanctions lists, on two websites. Or one search?",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 640,
+            "variant": "tanker",
+            "len": 440,
+            "view": "side",
+            "on": "ship"
+          },
+          {
+            "type": "doc",
+            "x": 250,
+            "y": 240,
+            "text": "US LIST",
+            "on": "two"
+          },
+          {
+            "type": "doc",
+            "x": 750,
+            "y": 240,
+            "text": "UK LIST",
+            "on": "lists"
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 420,
+            "text": "ONE SEARCH?",
+            "color": "#C2410C",
+            "on": "search"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sc-old",
+      "kind": "diagram",
+      "beat": "context",
+      "label": "THE OLD WAY",
+      "motif": "inspection",
+      "heading": "List after list",
+      "narration": "The old way: open the United States list, then the United Kingdom list, and hope the name is spelled the same in both. Names change.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 200,
+            "y": 250,
+            "text": "US LIST",
+            "on": "united"
+          },
+          {
+            "type": "doc",
+            "x": 500,
+            "y": 250,
+            "text": "UK LIST",
+            "on": "kingdom"
+          },
+          {
+            "type": "ship",
+            "x": 420,
+            "y": 660,
+            "variant": "general",
+            "len": 380,
+            "view": "side",
+            "on": "name"
+          },
+          {
+            "type": "badge",
+            "x": 800,
+            "y": 250,
+            "text": "SAME NAME?",
+            "color": "#C2410C",
+            "on": "spelled"
+          },
+          {
+            "type": "cross",
+            "x": 800,
+            "y": 560,
+            "color": "#B3126E",
+            "on": "change"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sc-search",
+      "kind": "screen",
+      "beat": "example",
+      "label": "ONE SEARCH",
+      "motif": "bridge",
+      "heading": "Type the IMO number",
+      "narration": "On HeyMariner's Sanctions check, type the IMO number. It is the safest search, because it stays with the hull. Press Check, and the United States and United Kingdom lists are searched together.",
+      "screen": {
+        "src": "kit/screens/sanctions-check-1.webp",
+        "style": "tilt",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 500,
+          "zoom": 1.3,
+          "on": "type"
+        },
+        "marks": [
+          {
+            "on": "type",
+            "x": 18,
+            "y": 456,
+            "w": 397,
+            "h": 84,
+            "label": "IMO number",
+            "step": 1
+          },
+          {
+            "on": "check",
+            "x": 428,
+            "y": 460,
+            "w": 134,
+            "h": 76,
+            "label": "Check",
+            "step": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "sc-clear",
+      "kind": "screen",
+      "beat": "takeaway",
+      "label": "READ IT RIGHT",
+      "motif": "inspection",
+      "heading": "No entry is not a clearance",
+      "narration": "But no entry is not a clearance. A ship can be linked to a listed owner. For charter and bunker decisions, ask your company's compliance office.",
+      "screen": {
+        "src": "kit/screens/sanctions-check-3.webp",
+        "style": "phone",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 440,
+          "zoom": 1.25,
+          "on": "entry"
+        },
+        "marks": [
+          {
+            "on": "entry",
+            "x": 16,
+            "y": 364,
+            "w": 550,
+            "h": 108,
+            "label": "Not on these two lists",
+            "step": 3
+          },
+          {
+            "on": "owner",
+            "x": 18,
+            "y": 482,
+            "w": 530,
+            "h": 100,
+            "label": "Owner can still be listed",
+            "step": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "sc-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "A first look, not legal advice. Free, no account needed, on heymariner.com.",
+      "body": "Sanctions check. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner sanctions check guide",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/sanctions-check"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2027-01-02",
+    "notes": "Every fact from the HeyMariner video kit (brief 6.17, guide sanctions-check steps 1 and 3, live feed of 2 Jan 2027 06:58 UTC). No live figures used; figures on the screenshots are not read out."
+  },
+  "meta": {
+    "description": "Check a ship on the United States and United Kingdom sanctions lists in one search, by IMO number. And remember: no entry is not a clearance.",
+    "keywords": [
+      "sanctions check",
+      "IMO number",
+      "OFAC SDN",
+      "UK sanctions list",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#Sanctions",
+      "#ShipManagement",
+      "#Compliance"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-two-lists-one-search"
+  }
+}

@@ -39,3 +39,6 @@ date,service,guide,hook,format,main picture,file
 2027-01-02,Live ship map,live-ships,"Which ship is that, and where is she going?",walkthrough,live-ships-1,2027-01-02-5-ad-which-ship-is-that.json
 2027-01-02,Ship calculators (Compass error),compass-error,You took an azimuth. Is the compass error east or west?,calculator,compass-error-1,2027-01-03-1-ad-compass-error-east-west.json
 2027-01-02,Route Exchange (share a route),share-route,Hours of careful work on one route. Then the next ship starts again from an empty chart.,problem-solution,share-route-1,2027-01-03-2-ad-route-made-twice.json
+2027-01-02,Sanctions check,sanctions-check,"One ship. Two sanctions lists, on two websites. Or one search?",comparison,sanctions-check-3,2027-01-02-6-ad-two-lists-one-search.json
+2027-01-02,Seafarer CV maker,seafarer-cv,"The crewing office asks for your sea time, ship by ship, month by month. Do you add it up by hand?",teaser,seafarer-cv-2,2027-01-02-7-ad-sea-time-added-up.json
+2027-01-02,Ship calculators (True wind),true-wind,The anemometer says the wind is fine on the bow. Is that the real wind?,lesson-to-tool,true-wind-2,2027-01-02-8-ad-anemometer-two-winds.json

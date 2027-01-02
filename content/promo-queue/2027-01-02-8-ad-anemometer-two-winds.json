@@ -1,0 +1,323 @@
+{
+  "id": "ad-2027-01-02-anemometer-two-winds",
+  "template": "site-lesson",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "OOW",
+    "Deck Cadet",
+    "Master",
+    "Chief Officer"
+  ],
+  "title": "Your anemometer shows two winds at once. Find the true wind",
+  "thumbnailText": "TWO WINDS IN ONE",
+  "aspect": "9:16",
+  "mood": "curious",
+  "promo": {
+    "service": "Ship calculators (True wind)",
+    "guide": "true-wind",
+    "page": "https://heymariner.com/tools/true-wind-calculator",
+    "guideUrl": "https://heymariner.com/guide/true-wind",
+    "style": "lesson-to-tool",
+    "hook": "The anemometer says the wind is fine on the bow. Is that the real wind?",
+    "safety": "To check your own sum and to study. The approved documents of your ship come first.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2027-01-01.187932e3",
+    "facts": [
+      {
+        "fact": "The anemometer on a moving ship shows the wind and the ship's own movement together",
+        "source": "brief 6.16 (True wind)"
+      },
+      {
+        "fact": "Type true heading and speed of the ship, choose the side of the wind and type its angle from the bow",
+        "source": "guide true-wind, step 1"
+      },
+      {
+        "fact": "Type the relative wind speed from the anemometer; the dark field shows where the true wind comes from, its speed and force",
+        "source": "guide true-wind, step 2"
+      },
+      {
+        "fact": "Result: direction and speed of the true wind, with the Beaufort force",
+        "source": "guide true-wind, result"
+      },
+      {
+        "fact": "With strong current or leeway use course and speed over the ground",
+        "source": "guide true-wind, when it does not work"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "tw-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "ANEMOMETER",
+      "motif": "weather",
+      "heading": "Is that the real wind?",
+      "narration": "The anemometer says the wind is fine on the bow. Is that the real wind?",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 460,
+            "y": 600,
+            "variant": "bulk",
+            "len": 500,
+            "view": "side",
+            "on": "anemometer"
+          },
+          {
+            "type": "arrow",
+            "x": 940,
+            "y": 330,
+            "to": [
+              740,
+              450
+            ],
+            "color": "#0B7482",
+            "on": "wind"
+          },
+          {
+            "type": "ring",
+            "x": 700,
+            "y": 530,
+            "r2": 60,
+            "color": "#0B7482",
+            "on": "bow"
+          },
+          {
+            "type": "badge",
+            "x": 300,
+            "y": 230,
+            "text": "REAL WIND?",
+            "color": "#C2410C",
+            "on": "real"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tw-two",
+      "kind": "diagram",
+      "beat": "explain",
+      "label": "TWO WINDS IN ONE",
+      "motif": "weather",
+      "heading": "True wind + your own movement",
+      "narration": "On a moving ship, the anemometer measures two winds at once. The true wind over the sea, and the wind made by the ship's own movement.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 380,
+            "y": 680,
+            "variant": "general",
+            "len": 420,
+            "view": "side",
+            "on": "ship"
+          },
+          {
+            "type": "gauge",
+            "x": 820,
+            "y": 560,
+            "value": 0.6,
+            "text": "RELATIVE",
+            "on": "anemometer"
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 140,
+            "text": "2 WINDS",
+            "color": "#C2410C",
+            "on": "two"
+          },
+          {
+            "type": "arrow",
+            "x": 120,
+            "y": 280,
+            "to": [
+              400,
+              280
+            ],
+            "color": "#0B7482",
+            "on": "true"
+          },
+          {
+            "type": "text",
+            "x": 260,
+            "y": 230,
+            "text": "TRUE WIND",
+            "on": "sea"
+          },
+          {
+            "type": "arrow",
+            "x": 880,
+            "y": 380,
+            "to": [
+              600,
+              380
+            ],
+            "color": "#0B7482",
+            "on": "made"
+          },
+          {
+            "type": "text",
+            "x": 740,
+            "y": 330,
+            "text": "SHIP'S MOVEMENT",
+            "on": "movement"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tw-input",
+      "kind": "screen",
+      "beat": "example",
+      "label": "TRUE WIND CALCULATOR",
+      "motif": "bridge",
+      "heading": "Heading, speed, side, angle",
+      "narration": "On HeyMariner's true wind calculator, type the ship's true heading and speed, choose the side of the wind, and its angle from the bow.",
+      "screen": {
+        "src": "kit/screens/true-wind-1.webp",
+        "style": "phone",
+        "tone": "dark",
+        "focus": {
+          "x": 292,
+          "y": 420,
+          "zoom": 1.15,
+          "on": "type"
+        },
+        "marks": [
+          {
+            "on": "heading",
+            "x": 56,
+            "y": 172,
+            "w": 473,
+            "h": 70,
+            "label": "Ship's heading, true",
+            "step": 1
+          },
+          {
+            "on": "speed",
+            "x": 56,
+            "y": 307,
+            "w": 473,
+            "h": 70,
+            "label": "Ship's speed",
+            "step": 2
+          },
+          {
+            "on": "side",
+            "x": 56,
+            "y": 442,
+            "w": 473,
+            "h": 70,
+            "label": "Wind on the",
+            "step": 3
+          },
+          {
+            "on": "angle",
+            "x": 50,
+            "y": 572,
+            "w": 484,
+            "h": 82,
+            "label": "Relative wind angle",
+            "step": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "tw-result",
+      "kind": "screen",
+      "beat": "takeaway",
+      "label": "THE TRUE WIND",
+      "motif": "weather",
+      "heading": "Direction, speed and force",
+      "narration": "Then the relative wind speed from the anemometer. The dark field gives where the true wind comes from, its speed and its Beaufort force. With strong current or leeway, use course and speed over the ground.",
+      "screen": {
+        "src": "kit/screens/true-wind-2.webp",
+        "style": "tilt",
+        "tone": "light",
+        "focus": {
+          "x": 292,
+          "y": 300,
+          "zoom": 1.2,
+          "on": "dark"
+        },
+        "marks": [
+          {
+            "on": "relative",
+            "x": 52,
+            "y": 72,
+            "w": 482,
+            "h": 82,
+            "label": "Relative wind speed",
+            "step": 5
+          },
+          {
+            "on": "dark",
+            "x": 26,
+            "y": 190,
+            "w": 534,
+            "h": 170,
+            "label": "True wind",
+            "step": 6
+          },
+          {
+            "on": "beaufort",
+            "x": 40,
+            "y": 392,
+            "w": 505,
+            "h": 58,
+            "label": "Beaufort force",
+            "step": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "tw-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "True wind calculator. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner true wind guide",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/true-wind"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2027-01-02",
+    "notes": "Every fact from the HeyMariner video kit (brief 6.16, guide true-wind steps 1-2 and notes). No live figures used; example figures on the screenshots are not read out."
+  },
+  "meta": {
+    "description": "On a moving ship the anemometer shows the true wind and your own movement together. Type heading, speed and the relative wind, and get the true wind with its Beaufort force.",
+    "keywords": [
+      "true wind",
+      "relative wind",
+      "anemometer",
+      "Beaufort",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#Meteorology",
+      "#Navigation",
+      "#DeckOfficer"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-anemometer-two-winds"
+  }
+}

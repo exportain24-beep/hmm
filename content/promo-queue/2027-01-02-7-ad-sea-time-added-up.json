@@ -1,0 +1,163 @@
+{
+  "id": "ad-2027-01-02-sea-time-added-up",
+  "template": "site-teaser",
+  "pillar": "heymariner",
+  "series": "HeyMariner Tools",
+  "audience": [
+    "Deck Cadet",
+    "OOW",
+    "Engineer",
+    "Rating"
+  ],
+  "title": "Your sea time, added up by itself: HeyMariner Seafarer CV maker",
+  "thumbnailText": "SEA TIME, ADDED UP",
+  "aspect": "9:16",
+  "mood": "curious",
+  "promo": {
+    "service": "Seafarer CV maker",
+    "guide": "seafarer-cv",
+    "page": "https://heymariner.com/jobs/cv",
+    "guideUrl": "https://heymariner.com/guide/seafarer-cv",
+    "style": "teaser",
+    "hook": "The crewing office asks for your sea time, ship by ship, month by month. Do you add it up by hand?",
+    "safety": "Check every date against your own papers. Never write certificate or passport numbers.",
+    "freeLine": "Free, no account needed.",
+    "kitVersion": "2027-01-01.187932e3",
+    "facts": [
+      {
+        "fact": "Press Add a ship and give ship, type, rank and both dates; the months are added up by themselves",
+        "source": "guide seafarer-cv, step 2"
+      },
+      {
+        "fact": "Sea time is added up, papers that end soon are marked, A4 PDF without an account",
+        "source": "live feed services.seafarer-cv (2 Jan 2027, 06:58 UTC); video-brief.md section 1"
+      },
+      {
+        "fact": "Get it as PDF works at once, without an account",
+        "source": "guide seafarer-cv, step 4"
+      },
+      {
+        "fact": "Do not write certificate or passport numbers (safety line)",
+        "source": "guide seafarer-cv, step 3 (brief section 6 has no CV safety line)"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "cv-hook",
+      "kind": "diagram",
+      "beat": "hook",
+      "label": "NEXT CONTRACT",
+      "motif": "voyage",
+      "heading": "Sea time, month by month",
+      "narration": "The crewing office asks for your sea time, ship by ship, month by month. Do you add it up by hand?",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "doc",
+            "x": 220,
+            "y": 250,
+            "text": "CV",
+            "on": "office"
+          },
+          {
+            "type": "ship",
+            "x": 560,
+            "y": 660,
+            "variant": "general",
+            "len": 400,
+            "view": "side",
+            "on": "ship"
+          },
+          {
+            "type": "clock",
+            "x": 200,
+            "y": 560,
+            "value": 0.4,
+            "on": "month"
+          },
+          {
+            "type": "badge",
+            "x": 780,
+            "y": 250,
+            "text": "BY HAND?",
+            "color": "#C2410C",
+            "on": "hand"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cv-tool",
+      "kind": "screen",
+      "beat": "example",
+      "label": "SEAFARER CV MAKER",
+      "motif": "inspection",
+      "heading": "Add a ship. The months add up.",
+      "narration": "On HeyMariner's Seafarer CV maker, press Add a ship and give both dates. The months are added up by themselves. Get it as PDF, with no account.",
+      "screen": {
+        "src": "kit/screens/seafarer-cv-2.webp",
+        "style": "float",
+        "tone": "dark",
+        "focus": {
+          "x": 165,
+          "y": 620,
+          "zoom": 1.4,
+          "on": "press"
+        },
+        "marks": [
+          {
+            "on": "press",
+            "x": 52,
+            "y": 606,
+            "w": 226,
+            "h": 84,
+            "label": "Add a ship",
+            "step": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "cv-end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "heading": "",
+      "narration": "Free, no account needed, on heymariner.com.",
+      "body": "Seafarer CV maker. Free, no account needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HeyMariner seafarer CV guide",
+      "publisher": "HeyMariner",
+      "url": "https://heymariner.com/guide/seafarer-cv"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner ad desk",
+    "checkedAt": "2027-01-02",
+    "notes": "Every fact from the HeyMariner video kit (guide seafarer-cv steps 2-4, live feed of 2 Jan 2027 06:58 UTC). No live figures used."
+  },
+  "meta": {
+    "description": "Add each ship and both dates, and the months of sea time are added up for you. Take your CV as an A4 PDF.",
+    "keywords": [
+      "seafarer CV",
+      "sea time",
+      "crewing",
+      "CV maker",
+      "HeyMariner"
+    ],
+    "hashtags": [
+      "#SeafarerCV",
+      "#SeaTime",
+      "#MaritimeJobs"
+    ]
+  },
+  "origin": {
+    "type": "queue",
+    "fingerprint": "ad-sea-time-added-up"
+  }
+}
