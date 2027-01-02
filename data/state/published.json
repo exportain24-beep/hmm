@@ -3608,5 +3608,38 @@
         "at": "2027-01-02T13:37:27.600Z"
       }
     }
+  },
+  "ad-2027-01-02-anemometer-two-winds": {
+    "title": "Your anemometer shows two winds at once. Find the true wind",
+    "fingerprint": "ad-anemometer-two-winds",
+    "producedAt": "2027-01-02T14:40:35.555Z",
+    "platforms": {
+      "youtube": {
+        "id": "qtCfERuWQLk",
+        "url": "https://www.youtube.com/watch?v=qtCfERuWQLk",
+        "at": "2027-01-02T16:00:21.130Z"
+      },
+      "facebook": {
+        "id": "1825632715200671",
+        "url": "https://www.facebook.com/reel/1825632715200671",
+        "at": "2027-01-02T16:00:38.677Z"
+      },
+      "instagram": {
+        "id": "18140275480776076",
+        "at": "2027-01-02T16:01:32.601Z"
+      },
+      "tiktok": {
+        "id": "6b391f61392b2fb2d35d4391",
+        "at": "2027-01-02T16:01:48.585Z"
+      },
+      "linkedin": {
+        "id": "6b391f6d5491fab350ce18c2",
+        "at": "2027-01-02T16:02:00.080Z"
+      },
+      "x": {
+        "id": "6b391f7a5871fb99d513d108",
+        "at": "2027-01-02T16:02:08.747Z"
+      }
+    }
   }
 }
