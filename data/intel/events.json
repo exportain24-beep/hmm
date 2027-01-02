@@ -4819,6 +4819,116 @@
      "at": "2027-01-02T13:20Z"
     }
    ]
+  },
+  "HM-2027-010206": {
+   "eventId": "HM-2027-010206",
+   "slug": "tanker-hit-two-projectiles-gulf-of-oman",
+   "type": "security",
+   "title": "Tanker Hit by Two Projectiles in Gulf of Oman",
+   "location": "GULF OF OMAN, 44 NM NW OF MINA AL FAHAL",
+   "eventDate": "2027-01-02T10:00Z",
+   "reportDate": "2027-01-02",
+   "effectiveDate": null,
+   "sources": [
+    {
+     "title": "UKMTO Warning 004-27: Two projectiles hit tanker in Gulf of Oman, master reports",
+     "publisher": "DEFCON Level (reproducing UKMTO Warning 004-27)",
+     "url": "https://www.defconlevel.com/alert/2027-01-02-ukmto-two-projectiles-hit-tanker-in-gulf-of-oman-master-reports",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "Vessel hit by two 'unknown projectiles' in Gulf of Oman: UKMTO",
+     "publisher": "Middle East Eye (citing UKMTO)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/vessel-hit-two-unknown-projectiles-gulf-oman-ukmto",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "UKMTO: Tanker comes under fire in Gulf of Oman",
+     "publisher": "APA (citing UKMTO)",
+     "url": "https://en.apa.az/asia/ukmto-tanker-comes-under-fire-in-gulf-of-oman-545881",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "UKMTO Advisory 003-27 (Strait of Hormuz military activity, electronic interference)",
+     "publisher": "UK Maritime Trade Operations (UKMTO)",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20270102-ukmto_advisory_1-003_27.pdf",
+     "date": "2027-01-02"
+    }
+   ],
+   "verifiedFacts": [
+    "UKMTO 004-27 (master report): tanker in transit struck by two unknown projectiles at 1000 UTC 2 Jan 2027, 44 nm NW of Mina Al Fahal, Oman",
+    "Smoke in the accommodation block",
+    "All crew safe and accounted for"
+   ],
+   "unverifiedClaims": [
+    "Vessel name, flag, cargo",
+    "Full damage and any pollution",
+    "Attacker / weapon type"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 67,
+   "scoreBreakdown": {
+    "recency": 19,
+    "safety": 15,
+    "operational": 11,
+    "regulatory": 2,
+    "human": 4,
+    "industry": 7,
+    "source": 9
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2027-01-02T16:10Z",
+   "notes": "2 Jan 15:48 desk run: quota 1 (18:22 slot; 15:22 taken by breaking HM-2027-010205). Distinct from 002-27 (HM-2027-010202, 31 Dec) and Sohar (HM-2027-010106). Struck before the IRGC ban (13:30 GMT). Update card only if vessel named with casualties, serious damage or pollution.",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2027-01-02T1822-tanker-hit-two-projectiles-gulf-of-oman.json",
+     "breaking": false,
+     "at": "2027-01-02T16:10Z"
+    }
+   ]
+  },
+  "HM-2027-010207": {
+   "eventId": "HM-2027-010207",
+   "slug": "ukmto-005-27-tanker-struck-jizan",
+   "type": "security",
+   "title": "UKMTO 005-27: Tanker Struck Near Jizan",
+   "location": "NEAR JIZAN, SAUDI ARABIA",
+   "eventDate": "2027-01-02T11:10Z",
+   "reportDate": "2027-01-02",
+   "effectiveDate": null,
+   "sources": [
+    {
+     "title": "UKMTO: Projectile Strikes Tanker Near Jizan, Saudi Arabia",
+     "publisher": "DEFCON Level (reproducing UKMTO Warning 005-27)",
+     "url": "https://www.defconlevel.com/alert/2027-01-02-ukmto-projectile-strikes-tanker-near-jizan-saudi-arabia",
+     "date": "2027-01-02"
+    }
+   ],
+   "verifiedFacts": [],
+   "unverifiedClaims": [
+    "UKMTO 005-27 (single relay): unknown projectile struck a tanker near Jizan at 1110 UTC 2 Jan; fire extinguished; crew safe; no environmental impact reported",
+    "Vessel identity, exact position"
+   ],
+   "conflicts": [],
+   "verificationStatus": "UNCONFIRMED",
+   "priorityScore": 52,
+   "scoreBreakdown": {
+    "recency": 19,
+    "safety": 12,
+    "operational": 8,
+    "regulatory": 1,
+    "human": 2,
+    "industry": 5,
+    "source": 5
+   },
+   "status": "monitoring",
+   "published": false,
+   "last_updated": "2027-01-02T16:10Z",
+   "notes": "Single relay source so far; distinct from the 30 Dec Jazan refinery strike (HM-2026-123103). Card only if corroborated with vessel, damage or casualty detail.",
+   "versions": []
   }
  }
 }

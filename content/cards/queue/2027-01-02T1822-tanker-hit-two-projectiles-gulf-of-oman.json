@@ -1,0 +1,79 @@
+{
+  "id": "tanker-hit-two-projectiles-gulf-of-oman",
+  "type": "security",
+  "headline": "Tanker Hit by Two Projectiles in Gulf of Oman",
+  "headlineAccent": "Gulf of Oman",
+  "subheadline": "Is your crew drilled for a strike at sea?",
+  "location": "OFF MINA AL FAHAL, OMAN",
+  "dateLabel": "2 JAN 2027",
+  "insight": "UKMTO 004-27: two unknown projectiles struck a transiting tanker 44 nm NW of Mina Al Fahal at 1000 UTC. Smoke in the accommodation; all crew safe.",
+  "eventId": "HM-2027-010206",
+  "priorityScore": 67,
+  "publishAtUtc": "2027-01-02T18:22:00Z",
+  "pillar": "news",
+  "audience": [
+    "Masters",
+    "Ship Security Officers",
+    "Company Security Officers",
+    "Tanker Officers",
+    "Seafarers"
+  ],
+  "sources": [
+    {
+      "title": "UKMTO Warning 004-27: Two projectiles hit tanker in Gulf of Oman, master reports",
+      "publisher": "DEFCON Level (reproducing UKMTO Warning 004-27)",
+      "url": "https://www.defconlevel.com/alert/2027-01-02-ukmto-two-projectiles-hit-tanker-in-gulf-of-oman-master-reports",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "Vessel hit by two 'unknown projectiles' in Gulf of Oman: UKMTO",
+      "publisher": "Middle East Eye (citing UKMTO)",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/vessel-hit-two-unknown-projectiles-gulf-oman-ukmto",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "UKMTO: Tanker comes under fire in Gulf of Oman",
+      "publisher": "APA (citing UKMTO)",
+      "url": "https://en.apa.az/asia/ukmto-tanker-comes-under-fire-in-gulf-of-oman-545881",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "UKMTO Advisory 003-27 (Strait of Hormuz military activity, electronic interference)",
+      "publisher": "UK Maritime Trade Operations (UKMTO)",
+      "url": "https://www.ukmto.org/-/media/ukmto/products/20270102-ukmto_advisory_1-003_27.pdf",
+      "date": "2027-01-02"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2027-01-02T16:10:00Z",
+    "notes": "CORROBORATED: UKMTO Warning 004-27 reproduced consistently by DEFCON Level, Middle East Eye (12:55 GMT) and APA: tanker in transit struck by two unknown projectiles at 1000 UTC 2 Jan 2027, 44 nm NW of Mina Al Fahal (Muscat), Gulf of Oman; smoke in the accommodation block; all crew safe and accounted for; master-reported. Event date = report date (2 Jan). Not stated and not used: vessel name, flag, attacker, full damage, pollution. Struck before the IRGC terminal ban took effect (13:30 GMT), so not framed as an attack under the ban. Separate UKMTO 005-27 (tanker struck near Jizan, fire out, crew safe) is single-source so far and is kept out of the card. Photo: U.S. Navy public-domain photo of a tanker damaged in the Gulf of Oman in June 2019 (Kokuka Courageous), representative only."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1906/5484057/2000w_q95.jpg",
+    "credit": "MC3 Jason Waite, U.S. Navy / DVIDS",
+    "license": "Public domain (U.S. government work)",
+    "representative": true
+  },
+  "meta": {
+    "description": "UKMTO Warning 004-27 says a tanker transiting the Gulf of Oman was struck by two unknown projectiles at 1000 UTC on 2 January 2027, about 44 nautical miles north-west of Mina Al Fahal, Oman. The master reported smoke in the accommodation block; all crew are safe and accounted for, and the full extent of damage is not yet known. The vessel has not been named and no group has claimed the attack. UKMTO advises ships to transit with caution, report suspicious activity and expect electronic interference in and around the Strait of Hormuz.",
+    "keywords": [
+      "UKMTO 004-27",
+      "Gulf of Oman",
+      "tanker attack",
+      "Mina Al Fahal",
+      "maritime security",
+      "projectile strike"
+    ],
+    "hashtags": [
+      "#MaritimeSecurity",
+      "#UKMTO",
+      "#GulfOfOman",
+      "#Tankers",
+      "#Seafarers"
+    ],
+    "question": "How often does your crew drill for fire and smoke in the accommodation?",
+    "altText": "U.S. Navy photo of a damaged tanker in the Gulf of Oman, representative image, with the headline Tanker Hit by Two Projectiles in Gulf of Oman."
+  }
+}
