@@ -3348,5 +3348,37 @@
         "at": "2027-01-02T02:01:48.737Z"
       }
     }
+  },
+  "2027-01-01-portable-fire-extinguishers-water-foam-co2-powder": {
+    "title": "Which fire extinguisher for which fire? Water, foam, CO2 and powder on a ship",
+    "producedAt": "2027-01-02T02:52:05.877Z",
+    "platforms": {
+      "youtube": {
+        "id": "3CfstfkZtxw",
+        "url": "https://www.youtube.com/watch?v=3CfstfkZtxw",
+        "at": "2027-01-02T04:00:08.350Z"
+      },
+      "facebook": {
+        "id": "1187040157289012",
+        "url": "https://www.facebook.com/reel/1187040157289012",
+        "at": "2027-01-02T04:00:22.683Z"
+      },
+      "instagram": {
+        "id": "18366885214222683",
+        "at": "2027-01-02T04:01:53.899Z"
+      },
+      "tiktok": {
+        "id": "6b3876b24ded4d9c914ff8f0",
+        "at": "2027-01-02T04:02:05.047Z"
+      },
+      "linkedin": {
+        "id": "6b3876be5871fb99d5c893cc",
+        "at": "2027-01-02T04:02:16.315Z"
+      },
+      "x": {
+        "id": "6b3876c94ded4d9c915000a8",
+        "at": "2027-01-02T04:02:25.405Z"
+      }
+    }
   }
 }
