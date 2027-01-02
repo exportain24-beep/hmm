@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:31:35.586Z",
+  "updatedAt": "2027-01-02T07:24:43.866Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -48,7 +48,7 @@
       "publishedAt": "2026-12-31T16:05:21.000Z",
       "score": 54,
       "scores": {
-        "recency": 0.41,
+        "recency": 0.4,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -96,7 +96,7 @@
       "publishedAt": "2026-12-31T18:34:49.000Z",
       "score": 50,
       "scores": {
-        "recency": 0.44,
+        "recency": 0.43,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -144,37 +144,13 @@
       "publishedAt": "2026-12-31T22:49:08.000Z",
       "score": 46,
       "scores": {
-        "recency": 0.48,
+        "recency": 0.47,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
         "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "1e63e447e00c29df670bafa70a78897cd75f4650",
-      "storyKey": "1b739c44ff2caf417d453d8f04c5b9c1bcb028a9",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Vehicle Carrier Ablaze After Attack Off UAE Coast",
-      "url": "https://gcaptain.com/vehicle-carrier-ablaze-after-attack-off-uae-coast/",
-      "summary": "A vehicle carrier has reportedly been struck by an unidentified projectile in the Gulf of Oman, sparking an onboard fire in the latest attack on commercial shipping amid the ongoing...",
-      "publishedAt": "2026-12-30T15:41:39.000Z",
-      "score": 45,
-      "scores": {
-        "recency": 0.23,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0.5,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -192,7 +168,7 @@
       "publishedAt": "2027-01-01T18:51:13.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.76,
+        "recency": 0.75,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -216,7 +192,7 @@
       "publishedAt": "2027-01-01T16:21:56.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.72,
+        "recency": 0.71,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -224,30 +200,6 @@
         "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "82bc8aac0c0301f10012780760da68efe8afb60c",
-      "storyKey": "b8513a204b2e5f0fcf0ff0b206c05896e484e717",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Sanctioned Russian Cargo Ship Heads into the Med",
-      "url": "https://maritime-executive.com/article/sanctioned-russian-cargo-ship-heads-into-the-med",
-      "summary": "The Russian military cargo vessel Mikhail Britnev (IMO 9081370), which is owned by Arkhangelsk-based Eko Shipping, has been sanctioned by the US, UK,...",
-      "publishedAt": "2026-12-31T15:18:11.000Z",
-      "score": 45,
-      "scores": {
-        "recency": 0.4,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0.5,
         "corroboratingOutlets": 1
       }
     },
@@ -276,6 +228,54 @@
       }
     },
     {
+      "fingerprint": "1e63e447e00c29df670bafa70a78897cd75f4650",
+      "storyKey": "1b739c44ff2caf417d453d8f04c5b9c1bcb028a9",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Vehicle Carrier Ablaze After Attack Off UAE Coast",
+      "url": "https://gcaptain.com/vehicle-carrier-ablaze-after-attack-off-uae-coast/",
+      "summary": "A vehicle carrier has reportedly been struck by an unidentified projectile in the Gulf of Oman, sparking an onboard fire in the latest attack on commercial shipping amid the ongoing...",
+      "publishedAt": "2026-12-30T15:41:39.000Z",
+      "score": 44,
+      "scores": {
+        "recency": 0.23,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "82bc8aac0c0301f10012780760da68efe8afb60c",
+      "storyKey": "b8513a204b2e5f0fcf0ff0b206c05896e484e717",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Sanctioned Russian Cargo Ship Heads into the Med",
+      "url": "https://maritime-executive.com/article/sanctioned-russian-cargo-ship-heads-into-the-med",
+      "summary": "The Russian military cargo vessel Mikhail Britnev (IMO 9081370), which is owned by Arkhangelsk-based Eko Shipping, has been sanctioned by the US, UK,...",
+      "publishedAt": "2026-12-31T15:18:11.000Z",
+      "score": 44,
+      "scores": {
+        "recency": 0.4,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0.5,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "b90bef05bc72e5cd0c1225e6caad9fefdf260a24",
       "storyKey": "f774078f3d7e61fb27d6cb21266d61b8cc3f04a4",
       "sourceId": "marineinsight",
@@ -288,7 +288,7 @@
       "publishedAt": "2026-12-30T12:52:33.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.22,
+        "recency": 0.21,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -312,7 +312,7 @@
       "publishedAt": "2026-12-30T10:06:55.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.21,
+        "recency": 0.2,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -360,37 +360,13 @@
       "publishedAt": "2026-12-30T10:08:00.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.21,
+        "recency": 0.2,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0.5,
         "shareability": 1,
         "visualPotential": 0.5,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "41fa92b964f18cdebbd75a32aa98b1b56ac1dc22",
-      "storyKey": "0e732bbc18396787fea61d492b512eb43f1bbb30",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "The Most Popular Editorials That Appeared on The Maritime Executive in 2026",
-      "url": "https://maritime-executive.com/article/top-10-editorials-of-2026",
-      "summary": "Guest posts and opinion pieces are an important part of the content we share with readers at The Maritime Executive. We are grateful to our guest auth...",
-      "publishedAt": "2027-01-01T18:59:02.000Z",
-      "score": 40,
-      "scores": {
-        "recency": 0.77,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -408,7 +384,7 @@
       "publishedAt": "2027-01-01T17:14:04.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.74,
+        "recency": 0.72,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -416,30 +392,6 @@
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0.5,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "a936f30fe340602d4be5baef10a2d285f0edc84f",
-      "storyKey": "4fb4b545db651b119bb10e25f0d731bb113de128",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Novorossiysk Port Gives Owner One Full Year to Refloat Grounded Freighter",
-      "url": "https://maritime-executive.com/article/novorossiysk-port-gives-owner-one-full-year-to-refloat-grounded-freighter",
-      "summary": "The grounded cargo ship Shelekhov appears set for an extended stay just off the shores of a beachside resort in Kabardinka, Russia. The ship drifted a...",
-      "publishedAt": "2026-12-31T20:30:00.000Z",
-      "score": 40,
-      "scores": {
-        "recency": 0.46,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
     },
@@ -516,6 +468,30 @@
       }
     },
     {
+      "fingerprint": "41fa92b964f18cdebbd75a32aa98b1b56ac1dc22",
+      "storyKey": "0e732bbc18396787fea61d492b512eb43f1bbb30",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "The Most Popular Editorials That Appeared on The Maritime Executive in 2026",
+      "url": "https://maritime-executive.com/article/top-10-editorials-of-2026",
+      "summary": "Guest posts and opinion pieces are an important part of the content we share with readers at The Maritime Executive. We are grateful to our guest auth...",
+      "publishedAt": "2027-01-01T18:59:02.000Z",
+      "score": 39,
+      "scores": {
+        "recency": 0.75,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "6b7c1ae9e24caf514a12ffb2378283da0a32d163",
       "storyKey": "d04632fb7414b9f9fbae76faf66f3d8f1e318af4",
       "sourceId": "marex",
@@ -528,7 +504,7 @@
       "publishedAt": "2027-01-01T18:03:55.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.75,
+        "recency": 0.73,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -552,9 +528,33 @@
       "publishedAt": "2027-01-01T16:23:01.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.72,
+        "recency": 0.71,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "a936f30fe340602d4be5baef10a2d285f0edc84f",
+      "storyKey": "4fb4b545db651b119bb10e25f0d731bb113de128",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Novorossiysk Port Gives Owner One Full Year to Refloat Grounded Freighter",
+      "url": "https://maritime-executive.com/article/novorossiysk-port-gives-owner-one-full-year-to-refloat-grounded-freighter",
+      "summary": "The grounded cargo ship Shelekhov appears set for an extended stay just off the shores of a beachside resort in Kabardinka, Russia. The ship drifted a...",
+      "publishedAt": "2026-12-31T20:30:00.000Z",
+      "score": 39,
+      "scores": {
+        "recency": 0.45,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -648,7 +648,7 @@
       "publishedAt": "2026-12-31T10:07:46.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.36,
+        "recency": 0.35,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -672,7 +672,7 @@
       "publishedAt": "2027-01-01T16:21:10.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.72,
+        "recency": 0.71,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -696,7 +696,7 @@
       "publishedAt": "2026-12-31T12:07:59.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -744,7 +744,7 @@
       "publishedAt": "2026-12-30T19:52:36.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.26,
+        "recency": 0.25,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -768,7 +768,7 @@
       "publishedAt": "2026-12-30T23:27:52.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.28,
+        "recency": 0.27,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -864,7 +864,7 @@
       "publishedAt": "2026-12-30T10:30:00.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.21,
+        "recency": 0.2,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -912,7 +912,7 @@
       "publishedAt": "2026-12-30T09:59:04.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.21,
+        "recency": 0.2,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -960,7 +960,7 @@
       "publishedAt": "2026-12-31T19:44:00.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.45,
+        "recency": 0.44,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1032,7 +1032,7 @@
       "publishedAt": "2026-12-31T19:50:30.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.45,
+        "recency": 0.44,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1060,30 +1060,6 @@
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "f79f57400ec115f2e3502eb7a99428480583d726",
-      "storyKey": "b892ff549e25a70c057581429047eaaeac66ee7b",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes",
-      "url": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/",
-      "summary": "Iran said on Thursday that it was ready for a return to open warfare after US President Donald Trump reportedly met top security officials to discuss next steps in the conflict including a possible resumption of military action.",
-      "publishedAt": "2026-12-31T12:50:41.000Z",
-      "score": 33,
-      "scores": {
-        "recency": 0.38,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
@@ -1140,6 +1116,30 @@
       }
     },
     {
+      "fingerprint": "f79f57400ec115f2e3502eb7a99428480583d726",
+      "storyKey": "b892ff549e25a70c057581429047eaaeac66ee7b",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes",
+      "url": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/",
+      "summary": "Iran said on Thursday that it was ready for a return to open warfare after US President Donald Trump reportedly met top security officials to discuss next steps in the conflict including a possible resumption of military action.",
+      "publishedAt": "2026-12-31T12:50:41.000Z",
+      "score": 32,
+      "scores": {
+        "recency": 0.37,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "ba26fbf79281c5d5dcc4a3545ff73a28179bddc7",
       "storyKey": "826ebaf6c6929b5f098efe41cfd47d46169293d3",
       "sourceId": "splash247",
@@ -1152,7 +1152,7 @@
       "publishedAt": "2026-12-31T10:00:00.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.36,
+        "recency": 0.35,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1176,7 +1176,7 @@
       "publishedAt": "2026-12-30T19:46:38.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.26,
+        "recency": 0.25,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1200,7 +1200,7 @@
       "publishedAt": "2026-12-30T12:51:53.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.22,
+        "recency": 0.21,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1224,7 +1224,7 @@
       "publishedAt": "2026-12-30T17:47:13.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.25,
+        "recency": 0.24,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1344,7 +1344,7 @@
       "publishedAt": "2026-12-31T21:50:50.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.47,
+        "recency": 0.46,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1368,7 +1368,7 @@
       "publishedAt": "2026-12-31T19:37:00.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.45,
+        "recency": 0.44,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1464,7 +1464,7 @@
       "publishedAt": "2026-12-31T12:04:48.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1488,7 +1488,7 @@
       "publishedAt": "2026-12-31T12:48:12.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1560,7 +1560,7 @@
       "publishedAt": "2026-12-31T02:10:00.000Z",
       "score": 26,
       "scores": {
-        "recency": 0.3,
+        "recency": 0.29,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1584,7 +1584,7 @@
       "publishedAt": "2027-01-01T01:15:00.000Z",
       "score": 24,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.5,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1728,7 +1728,7 @@
       "publishedAt": "2026-12-31T19:48:00.000Z",
       "score": 23,
       "scores": {
-        "recency": 0.45,
+        "recency": 0.44,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1752,7 +1752,7 @@
       "publishedAt": "2026-12-31T19:45:00.000Z",
       "score": 23,
       "scores": {
-        "recency": 0.45,
+        "recency": 0.44,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1776,7 +1776,7 @@
       "publishedAt": "2026-12-31T19:43:00.000Z",
       "score": 23,
       "scores": {
-        "recency": 0.45,
+        "recency": 0.44,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1848,7 +1848,7 @@
       "publishedAt": "2026-12-31T00:15:54.000Z",
       "score": 20,
       "scores": {
-        "recency": 0.29,
+        "recency": 0.28,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
