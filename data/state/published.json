@@ -3445,5 +3445,38 @@
         "at": "2027-01-02T07:02:37.271Z"
       }
     }
+  },
+  "ad-2027-01-02-which-ship-is-that": {
+    "title": "Find a ship on the live map: where she is, where she goes, how fast",
+    "fingerprint": "ad-which-ship-is-that",
+    "producedAt": "2027-01-02T07:46:45.779Z",
+    "platforms": {
+      "youtube": {
+        "id": "b3EhqOZv8Gw",
+        "url": "https://www.youtube.com/watch?v=b3EhqOZv8Gw",
+        "at": "2027-01-02T07:46:53.484Z"
+      },
+      "facebook": {
+        "id": "1337664268549814",
+        "url": "https://www.facebook.com/reel/1337664268549814",
+        "at": "2027-01-02T07:47:05.548Z"
+      },
+      "instagram": {
+        "id": "18158145184531910",
+        "at": "2027-01-02T07:47:49.280Z"
+      },
+      "tiktok": {
+        "id": "6b38aba64ded4d9c91646f9e",
+        "at": "2027-01-02T07:48:00.604Z"
+      },
+      "linkedin": {
+        "id": "6b38abb16f411e80c7ec4930",
+        "at": "2027-01-02T07:48:11.640Z"
+      },
+      "x": {
+        "id": "6b38abbc5491fab3509708cb",
+        "at": "2027-01-02T07:48:18.480Z"
+      }
+    }
   }
 }
