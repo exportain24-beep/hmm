@@ -4617,6 +4617,65 @@
    "last_updated": "2027-01-02T04:10Z",
    "notes": "Below 55: thin detail; may overlap with IRGC claims (HM-2026-123006). Card only if vessel, damage or casualties confirmed.",
    "versions": []
+  },
+  "HM-2027-010203": {
+   "eventId": "HM-2027-010203",
+   "slug": "uscg-fatigue-towing-casualties",
+   "type": "safety",
+   "title": "USCG Flags Fatigue in Two Towing Casualties",
+   "location": "UNITED STATES",
+   "eventDate": "2026-12-08 (alert issued; casualties in 2025, undated)",
+   "reportDate": "2026-12-08",
+   "effectiveDate": null,
+   "sources": [
+    {
+     "title": "Coast Guard Warns Towing Vessel Operators Over Crew Fatigue After Two Serious Casualties",
+     "publisher": "gCaptain",
+     "url": "https://gcaptain.com/coast-guard-warns-towing-vessel-operators-over-crew-fatigue-after-two-serious-casualties/",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "USCG Safety Alert 18-26",
+     "publisher": "ABS Regulatory News",
+     "url": "https://ww2.eagle.org/en/rules-and-resources/regulatory-updates/regulatory-news-articles/uscg-safety-alert-18-26.html",
+     "date": "2026-12-14"
+    }
+   ],
+   "verifiedFacts": [
+    "USCG Marine Safety Alert 18-26 'Work and Rest Hours Requirements on Inspected Towing Vessels' (gCaptain, ABS)",
+    "One inspected towing vessel struck and destroyed a fixed offshore aid to navigation; another downflooded and sank (gCaptain, ABS)",
+    "Both operated under COI reduced-manning endorsements; inadequate rest and misapplied reduced manning were contributing factors (gCaptain, ABS)",
+    "Recommendations: review schedules, accurate work/rest records, fatigue training for crew and shore staff, audit records under TSMS option"
+   ],
+   "unverifiedClaims": [
+    "Vessel names, dates and locations of the two casualties",
+    "Exact issue date (gCaptain 8 Dec; ABS lists 14 Dec)"
+   ],
+   "conflicts": [
+    "Issue date: gCaptain says issued 8 Dec 2026; ABS page dated 14 Dec 2026 (ABS summary date)"
+   ],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 58,
+   "scoreBreakdown": {
+    "recency": 4,
+    "safety": 15,
+    "operational": 12,
+    "regulatory": 9,
+    "human": 5,
+    "industry": 3,
+    "source": 10
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2027-01-02T07:20Z",
+   "notes": "Safety alert card for 09:22 slot; no fresh qualifying incident found this run; dated 8 DEC 2026, not presented as new.",
+   "versions": [
+    {
+     "version": 1,
+     "card": "content/cards/queue/2027-01-02T0922-uscg-fatigue-towing-casualties.json",
+     "at": "2027-01-02T07:20Z"
+    }
+   ]
   }
  }
 }

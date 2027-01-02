@@ -1,0 +1,66 @@
+{
+  "id": "uscg-fatigue-towing-casualties",
+  "type": "safety",
+  "headline": "USCG Flags Fatigue in Two Towing Casualties",
+  "headlineAccent": "Towing Casualties",
+  "subheadline": "Do your rest records show the real hours?",
+  "location": "UNITED STATES",
+  "dateLabel": "8 DEC 2026",
+  "insight": "USCG Safety Alert 18-26: one tow destroyed an offshore aid to navigation, another flooded and sank. Investigators cited poor crew rest and misused reduced manning.",
+  "eventId": "HM-2027-010203",
+  "priorityScore": 58,
+  "publishAtUtc": "2027-01-02T09:22:00Z",
+  "pillar": "news",
+  "audience": [
+    "Towing Vessel Masters",
+    "Deckhands",
+    "Safety Managers",
+    "DPAs",
+    "Seafarers"
+  ],
+  "sources": [
+    {
+      "title": "Coast Guard Warns Towing Vessel Operators Over Crew Fatigue After Two Serious Casualties",
+      "publisher": "gCaptain (reporting USCG Marine Safety Alert 18-26)",
+      "url": "https://gcaptain.com/coast-guard-warns-towing-vessel-operators-over-crew-fatigue-after-two-serious-casualties/",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "USCG Safety Alert 18-26: Work and Rest Hours Requirements on Inspected Towing Vessels",
+      "publisher": "ABS Regulatory News",
+      "url": "https://ww2.eagle.org/en/rules-and-resources/regulatory-updates/regulatory-news-articles/uscg-safety-alert-18-26.html",
+      "date": "2026-12-14"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2027-01-02T07:20:00Z",
+    "notes": "CORROBORATED: USCG Marine Safety Alert 18-26 'Work and Rest Hours Requirements on Inspected Towing Vessels', issued 8 Dec 2026 (gCaptain), summarised by ABS Regulatory News (14 Dec 2026). Two USCG-investigated casualties on inspected towing vessels under COI reduced-manning endorsements: one struck and destroyed a fixed offshore ATON; one downflooded and sank. Contributing factors: inadequate crew rest and misapplied reduced-manning endorsements (both sources); master's cumulative fatigue from exceeding 12-hour work limits and logging watch/admin duties as rest, lack of shoreside support (gCaptain). No casualty names, dates or injuries published. Presented with its December date as a safety alert, not as new news. Primary USCG PDF not retrieved directly (host not reachable from the desk). Photo: USACE Pittsburgh District public-domain photo of a towboat on the Monongahela River (2023), representative."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2302/7620625/2000w_q95.jpg",
+    "credit": "Michel Sauret, U.S. Army Corps of Engineers Pittsburgh District / DVIDS",
+    "license": "Public domain (U.S. government work)",
+    "representative": true
+  },
+  "meta": {
+    "description": "US Coast Guard Marine Safety Alert 18-26, issued on 8 December 2026, links two serious casualties on inspected towing vessels to crew fatigue: one tow struck and destroyed a fixed offshore aid to navigation at night in a strong current, and another flooded and sank after mooring alongside an offshore barge in worsening weather. Both vessels operated under reduced-manning endorsements, and investigators found inadequate rest, watch and administrative work logged as rest, and misapplied manning provisions. The Coast Guard reminds operators that dockside work counts toward work-hour limits and that reduced-manning endorsements do not exempt anyone from statutory work and rest rules. It recommends reviewing schedules, keeping accurate work and rest records, training crews and shore staff on fatigue, and regular audits of records under the TSMS option.",
+    "keywords": [
+      "USCG Safety Alert 18-26",
+      "towing vessel fatigue",
+      "hours of rest",
+      "reduced manning",
+      "Subchapter M"
+    ],
+    "hashtags": [
+      "#MaritimeSafety",
+      "#Fatigue",
+      "#TowingVessels",
+      "#USCG",
+      "#Seafarers"
+    ],
+    "question": "Does your rest-hours record ever hide watch or paperwork time?",
+    "altText": "U.S. Army Corps of Engineers photo of a towboat pushing coal barges on the Monongahela River, with the headline USCG Flags Fatigue in Two Towing Casualties."
+  }
+}
