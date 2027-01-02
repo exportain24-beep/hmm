@@ -1,7 +1,7 @@
 # HeyMariner: complete brief for video making
 
 Newest version, with the live figures of this minute: https://heymariner.com/video-brief.md
-This copy was made on 2 Jan 2027, 06:58 UTC.
+This copy was made on 2 Jan 2027, 12:24 UTC.
 
 ## 0. How to use this file (read first)
 
@@ -37,11 +37,11 @@ You make explaining videos with graphics for HeyMariner, a free website for seaf
 
 ## 2. Live figures
 
-Read at 2 Jan 2027, 06:58 UTC. These figures change all day. Write the time on the picture when you use one.
+Read at 2 Jan 2027, 12:24 UTC. These figures change all day. Write the time on the picture when you use one.
 
-- Navigational warnings in force: 1,658, new in 24 hours: 5
+- Navigational warnings in force: 1,659, new in 24 hours: 3
 - Tropical storms now: none
-- Highest sea in our 14 seas (model): 5.8 m, Mid North Pacific
+- Highest sea in our 14 seas (model): 5.3 m, Mid North Pacific
 - Bulletins: hurricane warnings in METAREA IV; storm warnings in METAREA I, XI, XII; gale warnings in METAREA II, III, VI, VII, X, XIV, XVII, XVIII, XIX, XX
 - **Service of the day for a video:** Sanctions check (https://heymariner.com/sanctions-check)
 
@@ -79,6 +79,7 @@ Read at 2 Jan 2027, 06:58 UTC. These figures change all day. Write the time on t
 **New on the site**, newest first:
 
 - 2027-01-01: [Weather and warnings as PDF, without an account](https://heymariner.com/weather). Each NAVAREA, each METAREA, each sea, any position, every storm and your route check come as an A4 sheet with a chart, ready to print and sign. Only the ZIP files need the free account.
+- 2027-01-02: [Tidal currents at more than 2,000 places of the United States](https://heymariner.com/tides/tidal-streams/united-states). Hell Gate, The Race, the Cape Cod Canal, the Golden Gate and many more: which way the water runs now, how many knots, when it is slack, and the time below 1 knot, for 7 days, from the predictions of NOAA.
 - 2027-01-01: [All our videos on the site](https://heymariner.com/vlogs). Every video has its own page with a player, a description and the sources. The newest twenty come first.
 - 2027-01-01: [When the tidal stream turns in French Pass and Tory Channel](https://heymariner.com/tides/tidal-streams). Two narrow passes of New Zealand with up to 7 knots of stream: which way it runs now, when it turns next, and the turns of the next seven days, from the official predictions of LINZ until 2029.
 - 2026-12-31: [Navigation lights from every angle](https://heymariner.com/navigation-lights). Choose one of 18 kinds of ships, walk around her with a slider and see only the lights that show from there. By day the same ship carries her black shapes. Saw a light at sea? Tap the pattern and get the ship. A quiz with ten ships closes the page.
@@ -251,7 +252,7 @@ Each service has: what it is, the need, steps on the screen, facts, scenes, spok
 - **The need:** Port facts sit in old emails, books and other people's memory.
 - **On the screen:** 1. Write a port, country or UN/LOCODE. 2. Open the port. 3. Read depths, largest ship, tugs, supplies, tides, weather and warnings now. 4. Go to “Pilots, VHF and port contacts”: pilots, traffic service, port, coastguard and locks, in the order of a radio signals book. About 200 ports of the United States also have the official pilotage text, traffic centre and sailing directions of the Coast Pilot.
 - **From the ports' own documents:** For 59 ports, among them Singapore, Auckland, Liverpool, Dublin, Colombo, Fujairah, Hong Kong, Rotterdam, Antwerp, Hamburg and Sydney, the page also has what the documents of the port authority say: pilotage, boarding places, notice times, VHF channels, reports and contacts. Each has its source and the date it was read. Other ports do not have this part. Never read out a channel or a boarding position in a video: it can change.
-- **Facts:** 18,593 ports in 239 countries. Weather and warnings are live, port facts are read again every month. Not every port has every fact, and the page says so when something is not known.
+- **Facts:** 18,590 ports in 239 countries. Weather and warnings are live, port facts are read again every month. Not every port has every fact, and the page says so when something is not known.
 - **Scenes:** A dark world map with thousands of small lights. One is chosen, the camera dives, and the harbour opens with cards for depth, pilot and VHF.
 - **Spoken lines:** "A new port tomorrow. What is the pilot channel?" / "Write the name. The port opens like a book."
 - **Safety line:** Check with your official publications and the agent.
@@ -261,6 +262,7 @@ Each service has: what it is, the need, steps on the screen, facts, scenes, spok
 - **What it is:** High and low water in the layout of a tide table book, with the curve and the height at any hour. The next 7 days without an account; any date and whole years with the free account.
 - **On the screen:** 1. Choose a place. 2. Read the table of the next 7 days and the curve. 3. Press “Open PDF to print”. 4. Sign in to choose other dates or a whole year.
 - **Facts:** 6,066 places. The height at the minute you ask is worked out. Heights come from the station's harmonic constants. Tables of a whole year, three months on a sheet, can be printed with moon phases, spring and neap curves and tidal differences. A form gives the hours with enough water for a draught. Wind, pressure and river flow are not in them.
+- **Tidal streams:** heymariner.com/tides/tidal-streams has the turns in French Pass and Tory Channel (LINZ) and the currents at more than 2,000 places of the United States (NOAA): the speed now, slack water, strongest flood and ebb for 7 days, and the time below 1 knot. In many channels slack water is not at high or low water.
 - **Good subject for lessons:** the rule of twelfths: in the six hours from low to high water the level rises by 1, 2, 3, 3, 2 and 1 twelfths of the range. Spring tides are large and come about two days after new and full moon.
 - **Scenes:** A ship in cross-section over a sea bed. The water breathes up and down with the curve beside it. The gap under the keel is measured in orange.
 - **Spoken lines:** "Two metres of tide can be the difference between floating and waiting."
