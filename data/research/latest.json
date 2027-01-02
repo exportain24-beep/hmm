@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:24:45.617Z",
+  "updatedAt": "2027-01-02T06:31:35.586Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -192,7 +192,7 @@
       "publishedAt": "2027-01-01T18:51:13.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.77,
+        "recency": 0.76,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -240,7 +240,7 @@
       "publishedAt": "2026-12-31T15:18:11.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.41,
+        "recency": 0.4,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -264,7 +264,7 @@
       "publishedAt": "2026-12-31T13:09:26.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -888,7 +888,7 @@
       "publishedAt": "2026-12-31T12:03:51.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -1008,7 +1008,7 @@
       "publishedAt": "2026-12-31T21:21:39.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.47,
+        "recency": 0.46,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1452,30 +1452,6 @@
       }
     },
     {
-      "fingerprint": "1fa455d2a647134bed816351d37c3c53e1a41110",
-      "storyKey": "c7be86ece91a59290681275c4cc6a4a23e0d76d2",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
-      "url": "https://gcaptain.com/chinas-lng-imports-set-for-eight-year-low-as-war-curbs-demand/",
-      "summary": "Chinese liquefied natural gas imports are poised to fall to the lowest in eight years, after elevated prices triggered by the US-Iran war curbed demand from one of the world’s biggest buyers.",
-      "publishedAt": "2026-12-31T12:48:12.000Z",
-      "score": 28,
-      "scores": {
-        "recency": 0.38,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "2593a088ef6bdc54221c6af690f2b1de20a8668b",
       "storyKey": "be38538287a5517a63561075d7ac4f51308ea7c1",
       "sourceId": "marineinsight",
@@ -1494,6 +1470,30 @@
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "1fa455d2a647134bed816351d37c3c53e1a41110",
+      "storyKey": "c7be86ece91a59290681275c4cc6a4a23e0d76d2",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
+      "url": "https://gcaptain.com/chinas-lng-imports-set-for-eight-year-low-as-war-curbs-demand/",
+      "summary": "Chinese liquefied natural gas imports are poised to fall to the lowest in eight years, after elevated prices triggered by the US-Iran war curbed demand from one of the world’s biggest buyers.",
+      "publishedAt": "2026-12-31T12:48:12.000Z",
+      "score": 27,
+      "scores": {
+        "recency": 0.38,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -1800,7 +1800,7 @@
       "publishedAt": "2026-12-31T12:03:02.000Z",
       "score": 22,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1824,7 +1824,7 @@
       "publishedAt": "2026-12-31T11:59:23.000Z",
       "score": 22,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
