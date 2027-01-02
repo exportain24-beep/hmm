@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:35:16.913Z",
+  "updatedAt": "2027-01-02T15:24:54.367Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -24,7 +24,7 @@
       "publishedAt": "2027-01-02T09:26:31.000Z",
       "score": 63,
       "scores": {
-        "recency": 0.89,
+        "recency": 0.87,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -48,7 +48,7 @@
       "publishedAt": "2027-01-02T09:23:24.000Z",
       "score": 58,
       "scores": {
-        "recency": 0.89,
+        "recency": 0.87,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -70,7 +70,7 @@
       "url": "https://www.hellenicshippingnews.com/orca-ai-in-2026-scale-dual-use-and-new-capabilities/",
       "summary": "2026 was a hard year to stand a watch. GPS signals couldn’t always be trusted, crowded waters left little room for error, and the conflict in the Strait of Hormuz and the wider Middle East put crews directly in harm’s way, with the IMO confirming 32 seafarer deaths in the region as of December 28. ...",
       "publishedAt": "2026-12-30T22:00:41.000Z",
-      "score": 56,
+      "score": 55,
       "scores": {
         "recency": 0.22,
         "reliability": 0.75,
@@ -80,6 +80,30 @@
         "shareability": 0,
         "visualPotential": 0.5,
         "regulatoryImportance": 0.5,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "62151d14dbfcef0eaede21390c18b99b14b099e2",
+      "storyKey": "bef857ba0898b30c8f6a6001de7900a5040feff1",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Gulf Shipping Crisis Enters Dangerous New Phase as U.S. Resumes Iran Offensive",
+      "url": "https://gcaptain.com/gulf-shipping-crisis-enters-dangerous-new-phase-as-u-s-resumes-iran-offensive/",
+      "summary": "The maritime security crisis in the Middle East escalated dramatically Saturday as Iran threatened oil export terminals across the Persian Gulf and Gulf of Oman, the U.S. military reportedly suspended...",
+      "publishedAt": "2027-01-02T14:34:33.000Z",
+      "score": 54,
+      "scores": {
+        "recency": 0.98,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
     },
@@ -120,7 +144,7 @@
       "publishedAt": "2026-12-31T18:34:49.000Z",
       "score": 49,
       "scores": {
-        "recency": 0.36,
+        "recency": 0.35,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -144,7 +168,7 @@
       "publishedAt": "2027-01-02T09:27:09.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.89,
+        "recency": 0.87,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -192,7 +216,7 @@
       "publishedAt": "2026-12-31T22:49:08.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -216,7 +240,7 @@
       "publishedAt": "2026-12-31T13:09:26.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.32,
+        "recency": 0.31,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -240,7 +264,7 @@
       "publishedAt": "2027-01-01T18:51:13.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.63,
+        "recency": 0.62,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -264,7 +288,7 @@
       "publishedAt": "2027-01-01T16:21:56.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -288,7 +312,7 @@
       "publishedAt": "2026-12-31T15:18:11.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.34,
+        "recency": 0.33,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -310,9 +334,9 @@
       "url": "https://www.marineinsight.com/hms-glasgow-flooding-sabotage-ruled-out/?utm_source=rss utm_medium=rss utm_campaign=hms-glasgow-flooding-sabotage-ruled-out",
       "summary": "HMS Glasgow flooding at BAE Systems' Scotstoun yard in Scotland was not caused by sabotage, the shipbuilder said, as the probe into the cause continues.",
       "publishedAt": "2027-01-02T09:26:47.000Z",
-      "score": 43,
+      "score": 42,
       "scores": {
-        "recency": 0.89,
+        "recency": 0.87,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -334,7 +358,7 @@
       "url": "https://www.hellenicshippingnews.com/containers-strong-freight-rates-and-rising-newbuilding-activity-fuel-oversupply-concerns/",
       "summary": "2026 brought another year of tight capacity and firm rates in Container shipping. Freight rates have held at elevated levels, supported by firm demand and a fleet that continues to be stretched thin. Trade volumes have grown, led by the Asia-Europe route, and because most services still sail around the Cape of Good Hope, this ...",
       "publishedAt": "2026-12-30T22:00:58.000Z",
-      "score": 40,
+      "score": 39,
       "scores": {
         "recency": 0.22,
         "reliability": 0.75,
@@ -344,54 +368,6 @@
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0.5,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "cc9a1a5d31cf850d186bfc385494109eb326f168",
-      "storyKey": "300ce1544d2afe1e98f658e5e7a06ae4fd3174be",
-      "sourceId": "hellenic",
-      "sourceName": "Hellenic Shipping News",
-      "tier": "press",
-      "reliability": 0.75,
-      "title": "Sarbananda Sonowal Pitches $10 Billion Shipbuilding Opportunity to Global Maritime Leaders",
-      "url": "https://www.hellenicshippingnews.com/sarbananda-sonowal-pitches-10-billion-shipbuilding-opportunity-to-global-maritime-leaders-2/",
-      "summary": "Union Minister of Ports, Shipping and Waterways (MoPSW) Sarbananda Sonowal invited the global shipbuilders, shipping lines and financiers for investment as projections estimate nearly $10 billion of investment in the five new Greenfield coastal shipbuilding clusters, saying India aims to rank among the world's top 10 shipbuilding nations by 2030 and the top five by ...",
-      "publishedAt": "2026-12-30T22:00:35.000Z",
-      "score": 40,
-      "scores": {
-        "recency": 0.22,
-        "reliability": 0.75,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "91c93db862774a4c3c48192eafad1c8de9e4570e",
-      "storyKey": "4b66664da639b6f9dee785e848a951f087ce2594",
-      "sourceId": "hellenic",
-      "sourceName": "Hellenic Shipping News",
-      "tier": "press",
-      "reliability": 0.75,
-      "title": "Dry Bulk S P Activity Reveals Shifting Investment Priorities in 2026",
-      "url": "https://www.hellenicshippingnews.com/dry-bulk-sp-activity-reveals-shifting-investment-priorities-in-2026/",
-      "summary": "Despite a modest increase in secondhand transactions, the 2026 dry bulk S P market revealed significant shifts in vessel age, size preferences, shipbuilding origins and buyer participation. In its latest weekly report, shipbroker Xclusiv said that “twenty-three additional vessel sales hardly seem enough to define a year in the dry bulk secondhand market. Yet, behind this ...",
-      "publishedAt": "2026-12-30T22:00:59.000Z",
-      "score": 39,
-      "scores": {
-        "recency": 0.22,
-        "reliability": 0.75,
-        "maritimeRelevance": 1,
-        "educationalValue": 0.5,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
     },
@@ -420,6 +396,78 @@
       }
     },
     {
+      "fingerprint": "cc9a1a5d31cf850d186bfc385494109eb326f168",
+      "storyKey": "300ce1544d2afe1e98f658e5e7a06ae4fd3174be",
+      "sourceId": "hellenic",
+      "sourceName": "Hellenic Shipping News",
+      "tier": "press",
+      "reliability": 0.75,
+      "title": "Sarbananda Sonowal Pitches $10 Billion Shipbuilding Opportunity to Global Maritime Leaders",
+      "url": "https://www.hellenicshippingnews.com/sarbananda-sonowal-pitches-10-billion-shipbuilding-opportunity-to-global-maritime-leaders-2/",
+      "summary": "Union Minister of Ports, Shipping and Waterways (MoPSW) Sarbananda Sonowal invited the global shipbuilders, shipping lines and financiers for investment as projections estimate nearly $10 billion of investment in the five new Greenfield coastal shipbuilding clusters, saying India aims to rank among the world's top 10 shipbuilding nations by 2030 and the top five by ...",
+      "publishedAt": "2026-12-30T22:00:35.000Z",
+      "score": 39,
+      "scores": {
+        "recency": 0.22,
+        "reliability": 0.75,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "a936f30fe340602d4be5baef10a2d285f0edc84f",
+      "storyKey": "4fb4b545db651b119bb10e25f0d731bb113de128",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Novorossiysk Port Gives Owner One Full Year to Refloat Grounded Freighter",
+      "url": "https://maritime-executive.com/article/novorossiysk-port-gives-owner-one-full-year-to-refloat-grounded-freighter",
+      "summary": "The grounded cargo ship Shelekhov appears set for an extended stay just off the shores of a beachside resort in Kabardinka, Russia. The ship drifted a...",
+      "publishedAt": "2026-12-31T20:30:00.000Z",
+      "score": 38,
+      "scores": {
+        "recency": 0.37,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "91c93db862774a4c3c48192eafad1c8de9e4570e",
+      "storyKey": "4b66664da639b6f9dee785e848a951f087ce2594",
+      "sourceId": "hellenic",
+      "sourceName": "Hellenic Shipping News",
+      "tier": "press",
+      "reliability": 0.75,
+      "title": "Dry Bulk S P Activity Reveals Shifting Investment Priorities in 2026",
+      "url": "https://www.hellenicshippingnews.com/dry-bulk-sp-activity-reveals-shifting-investment-priorities-in-2026/",
+      "summary": "Despite a modest increase in secondhand transactions, the 2026 dry bulk S P market revealed significant shifts in vessel age, size preferences, shipbuilding origins and buyer participation. In its latest weekly report, shipbroker Xclusiv said that “twenty-three additional vessel sales hardly seem enough to define a year in the dry bulk secondhand market. Yet, behind this ...",
+      "publishedAt": "2026-12-30T22:00:59.000Z",
+      "score": 38,
+      "scores": {
+        "recency": 0.22,
+        "reliability": 0.75,
+        "maritimeRelevance": 1,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "cc69834894dc199e29d432d4245d89ec09c50235",
       "storyKey": "36ea3644894c19ae3f5a00f3efa4a89d1b64ef3f",
       "sourceId": "hellenic",
@@ -430,7 +478,7 @@
       "url": "https://www.hellenicshippingnews.com/eyesea-launches-new-environmental-intelligence-platform-connecting-pollution-monitoring-with-action/",
       "summary": "New technology ecosystem combines satellite oil spill analysis, high-risk shipwreck monitoring, global observational data and community reporting to help governments and companies understand environmental risks and coordinate responses. Maritime industry-backed nonprofit Eyesea has launched a new dashboard that brings marine pollution intelligence, environmental monitoring and response coordination into one platform. Designed for governments and companies, ...",
       "publishedAt": "2026-12-30T22:00:37.000Z",
-      "score": 39,
+      "score": 38,
       "scores": {
         "recency": 0.22,
         "reliability": 0.75,
@@ -454,7 +502,7 @@
       "url": "https://www.hellenicshippingnews.com/top-ships-inc-announces-increase-of-net-asset-value-to-479-8-million-a-33-6-increase-from-the-previously-reported-nav/",
       "summary": "TOP Ships Inc. (the “Company” or “TOP Ships”) (NYSE American: TOPS), an international owner and operator of modern, fuel-efficient “ECO” tanker vessels, announced today that after taking into account the September 30, 2026, charter-free vessel value estimates from two third party international brokers, debt outstanding and cash, management estimates the Company’s net asset value (“NAV”) ...",
       "publishedAt": "2026-12-30T22:00:33.000Z",
-      "score": 39,
+      "score": 38,
       "scores": {
         "recency": 0.22,
         "reliability": 0.75,
@@ -463,78 +511,6 @@
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "27ecaa1c9ebf0bae4e05d586447950f8f3d75097",
-      "storyKey": "7d561b4d241c6512ed8017b75a471a12c7498524",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Iran Ends 2026 With Spate of Claims of Attacks on Tankers",
-      "url": "https://maritime-executive.com/article/iran-ends-2026-with-spate-of-claims-of-attacks-on-tankers",
-      "summary": "Iranian officials ended 2026 and began 2027 with fresh claims of attacks, as December became the worst month since the start of the war. The pace of a...",
-      "publishedAt": "2027-01-01T17:14:04.000Z",
-      "score": 38,
-      "scores": {
-        "recency": 0.61,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0.5,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "a936f30fe340602d4be5baef10a2d285f0edc84f",
-      "storyKey": "4fb4b545db651b119bb10e25f0d731bb113de128",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Novorossiysk Port Gives Owner One Full Year to Refloat Grounded Freighter",
-      "url": "https://maritime-executive.com/article/novorossiysk-port-gives-owner-one-full-year-to-refloat-grounded-freighter",
-      "summary": "The grounded cargo ship Shelekhov appears set for an extended stay just off the shores of a beachside resort in Kabardinka, Russia. The ship drifted a...",
-      "publishedAt": "2026-12-31T20:30:00.000Z",
-      "score": 38,
-      "scores": {
-        "recency": 0.38,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "940b9c37c281e80d8cd92564f1a7607d3986d8be",
-      "storyKey": "f1a69178d74d965bba4c420add8b9a3d56a7962c",
-      "sourceId": "hellenic",
-      "sourceName": "Hellenic Shipping News",
-      "tier": "press",
-      "reliability": 0.75,
-      "title": "Rising Caribbean security risks could drive up LNG shipping costs: MarineTraffic",
-      "url": "https://www.hellenicshippingnews.com/rising-caribbean-security-risks-could-drive-up-lng-shipping-costs-marinetraffic/",
-      "summary": "Escalating maritime security risks in the Caribbean following recent US military strikes on Cuba could drive up liquefied natural gas (LNG) shipping costs and insurance premiums, although the immediate impact on global supplies remains limited, according to maritime analytics platform MarineTraffic. The US strikes have renewed attention on the strategic importance of the Florida Strait ...",
-      "publishedAt": "2026-12-30T22:00:49.000Z",
-      "score": 38,
-      "scores": {
-        "recency": 0.22,
-        "reliability": 0.75,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -552,7 +528,7 @@
       "publishedAt": "2026-12-31T10:07:46.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.3,
+        "recency": 0.29,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -576,7 +552,7 @@
       "publishedAt": "2027-01-01T18:59:02.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.62,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -600,7 +576,7 @@
       "publishedAt": "2027-01-01T18:03:55.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.62,
+        "recency": 0.61,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -608,6 +584,30 @@
         "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "27ecaa1c9ebf0bae4e05d586447950f8f3d75097",
+      "storyKey": "7d561b4d241c6512ed8017b75a471a12c7498524",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Iran Ends 2026 With Spate of Claims of Attacks on Tankers",
+      "url": "https://maritime-executive.com/article/iran-ends-2026-with-spate-of-claims-of-attacks-on-tankers",
+      "summary": "Iranian officials ended 2026 and began 2027 with fresh claims of attacks, as December became the worst month since the start of the war. The pace of a...",
+      "publishedAt": "2027-01-01T17:14:04.000Z",
+      "score": 37,
+      "scores": {
+        "recency": 0.6,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0.5,
         "corroboratingOutlets": 1
       }
     },
@@ -624,81 +624,9 @@
       "publishedAt": "2027-01-01T16:23:01.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "ee8bdb28173048ceccb6e1d31e278b88e303dc24",
-      "storyKey": "41432c5fd73c3ae25b2c8ecbb4972c09a61669af",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "World's Oldest Known Shipwreck Found Off Turkey Leads BBC List Of 2026's Biggest Discoveries",
-      "url": "https://www.marineinsight.com/worlds-oldest-shipwreck-turkey-bbc-discoveries-list/?utm_source=rss utm_medium=rss utm_campaign=worlds-oldest-shipwreck-turkey-bbc-discoveries-list",
-      "summary": "The world's oldest known shipwreck, found off Kekova Island in Turkey, leads the BBC's list of 2026's biggest discoveries, Turkiye's culture minister said.",
-      "publishedAt": "2027-01-02T09:26:22.000Z",
-      "score": 37,
-      "scores": {
-        "recency": 0.89,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "e00b53a89307f8e34016b41e172eabc939c92bdd",
-      "storyKey": "c4022f85682b6400be7b68536870bf5cc958e559",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Oldest US Passenger Steamship On The Great Lakes Asked To Leave Its Michigan Berth",
-      "url": "https://www.marineinsight.com/milwaukee-clipper-museum-ship-new-berth/?utm_source=rss utm_medium=rss utm_campaign=milwaukee-clipper-museum-ship-new-berth",
-      "summary": "The Milwaukee Clipper, a 1904 steamer and museum ship in Muskegon, Michigan, has been asked to leave its berth of nearly 30 years as the landowner expands.",
-      "publishedAt": "2027-01-02T09:26:08.000Z",
-      "score": 37,
-      "scores": {
-        "recency": 0.89,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "6a73a11d659fe4c9f6ab5d550fd8e1da9265e0a4",
-      "storyKey": "ed624699a218e4a34d9d86227e0fc8970f9cf84f",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "US Resumes Strikes On Iran With Two Aircraft Carriers In The Region",
-      "url": "https://www.marineinsight.com/us-strikes-iran-two-aircraft-carriers/?utm_source=rss utm_medium=rss utm_campaign=us-strikes-iran-two-aircraft-carriers",
-      "summary": "US strikes on Iran resumed with Israel on January 1, 2027 as more than 20 US Navy warships, including aircraft carrier USS Theodore Roosevelt, operate nearby.",
-      "publishedAt": "2027-01-02T09:23:43.000Z",
-      "score": 37,
-      "scores": {
-        "recency": 0.89,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -726,6 +654,30 @@
         "educationalValue": 0,
         "seafarerValue": 0.5,
         "shareability": 1,
+        "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "940b9c37c281e80d8cd92564f1a7607d3986d8be",
+      "storyKey": "f1a69178d74d965bba4c420add8b9a3d56a7962c",
+      "sourceId": "hellenic",
+      "sourceName": "Hellenic Shipping News",
+      "tier": "press",
+      "reliability": 0.75,
+      "title": "Rising Caribbean security risks could drive up LNG shipping costs: MarineTraffic",
+      "url": "https://www.hellenicshippingnews.com/rising-caribbean-security-risks-could-drive-up-lng-shipping-costs-marinetraffic/",
+      "summary": "Escalating maritime security risks in the Caribbean following recent US military strikes on Cuba could drive up liquefied natural gas (LNG) shipping costs and insurance premiums, although the immediate impact on global supplies remains limited, according to maritime analytics platform MarineTraffic. The US strikes have renewed attention on the strategic importance of the Florida Strait ...",
+      "publishedAt": "2026-12-30T22:00:49.000Z",
+      "score": 37,
+      "scores": {
+        "recency": 0.22,
+        "reliability": 0.75,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
         "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -768,7 +720,7 @@
       "publishedAt": "2027-01-01T16:21:10.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.6,
+        "recency": 0.59,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -804,6 +756,78 @@
       }
     },
     {
+      "fingerprint": "ee8bdb28173048ceccb6e1d31e278b88e303dc24",
+      "storyKey": "41432c5fd73c3ae25b2c8ecbb4972c09a61669af",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "World's Oldest Known Shipwreck Found Off Turkey Leads BBC List Of 2026's Biggest Discoveries",
+      "url": "https://www.marineinsight.com/worlds-oldest-shipwreck-turkey-bbc-discoveries-list/?utm_source=rss utm_medium=rss utm_campaign=worlds-oldest-shipwreck-turkey-bbc-discoveries-list",
+      "summary": "The world's oldest known shipwreck, found off Kekova Island in Turkey, leads the BBC's list of 2026's biggest discoveries, Turkiye's culture minister said.",
+      "publishedAt": "2027-01-02T09:26:22.000Z",
+      "score": 36,
+      "scores": {
+        "recency": 0.87,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "e00b53a89307f8e34016b41e172eabc939c92bdd",
+      "storyKey": "c4022f85682b6400be7b68536870bf5cc958e559",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Oldest US Passenger Steamship On The Great Lakes Asked To Leave Its Michigan Berth",
+      "url": "https://www.marineinsight.com/milwaukee-clipper-museum-ship-new-berth/?utm_source=rss utm_medium=rss utm_campaign=milwaukee-clipper-museum-ship-new-berth",
+      "summary": "The Milwaukee Clipper, a 1904 steamer and museum ship in Muskegon, Michigan, has been asked to leave its berth of nearly 30 years as the landowner expands.",
+      "publishedAt": "2027-01-02T09:26:08.000Z",
+      "score": 36,
+      "scores": {
+        "recency": 0.87,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "6a73a11d659fe4c9f6ab5d550fd8e1da9265e0a4",
+      "storyKey": "ed624699a218e4a34d9d86227e0fc8970f9cf84f",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "US Resumes Strikes On Iran With Two Aircraft Carriers In The Region",
+      "url": "https://www.marineinsight.com/us-strikes-iran-two-aircraft-carriers/?utm_source=rss utm_medium=rss utm_campaign=us-strikes-iran-two-aircraft-carriers",
+      "summary": "US strikes on Iran resumed with Israel on January 1, 2027 as more than 20 US Navy warships, including aircraft carrier USS Theodore Roosevelt, operate nearby.",
+      "publishedAt": "2027-01-02T09:23:43.000Z",
+      "score": 36,
+      "scores": {
+        "recency": 0.87,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "3ad850efd1e0aa4eac9f41bb4308ea34626f235c",
       "storyKey": "8ae5b9438b35fa8d0c5c9d1de1fa623599d8a575",
       "sourceId": "gcaptain",
@@ -816,7 +840,7 @@
       "publishedAt": "2026-12-30T20:16:30.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.22,
+        "recency": 0.21,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -876,30 +900,6 @@
       }
     },
     {
-      "fingerprint": "953da644a72c81b9db8e4e1e3475953204dcda11",
-      "storyKey": "3993d44176872ab8b27f90d1f687f8ddb11682c8",
-      "sourceId": "hellenic",
-      "sourceName": "Hellenic Shipping News",
-      "tier": "press",
-      "reliability": 0.75,
-      "title": "LNG Bunkering Ships Emerge as New Growth Area for Shipbuilding",
-      "url": "https://www.hellenicshippingnews.com/lng-bunkering-ships-emerge-as-new-growth-area-for-shipbuilding/",
-      "summary": "Even as electric vehicle adoption grows, a lack of charging stations renders them useless. A similar situation is unfolding in the global shipping market. Eco-friendly vessels powered by liquefied natural gas (LNG) are rapidly increasing, but they are hampered by a shortage of LNG bunkering ships that can refuel them at sea. These charging stations ...",
-      "publishedAt": "2026-12-30T22:00:47.000Z",
-      "score": 34,
-      "scores": {
-        "recency": 0.22,
-        "reliability": 0.75,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "977a0dcd2c8f705792c901ad79dd27bc5bca84b7",
       "storyKey": "c4fac7c83271ae15ae3286d0b0042be3f808d1cc",
       "sourceId": "marex",
@@ -912,7 +912,7 @@
       "publishedAt": "2026-12-31T21:21:39.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -960,12 +960,36 @@
       "publishedAt": "2026-12-31T19:44:00.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.37,
+        "recency": 0.36,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "953da644a72c81b9db8e4e1e3475953204dcda11",
+      "storyKey": "3993d44176872ab8b27f90d1f687f8ddb11682c8",
+      "sourceId": "hellenic",
+      "sourceName": "Hellenic Shipping News",
+      "tier": "press",
+      "reliability": 0.75,
+      "title": "LNG Bunkering Ships Emerge as New Growth Area for Shipbuilding",
+      "url": "https://www.hellenicshippingnews.com/lng-bunkering-ships-emerge-as-new-growth-area-for-shipbuilding/",
+      "summary": "Even as electric vehicle adoption grows, a lack of charging stations renders them useless. A similar situation is unfolding in the global shipping market. Eco-friendly vessels powered by liquefied natural gas (LNG) are rapidly increasing, but they are hampered by a shortage of LNG bunkering ships that can refuel them at sea. These charging stations ...",
+      "publishedAt": "2026-12-30T22:00:47.000Z",
+      "score": 33,
+      "scores": {
+        "recency": 0.22,
+        "reliability": 0.75,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -984,7 +1008,7 @@
       "publishedAt": "2026-12-31T12:50:41.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.32,
+        "recency": 0.31,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -1008,7 +1032,7 @@
       "publishedAt": "2026-12-31T10:00:00.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.3,
+        "recency": 0.29,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1032,7 +1056,7 @@
       "publishedAt": "2027-01-02T09:25:54.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.89,
+        "recency": 0.87,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1056,7 +1080,7 @@
       "publishedAt": "2027-01-02T09:24:34.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.89,
+        "recency": 0.87,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1080,7 +1104,7 @@
       "publishedAt": "2027-01-02T09:24:10.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.89,
+        "recency": 0.87,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1224,7 +1248,7 @@
       "publishedAt": "2026-12-31T21:50:50.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1320,7 +1344,7 @@
       "publishedAt": "2026-12-31T19:37:00.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.37,
+        "recency": 0.36,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1368,7 +1392,7 @@
       "publishedAt": "2026-12-31T12:48:12.000Z",
       "score": 26,
       "scores": {
-        "recency": 0.32,
+        "recency": 0.31,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1392,7 +1416,7 @@
       "publishedAt": "2026-12-31T04:06:00.000Z",
       "score": 25,
       "scores": {
-        "recency": 0.26,
+        "recency": 0.25,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1416,9 +1440,33 @@
       "publishedAt": "2026-12-31T02:10:00.000Z",
       "score": 25,
       "scores": {
-        "recency": 0.25,
+        "recency": 0.24,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "f128aee5eee0f417351af2fdcfb0c5d8d69298f1",
+      "storyKey": "42668eb626de7220191611abf1588efa1baf37da",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Saudi Forces Accuse Houthis of Setting Mines Adrift in Red Sea",
+      "url": "https://maritime-executive.com/article/saudi-forces-accuse-houthis-of-setting-mines-adrift-in-red-sea",
+      "summary": "Amidst a long exchange of strikes between Saudi and Houthi forces across the northern border of Yemen, the Saudi-led coalition claimed Thursday that H...",
+      "publishedAt": "2027-01-01T01:15:00.000Z",
+      "score": 23,
+      "scores": {
+        "recency": 0.41,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -1438,7 +1486,7 @@
       "url": "https://www.hellenicshippingnews.com/global-fuel-availability-outlook-2/",
       "summary": "East of Suez HSFO lead times have lengthened to 12-19 days in Singapore, from 12-15 days last week. VLSFO lead times are unchanged at 13-18 days. LSMGO needs 6-8 days, against around 10 days last week. VLSFO and HSFO remain tight in Singapore because buyers have secured fuel supplies ahead of the holidays, leaving most ...",
       "publishedAt": "2026-12-30T22:00:51.000Z",
-      "score": 24,
+      "score": 23,
       "scores": {
         "recency": 0.22,
         "reliability": 0.75,
@@ -1462,7 +1510,7 @@
       "url": "https://www.hellenicshippingnews.com/fujairah-data-oil-product-stockpiles-end-2026-with-record-annual-drop/",
       "summary": "Oil product stockpiles at the UAE's Fujairah fell 0.4% in the week ended Dec. 28, closing out 2026 with the biggest annual drop on record, according to Fujairah Oil Industry Zone data published Dec. 30. Total inventory declined to 11.015 million barrels, the lowest in four weeks and down 41% for 2026, according to the ...",
       "publishedAt": "2026-12-30T22:00:39.000Z",
-      "score": 24,
+      "score": 23,
       "scores": {
         "recency": 0.22,
         "reliability": 0.75,
@@ -1470,30 +1518,6 @@
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "f128aee5eee0f417351af2fdcfb0c5d8d69298f1",
-      "storyKey": "42668eb626de7220191611abf1588efa1baf37da",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Saudi Forces Accuse Houthis of Setting Mines Adrift in Red Sea",
-      "url": "https://maritime-executive.com/article/saudi-forces-accuse-houthis-of-setting-mines-adrift-in-red-sea",
-      "summary": "Amidst a long exchange of strikes between Saudi and Houthi forces across the northern border of Yemen, the Saudi-led coalition claimed Thursday that H...",
-      "publishedAt": "2027-01-01T01:15:00.000Z",
-      "score": 23,
-      "scores": {
-        "recency": 0.42,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -1608,7 +1632,7 @@
       "publishedAt": "2026-12-31T19:45:00.000Z",
       "score": 22,
       "scores": {
-        "recency": 0.37,
+        "recency": 0.36,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1632,7 +1656,7 @@
       "publishedAt": "2026-12-31T19:43:00.000Z",
       "score": 22,
       "scores": {
-        "recency": 0.37,
+        "recency": 0.36,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1678,9 +1702,9 @@
       "url": "https://maritime-executive.com/article/fsru-deal-set-to-supply-colombia-s-puerto-bahia-lng-regasification-project",
       "summary": "A charter to supply an FSRU has been completed to enable Colombia’s Puerto Bahia to begin operations in February 2027. It will expand LNG operation in...",
       "publishedAt": "2026-12-31T00:15:54.000Z",
-      "score": 20,
+      "score": 19,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1702,7 +1726,7 @@
       "url": "https://www.hellenicshippingnews.com/fearnleys-week-53-2026/",
       "summary": "Christmas tend to yield a slim return on investment present wise for us adults but not so for VLCC owners. The pre-Christmas rush Source: Fearnleys A.S",
       "publishedAt": "2026-12-30T22:00:54.000Z",
-      "score": 18,
+      "score": 17,
       "scores": {
         "recency": 0.22,
         "reliability": 0.75,
