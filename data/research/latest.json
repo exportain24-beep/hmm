@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:25:05.228Z",
+  "updatedAt": "2027-01-02T13:24:57.447Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -24,7 +24,7 @@
       "publishedAt": "2027-01-02T09:26:31.000Z",
       "score": 64,
       "scores": {
-        "recency": 0.93,
+        "recency": 0.91,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -46,9 +46,9 @@
       "url": "https://www.marineinsight.com/tanker-fire-off-denmark-crew-airlifted/?utm_source=rss utm_medium=rss utm_campaign=tanker-fire-off-denmark-crew-airlifted",
       "summary": "A tanker bound for Russia caught fire about 32 km off Hirtshals in Denmark on January 1, 2027, and two helicopters airlifted its crew ashore to safety.",
       "publishedAt": "2027-01-02T09:23:24.000Z",
-      "score": 59,
+      "score": 58,
       "scores": {
-        "recency": 0.93,
+        "recency": 0.91,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -72,7 +72,7 @@
       "publishedAt": "2026-12-30T22:00:41.000Z",
       "score": 56,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -96,7 +96,7 @@
       "publishedAt": "2026-12-31T16:05:21.000Z",
       "score": 53,
       "scores": {
-        "recency": 0.36,
+        "recency": 0.35,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -120,7 +120,7 @@
       "publishedAt": "2026-12-31T18:34:49.000Z",
       "score": 49,
       "scores": {
-        "recency": 0.38,
+        "recency": 0.37,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -144,7 +144,7 @@
       "publishedAt": "2027-01-02T09:27:09.000Z",
       "score": 48,
       "scores": {
-        "recency": 0.93,
+        "recency": 0.91,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -168,7 +168,7 @@
       "publishedAt": "2026-12-31T22:49:08.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.42,
+        "recency": 0.41,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -204,30 +204,6 @@
       }
     },
     {
-      "fingerprint": "16e9451687ba76dcbcf913439bda46224dd497c3",
-      "storyKey": "554e1ddc2ae8e5fd0c1ac72b0a74c01f8a21c2db",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Migrant Sea Crossings Fell in 2026, But Reports of Deaths and Missing Rose",
-      "url": "https://maritime-executive.com/article/migrant-sea-crossings-fell-in-2026-but-reports-of-deaths-and-missing-rose",
-      "summary": "The United Nations’ refugee agency, UNHCR, is warning that the number of people reported as having died or gone missing during migrant sea crossings r...",
-      "publishedAt": "2027-01-01T18:51:13.000Z",
-      "score": 44,
-      "scores": {
-        "recency": 0.67,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0.5,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "82bc8aac0c0301f10012780760da68efe8afb60c",
       "storyKey": "b8513a204b2e5f0fcf0ff0b206c05896e484e717",
       "sourceId": "marex",
@@ -240,7 +216,7 @@
       "publishedAt": "2026-12-31T15:18:11.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.35,
+        "recency": 0.34,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -264,10 +240,34 @@
       "publishedAt": "2026-12-31T13:09:26.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.34,
+        "recency": 0.33,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "16e9451687ba76dcbcf913439bda46224dd497c3",
+      "storyKey": "554e1ddc2ae8e5fd0c1ac72b0a74c01f8a21c2db",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Migrant Sea Crossings Fell in 2026, But Reports of Deaths and Missing Rose",
+      "url": "https://maritime-executive.com/article/migrant-sea-crossings-fell-in-2026-but-reports-of-deaths-and-missing-rose",
+      "summary": "The United Nations’ refugee agency, UNHCR, is warning that the number of people reported as having died or gone missing during migrant sea crossings r...",
+      "publishedAt": "2027-01-01T18:51:13.000Z",
+      "score": 43,
+      "scores": {
+        "recency": 0.65,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 1,
         "visualPotential": 0,
@@ -288,7 +288,7 @@
       "publishedAt": "2027-01-01T16:21:56.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.63,
+        "recency": 0.61,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -312,7 +312,7 @@
       "publishedAt": "2027-01-02T09:26:47.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.93,
+        "recency": 0.91,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -336,7 +336,7 @@
       "publishedAt": "2026-12-30T22:00:58.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -360,7 +360,7 @@
       "publishedAt": "2026-12-30T22:00:35.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -384,7 +384,7 @@
       "publishedAt": "2026-12-30T22:00:59.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -408,7 +408,7 @@
       "publishedAt": "2026-12-30T22:00:45.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -432,7 +432,7 @@
       "publishedAt": "2026-12-30T22:00:37.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -456,7 +456,7 @@
       "publishedAt": "2026-12-30T22:00:33.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -478,30 +478,6 @@
       "url": "https://maritime-executive.com/article/top-10-editorials-of-2026",
       "summary": "Guest posts and opinion pieces are an important part of the content we share with readers at The Maritime Executive. We are grateful to our guest auth...",
       "publishedAt": "2027-01-01T18:59:02.000Z",
-      "score": 38,
-      "scores": {
-        "recency": 0.67,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "6b7c1ae9e24caf514a12ffb2378283da0a32d163",
-      "storyKey": "d04632fb7414b9f9fbae76faf66f3d8f1e318af4",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "A Focus on Iceland’s Arctic Infrastructure Projects in 2027",
-      "url": "https://maritime-executive.com/article/a-focus-on-iceland-s-arctic-infrastructure-projects-in-2027",
-      "summary": "With 2026 shadowed by shipping disruptions, interest in the Arctic continued to soar as countries explore alternative trade routes. Geopolitical tensi...",
-      "publishedAt": "2027-01-01T18:03:55.000Z",
       "score": 38,
       "scores": {
         "recency": 0.65,
@@ -528,7 +504,7 @@
       "publishedAt": "2027-01-01T17:14:04.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.63,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -552,7 +528,7 @@
       "publishedAt": "2026-12-31T20:30:00.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.4,
+        "recency": 0.39,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -576,7 +552,7 @@
       "publishedAt": "2026-12-30T22:00:49.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -612,6 +588,30 @@
       }
     },
     {
+      "fingerprint": "6b7c1ae9e24caf514a12ffb2378283da0a32d163",
+      "storyKey": "d04632fb7414b9f9fbae76faf66f3d8f1e318af4",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "A Focus on Iceland’s Arctic Infrastructure Projects in 2027",
+      "url": "https://maritime-executive.com/article/a-focus-on-iceland-s-arctic-infrastructure-projects-in-2027",
+      "summary": "With 2026 shadowed by shipping disruptions, interest in the Arctic continued to soar as countries explore alternative trade routes. Geopolitical tensi...",
+      "publishedAt": "2027-01-01T18:03:55.000Z",
+      "score": 37,
+      "scores": {
+        "recency": 0.64,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "f94376606af643bbd24d24861fc901e0b6c59a13",
       "storyKey": "3dedf1b9087e617b83dcd17faff232b2178e2033",
       "sourceId": "marex",
@@ -624,37 +624,13 @@
       "publishedAt": "2027-01-01T16:23:01.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.63,
+        "recency": 0.62,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "16a1b56a7383da9aba311a1791c7caa00585b517",
-      "storyKey": "956e675453089b5c8261600c0d52c1f0f4e84ec9",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "RINA Welcomes Permira and CDP Equity as New Strategic Partners",
-      "url": "https://maritime-executive.com/article/rina-welcomes-permira-and-cdp-equity-as-new-strategic-partners",
-      "summary": "RINA, a global inspection, certification and consulting engineering multinational group, has announced that funds advised by global investment firm Pe...",
-      "publishedAt": "2027-01-01T16:21:10.000Z",
-      "score": 37,
-      "scores": {
-        "recency": 0.63,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 0,
-        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -672,7 +648,7 @@
       "publishedAt": "2027-01-02T09:26:22.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.93,
+        "recency": 0.91,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -696,7 +672,7 @@
       "publishedAt": "2027-01-02T09:26:08.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.93,
+        "recency": 0.91,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -720,7 +696,7 @@
       "publishedAt": "2027-01-02T09:23:43.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.93,
+        "recency": 0.91,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -744,7 +720,7 @@
       "publishedAt": "2026-12-31T12:07:59.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.33,
+        "recency": 0.32,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -768,13 +744,37 @@
       "publishedAt": "2026-12-30T19:52:36.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
         "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "16a1b56a7383da9aba311a1791c7caa00585b517",
+      "storyKey": "956e675453089b5c8261600c0d52c1f0f4e84ec9",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "RINA Welcomes Permira and CDP Equity as New Strategic Partners",
+      "url": "https://maritime-executive.com/article/rina-welcomes-permira-and-cdp-equity-as-new-strategic-partners",
+      "summary": "RINA, a global inspection, certification and consulting engineering multinational group, has announced that funds advised by global investment firm Pe...",
+      "publishedAt": "2027-01-01T16:21:10.000Z",
+      "score": 36,
+      "scores": {
+        "recency": 0.61,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0.5,
+        "shareability": 0,
+        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -804,30 +804,6 @@
       }
     },
     {
-      "fingerprint": "549e7ab0fed84c060b85775e06a96a76c26058c4",
-      "storyKey": "35d7ac94eb6c729d43ac88ca032406a222b7c742",
-      "sourceId": "marineinsight",
-      "sourceName": "Marine Insight",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Car Carrier Loaded With 3,000 Cars Catches Fire After Projectile Strike Off UAE's Fujairah",
-      "url": "https://www.marineinsight.com/car-carrier-projectile-fire-fujairah/?utm_source=rss utm_medium=rss utm_campaign=car-carrier-projectile-fire-fujairah",
-      "summary": "A car carrier identified as the YT Victory caught fire after an unknown projectile struck it off Fujairah in the UAE on December 30, 2026, UKMTO reported.",
-      "publishedAt": "2026-12-31T12:03:51.000Z",
-      "score": 36,
-      "scores": {
-        "recency": 0.33,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0.5,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0.5,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "3ad850efd1e0aa4eac9f41bb4308ea34626f235c",
       "storyKey": "8ae5b9438b35fa8d0c5c9d1de1fa623599d8a575",
       "sourceId": "gcaptain",
@@ -840,7 +816,7 @@
       "publishedAt": "2026-12-30T20:16:30.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -876,6 +852,30 @@
       }
     },
     {
+      "fingerprint": "549e7ab0fed84c060b85775e06a96a76c26058c4",
+      "storyKey": "35d7ac94eb6c729d43ac88ca032406a222b7c742",
+      "sourceId": "marineinsight",
+      "sourceName": "Marine Insight",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Car Carrier Loaded With 3,000 Cars Catches Fire After Projectile Strike Off UAE's Fujairah",
+      "url": "https://www.marineinsight.com/car-carrier-projectile-fire-fujairah/?utm_source=rss utm_medium=rss utm_campaign=car-carrier-projectile-fire-fujairah",
+      "summary": "A car carrier identified as the YT Victory caught fire after an unknown projectile struck it off Fujairah in the UAE on December 30, 2026, UKMTO reported.",
+      "publishedAt": "2026-12-31T12:03:51.000Z",
+      "score": 35,
+      "scores": {
+        "recency": 0.32,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0.5,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "71628d5fde43f254af7790150dbc833c01d16fd7",
       "storyKey": "213447a41cf9b3958e57b8678e76c0621c726ad7",
       "sourceId": "marex",
@@ -888,7 +888,7 @@
       "publishedAt": "2026-12-31T19:44:00.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -912,7 +912,7 @@
       "publishedAt": "2026-12-30T22:00:47.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -936,7 +936,7 @@
       "publishedAt": "2026-12-31T21:21:39.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.41,
+        "recency": 0.4,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -960,34 +960,10 @@
       "publishedAt": "2026-12-31T19:50:30.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "f79f57400ec115f2e3502eb7a99428480583d726",
-      "storyKey": "b892ff549e25a70c057581429047eaaeac66ee7b",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes",
-      "url": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/",
-      "summary": "Iran said on Thursday that it was ready for a return to open warfare after US President Donald Trump reportedly met top security officials to discuss next steps in the conflict including a possible resumption of military action.",
-      "publishedAt": "2026-12-31T12:50:41.000Z",
-      "score": 32,
-      "scores": {
-        "recency": 0.33,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
@@ -1008,7 +984,7 @@
       "publishedAt": "2027-01-02T09:25:54.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.93,
+        "recency": 0.91,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1032,7 +1008,7 @@
       "publishedAt": "2027-01-02T09:24:34.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.93,
+        "recency": 0.91,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1056,10 +1032,34 @@
       "publishedAt": "2027-01-02T09:24:10.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.93,
+        "recency": 0.91,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "f79f57400ec115f2e3502eb7a99428480583d726",
+      "storyKey": "b892ff549e25a70c057581429047eaaeac66ee7b",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes",
+      "url": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/",
+      "summary": "Iran said on Thursday that it was ready for a return to open warfare after US President Donald Trump reportedly met top security officials to discuss next steps in the conflict including a possible resumption of military action.",
+      "publishedAt": "2026-12-31T12:50:41.000Z",
+      "score": 31,
+      "scores": {
+        "recency": 0.33,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
@@ -1104,7 +1104,7 @@
       "publishedAt": "2026-12-31T10:00:00.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.31,
+        "recency": 0.3,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1176,7 +1176,7 @@
       "publishedAt": "2026-12-30T22:00:57.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1200,7 +1200,7 @@
       "publishedAt": "2026-12-30T22:00:43.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1224,31 +1224,7 @@
       "publishedAt": "2026-12-31T21:50:50.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.41,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "85d2a794041d935002b0703b47e435dbb968375a",
-      "storyKey": "b004942001cd565cfde424a499ec772679b617bc",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Tug Capsizes at Uruguayan Ferry Terminal, Killing Skipper",
-      "url": "https://maritime-executive.com/article/tug-capsizes-at-uruguayan-ferry-terminal-killing-skipper",
-      "summary": "On Wednesday, a tugboat capsized at the Port of Colonia, Uruguay, killing the skipper and blocking one of the entrances to the port. The tug Alcion be...",
-      "publishedAt": "2026-12-31T19:37:00.000Z",
-      "score": 28,
-      "scores": {
-        "recency": 0.39,
+        "recency": 0.4,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1272,7 +1248,7 @@
       "publishedAt": "2026-12-30T22:00:55.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1296,7 +1272,7 @@
       "publishedAt": "2026-12-30T22:00:53.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1320,7 +1296,7 @@
       "publishedAt": "2026-12-30T22:00:29.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -1332,19 +1308,19 @@
       }
     },
     {
-      "fingerprint": "1fa455d2a647134bed816351d37c3c53e1a41110",
-      "storyKey": "c7be86ece91a59290681275c4cc6a4a23e0d76d2",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
+      "fingerprint": "85d2a794041d935002b0703b47e435dbb968375a",
+      "storyKey": "b004942001cd565cfde424a499ec772679b617bc",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
       "tier": "press",
       "reliability": 0.85,
-      "title": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
-      "url": "https://gcaptain.com/chinas-lng-imports-set-for-eight-year-low-as-war-curbs-demand/",
-      "summary": "Chinese liquefied natural gas imports are poised to fall to the lowest in eight years, after elevated prices triggered by the US-Iran war curbed demand from one of the world’s biggest buyers.",
-      "publishedAt": "2026-12-31T12:48:12.000Z",
+      "title": "Tug Capsizes at Uruguayan Ferry Terminal, Killing Skipper",
+      "url": "https://maritime-executive.com/article/tug-capsizes-at-uruguayan-ferry-terminal-killing-skipper",
+      "summary": "On Wednesday, a tugboat capsized at the Port of Colonia, Uruguay, killing the skipper and blocking one of the entrances to the port. The tug Alcion be...",
+      "publishedAt": "2026-12-31T19:37:00.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.33,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1368,12 +1344,36 @@
       "publishedAt": "2026-12-31T12:04:48.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.33,
+        "recency": 0.32,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "1fa455d2a647134bed816351d37c3c53e1a41110",
+      "storyKey": "c7be86ece91a59290681275c4cc6a4a23e0d76d2",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
+      "url": "https://gcaptain.com/chinas-lng-imports-set-for-eight-year-low-as-war-curbs-demand/",
+      "summary": "Chinese liquefied natural gas imports are poised to fall to the lowest in eight years, after elevated prices triggered by the US-Iran war curbed demand from one of the world’s biggest buyers.",
+      "publishedAt": "2026-12-31T12:48:12.000Z",
+      "score": 26,
+      "scores": {
+        "recency": 0.33,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -1390,7 +1390,7 @@
       "url": "https://maritime-executive.com/article/bridge-over-argentina-s-parana-river-takes-third-barge-hit-in-three-months",
       "summary": "At the riverine port of Corrientes, Argentina, a barge has hit a highway bridge spanning the Parana River for the third time since October - this time...",
       "publishedAt": "2026-12-31T04:06:00.000Z",
-      "score": 26,
+      "score": 25,
       "scores": {
         "recency": 0.27,
         "reliability": 0.85,
@@ -1416,7 +1416,7 @@
       "publishedAt": "2026-12-31T02:10:00.000Z",
       "score": 25,
       "scores": {
-        "recency": 0.26,
+        "recency": 0.25,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1440,7 +1440,7 @@
       "publishedAt": "2026-12-30T22:00:51.000Z",
       "score": 24,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1464,7 +1464,7 @@
       "publishedAt": "2026-12-30T22:00:39.000Z",
       "score": 24,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1488,7 +1488,7 @@
       "publishedAt": "2027-01-01T01:15:00.000Z",
       "score": 23,
       "scores": {
-        "recency": 0.44,
+        "recency": 0.43,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1512,7 +1512,7 @@
       "publishedAt": "2026-12-30T22:00:31.000Z",
       "score": 23,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1536,7 +1536,7 @@
       "publishedAt": "2026-12-30T22:00:27.000Z",
       "score": 23,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1560,7 +1560,7 @@
       "publishedAt": "2026-12-30T22:00:25.000Z",
       "score": 23,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1584,7 +1584,7 @@
       "publishedAt": "2026-12-31T19:48:00.000Z",
       "score": 22,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1608,7 +1608,7 @@
       "publishedAt": "2026-12-31T19:45:00.000Z",
       "score": 22,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1632,7 +1632,7 @@
       "publishedAt": "2026-12-31T19:43:00.000Z",
       "score": 22,
       "scores": {
-        "recency": 0.39,
+        "recency": 0.38,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1656,7 +1656,7 @@
       "publishedAt": "2026-12-31T12:03:02.000Z",
       "score": 21,
       "scores": {
-        "recency": 0.33,
+        "recency": 0.32,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1680,7 +1680,7 @@
       "publishedAt": "2026-12-31T00:15:54.000Z",
       "score": 20,
       "scores": {
-        "recency": 0.25,
+        "recency": 0.24,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1704,7 +1704,7 @@
       "publishedAt": "2026-12-30T22:00:54.000Z",
       "score": 18,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0,
