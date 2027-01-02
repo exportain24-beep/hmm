@@ -1,0 +1,394 @@
+{
+  "id": "2027-01-02-immersion-suit-on-without-help-in-two-minutes",
+  "template": "safety-alert",
+  "pillar": "safety",
+  "series": "Safety basics on board",
+  "level": "L1",
+  "audience": [
+    "Deck Cadet",
+    "Engine Cadet",
+    "Rating",
+    "All Crew"
+  ],
+  "title": "Immersion suit: why you must put it on without help in 2 minutes (SOLAS, LSA Code)",
+  "thumbnailText": "SUIT ON IN 2 MINUTES",
+  "aspect": "9:16",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "ims-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "motif": "weather",
+      "label": "ABANDON SHIP",
+      "heading": "Cold water is the danger, not only sinking",
+      "narration": "Abandon ship on a winter night, the sea at two degrees. Your lifejacket keeps you afloat. It does not keep you warm.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 480,
+            "y": 590,
+            "view": "side",
+            "variant": "bulk",
+            "len": 760,
+            "r": 4
+          },
+          {
+            "type": "liferaft",
+            "x": 820,
+            "y": 600,
+            "s": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "ims-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "motif": "lifeboat",
+      "label": "SOLAS CHAPTER III",
+      "heading": "One suit for every person",
+      "narration": "That is why most cargo ships carry an immersion suit for every person on board, stowed where you can reach it quickly.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "lifeboat",
+            "x": 500,
+            "y": 330,
+            "s": 1.5
+          },
+          {
+            "type": "person",
+            "x": 280,
+            "y": 660,
+            "s": 1.6,
+            "color": "#E8641B",
+            "on": "immersion suit"
+          },
+          {
+            "type": "person",
+            "x": 500,
+            "y": 660,
+            "s": 1.6,
+            "color": "#E8641B",
+            "on": "every person"
+          },
+          {
+            "type": "person",
+            "x": 720,
+            "y": 660,
+            "s": 1.6,
+            "color": "#E8641B",
+            "on": "every person"
+          },
+          {
+            "type": "badge",
+            "x": 860,
+            "y": 540,
+            "text": "1 EACH",
+            "on": "stowed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ims-two",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "clock",
+      "label": "THE TEST",
+      "heading": "Unpack and don, no help, 2 minutes",
+      "narration": "The LSA Code sets the test: without help, you unpack it and put it on within two minutes.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "person",
+            "x": 330,
+            "y": 640,
+            "s": 2.4,
+            "color": "#E8641B"
+          },
+          {
+            "type": "doc",
+            "x": 330,
+            "y": 230,
+            "text": "LSA CODE 2.3",
+            "on": "LSA"
+          },
+          {
+            "type": "tick",
+            "x": 700,
+            "y": 540,
+            "on": "without help"
+          },
+          {
+            "type": "value",
+            "x": 700,
+            "y": 380,
+            "from": 0,
+            "to2": 2,
+            "unit": "min",
+            "decimals": 0,
+            "on": "two minutes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ims-jump",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "mooring",
+      "label": "BUILT FOR THE WORST",
+      "heading": "Jump 4.5 m, climb 5 m, warm for 6 h",
+      "narration": "It must let you jump four and a half metres and climb a five-metre ladder. An insulated suit keeps your body core within two degrees for six hours in water near freezing.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "hull",
+            "x": 600,
+            "y": 80,
+            "w": 400,
+            "h": 620
+          },
+          {
+            "type": "person",
+            "x": 420,
+            "y": 590,
+            "s": 1.2,
+            "color": "#E8641B",
+            "on": "jump"
+          },
+          {
+            "type": "dim",
+            "x": 330,
+            "y": 300,
+            "to": [
+              330,
+              525
+            ],
+            "text": "4.5 M",
+            "on": "four and a half"
+          },
+          {
+            "type": "ladder",
+            "x": 560,
+            "y": 330,
+            "len": 200,
+            "on": "ladder"
+          },
+          {
+            "type": "value",
+            "x": 200,
+            "y": 200,
+            "from": 0,
+            "to2": 6,
+            "unit": "h",
+            "decimals": 0,
+            "on": "six hours"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ims-ex",
+      "kind": "diagram",
+      "beat": "example",
+      "motif": "inspection",
+      "label": "AT THE DRILL",
+      "heading": "Bag, legs, arms, hood, zip",
+      "narration": "At the abandon ship drill, the Second Officer times you: out of the bag, legs in, arms in, hood up, zip closed to the chin. Then your lifejacket goes on over the suit.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "person",
+            "x": 500,
+            "y": 640,
+            "s": 2.6,
+            "color": "#E8641B"
+          },
+          {
+            "type": "value",
+            "x": 180,
+            "y": 220,
+            "from": 0,
+            "to2": 100,
+            "unit": "s",
+            "decimals": 0,
+            "on": "times"
+          },
+          {
+            "type": "badge",
+            "x": 800,
+            "y": 200,
+            "text": "LEGS",
+            "on": "legs"
+          },
+          {
+            "type": "badge",
+            "x": 800,
+            "y": 330,
+            "text": "ARMS",
+            "on": "arms"
+          },
+          {
+            "type": "badge",
+            "x": 800,
+            "y": 460,
+            "text": "HOOD, ZIP",
+            "on": "hood"
+          },
+          {
+            "type": "tick",
+            "x": 200,
+            "y": 460,
+            "on": "over the suit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ims-mis",
+      "kind": "diagram",
+      "beat": "mistake",
+      "motif": "lighthouse",
+      "label": "COMMON MISTAKE",
+      "heading": "Lifejacket over the suit, not under",
+      "narration": "The common mistake: lifejacket first, suit over it. The LSA Code puts the lifejacket over the suit. Check your size before the emergency.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "person",
+            "x": 300,
+            "y": 640,
+            "s": 2,
+            "color": "#E8641B"
+          },
+          {
+            "type": "person",
+            "x": 700,
+            "y": 640,
+            "s": 2,
+            "color": "#E8641B"
+          },
+          {
+            "type": "cross",
+            "x": 300,
+            "y": 260,
+            "on": "lifejacket first"
+          },
+          {
+            "type": "tick",
+            "x": 700,
+            "y": 260,
+            "on": "lifejacket over"
+          },
+          {
+            "type": "label",
+            "x": 700,
+            "y": 150,
+            "text": "JACKET OVER",
+            "on": "over the suit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ims-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "motif": "anchor",
+      "label": "KEY TAKEAWAY",
+      "heading": "Two minutes, no help: practise it",
+      "narration": "Two minutes, no help. Practise it at every drill, not on the night you need it."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge."
+    }
+  ],
+  "sources": [
+    {
+      "title": "International Life-Saving Appliance (LSA) Code, chapter II, 2.3 Immersion suits",
+      "publisher": "IMO",
+      "url": "https://law.resource.org/pub/us/cfr/ibr/inc/imo/imo.lsa.2017.pdf"
+    },
+    {
+      "title": "International Convention for the Safety of Life at Sea (SOLAS), 1974",
+      "publisher": "IMO",
+      "url": "https://www.imo.org/en/About/Conventions/Pages/International-Convention-for-the-Safety-of-Life-at-Sea-(SOLAS),-1974.aspx"
+    },
+    {
+      "title": "Immersion Suit SOLAS Requirements, Explained in Simple Terms",
+      "publisher": "iMariners",
+      "url": "https://imariners.com/?p=12978"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2027-01-02",
+    "notes": "LSA Code 2.3.1.1.1: can be unpacked and donned without assistance within 2 min (including associated clothing and a lifejacket if worn with one). 2.3.1.1 / 2.3.1.3: jump from not less than 4.5 m without damage or injury and without undue water ingress; climb up and down a vertical ladder at least 5 m long. 2.3.2.2: suit of material with inherent insulation keeps body core temperature from falling more than 2 degrees C after 6 h in calm circulating water of 0-2 degrees C (suits without inherent insulation: 1 h at 5 degrees C, worn with warm clothing). 2.3.1.7 / marking: a suit worn with a lifejacket has the lifejacket worn over the suit. SOLAS III/32.3.2: cargo ships carry an immersion suit for every person on board; the Administration may exempt ships constantly in warm climates, except bulk carriers, hence 'most cargo ships'. SOLAS III/32.3.4: readily accessible, position plainly indicated. Donning order and drill timing by the Second Officer are an illustrative shipboard scenario; whether suits are donned at each drill follows the company SMS."
+  },
+  "meta": {
+    "description": "What the SOLAS LSA Code requires of an immersion suit: unpacked and put on without help within 2 minutes, a 4.5 m jump, a 5 m ladder climb and up to 6 hours of thermal protection in near-freezing water. Learn the right donning order at the abandon ship drill and why the lifejacket goes over the suit.",
+    "keywords": [
+      "immersion suit",
+      "how to put on immersion suit",
+      "immersion suit 2 minutes",
+      "LSA Code immersion suit",
+      "SOLAS immersion suit requirements",
+      "abandon ship drill",
+      "lifejacket over immersion suit",
+      "cold water survival"
+    ],
+    "hashtags": [
+      "#ShipSafety",
+      "#ImmersionSuit",
+      "#SOLAS",
+      "#AbandonShip",
+      "#Seafarers"
+    ],
+    "question": "How long do you have to put on an immersion suit without help under the LSA Code?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Safety",
+    "category": "Life-saving appliances",
+    "subcategory": "Personal LSA",
+    "concept": "Immersion suit donning time and performance",
+    "microConcept": "Unpack and don without help within 2 min; 4.5 m jump, 5 m ladder, 6 h thermal protection; lifejacket worn over the suit",
+    "contentType": "Safety Lesson",
+    "audience": "All crew / Cadet",
+    "department": "all",
+    "knowledgeLevel": "Beginner",
+    "shipType": "Cargo ships",
+    "regulation": "SOLAS III/32.3, LSA Code 2.3",
+    "equipment": "Immersion suit, lifejacket",
+    "calculation": "None",
+    "operationalStage": "Abandon ship drill and emergency",
+    "safetyCriticality": "high",
+    "series": "Safety basics on board",
+    "episode": 4,
+    "keyTakeaway": "Two minutes, no help: practise it at every drill, not on the night you need it.",
+    "commonMistake": "Putting the lifejacket on first and the immersion suit over it, instead of the lifejacket over the suit.",
+    "relatedTopics": [
+      "Lifejacket: how to put it on and jump",
+      "Cold water shock: the first minute",
+      "Thermal protective aid in the liferaft",
+      "Immersion suit monthly inspection and zip care"
+    ]
+  }
+}

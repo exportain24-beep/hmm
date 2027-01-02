@@ -194,7 +194,9 @@
         "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
       ],
       "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "open"
+      "status": "used",
+      "usedBy": "2027-01-02-restricted-in-ability-to-manoeuvre-red-white-red-rule-27",
+      "usedAt": "2027-01-02"
     },
     {
       "id": "colreg-rule-30-anchored-and-aground-lights",
@@ -563,7 +565,9 @@
         "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
       ],
       "origin": "chained from 2026-12-27-preferential-tripping-generator-overload",
-      "status": "open"
+      "status": "used",
+      "usedBy": "2027-01-02-synchronising-a-generator-synchroscope-close-at-eleven-oclock",
+      "usedAt": "2027-01-02"
     },
     {
       "id": "hydrometer-reading-dock-water-density",
@@ -883,9 +887,11 @@
         "https://www.imo.org/en/About/Conventions/Pages/International-Convention-for-the-Safety-of-Life-at-Sea-(SOLAS),-1974.aspx"
       ],
       "origin": "Everyday knowledge every officer and rating uses at sea (owner core syllabus, 31 Dec 2026)",
-      "status": "open",
+      "status": "used",
       "addedAt": "2026-12-31",
-      "addedBy": "core-syllabus"
+      "addedBy": "core-syllabus",
+      "usedBy": "2027-01-02-immersion-suit-on-without-help-in-two-minutes",
+      "usedAt": "2027-01-02"
     },
     {
       "id": "lifebuoy-with-light-and-smoke-when-to-throw-it",
@@ -3667,6 +3673,25 @@
       "usedAt": "2026-12-29"
     },
     {
+      "id": "cold-water-shock-the-first-minute-in-the-water",
+      "title": "Cold water shock: the first minute in the water",
+      "stream": "safety",
+      "pillar": "I Safety & Emergency",
+      "level": "L1",
+      "priority": 80,
+      "tags": [
+        "core",
+        "critical"
+      ],
+      "startFrom": [
+        "https://www.imo.org/en/About/Conventions/Pages/International-Convention-for-the-Safety-of-Life-at-Sea-(SOLAS),-1974.aspx"
+      ],
+      "origin": "chained from 2027-01-02-immersion-suit-on-without-help-in-two-minutes",
+      "status": "open",
+      "addedAt": "2027-01-02",
+      "addedBy": "daily-video-desk"
+    },
+    {
       "id": "steering-gear-changeover-block-diagram",
       "title": "Steering gear changeover block diagram",
       "stream": "engine",
@@ -4772,9 +4797,11 @@
         "https://www.imo.org/en/About/Conventions/Pages/International-Convention-for-the-Safety-of-Life-at-Sea-(SOLAS),-1974.aspx"
       ],
       "origin": "Everyday knowledge every officer and rating uses at sea (owner core syllabus, 31 Dec 2026)",
-      "status": "open",
+      "status": "used",
       "addedAt": "2026-12-31",
-      "addedBy": "core-syllabus"
+      "addedBy": "core-syllabus",
+      "usedBy": "2027-01-02-synchronising-a-generator-synchroscope-close-at-eleven-oclock",
+      "usedAt": "2027-01-02"
     },
     {
       "id": "why-generators-share-the-load",
@@ -5329,9 +5356,11 @@
       ],
       "startFrom": [],
       "origin": "chained from 2027-01-02-not-under-command-two-all-round-red-lights-rule-27",
-      "status": "open",
+      "status": "used",
       "addedAt": "2027-01-02",
-      "addedBy": "daily-video-desk"
+      "addedBy": "daily-video-desk",
+      "usedBy": "2027-01-02-restricted-in-ability-to-manoeuvre-red-white-red-rule-27",
+      "usedAt": "2027-01-02"
     },
     {
       "id": "isolated-danger-mark-two-black-balls",
@@ -5482,6 +5511,25 @@
       ],
       "startFrom": [],
       "origin": "chained from 2027-01-02-man-overboard-first-four-actions-shout-throw-point-tell",
+      "status": "open",
+      "addedAt": "2027-01-02",
+      "addedBy": "daily-video-desk"
+    },
+    {
+      "id": "thermal-protective-aid-in-the-liferaft-and-lifeboat",
+      "title": "Thermal protective aid in the liferaft and lifeboat",
+      "stream": "safety",
+      "pillar": "I Safety & Emergency",
+      "level": "L1",
+      "priority": 78,
+      "tags": [
+        "core",
+        "exam"
+      ],
+      "startFrom": [
+        "https://law.resource.org/pub/us/cfr/ibr/inc/imo/imo.lsa.2017.pdf"
+      ],
+      "origin": "chained from 2027-01-02-immersion-suit-on-without-help-in-two-minutes",
       "status": "open",
       "addedAt": "2027-01-02",
       "addedBy": "daily-video-desk"
@@ -6105,6 +6153,25 @@
       "status": "open",
       "addedAt": "2026-12-27",
       "addedBy": "weekly-discovery"
+    },
+    {
+      "id": "immersion-suit-inspection-and-zip-care",
+      "title": "Immersion suit inspection and zip care",
+      "stream": "safety",
+      "pillar": "I Safety & Emergency",
+      "level": "L1",
+      "priority": 70,
+      "tags": [
+        "core",
+        "psc"
+      ],
+      "startFrom": [
+        "https://law.resource.org/pub/us/cfr/ibr/inc/imo/imo.lsa.2017.pdf"
+      ],
+      "origin": "chained from 2027-01-02-immersion-suit-on-without-help-in-two-minutes",
+      "status": "open",
+      "addedAt": "2027-01-02",
+      "addedBy": "daily-video-desk"
     },
     {
       "id": "liferaft-hydrostatic-release-unit",
