@@ -3380,5 +3380,38 @@
         "at": "2027-01-02T04:02:25.405Z"
       }
     }
+  },
+  "ad-2027-01-02-forecast-on-paper": {
+    "title": "Weather and warnings on one A4 sheet, ready to print and sign",
+    "fingerprint": "ad-forecast-on-paper",
+    "producedAt": "2027-01-02T04:40:35.794Z",
+    "platforms": {
+      "youtube": {
+        "id": "q9LeeaWm1jI",
+        "url": "https://www.youtube.com/watch?v=q9LeeaWm1jI",
+        "at": "2027-01-02T06:00:20.091Z"
+      },
+      "facebook": {
+        "id": "1163015273189366",
+        "url": "https://www.facebook.com/reel/1163015273189366",
+        "at": "2027-01-02T06:00:36.984Z"
+      },
+      "instagram": {
+        "id": "18058010873815416",
+        "at": "2027-01-02T06:01:20.349Z"
+      },
+      "tiktok": {
+        "id": "6b3892b17dc5efb273a3cbff",
+        "at": "2027-01-02T06:01:31.693Z"
+      },
+      "linkedin": {
+        "id": "6b3892bc7dc5efb273a3cfa6",
+        "at": "2027-01-02T06:01:42.827Z"
+      },
+      "x": {
+        "id": "6b3892c785d68a419c9db64c",
+        "at": "2027-01-02T06:01:48.736Z"
+      }
+    }
   }
 }
