@@ -3413,5 +3413,37 @@
         "at": "2027-01-02T06:01:48.736Z"
       }
     }
+  },
+  "2027-01-02-not-under-command-two-all-round-red-lights-rule-27": {
+    "title": "Two red lights in a vertical line: vessel not under command (COLREG Rule 27)",
+    "producedAt": "2027-01-02T05:45:04.154Z",
+    "platforms": {
+      "youtube": {
+        "id": "DZttXTKZjSc",
+        "url": "https://www.youtube.com/watch?v=DZttXTKZjSc",
+        "at": "2027-01-02T07:00:19.540Z"
+      },
+      "facebook": {
+        "id": "1184609274321885",
+        "url": "https://www.facebook.com/reel/1184609274321885",
+        "at": "2027-01-02T07:00:29.981Z"
+      },
+      "instagram": {
+        "id": "18108051713653419",
+        "at": "2027-01-02T07:02:08.199Z"
+      },
+      "tiktok": {
+        "id": "6b38a0f157624d7ef72ee664",
+        "at": "2027-01-02T07:02:19.508Z"
+      },
+      "linkedin": {
+        "id": "6b38a0fc6f411e80c7e81b0b",
+        "at": "2027-01-02T07:02:30.365Z"
+      },
+      "x": {
+        "id": "6b38a107392b2fb2d3216b5a",
+        "at": "2027-01-02T07:02:37.271Z"
+      }
+    }
   }
 }
