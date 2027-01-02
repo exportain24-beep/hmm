@@ -4514,6 +4514,109 @@
      "at": "2027-01-01T22:00Z"
     }
    ]
+  },
+  "HM-2027-010201": {
+   "eventId": "HM-2027-010201",
+   "slug": "ukmto-14-attacks-week-around-hormuz",
+   "type": "security",
+   "title": "14 Ship Attacks in a Week Around Hormuz",
+   "location": "STRAIT OF HORMUZ AND GULFS",
+   "eventDate": "week ending 2027-01-01",
+   "reportDate": "2027-01-01",
+   "effectiveDate": null,
+   "sources": [
+    {
+     "title": "UKMTO Voluntary Reporting Area Weekly Overview 01-27",
+     "publisher": "UKMTO / JMIC",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20270101-ukmto_vra_overview_u.pdf",
+     "date": "2027-01-01",
+     "tier": 1
+    }
+   ],
+   "verifiedFacts": [
+    "14 incidents in last 7 days, all attacks: 8 Strait of Hormuz, 3 Gulf of Oman, 3 Arabian Gulf",
+    "Outcomes (7 days): 5 continued voyage, 7 required assistance, 2 unknown, none sunk",
+    "JMIC threat: Gulf of Oman SEVERE; Strait of Hormuz, Arabian Gulf, southern Red Sea/BAM/GoA SUBSTANTIAL; Somali Basin MODERATE",
+    "217 corroborated Hormuz transits in 7 days, ~75% below pre-conflict levels",
+    "Since 28 Feb 2026: 135 Strait of Hormuz incidents reported to UKMTO, 6 total losses",
+    "GNSS interference: 5 reports this week, 763 year to date"
+   ],
+   "unverifiedClaims": [],
+   "conflicts": [
+    "Some UKMTO extract labels ambiguous (damage/near-miss/casualty counts): not used"
+   ],
+   "verificationStatus": "VERIFIED",
+   "priorityScore": 78,
+   "scoreBreakdown": {
+    "recency": 18,
+    "safety": 16,
+    "operational": 14,
+    "regulatory": 4,
+    "human": 6,
+    "industry": 10,
+    "source": 10
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2027-01-02T04:10Z",
+   "notes": "Aggregate weekly threat picture; individual incidents already carded (Al Faya, Sohar, Fujairah, Jazan, Musandam). Next weekly overview only if threat level changes.",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2027-01-02T0622-ukmto-14-attacks-week-around-hormuz.json",
+     "at": "2027-01-02T04:10Z"
+    }
+   ]
+  },
+  "HM-2027-010202": {
+   "eventId": "HM-2027-010202",
+   "slug": "ukmto-002-27-tanker-struck-hormuz",
+   "type": "security",
+   "title": "UKMTO 002-27: Tanker Reported Struck in Hormuz",
+   "location": "STRAIT OF HORMUZ",
+   "eventDate": "2026-12-31 (time unknown, time-late report)",
+   "reportDate": "2027-01-01",
+   "effectiveDate": null,
+   "sources": [
+    {
+     "title": "UKMTO: Tanker Struck by Unknown Projectile in Strait of Hormuz",
+     "publisher": "DEFCON Level (reproducing UKMTO 002-27)",
+     "url": "https://www.defconlevel.com/alert/2027-01-01-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "UKMTO 002-27: Tanker Reported Struck in Strait of Hormuz",
+     "publisher": "monitor-the-situation.com (aggregator)",
+     "url": "https://monitor-the-situation.com/middle-east/ukmto-002-27-tanker-reported-struck-4b78b25d",
+     "date": "2027-01-01"
+    }
+   ],
+   "verifiedFacts": [
+    "UKMTO 002-27 (time-late report from verified source): tanker transiting Strait of Hormuz struck by unknown projectile on 31 Dec 2026"
+   ],
+   "unverifiedClaims": [
+    "Vessel identity",
+    "Damage",
+    "Crew status",
+    "Position"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 50,
+   "scoreBreakdown": {
+    "recency": 14,
+    "safety": 12,
+    "operational": 8,
+    "regulatory": 1,
+    "human": 2,
+    "industry": 5,
+    "source": 8
+   },
+   "status": "monitoring",
+   "published": false,
+   "last_updated": "2027-01-02T04:10Z",
+   "notes": "Below 55: thin detail; may overlap with IRGC claims (HM-2026-123006). Card only if vessel, damage or casualties confirmed.",
+   "versions": []
   }
  }
 }

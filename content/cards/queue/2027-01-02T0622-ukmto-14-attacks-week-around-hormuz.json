@@ -1,0 +1,67 @@
+{
+  "id": "ukmto-14-attacks-week-around-hormuz",
+  "type": "security",
+  "headline": "14 Ship Attacks in a Week Around Hormuz",
+  "headlineAccent": "Around Hormuz",
+  "subheadline": "Is your risk assessment current for the Gulf?",
+  "location": "STRAIT OF HORMUZ AND GULFS",
+  "dateLabel": "1 JAN 2027",
+  "insight": "UKMTO weekly overview 01-27: 14 attacks in 7 days (8 Hormuz, 3 Gulf of Oman, 3 Arabian Gulf); 7 ships needed assistance. Gulf of Oman threat rated SEVERE.",
+  "eventId": "HM-2027-010201",
+  "priorityScore": 78,
+  "publishAtUtc": "2027-01-02T06:22:00Z",
+  "pillar": "news",
+  "audience": [
+    "Masters",
+    "Ship Security Officers",
+    "Company Security Officers",
+    "Tanker Officers",
+    "Seafarers"
+  ],
+  "sources": [
+    {
+      "title": "UKMTO Voluntary Reporting Area Weekly Overview 01-27",
+      "publisher": "UK Maritime Trade Operations (UKMTO) / JMIC",
+      "url": "https://www.ukmto.org/-/media/ukmto/products/20270101-ukmto_vra_overview_u.pdf",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "UKMTO 002-27: Tanker Reported Struck in Strait of Hormuz",
+      "publisher": "DEFCON Level (reproducing UKMTO Warning 002-27)",
+      "url": "https://www.defconlevel.com/alert/2027-01-01-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz",
+      "date": "2027-01-01"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2027-01-02T04:10:00Z",
+    "notes": "VERIFIED from the primary UKMTO VRA Weekly Overview 01-27 (published 1 Jan 2027, week ending 1 Jan): 14 incidents in the last 7 days, all attacks (8 Strait of Hormuz, 3 Gulf of Oman, 3 Arabian Gulf); 5 continued voyage, 7 required assistance, 2 unknown, none sunk. JMIC threat levels: Gulf of Oman SEVERE, Strait of Hormuz and Arabian Gulf SUBSTANTIAL, southern Red Sea/Bab el-Mandeb/Gulf of Aden SUBSTANTIAL. 217 corroborated Hormuz transits in 7 days, ~75% below pre-conflict levels. Since 28 Feb: 135 incidents in the Strait of Hormuz reported to UKMTO, 6 total losses. Figures are minimums (voluntary reporting). Aggregate report, distinct from the individual incident cards already published. Later UKMTO 002-27 (time-late report, tanker struck in Hormuz on 31 Dec, damage unconfirmed) noted in description only. Photo: U.S. Navy public-domain photo of MV Mohawk transiting the Strait of Hormuz with USS Lassen (2019), representative."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1911/5936885/2000w_q95.jpg",
+    "credit": "MC2 Michael H. Lehman, U.S. Navy / DVIDS",
+    "license": "Public domain (U.S. government work)",
+    "representative": true
+  },
+  "meta": {
+    "description": "UKMTO's first weekly overview of 2027 (01-27, week ending 1 January) recorded 14 attacks on merchant ships in seven days: 8 in the Strait of Hormuz, 3 in the Gulf of Oman and 3 in the Arabian Gulf. Seven of the vessels needed assistance, five continued their voyage and none sank. The Joint Maritime Information Center rates the Gulf of Oman threat SEVERE (an attack is highly likely) and the Strait of Hormuz and Arabian Gulf SUBSTANTIAL, while corroborated Hormuz transits are about 75% below pre-conflict levels. UKMTO urges vessels to register on entering the area, report all incidents and GNSS interference, and follow flag State guidance and BMP Maritime Security.",
+    "keywords": [
+      "UKMTO weekly overview",
+      "Strait of Hormuz",
+      "Gulf of Oman",
+      "JMIC threat level",
+      "maritime security",
+      "ship attacks"
+    ],
+    "hashtags": [
+      "#MaritimeSecurity",
+      "#UKMTO",
+      "#StraitOfHormuz",
+      "#Shipping",
+      "#Seafarers"
+    ],
+    "question": "How has your company changed its voyage planning for Gulf transits?",
+    "altText": "U.S. Navy photo of merchant vessel Mohawk transiting the Strait of Hormuz with a warship, with the headline 14 Ship Attacks in a Week Around Hormuz and UKMTO weekly figures."
+  }
+}
