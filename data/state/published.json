@@ -3543,5 +3543,37 @@
         "at": "2027-01-02T12:01:54.868Z"
       }
     }
+  },
+  "2027-01-02-rule-7-risk-of-collision-steady-compass-bearing": {
+    "title": "COLREG Rule 7 risk of collision: steady compass bearing and closing range",
+    "producedAt": "2027-01-02T11:48:58.030Z",
+    "platforms": {
+      "youtube": {
+        "id": "fC3cc2ehge4",
+        "url": "https://www.youtube.com/watch?v=fC3cc2ehge4",
+        "at": "2027-01-02T13:00:24.742Z"
+      },
+      "facebook": {
+        "id": "1233425146014736",
+        "url": "https://www.facebook.com/reel/1233425146014736",
+        "at": "2027-01-02T13:00:36.043Z"
+      },
+      "instagram": {
+        "id": "18122379983037686",
+        "at": "2027-01-02T13:02:14.696Z"
+      },
+      "tiktok": {
+        "id": "6b38f557392b2fb2d348098c",
+        "at": "2027-01-02T13:02:26.226Z"
+      },
+      "linkedin": {
+        "id": "6b38f5635871fb99d5ff3aa7",
+        "at": "2027-01-02T13:02:37.761Z"
+      },
+      "x": {
+        "id": "6b38f56e5871fb99d5ff45ab",
+        "at": "2027-01-02T13:02:46.245Z"
+      }
+    }
   }
 }
