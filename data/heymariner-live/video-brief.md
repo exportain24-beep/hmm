@@ -1,7 +1,7 @@
 # HeyMariner: complete brief for video making
 
 Newest version, with the live figures of this minute: https://heymariner.com/video-brief.md
-This copy was made on 2 Jan 2027, 06:24 UTC.
+This copy was made on 2 Jan 2027, 06:58 UTC.
 
 ## 0. How to use this file (read first)
 
@@ -37,7 +37,7 @@ You make explaining videos with graphics for HeyMariner, a free website for seaf
 
 ## 2. Live figures
 
-Read at 2 Jan 2027, 06:24 UTC. These figures change all day. Write the time on the picture when you use one.
+Read at 2 Jan 2027, 06:58 UTC. These figures change all day. Write the time on the picture when you use one.
 
 - Navigational warnings in force: 1,658, new in 24 hours: 5
 - Tropical storms now: none
