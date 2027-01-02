@@ -4676,6 +4676,72 @@
      "at": "2027-01-02T07:20Z"
     }
    ]
+  },
+  "HM-2027-010204": {
+   "eventId": "HM-2027-010204",
+   "slug": "tanker-fire-off-hirtshals",
+   "type": "incident",
+   "title": "Tanker Fire Off Denmark, Crew Airlifted Ashore",
+   "location": "SKAGERRAK, OFF HIRTSHALS",
+   "eventDate": "2027-01-01 (c. 17:00-18:00 local)",
+   "reportDate": "2027-01-02",
+   "effectiveDate": null,
+   "sources": [
+    {
+     "title": "Tanker Bound For Russia Catches Fire Off Denmark, Crew Evacuated By Helicopter",
+     "publisher": "Marine Insight",
+     "url": "https://www.marineinsight.com/tanker-fire-off-denmark-crew-airlifted/",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "Besætning evakueret fra brændende tankskib ud for Hirtshals",
+     "publisher": "Kristeligt Dagblad (Ritzau, citing Danish Defence Command, North Jutland Police and TV2 Nord)",
+     "url": "https://www.kristeligt-dagblad.dk/besaetning-evakueret-fra-braendende-tankskib-ud-hirtshals",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "Tankerbrand vor Hirtshals in Dänemark: 17 Seeleute ausgeflogen",
+     "publisher": "Land der Dänen (citing North Jutland Police and TV 2)",
+     "url": "https://landderdaenen.de/aktuelles/politik/tankerbrand-vor-hirtshals-in-daenemark-17-seeleute-ausgeflogen/",
+     "date": "2027-01-02"
+    }
+   ],
+   "verifiedFacts": [
+    "Fire on a tanker c. 32 km off Hirtshals, Skagerrak, 1 Jan 2027 (Ritzau, Marine Insight, Land der Dänen; Danish Defence Command and North Jutland Police)",
+    "Two helicopters flew crew ashore to Landal Fyrklit near Hirtshals; JRCC Denmark led the rescue (Ritzau, Marine Insight)",
+    "One crew member treated for smoke inhalation; no serious injuries (all three)",
+    "Marshall Islands flag; bound for Kaliningrad from Ghent, departed 30 Dec (TV2 Nord via Ritzau and Marine Insight)"
+   ],
+   "unverifiedClaims": [
+    "Vessel name Aviva, IMO 9410131 (TV2 Nord only; authorities declined to name)",
+    "17 crew flown off, 4 stayed aboard (TV 2 via Land der Dänen)",
+    "Fire extinguished (TV 2 only)",
+    "Fire started in a switchgear cabinet (TV 2 only)",
+    "Cargo diesel or oil (not officially confirmed)"
+   ],
+   "conflicts": [],
+   "verificationStatus": "CORROBORATED",
+   "priorityScore": 65,
+   "scoreBreakdown": {
+    "recency": 19,
+    "safety": 15,
+    "operational": 10,
+    "regulatory": 3,
+    "human": 5,
+    "industry": 6,
+    "source": 7
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2027-01-02T10:40Z",
+   "notes": "2 Jan 09:48 desk run: quota 1 (12:22 slot). Card does not name the ship until authorities confirm. Rejected this run: Bangladesh trawler Al Madina sinking (6 rescued, below 55); Ocean Freedom, Voyager Haven, Roseway, Hydromover (already in events, no material update); UKMTO 002-27 (still no vessel/damage detail); Suez surcharges, Orca AI, COSCO orders, Seatrium FLNG (industry, below 55).",
+   "versions": [
+    {
+     "version": 1,
+     "card": "content/cards/queue/2027-01-02T1222-tanker-fire-off-hirtshals.json",
+     "at": "2027-01-02T10:40Z"
+    }
+   ]
   }
  }
 }

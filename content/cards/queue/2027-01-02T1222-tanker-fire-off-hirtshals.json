@@ -1,0 +1,72 @@
+{
+  "id": "tanker-fire-off-hirtshals",
+  "type": "incident",
+  "headline": "Tanker Fire Off Denmark, Crew Airlifted Ashore",
+  "headlineAccent": "Crew Airlifted Ashore",
+  "subheadline": "How fast could your crew muster for airlift?",
+  "location": "SKAGERRAK, OFF HIRTSHALS",
+  "dateLabel": "1 JAN 2027",
+  "insight": "Fire broke out on a Kaliningrad-bound tanker 32 km off Hirtshals. Danish rescue helicopters flew crew ashore; one treated for smoke, no serious injuries.",
+  "eventId": "HM-2027-010204",
+  "priorityScore": 65,
+  "publishAtUtc": "2027-01-02T12:22:00Z",
+  "pillar": "news",
+  "audience": [
+    "Masters",
+    "Tanker Officers",
+    "Engineers",
+    "Safety Managers",
+    "Seafarers"
+  ],
+  "sources": [
+    {
+      "title": "Tanker Bound For Russia Catches Fire Off Denmark, Crew Evacuated By Helicopter",
+      "publisher": "Marine Insight",
+      "url": "https://www.marineinsight.com/tanker-fire-off-denmark-crew-airlifted/",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "Besætning evakueret fra brændende tankskib ud for Hirtshals",
+      "publisher": "Kristeligt Dagblad (Ritzau, citing Danish Defence Command, North Jutland Police and TV2 Nord)",
+      "url": "https://www.kristeligt-dagblad.dk/besaetning-evakueret-fra-braendende-tankskib-ud-hirtshals",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "Tankerbrand vor Hirtshals in Dänemark: 17 Seeleute ausgeflogen",
+      "publisher": "Land der Dänen (citing North Jutland Police and TV 2)",
+      "url": "https://landderdaenen.de/aktuelles/politik/tankerbrand-vor-hirtshals-in-daenemark-17-seeleute-ausgeflogen/",
+      "date": "2027-01-02"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner intelligence desk",
+    "checkedAt": "2027-01-02T10:40:00Z",
+    "notes": "CORROBORATED (3 reports, 2 Jan 2027, quoting Danish Defence Command and North Jutland Police): fire on a tanker about 32 km off Hirtshals in the Skagerrak on the afternoon/evening of 1 Jan 2027 (reportedly 17:00-18:00 local); two helicopters flew crew ashore to Landal Fyrklit south of Hirtshals; one crew member treated for smoke inhalation, no serious injuries; Marshall Islands flag, bound for Kaliningrad from Ghent (departed 30 Dec) with diesel or oil (TV2 Nord, cargo not officially confirmed). UNCONFIRMED: vessel name Aviva (IMO 9410131) per TV2 Nord only, authorities declined to name it, so the card does not name the ship; 17 crew flown off and 4 remaining aboard (TV 2 via Land der Dänen only); fire reported extinguished (TV 2 only); origin in a switchgear cabinet (TV 2 only); police see no sign of crime. Event date 1 Jan, report date 2 Jan: new. Photo: U.S. Coast Guard public-domain photo of a USCG helicopter over a tanker during a 2023 medevac off Galveston, representative (no Danish official image available)."
+  },
+  "image": {
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2303/7693751/2000w_q95.jpg",
+    "credit": "U.S. Coast Guard Air Station Houston / DVIDS",
+    "license": "Public domain (U.S. government work)",
+    "representative": true
+  },
+  "meta": {
+    "description": "A fire broke out on a Marshall Islands-flagged tanker about 32 km off Hirtshals in the Skagerrak on the evening of 1 January 2027, according to the Danish Defence Command and North Jutland Police. Two rescue helicopters flew crew members ashore to Hirtshals, where ambulances were waiting; one crew member was checked for smoke inhalation and no serious injuries were reported. Danish media report the tanker was bound for Kaliningrad from Ghent with diesel or oil, and that some crew stayed aboard to support firefighters flown out from Aarhus; the cause of the fire has not been officially confirmed.",
+    "keywords": [
+      "tanker fire",
+      "Skagerrak",
+      "Hirtshals",
+      "crew evacuation",
+      "JRCC Denmark"
+    ],
+    "hashtags": [
+      "#MaritimeSafety",
+      "#ShipFire",
+      "#Tanker",
+      "#Skagerrak",
+      "#Seafarers"
+    ],
+    "question": "Could your crew be ready for a helicopter evacuation at night?",
+    "altText": "U.S. Coast Guard photo of a rescue helicopter flying over a tanker at sea, with the headline Tanker Fire Off Denmark, Crew Airlifted Ashore."
+  }
+}
