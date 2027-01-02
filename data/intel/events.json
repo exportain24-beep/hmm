@@ -4742,6 +4742,83 @@
      "at": "2027-01-02T10:40Z"
     }
    ]
+  },
+  "HM-2027-010205": {
+   "eventId": "HM-2027-010205",
+   "slug": "iran-bars-tankers-gulf-terminals",
+   "type": "security",
+   "title": "Iran Bars Tankers From Gulf Oil Terminals",
+   "location": "PERSIAN GULF / GULF OF OMAN",
+   "eventDate": "2027-01-02",
+   "reportDate": "2027-01-02",
+   "effectiveDate": "2027-01-02T13:30Z (IRGC terminal ban)",
+   "sources": [
+    {
+     "title": "IRGC bans oil tankers from docking at Persian Gulf and Gulf of Oman terminals",
+     "publisher": "The Times of Israel (Reuters, citing Iranian state TV)",
+     "url": "https://www.timesofisrael.com/liveblog_entry/irgc-bans-oil-tankers-from-docking-at-persian-gulf-and-gulf-of-oman-terminals/",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "West Asia ports: Vessels ordered to leave amid Iran attack threats",
+     "publisher": "Deccan Herald (Reuters)",
+     "url": "https://www.deccanherald.com/world/west-asia/west-asia-ports-order-vessels-to-leave-after-iran-threats-4275498",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "QatarEnergy suspends port operations, orders all vessels to leave Ras Laffan and Mesaieed ports",
+     "publisher": "Dawn (Reuters)",
+     "url": "https://www.dawn.com/news/2055506/qatarenergy-suspends-port-operations-orders-all-vessels-to-leave-ras-laffan-and-mesaieed-ports",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "Kikilias on Iran: 'The safety of our seafarers is above all' - instructions for ships in the Strait of Hormuz",
+     "publisher": "EfSyn (Hellenic Ministry of Maritime Affairs and Insular Policy statement)",
+     "url": "https://www.efsyn.gr/politiki/1542425/kikilias-gia-iran-i-asfaleia-ton-naytikon-mas-einai-pano-apo-ola-odigies-gia-ta-ploia-sta-stena-toy-ormoyz/",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "Greece urges ships to avoid Hormuz as US halts support",
+     "publisher": "Pollar (citing Bloomberg, Reuters, Naftemporiki, NewsIT)",
+     "url": "https://pollar.news/en/event/greece-warns-ships-off-hormuz",
+     "date": "2027-01-02"
+    }
+   ],
+   "verifiedFacts": [
+    "IRGC (Iranian state TV via Reuters) bars oil tankers from docking at Persian Gulf and Gulf of Oman oil terminals from 17:00 Tehran time (13:30 GMT) 2 Jan 2027; defying terminals called legitimate targets",
+    "QatarEnergy suspended port operations and ordered all vessels, incl. oil and gas carriers, to leave Ras Laffan and Mesaieed (statement via Reuters)",
+    "Hellenic Ministry of Maritime Affairs (2 Jan): avoid Hormuz transit until normalisation; reassess Gulf/Gulf of Oman port, terminal, anchorage calls and STS; maximum feasible security; contact UKMTO/JMIC/MSCIO; be ready to navigate without electronic aids; 4 Greek-flag ships and ~110 Greek-interest ships in the area",
+    "US military told shipping companies it suspended security support for Hormuz transits (CORROBORATED: Reuters shipping source and Bloomberg sources, no on-record US statement)"
+   ],
+   "unverifiedClaims": [
+    "Sohar port told ships to move to international waters (two sources to Reuters)",
+    "Fujairah loadings suspended (Bloomberg only)",
+    "Some ships switched off AIS (Bloomberg only)"
+   ],
+   "conflicts": [],
+   "verificationStatus": "VERIFIED",
+   "priorityScore": 92,
+   "scoreBreakdown": {
+    "recency": 20,
+    "safety": 18,
+    "operational": 15,
+    "regulatory": 13,
+    "human": 8,
+    "industry": 10,
+    "source": 8
+   },
+   "status": "queued",
+   "published": false,
+   "last_updated": "2027-01-02T13:20Z",
+   "notes": "2 Jan 12:48 desk run: quota 1 (15:22 slot); this card written as BREAKING (score 92, major maritime security incident / regulatory emergency) and will post outside the slots. Related: HM-2027-010201 (Hormuz attacks week), HM-2027-010102 (Al Faya). Update card only if a terminal or ship is attacked under the ban, the ban is lifted, or JMIC/UKMTO issue a formal threat-level change. Rejected this run: Rishel ferry (Marine Insight 2 Jan = HM-2026-123104, no new facts); Al Faya (no news on missing crew); UKMTO 002-27 (still no detail); Roseway oily water removal (already tracked, no material update); HMS Glasgow flooding (naval, below 55); Milwaukee Clipper berth, oldest shipwreck, COSCO/Orca AI/industry items (below 55).",
+   "versions": [
+    {
+     "version": 1,
+     "card": "2027-01-02T1330-iran-bars-tankers-gulf-terminals.json",
+     "breaking": true,
+     "at": "2027-01-02T13:20Z"
+    }
+   ]
   }
  }
 }
