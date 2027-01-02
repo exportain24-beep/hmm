@@ -1,0 +1,430 @@
+{
+  "id": "2027-01-02-synchronising-a-generator-synchroscope-close-at-eleven-oclock",
+  "template": "educational-explainer",
+  "pillar": "engine",
+  "series": "Engine room basics",
+  "level": "L2",
+  "audience": [
+    "Engine Cadet",
+    "Junior Engineer",
+    "ETO"
+  ],
+  "title": "How to synchronise a ship's generator to the busbar: synchroscope and breaker",
+  "thumbnailText": "CLOSE AT 11 O'CLOCK",
+  "aspect": "9:16",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "syn-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "motif": "generator",
+      "label": "ENGINE ROOM",
+      "heading": "Second generator on the board: when do you close?",
+      "narration": "The load is rising and a second generator must go on the board. Close its breaker at the wrong moment and the plant jolts.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 380,
+            "y": 600,
+            "s": 0.8
+          },
+          {
+            "type": "gauge",
+            "x": 800,
+            "y": 330,
+            "s": 1.4,
+            "value": 0.44
+          }
+        ]
+      }
+    },
+    {
+      "id": "syn-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "motif": "clock",
+      "label": "THE SITUATION",
+      "heading": "Match the busbar first",
+      "narration": "You are the duty engineer. Generator one carries the load. Generator two must match the busbar: voltage, frequency, phase.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 270,
+            "y": 620,
+            "s": 0.55
+          },
+          {
+            "type": "label",
+            "x": 270,
+            "y": 150,
+            "text": "DG 1 ON LOAD",
+            "to": [
+              270,
+              230
+            ],
+            "on": "carries"
+          },
+          {
+            "type": "engine",
+            "x": 730,
+            "y": 620,
+            "s": 0.55,
+            "on": "Generator two"
+          },
+          {
+            "type": "label",
+            "x": 730,
+            "y": 150,
+            "text": "DG 2 READY",
+            "to": [
+              730,
+              230
+            ],
+            "on": "must"
+          },
+          {
+            "type": "pipe",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                90,
+                230
+              ],
+              [
+                910,
+                230
+              ]
+            ],
+            "color": "#FACC15",
+            "flow": true,
+            "on": "busbar"
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 330,
+            "text": "V  HZ  PHASE",
+            "on": "voltage"
+          }
+        ]
+      }
+    },
+    {
+      "id": "syn-vf",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "inspection",
+      "label": "VOLTAGE AND FREQUENCY",
+      "heading": "Same voltage, slightly higher speed",
+      "narration": "First match the voltage on the incoming voltmeter. Then run the incoming engine slightly fast, just above busbar frequency.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 500,
+            "y": 630,
+            "s": 0.6
+          },
+          {
+            "type": "gauge",
+            "x": 280,
+            "y": 250,
+            "value": 0.6,
+            "text": "VOLTS",
+            "on": "voltage"
+          },
+          {
+            "type": "value",
+            "x": 280,
+            "y": 420,
+            "from": 0,
+            "to2": 440,
+            "unit": "V",
+            "decimals": 0,
+            "on": "voltmeter"
+          },
+          {
+            "type": "gauge",
+            "x": 720,
+            "y": 250,
+            "value": 0.55,
+            "text": "HERTZ",
+            "on": "fast"
+          },
+          {
+            "type": "value",
+            "x": 720,
+            "y": 420,
+            "from": 59,
+            "to2": 60.2,
+            "unit": "Hz",
+            "decimals": 1,
+            "on": "above"
+          }
+        ]
+      }
+    },
+    {
+      "id": "syn-scope",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "generator",
+      "label": "SYNCHROSCOPE",
+      "heading": "Slowly clockwise, close at 11 o'clock",
+      "narration": "Watch the synchroscope. Clockwise means incoming fast, anticlockwise slow. Let it turn slowly clockwise and close at about eleven o'clock: the breaker needs a moment to close.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "gauge",
+            "x": 500,
+            "y": 380,
+            "s": 2.2,
+            "value": 0.44,
+            "text": "SYNCHROSCOPE"
+          },
+          {
+            "type": "arrow",
+            "x": 380,
+            "y": 170,
+            "to": [
+              600,
+              160
+            ],
+            "color": "#22E06B",
+            "on": "Clockwise"
+          },
+          {
+            "type": "label",
+            "x": 200,
+            "y": 170,
+            "text": "11 O'CLOCK",
+            "to": [
+              440,
+              260
+            ],
+            "on": "eleven"
+          },
+          {
+            "type": "tick",
+            "x": 800,
+            "y": 200,
+            "on": "moment"
+          }
+        ]
+      }
+    },
+    {
+      "id": "syn-ex",
+      "kind": "diagram",
+      "beat": "example",
+      "motif": "pump",
+      "label": "AFTER CLOSING",
+      "heading": "Now share the kilowatts",
+      "narration": "Breaker closed. Raise generator two's governor and ease generator one back until both carry the same kilowatt load.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 270,
+            "y": 620,
+            "s": 0.55
+          },
+          {
+            "type": "engine",
+            "x": 730,
+            "y": 620,
+            "s": 0.55
+          },
+          {
+            "type": "pipe",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                90,
+                230
+              ],
+              [
+                910,
+                230
+              ]
+            ],
+            "color": "#FACC15",
+            "flow": true
+          },
+          {
+            "type": "value",
+            "x": 730,
+            "y": 330,
+            "from": 0,
+            "to2": 300,
+            "unit": "kW",
+            "decimals": 0,
+            "on": "Raise"
+          },
+          {
+            "type": "value",
+            "x": 270,
+            "y": 330,
+            "from": 600,
+            "to2": 300,
+            "unit": "kW",
+            "decimals": 0,
+            "on": "ease"
+          },
+          {
+            "type": "tick",
+            "x": 500,
+            "y": 330,
+            "on": "same"
+          }
+        ]
+      }
+    },
+    {
+      "id": "syn-mis",
+      "kind": "diagram",
+      "beat": "mistake",
+      "motif": "fire",
+      "label": "COMMON MISTAKE",
+      "heading": "Anticlockwise: it motors and trips",
+      "narration": "The common mistake: closing while it turns anticlockwise. The slow generator draws power from the busbar like a motor, and the reverse power relay trips it.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "gauge",
+            "x": 500,
+            "y": 400,
+            "s": 2,
+            "value": 0.44,
+            "text": "SYNCHROSCOPE"
+          },
+          {
+            "type": "arrow",
+            "x": 600,
+            "y": 170,
+            "to": [
+              380,
+              180
+            ],
+            "color": "#EF4444",
+            "on": "anticlockwise"
+          },
+          {
+            "type": "cross",
+            "x": 820,
+            "y": 220,
+            "on": "motor"
+          },
+          {
+            "type": "label",
+            "x": 500,
+            "y": 700,
+            "text": "REVERSE POWER",
+            "on": "reverse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "syn-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "motif": "anchor",
+      "label": "KEY TAKEAWAY",
+      "heading": "Match, slowly clockwise, close at eleven",
+      "narration": "Match the voltage, run slightly fast, close at eleven, then share the load."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge."
+    }
+  ],
+  "sources": [
+    {
+      "title": "How to Synchronize Generators on a Ship?",
+      "publisher": "Marine Insight",
+      "url": "https://www.marineinsight.com/how-to-synchronize-generators-on-a-ship/"
+    },
+    {
+      "title": "All about reverse power relay and preferential trips on ship electrical system",
+      "publisher": "Electrotechnical Officer",
+      "url": "https://electrotechnical-officer.com/all-about-reverse-power-relay-and-preferential-trips-on-ship-electrical-system/"
+    },
+    {
+      "title": "Synchroscope",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Synchroscope"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2027-01-02",
+    "notes": "Conditions for paralleling: equal voltage, equal frequency, zero phase angle and the same phase sequence (phase sequence is a commissioning/maintenance check, not a daily one). Synchroscope clockwise = incoming faster than busbar, anticlockwise = slower; practice is to run the incoming machine slightly fast so the pointer turns slowly clockwise and close the breaker at about 11 o'clock because the breaker takes a short time to close (Marine Insight). Closing with the incoming machine slow makes it draw current from the bus (motoring); the reverse power relay trips it (electrotechnical-officer.com). 440 V, 59-60.2 Hz and 600/300 kW are illustrative figures; actual voltage, frequency and procedure depend on the ship's plant, the maker's instructions and the company SMS, and many ships use an auto-synchroniser and automatic load sharing."
+  },
+  "meta": {
+    "description": "How marine engineers synchronise a second diesel generator to the busbar: match the voltage, run the incoming machine slightly fast, watch the synchroscope turn slowly clockwise and close the breaker at about 11 o'clock. Then share the kilowatt load, and learn why closing on an anticlockwise pointer trips the reverse power relay.",
+    "keywords": [
+      "how to synchronise generator on ship",
+      "synchroscope",
+      "paralleling generators",
+      "marine generator busbar",
+      "reverse power relay",
+      "ship electrical system",
+      "engine cadet",
+      "load sharing generators"
+    ],
+    "hashtags": [
+      "#MarineEngineering",
+      "#EngineRoom",
+      "#ShipGenerator",
+      "#EngineCadet",
+      "#Seafarers"
+    ],
+    "question": "Why do engineers close the generator breaker at about 11 o'clock on the synchroscope and not exactly at 12?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Marine Engineering",
+    "category": "Electrical systems",
+    "subcategory": "Generators",
+    "concept": "Synchronising a generator to the busbar",
+    "microConcept": "Match voltage, incoming slightly fast, synchroscope slowly clockwise, close at about 11 o'clock, then share kW load",
+    "contentType": "Engine Room Concept",
+    "audience": "Engine Cadet / Junior Engineer",
+    "department": "engine",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "None (maker's instructions and company SMS)",
+    "equipment": "Diesel generators, main switchboard, synchroscope, reverse power relay",
+    "calculation": "None",
+    "operationalStage": "Engine room watch, manoeuvring or rising load",
+    "safetyCriticality": "medium",
+    "series": "Engine room basics",
+    "episode": 4,
+    "keyTakeaway": "Match the voltage, run slightly fast, close at eleven, then share the load.",
+    "commonMistake": "Closing the breaker while the synchroscope spins fast or turns anticlockwise, so the incoming generator motors and trips on reverse power.",
+    "relatedTopics": [
+      "Reverse power relay: why a generator trips",
+      "Preferential trips on the main switchboard",
+      "Load sharing and the governor droop",
+      "Blackout recovery: restoring power step by step",
+      "Synchronising lamps: dark lamp method"
+    ]
+  }
+}

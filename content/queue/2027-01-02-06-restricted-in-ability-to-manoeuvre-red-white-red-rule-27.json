@@ -1,0 +1,408 @@
+{
+  "id": "2027-01-02-restricted-in-ability-to-manoeuvre-red-white-red-rule-27",
+  "template": "colreg-scenario",
+  "pillar": "colreg",
+  "series": "COLREG lights at night",
+  "level": "L1",
+  "audience": [
+    "Deck Cadet",
+    "OOW",
+    "Second Officer"
+  ],
+  "title": "Red, white, red lights: vessel restricted in her ability to manoeuvre (COLREG Rule 27)",
+  "thumbnailText": "RED WHITE RED: KEEP CLEAR",
+  "aspect": "9:16",
+  "mood": "curious",
+  "scenes": [
+    {
+      "id": "ram-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "motif": "lighthouse",
+      "label": "NIGHT NAVIGATION",
+      "heading": "Red, white, red in a vertical line. What is she?",
+      "narration": "Red, white, red, stacked in a vertical line on a slow ship ahead. Is she anchored, aground, or working?",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 500,
+            "y": 600,
+            "bearing": 60,
+            "status": "ram",
+            "makingWay": true,
+            "len": 620
+          }
+        ]
+      }
+    },
+    {
+      "id": "ram-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "motif": "bridge",
+      "label": "RULE 27",
+      "heading": "Three all-round lights: RAM",
+      "narration": "You are the OOW on a clear night. Three all-round lights, red over white over red, mean a vessel restricted in her ability to manoeuvre.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 500,
+            "y": 600,
+            "bearing": 60,
+            "status": "ram",
+            "makingWay": false,
+            "len": 620
+          },
+          {
+            "type": "ring",
+            "x": 500,
+            "y": 330,
+            "r2": 110,
+            "color": "#FDE047",
+            "on": "red over white"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 170,
+            "text": "RESTRICTED",
+            "on": "restricted"
+          },
+          {
+            "type": "badge",
+            "x": 230,
+            "y": 170,
+            "text": "RULE 27",
+            "on": "manoeuvre"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ram-why",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "cargo",
+      "label": "WHY",
+      "heading": "Her work holds her: ball, diamond, ball",
+      "narration": "Why? Her work limits her: laying a cable, dredging, surveying, or transferring stores at sea. By day she shows ball, diamond, ball.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 470,
+            "y": 590,
+            "view": "side",
+            "variant": "general",
+            "len": 700
+          },
+          {
+            "type": "pipe",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                800,
+                560
+              ],
+              [
+                860,
+                660
+              ],
+              [
+                930,
+                740
+              ]
+            ],
+            "color": "#F59E0B",
+            "flow": true,
+            "on": "cable"
+          },
+          {
+            "type": "label",
+            "x": 820,
+            "y": 430,
+            "text": "CABLE",
+            "to": [
+              860,
+              650
+            ],
+            "on": "cable"
+          },
+          {
+            "type": "dayshape",
+            "x": 470,
+            "y": 250,
+            "shapes": [
+              "ball",
+              "diamond",
+              "ball"
+            ],
+            "on": "By day"
+          },
+          {
+            "type": "label",
+            "x": 230,
+            "y": 180,
+            "text": "DAY SHAPES",
+            "to": [
+              450,
+              250
+            ],
+            "on": "diamond"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ram-way",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "voyage",
+      "label": "MAKING WAY OR AT ANCHOR",
+      "heading": "Moving: add masthead, sides, stern",
+      "narration": "Making way, she adds masthead lights, sidelights and a sternlight. At anchor, she adds her anchor lights instead.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 270,
+            "y": 600,
+            "bearing": 60,
+            "status": "ram",
+            "makingWay": true,
+            "len": 360
+          },
+          {
+            "type": "label",
+            "x": 270,
+            "y": 170,
+            "text": "MAKING WAY",
+            "on": "Making"
+          },
+          {
+            "type": "nightvessel",
+            "x": 740,
+            "y": 600,
+            "bearing": 90,
+            "status": "ram",
+            "makingWay": false,
+            "anchor": 2,
+            "len": 360,
+            "on": "anchor"
+          },
+          {
+            "type": "label",
+            "x": 740,
+            "y": 170,
+            "text": "AT ANCHOR",
+            "on": "anchor lights"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ram-ex",
+      "kind": "diagram",
+      "beat": "example",
+      "motif": "radar",
+      "label": "YOUR MOVE",
+      "heading": "You keep out of her way",
+      "narration": "You see red, white, red, masthead lights and her green. Rule 18: you keep out of her way. Alter early and give her work a wide berth.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 520,
+            "y": 600,
+            "bearing": 60,
+            "status": "ram",
+            "makingWay": true,
+            "len": 600
+          },
+          {
+            "type": "ring",
+            "x": 670,
+            "y": 505,
+            "r2": 34,
+            "color": "#22E06B",
+            "on": "green"
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 160,
+            "text": "RULE 18",
+            "on": "Rule"
+          },
+          {
+            "type": "arrow",
+            "x": 300,
+            "y": 720,
+            "to": [
+              150,
+              580
+            ],
+            "color": "#FDE047",
+            "on": "Alter"
+          },
+          {
+            "type": "tick",
+            "x": 820,
+            "y": 250,
+            "on": "berth"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ram-mis",
+      "kind": "diagram",
+      "beat": "mistake",
+      "motif": "weather",
+      "label": "COMMON MISTAKE",
+      "heading": "Masthead lights do not make her ordinary",
+      "narration": "The common mistake: seeing masthead lights and treating her as an ordinary ship. A NUC vessel never shows masthead lights; a RAM vessel making way does. Read the all-round lights first.",
+      "diagram": {
+        "bg": "night",
+        "elements": [
+          {
+            "type": "nightvessel",
+            "x": 270,
+            "y": 600,
+            "bearing": 90,
+            "status": "nuc",
+            "makingWay": true,
+            "len": 340,
+            "on": "NUC"
+          },
+          {
+            "type": "label",
+            "x": 270,
+            "y": 170,
+            "text": "NUC: 2 REDS",
+            "on": "never"
+          },
+          {
+            "type": "nightvessel",
+            "x": 740,
+            "y": 600,
+            "bearing": 90,
+            "status": "ram",
+            "makingWay": true,
+            "len": 340
+          },
+          {
+            "type": "label",
+            "x": 740,
+            "y": 170,
+            "text": "RAM: R-W-R",
+            "on": "RAM"
+          },
+          {
+            "type": "tick",
+            "x": 500,
+            "y": 300,
+            "on": "all-round"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ram-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "motif": "anchor",
+      "label": "KEY TAKEAWAY",
+      "heading": "Red, white, red: her work holds her",
+      "narration": "Red, white, red: her work holds her, so you keep clear."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "beat": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Convention on the International Regulations for Preventing Collisions at Sea, 1972 (COLREGs)",
+      "publisher": "IMO",
+      "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+    },
+    {
+      "title": "COLREG Rule 27, Vessels not under command or restricted in their ability to manoeuvre",
+      "publisher": "IALA COLREG",
+      "url": "https://www.ialacolreg.com/en/colreg/rule-27"
+    },
+    {
+      "title": "33 CFR 83.27 (Rule 27), text of the rule",
+      "publisher": "Cornell LII",
+      "url": "https://www.law.cornell.edu/cfr/text/33/83.27"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2027-01-02",
+    "notes": "Rule 27(b)(i): three all-round lights in a vertical line, highest and lowest red, middle white; (ii) three shapes, highest and lowest balls, middle diamond; (iii) when making way through the water, masthead light or lights, sidelights and a sternlight in addition to (i); (iv) at anchor, (i) and (ii) plus the Rule 30 anchor lights or shape. Rule 3(g) examples include laying, servicing or picking up a submarine cable, dredging, surveying, and replenishment or transferring persons, provisions or cargo while underway. Rule 27(a): NUC shows no masthead lights. Rule 18(a)(ii): a power-driven vessel underway keeps out of the way of a vessel restricted in her ability to manoeuvre. Mine clearance vessels (27(f)) and dredgers' obstruction lights (27(d)) are not covered in this Short. Observer at relative bearing 60 sees her green sidelight."
+  },
+  "meta": {
+    "description": "What red, white, red all-round lights in a vertical line mean under COLREG Rule 27: a vessel restricted in her ability to manoeuvre by her work, such as cable laying, dredging or surveying. Learn her day shapes ball-diamond-ball, the lights she adds when making way or at anchor, and why you keep out of her way.",
+    "keywords": [
+      "restricted in ability to manoeuvre lights",
+      "COLREG Rule 27",
+      "red white red lights",
+      "RAM vessel",
+      "ball diamond ball day shape",
+      "navigation lights at night",
+      "COLREG Rule 18",
+      "deck cadet COLREG"
+    ],
+    "hashtags": [
+      "#COLREG",
+      "#NavigationLights",
+      "#DeckCadet",
+      "#BridgeWatch",
+      "#Seamanship"
+    ],
+    "question": "Which lights does a vessel restricted in her ability to manoeuvre add when she is making way through the water?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Navigation",
+    "category": "COLREG",
+    "subcategory": "Lights and shapes",
+    "concept": "Lights of a vessel restricted in her ability to manoeuvre",
+    "microConcept": "Red-white-red all-round lights, ball-diamond-ball by day, plus masthead, sidelights and sternlight when making way, anchor lights at anchor",
+    "contentType": "Night Navigation Challenge",
+    "audience": "Cadet / OOW",
+    "department": "deck",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "COLREG Rules 3(g), 18, 27(b)",
+    "equipment": "Navigation lights, day shapes",
+    "calculation": "None",
+    "operationalStage": "Navigation watch at night",
+    "safetyCriticality": "high",
+    "series": "COLREG lights at night",
+    "episode": 3,
+    "keyTakeaway": "Red, white, red: her work holds her, so you keep clear.",
+    "commonMistake": "Seeing masthead lights on a RAM vessel making way and treating her as an ordinary power-driven vessel.",
+    "relatedTopics": [
+      "Dredger working: RAM lights plus two reds and two greens",
+      "Vessel aground: anchor lights plus two reds",
+      "Towing vessel restricted in her ability to manoeuvre",
+      "Rule 35(c) fog signal for NUC and RAM vessels"
+    ]
+  }
+}
