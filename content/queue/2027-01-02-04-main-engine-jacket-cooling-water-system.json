@@ -1,0 +1,483 @@
+{
+  "id": "2027-01-02-main-engine-jacket-cooling-water-system",
+  "template": "educational-explainer",
+  "pillar": "engine",
+  "series": "Engine room basics",
+  "level": "L2",
+  "audience": [
+    "Engine Cadet",
+    "Junior Engineer",
+    "Motorman",
+    "EOOW"
+  ],
+  "title": "Main engine jacket cooling water system: how it works, step by step",
+  "thumbnailText": "HOW THE ENGINE KEEPS COOL",
+  "aspect": "9:16",
+  "mood": "calm",
+  "scenes": [
+    {
+      "id": "jw-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "motif": "engine",
+      "label": "ENGINE ROOM",
+      "heading": "What keeps the liners from cracking?",
+      "narration": "Fuel burns at over a thousand degrees in each cylinder. What keeps the liners and heads from overheating?",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 500,
+            "y": 560
+          },
+          {
+            "type": "fire",
+            "x": 500,
+            "y": 330,
+            "size": 0.6
+          }
+        ]
+      }
+    },
+    {
+      "id": "jw-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "motif": "clock",
+      "label": "JACKET COOLING WATER",
+      "heading": "Fresh water through the jackets",
+      "narration": "You are the engineer on watch. The answer: jacket cooling water, fresh water flowing around the liners and heads.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 500,
+            "y": 560
+          },
+          {
+            "type": "gauge",
+            "x": 860,
+            "y": 200,
+            "value": 0.55,
+            "text": "JCW °C",
+            "on": "watch"
+          },
+          {
+            "type": "pipe",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                120,
+                650
+              ],
+              [
+                120,
+                300
+              ],
+              [
+                330,
+                300
+              ]
+            ],
+            "flow": true,
+            "color": "#38BDF8",
+            "on": "fresh"
+          },
+          {
+            "type": "label",
+            "x": 760,
+            "y": 170,
+            "text": "JACKETS",
+            "to": [
+              560,
+              320
+            ],
+            "on": "liners"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jw-fw",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "inspection",
+      "label": "WHY FRESH WATER",
+      "heading": "A closed loop of treated water",
+      "narration": "Why not sea water? Salt leaves scale and corrosion. So it is a closed loop of treated fresh water.",
+      "diagram": {
+        "bg": "blueprint",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 620,
+            "y": 580,
+            "s": 0.85
+          },
+          {
+            "type": "tank",
+            "x": 90,
+            "y": 230,
+            "w": 180,
+            "h": 180,
+            "level": 0.7,
+            "color": "#0EA5E9",
+            "on": "sea"
+          },
+          {
+            "type": "cross",
+            "x": 180,
+            "y": 170,
+            "on": "Salt"
+          },
+          {
+            "type": "tank",
+            "x": 90,
+            "y": 500,
+            "w": 180,
+            "h": 180,
+            "level": 0.7,
+            "color": "#38BDF8",
+            "on": "closed"
+          },
+          {
+            "type": "tick",
+            "x": 180,
+            "y": 450,
+            "on": "treated"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jw-loop",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "pump",
+      "label": "THE LOOP",
+      "heading": "Pump, three-way valve, cooler",
+      "narration": "A pump drives it through the engine. A three-way valve sends part through the cooler and holds the outlet at the maker's figure, 85 degrees on a MAN two-stroke.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 620,
+            "y": 560,
+            "s": 0.85
+          },
+          {
+            "type": "pump",
+            "x": 130,
+            "y": 700,
+            "on": "pump"
+          },
+          {
+            "type": "pipe",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                180,
+                650
+              ],
+              [
+                400,
+                650
+              ]
+            ],
+            "flow": true,
+            "color": "#38BDF8",
+            "on": "through"
+          },
+          {
+            "type": "valve",
+            "x": 250,
+            "y": 330,
+            "on": "three-way"
+          },
+          {
+            "type": "tank",
+            "x": 60,
+            "y": 380,
+            "w": 140,
+            "h": 150,
+            "level": 0.5,
+            "color": "#0EA5E9",
+            "on": "cooler"
+          },
+          {
+            "type": "gauge",
+            "x": 860,
+            "y": 200,
+            "value": 0.55,
+            "text": "85 °C",
+            "on": "85"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jw-tank",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "generator",
+      "label": "EXPANSION TANK",
+      "heading": "Room to expand, air out, system full",
+      "narration": "High above the engine, the expansion tank takes up the swell as water heats, lets air out, and keeps the system full.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 500,
+            "y": 580,
+            "s": 0.85
+          },
+          {
+            "type": "tank",
+            "x": 700,
+            "y": 90,
+            "w": 200,
+            "h": 150,
+            "level": 0.6,
+            "color": "#38BDF8",
+            "on": "expansion"
+          },
+          {
+            "type": "pipe",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                800,
+                240
+              ],
+              [
+                800,
+                420
+              ],
+              [
+                660,
+                420
+              ]
+            ],
+            "flow": true,
+            "color": "#38BDF8",
+            "on": "heats"
+          },
+          {
+            "type": "arrow",
+            "x": 800,
+            "y": 90,
+            "to": [
+              800,
+              50
+            ],
+            "color": "#E2E8F0",
+            "on": "air"
+          },
+          {
+            "type": "tick",
+            "x": 940,
+            "y": 170,
+            "on": "full"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jw-ex",
+      "kind": "diagram",
+      "beat": "example",
+      "motif": "fire",
+      "label": "ON WATCH",
+      "heading": "Outlet temperature climbing? Check three things",
+      "narration": "Outlet temperature climbing to alarm? Check the pump pressure, the three-way valve and the cooler.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 600,
+            "y": 560,
+            "s": 0.85
+          },
+          {
+            "type": "gauge",
+            "x": 860,
+            "y": 200,
+            "value": 0.85,
+            "danger": 0.8,
+            "text": "JCW OUT",
+            "on": "climbing"
+          },
+          {
+            "type": "pump",
+            "x": 130,
+            "y": 700,
+            "on": "pump"
+          },
+          {
+            "type": "valve",
+            "x": 250,
+            "y": 330,
+            "on": "valve"
+          },
+          {
+            "type": "tank",
+            "x": 60,
+            "y": 380,
+            "w": 140,
+            "h": 150,
+            "level": 0.5,
+            "color": "#0EA5E9",
+            "on": "cooler"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jw-mis",
+      "kind": "diagram",
+      "beat": "mistake",
+      "motif": "weather",
+      "label": "COMMON MISTAKE",
+      "heading": "Topping up is not a fix",
+      "narration": "The common mistake: topping up the expansion tank again and again. A falling level means a leak. Find it.",
+      "diagram": {
+        "bg": "engine",
+        "elements": [
+          {
+            "type": "engine",
+            "x": 500,
+            "y": 580,
+            "s": 0.85
+          },
+          {
+            "type": "tank",
+            "x": 700,
+            "y": 90,
+            "w": 200,
+            "h": 150,
+            "level": 0.2,
+            "color": "#38BDF8"
+          },
+          {
+            "type": "cross",
+            "x": 620,
+            "y": 160,
+            "on": "again"
+          },
+          {
+            "type": "ring",
+            "x": 500,
+            "y": 420,
+            "r2": 90,
+            "color": "#EF4444",
+            "on": "leak"
+          },
+          {
+            "type": "doc",
+            "x": 180,
+            "y": 250,
+            "text": "FIND THE LEAK",
+            "on": "Find"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jw-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "motif": "anchor",
+      "label": "KEY TAKEAWAY",
+      "heading": "A closed loop at one steady heat",
+      "narration": "Pump, valve, cooler, tank: one closed loop, one steady heat."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MAN B&W two-stroke project guide: jacket cooling water system",
+      "publisher": "MAN Energy Solutions",
+      "url": "https://man-es.com/applications/projectguides/2stroke/content/199151330.pdf"
+    },
+    {
+      "title": "General overview of central cooling system on ships",
+      "publisher": "Marine Insight",
+      "url": "https://www.marineinsight.com/general-overview-of-central-cooling-system-on-ships/"
+    },
+    {
+      "title": "Troubleshooting excessive loss of water from main engine fresh water expansion tank",
+      "publisher": "Marine Insight",
+      "url": "https://www.marineinsight.com/main-engine/troubleshooting-excessive-loss-of-water-from-main-engine-fresh-water-expansion-tank/"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2027-01-02",
+    "notes": "MAN ES project guide: jacket water pump (centrifugal) circulates fresh water; a thermostatically controlled three-way regulating valve keeps the engine outlet at a fixed 85 degC independent of load; jacket water cooler cooled by sea water or central (fresh) cooling water; expansion tank open to atmosphere placed above the engine (at least 15 m above the exhaust valve tops), usable volume between low-level alarm and overflow, with vents to de-aerate; jacket heat used by the fresh water generator. Other makers and four-stroke engines use other set points: script says 'your maker sets the figure'. Combustion temperature 'well over a thousand degrees' is a conservative statement. Closed loop of treated water to prevent scale and corrosion, and falling expansion tank level indicating leakage (e.g. cooler, liner or head seals) are standard practice per Marine Insight troubleshooting guide."
+  },
+  "meta": {
+    "description": "How a ship's main engine jacket cooling water system works: a closed loop of treated fresh water, a pump, a three-way temperature control valve, a cooler and an expansion tank. Learn what to check when the outlet temperature climbs and why topping up the expansion tank is never the fix.",
+    "keywords": [
+      "jacket cooling water system",
+      "main engine cooling",
+      "ship engine cooling water",
+      "expansion tank marine engine",
+      "three-way valve jacket water",
+      "marine engineering basics",
+      "engine room watch",
+      "how ship engine is cooled"
+    ],
+    "hashtags": [
+      "#MarineEngineering",
+      "#EngineRoom",
+      "#ShipEngine",
+      "#EngineCadet",
+      "#Seafarer"
+    ],
+    "question": "What would you check first if the jacket water expansion tank level keeps falling?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Marine Engineering",
+    "category": "Main engine systems",
+    "subcategory": "Cooling water",
+    "concept": "Jacket cooling water system",
+    "microConcept": "Closed fresh water loop: pump, three-way valve, cooler, expansion tank; fixed outlet temperature set by the maker",
+    "contentType": "Equipment Explained",
+    "audience": "Engine Cadet / Junior Engineer",
+    "department": "engine",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "Maker's instructions",
+    "equipment": "Jacket water pump, three-way valve, cooler, expansion tank",
+    "calculation": "None",
+    "operationalStage": "Engine room watch",
+    "safetyCriticality": "medium",
+    "series": "Engine room basics",
+    "episode": 3,
+    "keyTakeaway": "Pump, valve, cooler, tank: one closed loop that keeps the engine at a steady heat.",
+    "commonMistake": "Topping up the expansion tank again and again instead of finding the leak.",
+    "relatedTopics": [
+      "Central cooling system: sea water, LT and HT circuits",
+      "Jacket water treatment and testing",
+      "Preheating the main engine in port",
+      "Fresh water generator using jacket heat"
+    ]
+  }
+}

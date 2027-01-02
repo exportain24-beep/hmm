@@ -291,7 +291,9 @@
         "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
       ],
       "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "open"
+      "status": "used",
+      "usedBy": "2027-01-02-rule-7-risk-of-collision-steady-compass-bearing",
+      "usedAt": "2027-01-02"
     },
     {
       "id": "colreg-rule-8-action-to-avoid-collision",
@@ -935,9 +937,11 @@
         "https://www.imo.org/en/About/Conventions/Pages/International-Convention-for-the-Safety-of-Life-at-Sea-(SOLAS),-1974.aspx"
       ],
       "origin": "Everyday knowledge every officer and rating uses at sea (owner core syllabus, 31 Dec 2026)",
-      "status": "open",
+      "status": "used",
       "addedAt": "2026-12-31",
-      "addedBy": "core-syllabus"
+      "addedBy": "core-syllabus",
+      "usedBy": "2027-01-02-man-overboard-first-four-actions-shout-throw-point-tell",
+      "usedAt": "2027-01-02"
     },
     {
       "id": "ppe-on-deck-what-and-when",
@@ -1482,9 +1486,11 @@
         "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
       ],
       "origin": "Everyday knowledge every officer and rating uses at sea (owner core syllabus, 31 Dec 2026)",
-      "status": "open",
+      "status": "used",
       "addedAt": "2026-12-31",
-      "addedBy": "core-syllabus"
+      "addedBy": "core-syllabus",
+      "usedBy": "2027-01-02-rule-7-risk-of-collision-steady-compass-bearing",
+      "usedAt": "2027-01-02"
     },
     {
       "id": "rule-8-action-to-avoid-collision-early-large-obvious",
@@ -2135,7 +2141,9 @@
         "https://www.imo.org/en/OurWork/Safety/Pages/default.aspx"
       ],
       "origin": "seed: imo.org / admiralty.co.uk + PSC deficiency stats + oral exam questions",
-      "status": "open"
+      "status": "used",
+      "usedBy": "2027-01-02-main-engine-jacket-cooling-water-system",
+      "usedAt": "2027-01-02"
     },
     {
       "id": "draft-marks-and-reading-the-draught",
@@ -2299,9 +2307,11 @@
         "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
       ],
       "origin": "Everyday knowledge every officer and rating uses at sea (owner core syllabus, 31 Dec 2026)",
-      "status": "open",
+      "status": "used",
       "addedAt": "2026-12-31",
-      "addedBy": "core-syllabus"
+      "addedBy": "core-syllabus",
+      "usedBy": "2027-01-02-not-under-command-two-all-round-red-lights-rule-27",
+      "usedAt": "2027-01-02"
     },
     {
       "id": "dredger-working-ram-lights-plus-two-reds-and-two-greens",
@@ -2841,9 +2851,11 @@
         "https://www.iala.int/product/maritime-buoyage-system/"
       ],
       "origin": "Everyday knowledge every officer and rating uses at sea (owner core syllabus, 31 Dec 2026)",
-      "status": "open",
+      "status": "used",
       "addedAt": "2026-12-31",
-      "addedBy": "core-syllabus"
+      "addedBy": "core-syllabus",
+      "usedBy": "2027-01-02-north-cardinal-mark-pass-to-the-north",
+      "usedAt": "2027-01-02"
     },
     {
       "id": "south-cardinal-mark-topmarks-pointing-down",
@@ -3168,6 +3180,24 @@
       "origin": "chained from 2027-01-01-colreg-rule-5-look-out-sight-hearing-all-available-means",
       "status": "open",
       "addedAt": "2027-01-01",
+      "addedBy": "daily-video-desk"
+    },
+    {
+      "id": "vessel-aground-anchor-lights-plus-two-reds",
+      "title": "Vessel aground: anchor lights plus two reds",
+      "stream": "deck",
+      "pillar": "C Deck Operations",
+      "level": "L1",
+      "priority": 86,
+      "tags": [
+        "core",
+        "exam",
+        "visual"
+      ],
+      "startFrom": [],
+      "origin": "chained from 2027-01-02-not-under-command-two-all-round-red-lights-rule-27",
+      "status": "open",
+      "addedAt": "2027-01-02",
       "addedBy": "daily-video-desk"
     },
     {
@@ -5284,6 +5314,176 @@
       "origin": "chained from 2027-01-01-portable-fire-extinguishers-water-foam-co2-powder",
       "status": "open",
       "addedAt": "2027-01-01",
+      "addedBy": "daily-video-desk"
+    },
+    {
+      "id": "restricted-in-ability-to-manoeuvre-red-white-red",
+      "title": "Restricted in ability to manoeuvre: red-white-red",
+      "stream": "deck",
+      "pillar": "C Deck Operations",
+      "level": "L1",
+      "priority": 78,
+      "tags": [
+        "core",
+        "exam"
+      ],
+      "startFrom": [],
+      "origin": "chained from 2027-01-02-not-under-command-two-all-round-red-lights-rule-27",
+      "status": "open",
+      "addedAt": "2027-01-02",
+      "addedBy": "daily-video-desk"
+    },
+    {
+      "id": "isolated-danger-mark-two-black-balls",
+      "title": "Isolated danger mark: two black balls",
+      "stream": "deck",
+      "pillar": "C Deck Operations",
+      "level": "L1",
+      "priority": 78,
+      "tags": [
+        "core",
+        "exam"
+      ],
+      "startFrom": [],
+      "origin": "chained from 2027-01-02-north-cardinal-mark-pass-to-the-north",
+      "status": "open",
+      "addedAt": "2027-01-02",
+      "addedBy": "daily-video-desk"
+    },
+    {
+      "id": "taking-a-bearing-with-the-azimuth-ring",
+      "title": "Taking a bearing with the azimuth ring",
+      "stream": "deck",
+      "pillar": "C Deck Operations",
+      "level": "L1",
+      "priority": 78,
+      "tags": [
+        "core",
+        "exam"
+      ],
+      "startFrom": [],
+      "origin": "chained from 2027-01-02-rule-7-risk-of-collision-steady-compass-bearing",
+      "status": "open",
+      "addedAt": "2027-01-02",
+      "addedBy": "daily-video-desk"
+    },
+    {
+      "id": "cpa-and-tcpa-on-arpa",
+      "title": "CPA and TCPA on ARPA",
+      "stream": "deck",
+      "pillar": "C Deck Operations",
+      "level": "L1",
+      "priority": 78,
+      "tags": [
+        "core",
+        "exam"
+      ],
+      "startFrom": [],
+      "origin": "chained from 2027-01-02-rule-7-risk-of-collision-steady-compass-bearing",
+      "status": "open",
+      "addedAt": "2027-01-02",
+      "addedBy": "daily-video-desk"
+    },
+    {
+      "id": "central-cooling-system-sea-water-lt-and-ht-circuits",
+      "title": "Central cooling system: sea water, LT and HT circuits",
+      "stream": "engine",
+      "pillar": "F Engineering",
+      "level": "L2",
+      "priority": 78,
+      "tags": [
+        "core",
+        "exam"
+      ],
+      "startFrom": [],
+      "origin": "chained from 2027-01-02-main-engine-jacket-cooling-water-system",
+      "status": "open",
+      "addedAt": "2027-01-02",
+      "addedBy": "daily-video-desk"
+    },
+    {
+      "id": "jacket-water-treatment-and-testing",
+      "title": "Jacket water treatment and testing",
+      "stream": "engine",
+      "pillar": "F Engineering",
+      "level": "L2",
+      "priority": 78,
+      "tags": [
+        "core",
+        "exam"
+      ],
+      "startFrom": [],
+      "origin": "chained from 2027-01-02-main-engine-jacket-cooling-water-system",
+      "status": "open",
+      "addedAt": "2027-01-02",
+      "addedBy": "daily-video-desk"
+    },
+    {
+      "id": "preheating-the-main-engine-in-port",
+      "title": "Preheating the main engine in port",
+      "stream": "engine",
+      "pillar": "F Engineering",
+      "level": "L2",
+      "priority": 78,
+      "tags": [
+        "core",
+        "exam"
+      ],
+      "startFrom": [],
+      "origin": "chained from 2027-01-02-main-engine-jacket-cooling-water-system",
+      "status": "open",
+      "addedAt": "2027-01-02",
+      "addedBy": "daily-video-desk"
+    },
+    {
+      "id": "fresh-water-generator-using-jacket-heat",
+      "title": "Fresh water generator using jacket heat",
+      "stream": "engine",
+      "pillar": "F Engineering",
+      "level": "L2",
+      "priority": 78,
+      "tags": [
+        "core",
+        "exam"
+      ],
+      "startFrom": [],
+      "origin": "chained from 2027-01-02-main-engine-jacket-cooling-water-system",
+      "status": "open",
+      "addedAt": "2027-01-02",
+      "addedBy": "daily-video-desk"
+    },
+    {
+      "id": "rescue-boat-launch-and-recovery",
+      "title": "Rescue boat launch and recovery",
+      "stream": "safety",
+      "pillar": "I Safety & Emergency",
+      "level": "L1",
+      "priority": 78,
+      "tags": [
+        "core",
+        "exam"
+      ],
+      "startFrom": [],
+      "origin": "chained from 2027-01-02-man-overboard-first-four-actions-shout-throw-point-tell",
+      "status": "open",
+      "addedAt": "2027-01-02",
+      "addedBy": "daily-video-desk"
+    },
+    {
+      "id": "anderson-turn-vs-williamson-turn",
+      "title": "Anderson turn vs Williamson turn",
+      "stream": "safety",
+      "pillar": "I Safety & Emergency",
+      "level": "L1",
+      "priority": 78,
+      "tags": [
+        "core",
+        "exam"
+      ],
+      "startFrom": [],
+      "origin": "chained from 2027-01-02-man-overboard-first-four-actions-shout-throw-point-tell",
+      "status": "open",
+      "addedAt": "2027-01-02",
       "addedBy": "daily-video-desk"
     },
     {

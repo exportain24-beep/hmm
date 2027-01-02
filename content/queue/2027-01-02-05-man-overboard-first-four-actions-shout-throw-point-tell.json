@@ -1,0 +1,437 @@
+{
+  "id": "2027-01-02-man-overboard-first-four-actions-shout-throw-point-tell",
+  "template": "safety-alert",
+  "pillar": "safety",
+  "series": "Safety basics on board",
+  "level": "L1",
+  "audience": [
+    "Deck Cadet",
+    "Rating",
+    "Engine Cadet",
+    "OOW"
+  ],
+  "title": "Man overboard: the first four actions if you see someone fall",
+  "thumbnailText": "SHOUT, THROW, POINT, TELL",
+  "aspect": "9:16",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "mob-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "motif": "lifeboat",
+      "label": "MAN OVERBOARD",
+      "heading": "You see a shipmate go over the side",
+      "narration": "You are working on deck and see a shipmate go over the side. What are your first four actions?",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 590,
+            "view": "side",
+            "variant": "bulk",
+            "len": 800
+          },
+          {
+            "type": "lifebuoy",
+            "x": 760,
+            "y": 620,
+            "s": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "mob-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "motif": "weather",
+      "label": "EVERY SECOND COUNTS",
+      "heading": "The ship keeps moving away",
+      "narration": "Every second counts. The ship keeps moving away, and a head in the waves is very hard to see.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 450,
+            "y": 590,
+            "view": "side",
+            "variant": "bulk",
+            "len": 700,
+            "move": {
+              "to": [
+                340,
+                590
+              ],
+              "on": "moving"
+            }
+          },
+          {
+            "type": "person",
+            "x": 850,
+            "y": 600,
+            "s": 0.5
+          },
+          {
+            "type": "arrow",
+            "x": 300,
+            "y": 700,
+            "to": [
+              140,
+              700
+            ],
+            "color": "#FDE047",
+            "on": "away"
+          },
+          {
+            "type": "ring",
+            "x": 850,
+            "y": 590,
+            "r2": 60,
+            "color": "#FDE047",
+            "on": "head"
+          },
+          {
+            "type": "label",
+            "x": 850,
+            "y": 250,
+            "text": "HARD TO SEE",
+            "on": "see"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mob-12",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "mooring",
+      "label": "ACTIONS ONE AND TWO",
+      "heading": "Shout, then throw a lifebuoy",
+      "narration": "One: shout, 'Man overboard, starboard side!' Two: throw the nearest lifebuoy near the person. Something to hold, and it marks the spot.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 360,
+            "y": 590,
+            "view": "side",
+            "variant": "bulk",
+            "len": 600
+          },
+          {
+            "type": "badge",
+            "x": 300,
+            "y": 180,
+            "text": "1 SHOUT",
+            "on": "shout"
+          },
+          {
+            "type": "person",
+            "x": 820,
+            "y": 600,
+            "s": 0.5
+          },
+          {
+            "type": "badge",
+            "x": 700,
+            "y": 180,
+            "text": "2 THROW",
+            "on": "throw"
+          },
+          {
+            "type": "lifebuoy",
+            "x": 740,
+            "y": 580,
+            "s": 0.7,
+            "on": "lifebuoy"
+          },
+          {
+            "type": "ring",
+            "x": 740,
+            "y": 580,
+            "r2": 70,
+            "color": "#22E06B",
+            "on": "marks"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mob-34",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "bridge",
+      "label": "ACTIONS THREE AND FOUR",
+      "heading": "Point, and make sure the bridge knows",
+      "narration": "Three: keep pointing at the person and never take your eyes off them. Four: make sure the bridge knows, by radio, phone or alarm.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 360,
+            "y": 590,
+            "view": "side",
+            "variant": "bulk",
+            "len": 600
+          },
+          {
+            "type": "person",
+            "x": 820,
+            "y": 600,
+            "s": 0.5
+          },
+          {
+            "type": "badge",
+            "x": 300,
+            "y": 180,
+            "text": "3 POINT",
+            "on": "pointing"
+          },
+          {
+            "type": "arrow",
+            "x": 560,
+            "y": 470,
+            "to": [
+              790,
+              580
+            ],
+            "color": "#FDE047",
+            "on": "eyes"
+          },
+          {
+            "type": "badge",
+            "x": 700,
+            "y": 180,
+            "text": "4 TELL BRIDGE",
+            "on": "bridge"
+          },
+          {
+            "type": "light",
+            "x": 180,
+            "y": 380,
+            "color": "#EF4444",
+            "pulse": true,
+            "on": "alarm"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mob-ex",
+      "kind": "diagram",
+      "beat": "example",
+      "motif": "radar",
+      "label": "ON THE BRIDGE",
+      "heading": "MOB button, bridge-wing buoy, wheel over",
+      "narration": "On the bridge, the OOW presses the MOB button, drops the bridge-wing lifebuoy with light and smoke, puts the wheel over to swing the stern clear, sounds the alarm and calls the Master.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 400,
+            "y": 520,
+            "view": "top",
+            "variant": "bulk",
+            "len": 160,
+            "r": -90
+          },
+          {
+            "type": "badge",
+            "x": 220,
+            "y": 170,
+            "text": "MOB",
+            "color": "#EF4444",
+            "on": "MOB"
+          },
+          {
+            "type": "lifebuoy",
+            "x": 470,
+            "y": 620,
+            "s": 0.5,
+            "on": "lifebuoy"
+          },
+          {
+            "type": "smoke",
+            "x": 470,
+            "y": 590,
+            "s": 0.4,
+            "on": "smoke"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                400,
+                520
+              ],
+              [
+                480,
+                420
+              ],
+              [
+                600,
+                390
+              ]
+            ],
+            "color": "#FDE047",
+            "mover": "ship",
+            "on": "wheel"
+          },
+          {
+            "type": "tick",
+            "x": 800,
+            "y": 200,
+            "on": "Master"
+          }
+        ],
+        "coast": "open"
+      }
+    },
+    {
+      "id": "mob-mis",
+      "kind": "diagram",
+      "beat": "mistake",
+      "motif": "inspection",
+      "label": "COMMON MISTAKE",
+      "heading": "Never run to the bridge yourself",
+      "narration": "The common mistake: running to the bridge to report it yourself. The moment you look away, you lose the person. Shout, throw, point, and let others run.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 360,
+            "y": 590,
+            "view": "side",
+            "variant": "bulk",
+            "len": 600
+          },
+          {
+            "type": "person",
+            "x": 820,
+            "y": 600,
+            "s": 0.5
+          },
+          {
+            "type": "cross",
+            "x": 200,
+            "y": 250,
+            "on": "running"
+          },
+          {
+            "type": "ring",
+            "x": 820,
+            "y": 590,
+            "r2": 60,
+            "color": "#EF4444",
+            "on": "lose"
+          },
+          {
+            "type": "tick",
+            "x": 650,
+            "y": 250,
+            "on": "point"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mob-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "motif": "anchor",
+      "label": "KEY TAKEAWAY",
+      "heading": "Shout, throw, point, tell",
+      "narration": "Shout, throw, point, tell. And never look away."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is man overboard situation on ship: different ways to tackle it",
+      "publisher": "Marine Insight",
+      "url": "https://www.marineinsight.com/marine-safety/man-overboard-situation-on-ship-and-ways-to-tackle-it/"
+    },
+    {
+      "title": "MSC.1/Circ.1182/Rev.1 Guide to recovery techniques",
+      "publisher": "IMO",
+      "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/MSC.1-Circ.1182-Rev.1 - Guide To Recovery Techniques.pdf"
+    },
+    {
+      "title": "IAMSAR Manual",
+      "publisher": "IMO",
+      "url": "https://www.imo.org/en/OurWork/Safety/Pages/IAMSARManual.aspx"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2027-01-02",
+    "notes": "Immediate man overboard actions as taught in IAMSAR Vol III and standard shipboard MOB procedures (Marine Insight summary): raise the cry 'man overboard' with the side; release/throw a lifebuoy (bridge-wing MOB marker has self-igniting light and smoke signal); keep the person in sight (post lookouts, keep pointing); inform the bridge / sound the alarm; OOW marks the position with the GPS/ECDIS MOB function, puts the wheel over to the side the person fell to swing the stern and propeller clear, sounds the alarm signal, informs the Master and engine room, then starts a recovery manoeuvre. Exact alarm signal and manoeuvre follow the ship's SMS and muster list; script keeps them generic ('sounds the alarm')."
+  },
+  "meta": {
+    "description": "The first four actions when you see someone fall overboard: shout man overboard and the side, throw the nearest lifebuoy, keep pointing at the person, and make sure the bridge knows. See what the OOW does next on the bridge, and why you must never look away.",
+    "keywords": [
+      "man overboard procedure",
+      "man overboard first actions",
+      "MOB ship",
+      "lifebuoy man overboard",
+      "what to do man overboard",
+      "ship safety drill",
+      "seafarer safety basics",
+      "deck cadet safety"
+    ],
+    "hashtags": [
+      "#ManOverboard",
+      "#SafetyAtSea",
+      "#Seafarer",
+      "#DeckCadet",
+      "#ShipSafety"
+    ],
+    "question": "Where is the nearest lifebuoy to the spot where you work on deck?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Safety",
+    "category": "Emergency response",
+    "subcategory": "Man overboard",
+    "concept": "First actions of the person who sees a man overboard",
+    "microConcept": "Shout with the side, throw a lifebuoy, keep pointing, make sure the bridge knows",
+    "contentType": "What Would You Do?",
+    "audience": "All seafarers",
+    "department": "both",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "IAMSAR Manual Vol III, company SMS muster list",
+    "equipment": "Lifebuoy with light and smoke, MOB button",
+    "calculation": "None",
+    "operationalStage": "At sea",
+    "safetyCriticality": "high",
+    "series": "Safety basics on board",
+    "episode": 3,
+    "keyTakeaway": "Shout, throw, point, tell. And never look away.",
+    "commonMistake": "Running to the bridge to report and losing sight of the person in the water.",
+    "relatedTopics": [
+      "Man overboard initial actions on the bridge",
+      "Lifebuoy with light and smoke: when to throw it",
+      "Rescue boat launch and recovery",
+      "Anderson turn vs Williamson turn"
+    ]
+  }
+}

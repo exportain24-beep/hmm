@@ -1,0 +1,438 @@
+{
+  "id": "2027-01-02-rule-7-risk-of-collision-steady-compass-bearing",
+  "template": "colreg-scenario",
+  "pillar": "colreg",
+  "series": "COLREG rules made simple",
+  "level": "L1",
+  "audience": [
+    "Deck Cadet",
+    "OOW",
+    "Second Officer"
+  ],
+  "title": "COLREG Rule 7 risk of collision: steady compass bearing and closing range",
+  "thumbnailText": "SAME BEARING = DANGER",
+  "aspect": "9:16",
+  "mood": "tense",
+  "scenes": [
+    {
+      "id": "r7-hook",
+      "kind": "hook",
+      "beat": "hook",
+      "motif": "voyage",
+      "label": "RISK OF COLLISION",
+      "heading": "Same bearing, getting closer",
+      "narration": "A ship on your starboard bow, six miles off. Twelve minutes later, same bearing, closer. Should you worry?",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 560,
+            "y": 590,
+            "view": "side",
+            "variant": "tanker",
+            "len": 700
+          }
+        ]
+      }
+    },
+    {
+      "id": "r7-ctx",
+      "kind": "diagram",
+      "beat": "context",
+      "motif": "bridge",
+      "label": "RULE 7",
+      "heading": "Use all available means. In doubt: risk exists",
+      "narration": "You are the OOW in open sea. Rule 7: use all available means to decide if risk of collision exists. If in doubt, it exists.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 400,
+            "y": 620,
+            "view": "top",
+            "variant": "container",
+            "len": 120,
+            "r": -90
+          },
+          {
+            "type": "ship",
+            "x": 800,
+            "y": 260,
+            "view": "top",
+            "variant": "tanker",
+            "len": 120,
+            "r": 180
+          },
+          {
+            "type": "badge",
+            "x": 250,
+            "y": 180,
+            "text": "RULE 7",
+            "on": "Rule"
+          },
+          {
+            "type": "radar",
+            "x": 200,
+            "y": 420,
+            "s": 0.6,
+            "on": "means"
+          },
+          {
+            "type": "label",
+            "x": 620,
+            "y": 720,
+            "text": "IN DOUBT: RISK",
+            "on": "doubt"
+          }
+        ],
+        "coast": "open"
+      }
+    },
+    {
+      "id": "r7-test",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "radar",
+      "label": "THE BEARING TEST",
+      "heading": "Bearing steady, range closing: risk",
+      "narration": "The basic test: take compass bearings of her, again and again. If the bearing does not appreciably change while the range closes, risk of collision exists.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 400,
+            "y": 650,
+            "view": "top",
+            "variant": "container",
+            "len": 120,
+            "r": -90,
+            "move": {
+              "to": [
+                400,
+                470
+              ],
+              "on": "again"
+            }
+          },
+          {
+            "type": "ship",
+            "x": 800,
+            "y": 250,
+            "view": "top",
+            "variant": "tanker",
+            "len": 120,
+            "r": 180,
+            "move": {
+              "to": [
+                620,
+                250
+              ],
+              "on": "again"
+            }
+          },
+          {
+            "type": "arrow",
+            "x": 400,
+            "y": 650,
+            "to": [
+              800,
+              250
+            ],
+            "color": "#FDE047",
+            "on": "bearings"
+          },
+          {
+            "type": "arrow",
+            "x": 400,
+            "y": 470,
+            "to": [
+              620,
+              250
+            ],
+            "color": "#FDE047",
+            "on": "change"
+          },
+          {
+            "type": "value",
+            "x": 180,
+            "y": 200,
+            "from": 6,
+            "to2": 3,
+            "unit": " NM",
+            "decimals": 0,
+            "on": "closes"
+          },
+          {
+            "type": "label",
+            "x": 780,
+            "y": 560,
+            "text": "SAME BEARING",
+            "on": "risk"
+          }
+        ],
+        "coast": "open"
+      }
+    },
+    {
+      "id": "r7-limits",
+      "kind": "diagram",
+      "beat": "explain",
+      "motif": "cargo",
+      "label": "WHEN IT FOOLS YOU",
+      "heading": "Big ship, tow or close range",
+      "narration": "Use radar plotting too, never scanty information. Near a very large ship, a tow, or at close range, risk can exist even while the bearing changes.",
+      "diagram": {
+        "bg": "sea",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 500,
+            "y": 590,
+            "view": "side",
+            "variant": "container",
+            "len": 860
+          },
+          {
+            "type": "radar",
+            "x": 180,
+            "y": 250,
+            "s": 0.55,
+            "on": "radar"
+          },
+          {
+            "type": "cross",
+            "x": 820,
+            "y": 230,
+            "on": "scanty"
+          },
+          {
+            "type": "ring",
+            "x": 500,
+            "y": 470,
+            "r2": 200,
+            "color": "#EF4444",
+            "on": "large"
+          },
+          {
+            "type": "badge",
+            "x": 500,
+            "y": 170,
+            "text": "CLOSE RANGE",
+            "on": "close"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r7-ex",
+      "kind": "diagram",
+      "beat": "example",
+      "motif": "chart",
+      "label": "ON WATCH",
+      "heading": "Bearing 040 steady: alter to starboard",
+      "narration": "Bearing 040, range six miles. Twelve minutes later, still 040, four miles. Risk exists. She crosses from starboard, so you give way: alter to starboard, early and clearly.",
+      "diagram": {
+        "bg": "chart",
+        "elements": [
+          {
+            "type": "ship",
+            "x": 800,
+            "y": 250,
+            "view": "top",
+            "variant": "tanker",
+            "len": 120,
+            "r": 180,
+            "move": {
+              "to": [
+                660,
+                250
+              ],
+              "on": "later"
+            }
+          },
+          {
+            "type": "badge",
+            "x": 250,
+            "y": 160,
+            "text": "040°",
+            "on": "040"
+          },
+          {
+            "type": "value",
+            "x": 250,
+            "y": 260,
+            "from": 6,
+            "to2": 4,
+            "unit": " NM",
+            "decimals": 0,
+            "on": "four"
+          },
+          {
+            "type": "path",
+            "x": 0,
+            "y": 0,
+            "points": [
+              [
+                400,
+                700
+              ],
+              [
+                400,
+                560
+              ],
+              [
+                560,
+                470
+              ],
+              [
+                700,
+                470
+              ]
+            ],
+            "color": "#22E06B",
+            "mover": "ship",
+            "on": "alter"
+          },
+          {
+            "type": "tick",
+            "x": 820,
+            "y": 560,
+            "on": "clearly"
+          }
+        ],
+        "coast": "open"
+      }
+    },
+    {
+      "id": "r7-mis",
+      "kind": "diagram",
+      "beat": "mistake",
+      "motif": "inspection",
+      "label": "COMMON MISTAKE",
+      "heading": "One look is not a bearing check",
+      "narration": "The common mistake: one glance, then a guess. Only bearings over time, or a proper radar plot, tell the truth.",
+      "diagram": {
+        "bg": "deck",
+        "elements": [
+          {
+            "type": "compass",
+            "x": 500,
+            "y": 420,
+            "s": 1.4
+          },
+          {
+            "type": "cross",
+            "x": 230,
+            "y": 220,
+            "on": "guess"
+          },
+          {
+            "type": "clock",
+            "x": 780,
+            "y": 250,
+            "value": 0.3,
+            "on": "time"
+          },
+          {
+            "type": "tick",
+            "x": 780,
+            "y": 560,
+            "on": "truth"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r7-take",
+      "kind": "takeaway",
+      "beat": "takeaway",
+      "motif": "anchor",
+      "label": "KEY TAKEAWAY",
+      "heading": "Steady bearing, closing range: act early",
+      "narration": "Steady bearing, closing range: risk of collision. Act early."
+    },
+    {
+      "id": "end",
+      "kind": "endcard",
+      "narration": "Follow HeyMariner for practical maritime knowledge.",
+      "beat": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "COLREG Rule 7, Risk of collision",
+      "publisher": "IALA COLREG",
+      "url": "https://ialacolreg.com/en/colreg/rule-7"
+    },
+    {
+      "title": "33 CFR 83.07 (Rule 7), Risk of collision",
+      "publisher": "Cornell LII",
+      "url": "https://www.law.cornell.edu/cfr/text/33/83.07"
+    },
+    {
+      "title": "COLREG: Preventing collisions at sea",
+      "publisher": "IMO",
+      "url": "https://imo.org/en/OurWork/Safety/Pages/Preventing-Collisions.aspx"
+    }
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "HeyMariner daily desk",
+    "checkedAt": "2027-01-02",
+    "notes": "Rule 7(a): every vessel shall use all available means appropriate to the prevailing circumstances and conditions to determine if risk of collision exists; if there is any doubt such risk shall be deemed to exist. 7(b): proper use of radar including long-range scanning and radar plotting or equivalent systematic observation. 7(c): assumptions shall not be made on the basis of scanty information, especially scanty radar information. 7(d)(i): risk deemed to exist if the compass bearing of an approaching vessel does not appreciably change; 7(d)(ii): risk may sometimes exist even when an appreciable bearing change is evident, particularly when approaching a very large vessel or a tow or a vessel at close range. Example (040 deg, 6 to 4 NM in 12 min) is illustrative. Give-way follows Rule 15 (other vessel on own starboard side) and Rule 16 (early and substantial action); alteration to starboard as in Rule 15 to avoid crossing ahead."
+  },
+  "meta": {
+    "description": "How COLREG Rule 7 tells an OOW whether risk of collision exists: take compass bearings over time, and a steady bearing with a closing range means risk. Learn why radar plotting matters, why big ships, tows and close range can fool the bearing test, and what to do next.",
+    "keywords": [
+      "COLREG Rule 7",
+      "risk of collision",
+      "steady bearing closing range",
+      "compass bearing collision",
+      "how to tell risk of collision",
+      "radar plotting CPA",
+      "OOW watchkeeping",
+      "collision regulations explained"
+    ],
+    "hashtags": [
+      "#COLREG",
+      "#BridgeWatch",
+      "#OOW",
+      "#DeckCadet",
+      "#Navigation"
+    ],
+    "question": "Why can risk of collision exist even when the bearing of a very large ship is changing?"
+  },
+  "origin": {
+    "type": "queue"
+  },
+  "concept": {
+    "domain": "Navigation",
+    "category": "COLREG",
+    "subcategory": "Steering and sailing rules",
+    "concept": "Risk of collision by compass bearing",
+    "microConcept": "A bearing that does not appreciably change while the range closes means risk; exceptions for large vessels, tows and close range",
+    "contentType": "Watchkeeping Scenario",
+    "audience": "Cadet / OOW",
+    "department": "deck",
+    "knowledgeLevel": "Beginner",
+    "shipType": "All",
+    "regulation": "COLREG Rule 7 (with Rules 15, 16)",
+    "equipment": "Gyro compass repeater, radar/ARPA",
+    "calculation": "None",
+    "operationalStage": "Navigation watch",
+    "safetyCriticality": "high",
+    "series": "COLREG rules made simple",
+    "episode": 2,
+    "keyTakeaway": "Steady bearing, closing range: risk of collision. Act early.",
+    "commonMistake": "Judging risk from one glance instead of a series of compass bearings or a radar plot.",
+    "relatedTopics": [
+      "Rule 8: action to avoid collision, early and substantial",
+      "Rule 16: action by the give-way vessel",
+      "Taking a bearing with the azimuth ring",
+      "CPA and TCPA on ARPA"
+    ]
+  }
+}
