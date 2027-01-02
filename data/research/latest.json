@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:25:01.786Z",
+  "updatedAt": "2027-01-02T02:25:08.789Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -48,7 +48,7 @@
       "publishedAt": "2026-12-31T16:05:21.000Z",
       "score": 55,
       "scores": {
-        "recency": 0.46,
+        "recency": 0.45,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -72,7 +72,7 @@
       "publishedAt": "2026-12-30T12:53:10.000Z",
       "score": 52,
       "scores": {
-        "recency": 0.25,
+        "recency": 0.24,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -96,7 +96,7 @@
       "publishedAt": "2026-12-31T18:34:49.000Z",
       "score": 51,
       "scores": {
-        "recency": 0.49,
+        "recency": 0.48,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -120,7 +120,7 @@
       "publishedAt": "2026-12-31T11:57:29.000Z",
       "score": 49,
       "scores": {
-        "recency": 0.42,
+        "recency": 0.41,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -144,7 +144,7 @@
       "publishedAt": "2027-01-01T18:51:13.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.86,
+        "recency": 0.84,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -168,9 +168,33 @@
       "publishedAt": "2026-12-31T22:49:08.000Z",
       "score": 47,
       "scores": {
-        "recency": 0.54,
+        "recency": 0.53,
         "reliability": 0.85,
         "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "24ddf420e3f0bb99da8fe1292f776356078e7db7",
+      "storyKey": "d6c2db8750ff1fefd8168f7f8934fb01d7de46e5",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Port of Troon Set to Welcome More Cruise Ships in 2027",
+      "url": "https://maritime-executive.com/article/port-of-troon-set-to-welcome-more-cruise-ships-in-2027",
+      "summary": "Associated British Ports (ABP), the UK's largest port operator, is preparing to welcome an increased number of cruise ships to the Port of Troon in 20...",
+      "publishedAt": "2027-01-01T16:21:56.000Z",
+      "score": 46,
+      "scores": {
+        "recency": 0.79,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
@@ -192,7 +216,7 @@
       "publishedAt": "2026-12-31T13:09:26.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.43,
+        "recency": 0.42,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -240,33 +264,9 @@
       "publishedAt": "2026-12-31T15:18:11.000Z",
       "score": 45,
       "scores": {
-        "recency": 0.45,
+        "recency": 0.44,
         "reliability": 0.85,
         "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0.5,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "27ecaa1c9ebf0bae4e05d586447950f8f3d75097",
-      "storyKey": "7d561b4d241c6512ed8017b75a471a12c7498524",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Iran Ends 2026 With Spate of Claims of Attacks on Tankers",
-      "url": "https://maritime-executive.com/article/iran-ends-2026-with-spate-of-claims-of-attacks-on-tankers",
-      "summary": "Iranian officials ended 2026 and began 2027 with fresh claims of attacks, as December became the worst month since the start of the war. The pace of a...",
-      "publishedAt": "2027-01-01T17:14:04.000Z",
-      "score": 42,
-      "scores": {
-        "recency": 0.83,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
@@ -288,7 +288,7 @@
       "publishedAt": "2026-12-30T12:52:33.000Z",
       "score": 42,
       "scores": {
-        "recency": 0.25,
+        "recency": 0.24,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -360,7 +360,7 @@
       "publishedAt": "2026-12-30T09:44:25.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -384,7 +384,7 @@
       "publishedAt": "2027-01-01T18:59:02.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.86,
+        "recency": 0.84,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -408,7 +408,7 @@
       "publishedAt": "2027-01-01T18:03:55.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.84,
+        "recency": 0.82,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -420,50 +420,26 @@
       }
     },
     {
-      "fingerprint": "a936f30fe340602d4be5baef10a2d285f0edc84f",
-      "storyKey": "4fb4b545db651b119bb10e25f0d731bb113de128",
+      "fingerprint": "27ecaa1c9ebf0bae4e05d586447950f8f3d75097",
+      "storyKey": "7d561b4d241c6512ed8017b75a471a12c7498524",
       "sourceId": "marex",
       "sourceName": "The Maritime Executive",
       "tier": "press",
       "reliability": 0.85,
-      "title": "Novorossiysk Port Gives Owner One Full Year to Refloat Grounded Freighter",
-      "url": "https://maritime-executive.com/article/novorossiysk-port-gives-owner-one-full-year-to-refloat-grounded-freighter",
-      "summary": "The grounded cargo ship Shelekhov appears set for an extended stay just off the shores of a beachside resort in Kabardinka, Russia. The ship drifted a...",
-      "publishedAt": "2026-12-31T20:30:00.000Z",
+      "title": "Iran Ends 2026 With Spate of Claims of Attacks on Tankers",
+      "url": "https://maritime-executive.com/article/iran-ends-2026-with-spate-of-claims-of-attacks-on-tankers",
+      "summary": "Iranian officials ended 2026 and began 2027 with fresh claims of attacks, as December became the worst month since the start of the war. The pace of a...",
+      "publishedAt": "2027-01-01T17:14:04.000Z",
       "score": 41,
       "scores": {
-        "recency": 0.51,
+        "recency": 0.81,
         "reliability": 0.85,
-        "maritimeRelevance": 1,
+        "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "24ddf420e3f0bb99da8fe1292f776356078e7db7",
-      "storyKey": "d6c2db8750ff1fefd8168f7f8934fb01d7de46e5",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Port of Troon Set to Welcome More Cruise Ships in 2027",
-      "url": "https://maritime-executive.com/article/port-of-troon-set-to-welcome-more-cruise-ships-in-2027",
-      "summary": "Associated British Ports (ABP), the UK's largest port operator, is preparing to welcome an increased number of cruise ships to the Port of Troon in 20...",
-      "publishedAt": "2026-12-31T19:49:00.000Z",
-      "score": 41,
-      "scores": {
-        "recency": 0.5,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.67,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
+        "regulatoryImportance": 0.5,
         "corroboratingOutlets": 1
       }
     },
@@ -534,6 +510,78 @@
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "f94376606af643bbd24d24861fc901e0b6c59a13",
+      "storyKey": "3dedf1b9087e617b83dcd17faff232b2178e2033",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "TT-Line Fully Replaces Fossil LNG with Bio-LNG on Two Vessels",
+      "url": "https://maritime-executive.com/article/tt-line-fully-replaces-fossil-lng-with-bio-lng-on-two-vessels",
+      "summary": "In 2026, TT-Line reached an important milestone in its transition to alternative marine fuels. Throughout the fourth quarter, TT-Line was able to full...",
+      "publishedAt": "2027-01-01T16:23:01.000Z",
+      "score": 40,
+      "scores": {
+        "recency": 0.79,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.67,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "16a1b56a7383da9aba311a1791c7caa00585b517",
+      "storyKey": "956e675453089b5c8261600c0d52c1f0f4e84ec9",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "RINA Welcomes Permira and CDP Equity as New Strategic Partners",
+      "url": "https://maritime-executive.com/article/rina-welcomes-permira-and-cdp-equity-as-new-strategic-partners",
+      "summary": "RINA, a global inspection, certification and consulting engineering multinational group, has announced that funds advised by global investment firm Pe...",
+      "publishedAt": "2027-01-01T16:21:10.000Z",
+      "score": 40,
+      "scores": {
+        "recency": 0.79,
+        "reliability": 0.85,
+        "maritimeRelevance": 0,
+        "educationalValue": 0,
+        "seafarerValue": 0.5,
+        "shareability": 0,
+        "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "a936f30fe340602d4be5baef10a2d285f0edc84f",
+      "storyKey": "4fb4b545db651b119bb10e25f0d731bb113de128",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Novorossiysk Port Gives Owner One Full Year to Refloat Grounded Freighter",
+      "url": "https://maritime-executive.com/article/novorossiysk-port-gives-owner-one-full-year-to-refloat-grounded-freighter",
+      "summary": "The grounded cargo ship Shelekhov appears set for an extended stay just off the shores of a beachside resort in Kabardinka, Russia. The ship drifted a...",
+      "publishedAt": "2026-12-31T20:30:00.000Z",
+      "score": 40,
+      "scores": {
+        "recency": 0.5,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -612,30 +660,6 @@
       }
     },
     {
-      "fingerprint": "7e30e33b472841873ebc49451a01d7a11ea34e5f",
-      "storyKey": "2c5e0e9d7395a546f2a4e742518c6fc3765c1186",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "COSCO rounds off year with $1bn boxship order",
-      "url": "https://splash247.com/cosco-rounds-off-year-with-1bn-boxship-order/",
-      "summary": "China's COSCO Shipping is closing out a bumper year of containership contracting with a $1bn order for 12 newbuilds at compatriot Huangpu Wenchong Shipbuilding. The Shanghai- and Hong Kong-listed liner heavyweight has approved the construction of a dozen 6,000 teu vessels through wholly owned subsidiary COSCO Asset Management. The contracts, signed with the CSSC-controlled shipyard",
-      "publishedAt": "2026-12-31T10:07:46.000Z",
-      "score": 39,
-      "scores": {
-        "recency": 0.4,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "bbfa128f41c171ab5b909242040e03f4a194665c",
       "storyKey": "297b0b244a67b7b55dc9fbf53d888f48709973f4",
       "sourceId": "marineinsight",
@@ -648,7 +672,7 @@
       "publishedAt": "2026-12-31T12:07:59.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.42,
+        "recency": 0.41,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -684,6 +708,30 @@
       }
     },
     {
+      "fingerprint": "7e30e33b472841873ebc49451a01d7a11ea34e5f",
+      "storyKey": "2c5e0e9d7395a546f2a4e742518c6fc3765c1186",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "COSCO rounds off year with $1bn boxship order",
+      "url": "https://splash247.com/cosco-rounds-off-year-with-1bn-boxship-order/",
+      "summary": "China's COSCO Shipping is closing out a bumper year of containership contracting with a $1bn order for 12 newbuilds at compatriot Huangpu Wenchong Shipbuilding. The Shanghai- and Hong Kong-listed liner heavyweight has approved the construction of a dozen 6,000 teu vessels through wholly owned subsidiary COSCO Asset Management. The contracts, signed with the CSSC-controlled shipyard",
+      "publishedAt": "2026-12-31T10:07:46.000Z",
+      "score": 38,
+      "scores": {
+        "recency": 0.39,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "b0ab778299d3e9c561cd8c83c6dee96ba7886171",
       "storyKey": "5113df9a96ca88b61f363997b08ed2bc08e3e73a",
       "sourceId": "marex",
@@ -696,7 +744,7 @@
       "publishedAt": "2026-12-30T23:27:52.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.32,
+        "recency": 0.31,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -720,37 +768,13 @@
       "publishedAt": "2026-12-31T11:55:05.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.42,
+        "recency": 0.41,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0.5,
         "shareability": 0,
         "visualPotential": 0.5,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "3ad850efd1e0aa4eac9f41bb4308ea34626f235c",
-      "storyKey": "8ae5b9438b35fa8d0c5c9d1de1fa623599d8a575",
-      "sourceId": "gcaptain",
-      "sourceName": "gCaptain",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "10 Things We're Watching in Maritime Heading Into 2027",
-      "url": "https://gcaptain.com/10-things-were-watching-in-maritime-heading-into-2027/",
-      "summary": "If 2026 was the year geopolitics reshaped global shipping, 2027 could be the year the industry confronts the longer-term consequences. From the ongoing war with Iran and emerging tensions in...",
-      "publishedAt": "2026-12-30T20:16:30.000Z",
-      "score": 37,
-      "scores": {
-        "recency": 0.29,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -768,7 +792,7 @@
       "publishedAt": "2026-12-30T19:52:36.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.29,
+        "recency": 0.28,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -792,13 +816,37 @@
       "publishedAt": "2026-12-31T12:03:51.000Z",
       "score": 37,
       "scores": {
-        "recency": 0.42,
+        "recency": 0.41,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "3ad850efd1e0aa4eac9f41bb4308ea34626f235c",
+      "storyKey": "8ae5b9438b35fa8d0c5c9d1de1fa623599d8a575",
+      "sourceId": "gcaptain",
+      "sourceName": "gCaptain",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "10 Things We're Watching in Maritime Heading Into 2027",
+      "url": "https://gcaptain.com/10-things-were-watching-in-maritime-heading-into-2027/",
+      "summary": "If 2026 was the year geopolitics reshaped global shipping, 2027 could be the year the industry confronts the longer-term consequences. From the ongoing war with Iran and emerging tensions in...",
+      "publishedAt": "2026-12-30T20:16:30.000Z",
+      "score": 36,
+      "scores": {
+        "recency": 0.29,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -852,54 +900,6 @@
       }
     },
     {
-      "fingerprint": "16a1b56a7383da9aba311a1791c7caa00585b517",
-      "storyKey": "956e675453089b5c8261600c0d52c1f0f4e84ec9",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "RINA Welcomes Permira and CDP Equity as New Strategic Partners",
-      "url": "https://maritime-executive.com/article/rina-welcomes-permira-and-cdp-equity-as-new-strategic-partners",
-      "summary": "RINA, a global inspection, certification and consulting engineering multinational group, has announced that funds advised by global investment firm Pe...",
-      "publishedAt": "2027-01-01T03:26:00.000Z",
-      "score": 36,
-      "scores": {
-        "recency": 0.6,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 0,
-        "visualPotential": 0.5,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "71628d5fde43f254af7790150dbc833c01d16fd7",
-      "storyKey": "213447a41cf9b3958e57b8678e76c0621c726ad7",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Spanish Authorities Seize Cocaine Hidden in Banana Boxes at Málaga Port",
-      "url": "https://maritime-executive.com/article/spanish-authorities-seize-cocaine-hidden-in-banana-boxes-at-malaga-port",
-      "summary": "Authorities in Spain are intensifying the fight against narcotics originating from Latin America after seizing over a ton of cocaine that was conceale...",
-      "publishedAt": "2026-12-31T19:44:00.000Z",
-      "score": 36,
-      "scores": {
-        "recency": 0.5,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "6df67186768aed3a36650312448b7b277de5986b",
       "storyKey": "f2636694bd458db82dd0855f4fede0e9b2c10dfc",
       "sourceId": "marineinsight",
@@ -912,7 +912,7 @@
       "publishedAt": "2026-12-30T12:53:48.000Z",
       "score": 36,
       "scores": {
-        "recency": 0.25,
+        "recency": 0.24,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -960,7 +960,7 @@
       "publishedAt": "2026-12-30T09:30:00.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -984,7 +984,7 @@
       "publishedAt": "2026-12-31T21:21:39.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.52,
+        "recency": 0.51,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1008,12 +1008,36 @@
       "publishedAt": "2026-12-31T19:50:30.000Z",
       "score": 35,
       "scores": {
-        "recency": 0.5,
+        "recency": 0.49,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "71628d5fde43f254af7790150dbc833c01d16fd7",
+      "storyKey": "213447a41cf9b3958e57b8678e76c0621c726ad7",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Spanish Authorities Seize Cocaine Hidden in Banana Boxes at Málaga Port",
+      "url": "https://maritime-executive.com/article/spanish-authorities-seize-cocaine-hidden-in-banana-boxes-at-malaga-port",
+      "summary": "Authorities in Spain are intensifying the fight against narcotics originating from Latin America after seizing over a ton of cocaine that was conceale...",
+      "publishedAt": "2026-12-31T19:44:00.000Z",
+      "score": 35,
+      "scores": {
+        "recency": 0.49,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
         "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
@@ -1056,7 +1080,7 @@
       "publishedAt": "2026-12-31T11:56:40.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.42,
+        "recency": 0.41,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1080,7 +1104,7 @@
       "publishedAt": "2026-12-31T11:52:55.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.42,
+        "recency": 0.41,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1104,37 +1128,13 @@
       "publishedAt": "2026-12-31T12:50:41.000Z",
       "score": 33,
       "scores": {
-        "recency": 0.43,
+        "recency": 0.42,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "ba26fbf79281c5d5dcc4a3545ff73a28179bddc7",
-      "storyKey": "826ebaf6c6929b5f098efe41cfd47d46169293d3",
-      "sourceId": "splash247",
-      "sourceName": "Splash247",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Saipem lands $3bn offshore deal in Africa",
-      "url": "https://splash247.com/saipem-lands-3bn-offshore-deal-in-africa/",
-      "summary": "Italian offshore engineering and construction giant Saipem has landed a contract worth around $3bn in Sub-Saharan Africa from a company jointly controlled by compatriot energy major Eni. The Milan-listed contractor has received a limited notice to proceed covering up to $600m of engineering, procurement, construction and installation work. The balance of the contract, which is",
-      "publishedAt": "2026-12-31T10:00:00.000Z",
-      "score": 33,
-      "scores": {
-        "recency": 0.4,
-        "reliability": 0.85,
-        "maritimeRelevance": 0,
-        "educationalValue": 0,
-        "seafarerValue": 0.5,
-        "shareability": 0,
-        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -1152,7 +1152,7 @@
       "publishedAt": "2026-12-30T19:46:38.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.29,
+        "recency": 0.28,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1164,25 +1164,25 @@
       }
     },
     {
-      "fingerprint": "672da3b44d6a76f643d1e430576b1859e99876a5",
-      "storyKey": "ff8bcbaa12c836dbf7e4729c78a2160d193c4c80",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
+      "fingerprint": "ba26fbf79281c5d5dcc4a3545ff73a28179bddc7",
+      "storyKey": "826ebaf6c6929b5f098efe41cfd47d46169293d3",
+      "sourceId": "splash247",
+      "sourceName": "Splash247",
       "tier": "press",
       "reliability": 0.85,
-      "title": "Sale of Zim to Hapag-Lloyd and Israeli Investors Begins to Draw Support",
-      "url": "https://maritime-executive.com/article/sale-of-zim-to-hapag-lloyd-and-israeli-investors-begins-to-draw-support",
-      "summary": "The sale of container carrier Zim, which would see it split apart, with parts going to Hapag-Lloyd and Israeli investors, is beginning to win supporte...",
-      "publishedAt": "2026-12-30T22:41:41.000Z",
+      "title": "Saipem lands $3bn offshore deal in Africa",
+      "url": "https://splash247.com/saipem-lands-3bn-offshore-deal-in-africa/",
+      "summary": "Italian offshore engineering and construction giant Saipem has landed a contract worth around $3bn in Sub-Saharan Africa from a company jointly controlled by compatriot energy major Eni. The Milan-listed contractor has received a limited notice to proceed covering up to $600m of engineering, procurement, construction and installation work. The balance of the contract, which is",
+      "publishedAt": "2026-12-31T10:00:00.000Z",
       "score": 32,
       "scores": {
-        "recency": 0.31,
+        "recency": 0.39,
         "reliability": 0.85,
-        "maritimeRelevance": 0.67,
+        "maritimeRelevance": 0,
         "educationalValue": 0,
-        "seafarerValue": 0,
+        "seafarerValue": 0.5,
         "shareability": 0,
-        "visualPotential": 0,
+        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -1200,7 +1200,7 @@
       "publishedAt": "2026-12-30T17:47:13.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.28,
+        "recency": 0.27,
         "reliability": 0.85,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1224,37 +1224,13 @@
       "publishedAt": "2026-12-30T11:00:00.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.24,
+        "recency": 0.23,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 1,
         "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
-      "fingerprint": "c136541aa82ecc3075de5ea11a193f9d8ce64b46",
-      "storyKey": "8e5fe693dff15ace5645999d4533723120687183",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "Taiwan Recovers Chinese Surveillance Drone on an Island in Taiwan Strait",
-      "url": "https://maritime-executive.com/article/taiwan-recovers-chinese-surveillance-drone-on-an-island-in-taiwan-strait",
-      "summary": "Taiwanese authorities have recovered a suspected military drone sub from the beach at Penghu, an island municipality in the middle of the Taiwan Strai...",
-      "publishedAt": "2026-12-31T01:10:33.000Z",
-      "score": 31,
-      "scores": {
-        "recency": 0.33,
-        "reliability": 0.85,
-        "maritimeRelevance": 0.33,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 0,
-        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -1272,7 +1248,7 @@
       "publishedAt": "2026-12-30T12:51:53.000Z",
       "score": 31,
       "scores": {
-        "recency": 0.25,
+        "recency": 0.24,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1296,7 +1272,7 @@
       "publishedAt": "2026-12-31T21:50:50.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.53,
+        "recency": 0.52,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1308,25 +1284,25 @@
       }
     },
     {
-      "fingerprint": "85d2a794041d935002b0703b47e435dbb968375a",
-      "storyKey": "b004942001cd565cfde424a499ec772679b617bc",
+      "fingerprint": "c136541aa82ecc3075de5ea11a193f9d8ce64b46",
+      "storyKey": "8e5fe693dff15ace5645999d4533723120687183",
       "sourceId": "marex",
       "sourceName": "The Maritime Executive",
       "tier": "press",
       "reliability": 0.85,
-      "title": "Tug Capsizes at Uruguayan Ferry Terminal, Killing Skipper",
-      "url": "https://maritime-executive.com/article/tug-capsizes-at-uruguayan-ferry-terminal-killing-skipper",
-      "summary": "On Wednesday, a tugboat capsized at the Port of Colonia, Uruguay, killing the skipper and blocking one of the entrances to the port. The tug Alcion be...",
-      "publishedAt": "2026-12-31T19:37:00.000Z",
+      "title": "Taiwan Recovers Chinese Surveillance Drone on an Island in Taiwan Strait",
+      "url": "https://maritime-executive.com/article/taiwan-recovers-chinese-surveillance-drone-on-an-island-in-taiwan-strait",
+      "summary": "Taiwanese authorities have recovered a suspected military drone sub from the beach at Penghu, an island municipality in the middle of the Taiwan Strai...",
+      "publishedAt": "2026-12-31T01:10:33.000Z",
       "score": 30,
       "scores": {
-        "recency": 0.5,
+        "recency": 0.32,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
         "seafarerValue": 0,
         "shareability": 0,
-        "visualPotential": 0,
+        "visualPotential": 0.5,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -1428,6 +1404,30 @@
       }
     },
     {
+      "fingerprint": "85d2a794041d935002b0703b47e435dbb968375a",
+      "storyKey": "b004942001cd565cfde424a499ec772679b617bc",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "Tug Capsizes at Uruguayan Ferry Terminal, Killing Skipper",
+      "url": "https://maritime-executive.com/article/tug-capsizes-at-uruguayan-ferry-terminal-killing-skipper",
+      "summary": "On Wednesday, a tugboat capsized at the Port of Colonia, Uruguay, killing the skipper and blocking one of the entrances to the port. The tug Alcion be...",
+      "publishedAt": "2026-12-31T19:37:00.000Z",
+      "score": 29,
+      "scores": {
+        "recency": 0.49,
+        "reliability": 0.85,
+        "maritimeRelevance": 0.33,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 0,
+        "visualPotential": 0,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
       "fingerprint": "2593a088ef6bdc54221c6af690f2b1de20a8668b",
       "storyKey": "be38538287a5517a63561075d7ac4f51308ea7c1",
       "sourceId": "marineinsight",
@@ -1440,7 +1440,7 @@
       "publishedAt": "2026-12-31T12:04:48.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.42,
+        "recency": 0.41,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1488,7 +1488,7 @@
       "publishedAt": "2026-12-31T12:48:12.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.43,
+        "recency": 0.42,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1512,7 +1512,7 @@
       "publishedAt": "2026-12-31T11:52:09.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.42,
+        "recency": 0.41,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0.5,
@@ -1536,7 +1536,7 @@
       "publishedAt": "2026-12-31T04:06:00.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.35,
+        "recency": 0.34,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1560,7 +1560,7 @@
       "publishedAt": "2026-12-31T02:10:00.000Z",
       "score": 27,
       "scores": {
-        "recency": 0.34,
+        "recency": 0.33,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1582,9 +1582,9 @@
       "url": "https://maritime-executive.com/article/saudi-forces-accuse-houthis-of-setting-mines-adrift-in-red-sea",
       "summary": "Amidst a long exchange of strikes between Saudi and Houthi forces across the northern border of Yemen, the Saudi-led coalition claimed Thursday that H...",
       "publishedAt": "2027-01-01T01:15:00.000Z",
-      "score": 26,
+      "score": 25,
       "scores": {
-        "recency": 0.57,
+        "recency": 0.56,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1656,7 +1656,7 @@
       "publishedAt": "2026-12-31T19:48:00.000Z",
       "score": 24,
       "scores": {
-        "recency": 0.5,
+        "recency": 0.49,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1680,7 +1680,7 @@
       "publishedAt": "2026-12-31T19:45:00.000Z",
       "score": 24,
       "scores": {
-        "recency": 0.5,
+        "recency": 0.49,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1704,7 +1704,7 @@
       "publishedAt": "2026-12-31T19:43:00.000Z",
       "score": 24,
       "scores": {
-        "recency": 0.5,
+        "recency": 0.49,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1800,7 +1800,7 @@
       "publishedAt": "2026-12-31T12:03:02.000Z",
       "score": 23,
       "scores": {
-        "recency": 0.42,
+        "recency": 0.41,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1824,7 +1824,7 @@
       "publishedAt": "2026-12-31T11:59:23.000Z",
       "score": 23,
       "scores": {
-        "recency": 0.42,
+        "recency": 0.41,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1848,7 +1848,7 @@
       "publishedAt": "2026-12-31T00:15:54.000Z",
       "score": 21,
       "scores": {
-        "recency": 0.32,
+        "recency": 0.31,
         "reliability": 0.85,
         "maritimeRelevance": 0,
         "educationalValue": 0,
