@@ -3510,5 +3510,38 @@
         "at": "2027-01-02T10:03:34.207Z"
       }
     }
+  },
+  "ad-2027-01-02-two-lists-one-search": {
+    "title": "Two sanctions lists, two websites. Or one search by IMO number",
+    "fingerprint": "ad-two-lists-one-search",
+    "producedAt": "2027-01-02T10:42:03.384Z",
+    "platforms": {
+      "youtube": {
+        "id": "hBowNzhBPps",
+        "url": "https://www.youtube.com/watch?v=hBowNzhBPps",
+        "at": "2027-01-02T12:00:09.083Z"
+      },
+      "facebook": {
+        "id": "1200392292712406",
+        "url": "https://www.facebook.com/reel/1200392292712406",
+        "at": "2027-01-02T12:00:28.053Z"
+      },
+      "instagram": {
+        "id": "18088357151756905",
+        "at": "2027-01-02T12:01:13.971Z"
+      },
+      "tiktok": {
+        "id": "6b38e70c7dc5efb273c819c1",
+        "at": "2027-01-02T12:01:28.083Z"
+      },
+      "linkedin": {
+        "id": "6b38e71e392b2fb2d340ec38",
+        "at": "2027-01-02T12:01:46.202Z"
+      },
+      "x": {
+        "id": "6b38e72b392b2fb2d340f12a",
+        "at": "2027-01-02T12:01:54.868Z"
+      }
+    }
   }
 }
