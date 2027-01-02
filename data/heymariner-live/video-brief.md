@@ -1,7 +1,7 @@
 # HeyMariner: complete brief for video making
 
 Newest version, with the live figures of this minute: https://heymariner.com/video-brief.md
-This copy was made on 1 Jan 2027, 20:21 UTC.
+This copy was made on 2 Jan 2027, 00:24 UTC.
 
 ## 0. How to use this file (read first)
 
@@ -37,13 +37,13 @@ You make explaining videos with graphics for HeyMariner, a free website for seaf
 
 ## 2. Live figures
 
-Read at 1 Jan 2027, 20:21 UTC. These figures change all day. Write the time on the picture when you use one.
+Read at 2 Jan 2027, 00:24 UTC. These figures change all day. Write the time on the picture when you use one.
 
-- Navigational warnings in force: 1,661, new in 24 hours: 6
+- Navigational warnings in force: 1,661, new in 24 hours: 7
 - Tropical storms now: none
-- Highest sea in our 14 seas (model): 7.0 m, Bay of Biscay
+- Highest sea in our 14 seas (model): 6.3 m, Bay of Biscay
 - Bulletins: hurricane warnings in METAREA IV; storm warnings in METAREA I, XI, XII; gale warnings in METAREA II, III, VI, VII, X, XIV, XVII, XVIII, XIX, XX
-- **Service of the day for a video:** ECDIS makers (https://heymariner.com/route-exchange/ecdis)
+- **Service of the day for a video:** Sanctions check (https://heymariner.com/sanctions-check)
 
 **All services on the site at this moment.** If one is not in section 6 yet, it is new: read its page and make a video about it.
 
@@ -67,6 +67,8 @@ Read at 1 Jan 2027, 20:21 UTC. These figures change all day. Write the time on t
 - [IMO regulations](https://heymariner.com/regulations): What the conventions ask of you, explained in plain English.
 - [Flags and signals](https://heymariner.com/tools/nautical-flags): The international code flags with meanings, a speller, a quiz and the phonetic alphabet.
 - [ECDIS makers](https://heymariner.com/route-exchange/ecdis): Furuno, JRC, Transas and the other makers, the route formats they read, and what to do when an RTZ file will not import.
+- [Jobs at sea](https://heymariner.com/jobs): Jobs from shipowners, managers and crewing agencies that we have checked. Your CV stands beside each job with sea time and certificate dates, and you see every step of the answer. Free for both sides, with no fee for the seafarer. (New jobs the moment they are posted.)
+- [Seafarer CV maker](https://heymariner.com/jobs/cv): Fill in ships, ranks and certificates once. Sea time is added up, papers that end soon are marked, and you get an A4 PDF without an account.
 - [Learning Path](https://heymariner.com/learn): Short lessons in the order you need them, for deck, engine and other ranks.
 - [Study guides](https://heymariner.com/education): Longer guides with examples for the certificate exams and for the job.
 - [Bridge Notes](https://heymariner.com/notes): One small thing to know, new every hour, for the quiet part of the watch. (New every hour.)

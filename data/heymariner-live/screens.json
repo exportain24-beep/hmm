@@ -1,6 +1,6 @@
 {
- "version": "2027-01-01.c8c8b726",
- "readAt": "1 Jan 2027, 20:21 UTC",
+ "version": "2027-01-01.187932e3",
+ "readAt": "2 Jan 2027, 00:24 UTC",
  "screens": [
   {
    "src": "kit/screens/account-1.webp",
@@ -46,6 +46,51 @@
    "step": 5,
    "title": "Sign in next time",
    "text": "Open the same page and press “Sign in”. Type your email and password, and press “Sign in” under them."
+  },
+  {
+   "src": "kit/screens/apply-for-a-job-1.webp",
+   "guide": "apply-for-a-job",
+   "service": "Jobs at sea",
+   "page": "https://heymariner.com/jobs",
+   "step": 1,
+   "title": "Choose rank and ship",
+   "text": "Choose them in the white box and press “Find jobs”. On the drawing you can also touch a part of the ship, such as Engine."
+  },
+  {
+   "src": null,
+   "guide": "apply-for-a-job",
+   "service": "Jobs at sea",
+   "page": "https://heymariner.com/jobs",
+   "step": 2,
+   "title": "Open a job",
+   "text": "You see wage, joining date, contract and papers, and what we looked at before the company could post. With a saved CV you also see which points you meet."
+  },
+  {
+   "src": null,
+   "guide": "apply-for-a-job",
+   "service": "Jobs at sea",
+   "page": "https://heymariner.com/jobs",
+   "step": 3,
+   "title": "Press “Apply with my CV”",
+   "text": "Add a few words if you like and send. The company gets a copy of your CV as it is on that day."
+  },
+  {
+   "src": null,
+   "guide": "apply-for-a-job",
+   "service": "Jobs at sea",
+   "page": "https://heymariner.com/jobs",
+   "step": 4,
+   "title": "Follow it under “My jobs”",
+   "text": "The line shows each step: sent, opened, short list, interview, offer. You can write to the company there, or take the application back."
+  },
+  {
+   "src": null,
+   "guide": "apply-for-a-job",
+   "service": "Jobs at sea",
+   "page": "https://heymariner.com/jobs",
+   "step": 5,
+   "title": "Let new jobs come to you",
+   "text": "On the same page choose rank and ship under “New jobs by email”. We write at most once a day, and only when there is a new one."
   },
   {
    "src": "kit/screens/beaufort-1.webp",
@@ -694,6 +739,51 @@
    "step": 2,
    "title": "Read the answer under the fields",
    "text": "You see the distance, both courses, the rhumb line and the highest latitude of the circle. The line does not go round land or ice: check it on the chart."
+  },
+  {
+   "src": "kit/screens/hire-seafarers-1.webp",
+   "guide": "hire-seafarers",
+   "service": null,
+   "page": "https://heymariner.com/jobs/employers",
+   "step": 1,
+   "title": "Start on the page for companies",
+   "text": "Press “Register the company” and sign in or make the free account."
+  },
+  {
+   "src": null,
+   "guide": "hire-seafarers",
+   "service": null,
+   "page": "https://heymariner.com/jobs/employers",
+   "step": 2,
+   "title": "Fill in the company",
+   "text": "Name, office, website and what you do. We look at it, mostly within two days. We write to you when it is done."
+  },
+  {
+   "src": null,
+   "guide": "hire-seafarers",
+   "service": null,
+   "page": "https://heymariner.com/jobs/employers",
+   "step": 3,
+   "title": "Post the job",
+   "text": "Press “Post a job”. Rank, ship, wage, joining date and papers are enough. You can write jobs while the check is going on; they go online right after it."
+  },
+  {
+   "src": null,
+   "guide": "hire-seafarers",
+   "service": null,
+   "page": "https://heymariner.com/jobs/employers",
+   "step": 4,
+   "title": "Read the applicants",
+   "text": "Press the button with the number of applicants. Open one to see the CV beside your job, point by point, and to take it as a PDF."
+  },
+  {
+   "src": null,
+   "guide": "hire-seafarers",
+   "service": null,
+   "page": "https://heymariner.com/jobs/employers",
+   "step": 5,
+   "title": "Move them on",
+   "text": "Choose the next step: short list, interview, offer or no. The applicant gets a letter. Close the job when it is filled."
   },
   {
    "src": "kit/screens/learn-1.webp",
@@ -1387,6 +1477,42 @@
    "step": 3,
    "title": "Open all hours",
    "text": "Press “All hours of the forecast”. The table shows wind, gusts, direction and sea for every step."
+  },
+  {
+   "src": "kit/screens/seafarer-cv-1.webp",
+   "guide": "seafarer-cv",
+   "service": "Seafarer CV maker",
+   "page": "https://heymariner.com/jobs/cv",
+   "step": 1,
+   "title": "Write who you are",
+   "text": "Fill in name, rank, nationality, phone and the day you are ready to join. The dark box shows how much an office would still miss."
+  },
+  {
+   "src": "kit/screens/seafarer-cv-2.webp",
+   "guide": "seafarer-cv",
+   "service": "Seafarer CV maker",
+   "page": "https://heymariner.com/jobs/cv",
+   "step": 2,
+   "title": "Add your ships",
+   "text": "Press “Add a ship” and give ship, type, rank and both dates. The months are added up by themselves. For a second contract on the same ship press “Copy for another contract”."
+  },
+  {
+   "src": "kit/screens/seafarer-cv-3.webp",
+   "guide": "seafarer-cv",
+   "service": "Seafarer CV maker",
+   "page": "https://heymariner.com/jobs/cv",
+   "step": 3,
+   "title": "Tick your certificates",
+   "text": "Tick what you have and give the last day of each. Papers that end within six months are named in the dark box. Do not write certificate or passport numbers."
+  },
+  {
+   "src": "kit/screens/seafarer-cv-4.webp",
+   "guide": "seafarer-cv",
+   "service": "Seafarer CV maker",
+   "page": "https://heymariner.com/jobs/cv",
+   "step": 4,
+   "title": "Take the PDF or save",
+   "text": "“Get it as PDF” works at once, without an account. “Save in my account” keeps the CV, so that you can apply for jobs with it."
   },
   {
    "src": "kit/screens/search-1.webp",
