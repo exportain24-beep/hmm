@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:24:59.276Z",
+  "updatedAt": "2027-01-02T14:35:16.913Z",
   "feedStatus": {
     "safety4sea": "ok (0)",
     "gcaptain": "ok (12)",
@@ -72,7 +72,7 @@
       "publishedAt": "2026-12-30T22:00:41.000Z",
       "score": 56,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -156,30 +156,6 @@
       }
     },
     {
-      "fingerprint": "b947a63f557332759bb0b4e3ad638c81d3874563",
-      "storyKey": "b8e09703c1a7f880d1d828c628c11a89bf4b6df1",
-      "sourceId": "marex",
-      "sourceName": "The Maritime Executive",
-      "tier": "press",
-      "reliability": 0.85,
-      "title": "COSCO Makes Final $1B Addition to Already Record Containership Orderbook",
-      "url": "https://maritime-executive.com/article/cosco-makes-final-1b-addition-to-already-record-containership-orderbook",
-      "summary": "On the next-to-last day of the year, COSCO Shipping announced it has placed yet another order for containerships, adding to the sector’s already recor...",
-      "publishedAt": "2026-12-31T22:49:08.000Z",
-      "score": 45,
-      "scores": {
-        "recency": 0.4,
-        "reliability": 0.85,
-        "maritimeRelevance": 1,
-        "educationalValue": 0,
-        "seafarerValue": 0,
-        "shareability": 1,
-        "visualPotential": 0,
-        "regulatoryImportance": 0,
-        "corroboratingOutlets": 1
-      }
-    },
-    {
       "fingerprint": "1e63e447e00c29df670bafa70a78897cd75f4650",
       "storyKey": "1b739c44ff2caf417d453d8f04c5b9c1bcb028a9",
       "sourceId": "gcaptain",
@@ -192,13 +168,37 @@
       "publishedAt": "2026-12-30T15:41:39.000Z",
       "score": 44,
       "scores": {
-        "recency": 0.2,
+        "recency": 0.19,
         "reliability": 0.85,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
         "seafarerValue": 0,
         "shareability": 0,
         "visualPotential": 0.5,
+        "regulatoryImportance": 0,
+        "corroboratingOutlets": 1
+      }
+    },
+    {
+      "fingerprint": "b947a63f557332759bb0b4e3ad638c81d3874563",
+      "storyKey": "b8e09703c1a7f880d1d828c628c11a89bf4b6df1",
+      "sourceId": "marex",
+      "sourceName": "The Maritime Executive",
+      "tier": "press",
+      "reliability": 0.85,
+      "title": "COSCO Makes Final $1B Addition to Already Record Containership Orderbook",
+      "url": "https://maritime-executive.com/article/cosco-makes-final-1b-addition-to-already-record-containership-orderbook",
+      "summary": "On the next-to-last day of the year, COSCO Shipping announced it has placed yet another order for containerships, adding to the sector’s already recor...",
+      "publishedAt": "2026-12-31T22:49:08.000Z",
+      "score": 44,
+      "scores": {
+        "recency": 0.4,
+        "reliability": 0.85,
+        "maritimeRelevance": 1,
+        "educationalValue": 0,
+        "seafarerValue": 0,
+        "shareability": 1,
+        "visualPotential": 0,
         "regulatoryImportance": 0,
         "corroboratingOutlets": 1
       }
@@ -240,7 +240,7 @@
       "publishedAt": "2027-01-01T18:51:13.000Z",
       "score": 43,
       "scores": {
-        "recency": 0.64,
+        "recency": 0.63,
         "reliability": 0.85,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -336,7 +336,7 @@
       "publishedAt": "2026-12-30T22:00:58.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -360,7 +360,7 @@
       "publishedAt": "2026-12-30T22:00:35.000Z",
       "score": 40,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -384,7 +384,7 @@
       "publishedAt": "2026-12-30T22:00:59.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -408,7 +408,7 @@
       "publishedAt": "2026-12-30T22:00:45.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0.5,
@@ -432,7 +432,7 @@
       "publishedAt": "2026-12-30T22:00:37.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -456,7 +456,7 @@
       "publishedAt": "2026-12-30T22:00:33.000Z",
       "score": 39,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0.5,
@@ -528,7 +528,7 @@
       "publishedAt": "2026-12-30T22:00:49.000Z",
       "score": 38,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -888,7 +888,7 @@
       "publishedAt": "2026-12-30T22:00:47.000Z",
       "score": 34,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.75,
         "maritimeRelevance": 1,
         "educationalValue": 0,
@@ -1176,7 +1176,7 @@
       "publishedAt": "2026-12-30T22:00:57.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1200,7 +1200,7 @@
       "publishedAt": "2026-12-30T22:00:43.000Z",
       "score": 29,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1248,7 +1248,7 @@
       "publishedAt": "2026-12-30T22:00:55.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1272,7 +1272,7 @@
       "publishedAt": "2026-12-30T22:00:53.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.75,
         "maritimeRelevance": 0.67,
         "educationalValue": 0,
@@ -1296,7 +1296,7 @@
       "publishedAt": "2026-12-30T22:00:29.000Z",
       "score": 28,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0.5,
@@ -1440,7 +1440,7 @@
       "publishedAt": "2026-12-30T22:00:51.000Z",
       "score": 24,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1464,7 +1464,7 @@
       "publishedAt": "2026-12-30T22:00:39.000Z",
       "score": 24,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0,
@@ -1512,7 +1512,7 @@
       "publishedAt": "2026-12-30T22:00:31.000Z",
       "score": 23,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1536,7 +1536,7 @@
       "publishedAt": "2026-12-30T22:00:27.000Z",
       "score": 23,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1560,7 +1560,7 @@
       "publishedAt": "2026-12-30T22:00:25.000Z",
       "score": 23,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.75,
         "maritimeRelevance": 0.33,
         "educationalValue": 0,
@@ -1704,7 +1704,7 @@
       "publishedAt": "2026-12-30T22:00:54.000Z",
       "score": 18,
       "scores": {
-        "recency": 0.23,
+        "recency": 0.22,
         "reliability": 0.75,
         "maritimeRelevance": 0,
         "educationalValue": 0,
