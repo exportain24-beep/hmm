@@ -3575,5 +3575,38 @@
         "at": "2027-01-02T13:02:46.245Z"
       }
     }
+  },
+  "ad-2027-01-02-sea-time-added-up": {
+    "title": "Your sea time, added up by itself: HeyMariner Seafarer CV maker",
+    "fingerprint": "ad-sea-time-added-up",
+    "producedAt": "2027-01-02T13:35:30.434Z",
+    "platforms": {
+      "youtube": {
+        "id": "ble3meaMFpc",
+        "url": "https://www.youtube.com/watch?v=ble3meaMFpc",
+        "at": "2027-01-02T13:35:51.438Z"
+      },
+      "facebook": {
+        "id": "2039365620781888",
+        "url": "https://www.facebook.com/reel/2039365620781888",
+        "at": "2027-01-02T13:36:09.826Z"
+      },
+      "instagram": {
+        "id": "18118087445233218",
+        "at": "2027-01-02T13:36:55.974Z"
+      },
+      "tiktok": {
+        "id": "6b38fd794ded4d9c918a2f6f",
+        "at": "2027-01-02T13:37:07.262Z"
+      },
+      "linkedin": {
+        "id": "6b38fd845491fab350bc7196",
+        "at": "2027-01-02T13:37:18.617Z"
+      },
+      "x": {
+        "id": "6b38fd8f6f411e80c712fb07",
+        "at": "2027-01-02T13:37:27.600Z"
+      }
+    }
   }
 }
